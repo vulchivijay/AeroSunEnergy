@@ -3,6 +3,7 @@ import { z } from 'zod'
 import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { createIndianMobileSchema } from '@/lib/validation/contact'
 
@@ -130,7 +131,7 @@ async function postReferral(request: Request) {
   try {
     const now = new Date()
     const database = await getDatabase()
-    await database.collection('solar_referrals').insertOne({
+    await database.collection(COLLECTIONS.referrals).insertOne({
       _id: new ObjectId(),
       reference_code: referenceCode,
       referrer_name: referral.referrerName,

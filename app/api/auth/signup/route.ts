@@ -3,6 +3,7 @@ import { MongoServerError, ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { authJson, readAuthJson } from '@/lib/auth/http'
 import { getDatabase, type AuthUserDocument } from '@/lib/auth/database'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { authErrorCodes, isAuthErrorCode } from '@/lib/auth/errorCodes'
 import { hashPassword } from '@/lib/auth/password'
 import { createEmailAddressSchema } from '@/lib/validation/contact'
@@ -47,7 +48,7 @@ async function postSignup(request: Request) {
     const passwordHash = await hashPassword(parsed.data.password)
     const userId = new ObjectId()
     const now = new Date()
-    const users = (await getDatabase()).collection<AuthUserDocument>('auth_users')
+    const users = (await getDatabase()).collection<AuthUserDocument>(COLLECTIONS.users)
     await users.insertOne({
       _id: userId,
       name: parsed.data.name,

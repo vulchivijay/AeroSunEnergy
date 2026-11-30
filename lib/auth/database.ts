@@ -1,4 +1,5 @@
 import { MongoClient, ObjectId, type Db, type Document } from 'mongodb'
+import { COLLECTIONS } from './collections'
 
 export interface AuthUserDocument extends Document {
   _id: ObjectId
@@ -48,13 +49,13 @@ async function connectDatabase(): Promise<Db> {
     await client.connect()
     const database = client.db(databaseName)
     await Promise.all([
-      database.collection('auth_users').createIndex({ email: 1 }, { unique: true, name: 'uq_auth_users_email' }),
-      database.collection('auth_sessions').createIndex({ token_hash: 1 }, { unique: true, name: 'uq_auth_sessions_token_hash' }),
-      database.collection('auth_sessions').createIndex({ expires_at: 1 }, { name: 'ix_auth_sessions_expires_at' }),
-      database.collection('solar_referrals').createIndex({ reference_code: 1 }, { unique: true, name: 'uq_solar_referrals_reference_code' }),
-      database.collection('solar_referrals').createIndex({ status: 1, created_at: -1 }, { name: 'ix_solar_referrals_status_created_at' }),
-      database.collection('website_form_submissions').createIndex({ reference_code: 1 }, { unique: true, name: 'uq_website_form_submissions_reference_code' }),
-      database.collection('website_form_submissions').createIndex({ form_type: 1, status: 1, created_at: -1 }, { name: 'ix_website_form_submissions_type_status_created' }),
+      database.collection(COLLECTIONS.users).createIndex({ email: 1 }, { unique: true, name: 'uq_auth_users_email' }),
+      database.collection(COLLECTIONS.sessions).createIndex({ token_hash: 1 }, { unique: true, name: 'uq_auth_sessions_token_hash' }),
+      database.collection(COLLECTIONS.sessions).createIndex({ expires_at: 1 }, { name: 'ix_auth_sessions_expires_at' }),
+      database.collection(COLLECTIONS.referrals).createIndex({ reference_code: 1 }, { unique: true, name: 'uq_solar_referrals_reference_code' }),
+      database.collection(COLLECTIONS.referrals).createIndex({ status: 1, created_at: -1 }, { name: 'ix_solar_referrals_status_created_at' }),
+      database.collection(COLLECTIONS.submissions).createIndex({ reference_code: 1 }, { unique: true, name: 'uq_website_form_submissions_reference_code' }),
+      database.collection(COLLECTIONS.submissions).createIndex({ form_type: 1, status: 1, created_at: -1 }, { name: 'ix_website_form_submissions_type_status_created' }),
     ])
     return database
   } catch (error) {

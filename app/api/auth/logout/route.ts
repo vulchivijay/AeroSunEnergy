@@ -1,6 +1,7 @@
 import { authJson } from '@/lib/auth/http'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { clearSessionCookie, getSessionToken, hashSessionToken } from '@/lib/auth/session'
 
 export const runtime = 'nodejs'
@@ -10,7 +11,7 @@ async function postLogout() {
   if (!token) return authJson({ success: true })
 
   try {
-    await (await getDatabase()).collection('auth_sessions').deleteOne({ token_hash: hashSessionToken(token) })
+    await (await getDatabase()).collection(COLLECTIONS.sessions).deleteOne({ token_hash: hashSessionToken(token) })
     const response = authJson({ success: true })
     clearSessionCookie(response)
     return response

@@ -1,6 +1,8 @@
 "use client";
 
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
+import { COLLECTIONS } from "@/lib/auth/collections";
+import { useLocale } from "@/lib/LocaleContext";
 import {
   formatCollectionName,
   formTypeOptions,
@@ -29,6 +31,8 @@ export function DashboardCollectionOverview({
   onFormTypeChange: (formType: string) => void;
   onToggleCreateForm: () => void;
 }) {
+  const { t } = useLocale();
+
   return (
     <>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
@@ -43,7 +47,7 @@ export function DashboardCollectionOverview({
           </p>
         </div>
         <div className="flex flex-wrap items-end gap-3">
-          {activeCollection === "website_form_submissions" && (
+          {activeCollection === COLLECTIONS.submissions && (
             <label className="grid gap-1.5 uppercase text-slate-500 text-xs sm:text-sm font-semibold tracking-normal leading-5">
               Filter by form
               <select
@@ -51,7 +55,11 @@ export function DashboardCollectionOverview({
                 onChange={(event) => onFormTypeChange(event.target.value)}
                 className="min-h-10 rounded-lg border border-slate-300 bg-white px-3 text-sm font-medium normal-case tracking-normal text-slate-800 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
               >
-                {formTypeOptions.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                {formTypeOptions.map(([value, label]) => (
+                  <option key={value} value={value}>
+                    {value === "energy_savings_report" ? t.energySavingsReport.dashboardFormType : label}
+                  </option>
+                ))}
               </select>
             </label>
           )}
