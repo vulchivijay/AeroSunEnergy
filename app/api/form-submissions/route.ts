@@ -3,6 +3,7 @@ import { z } from 'zod'
 import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 import { electricityBillOptions, financingOptions, indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
@@ -388,7 +389,7 @@ async function postSubmission(request: Request) {
   try {
     const now = new Date()
     const database = await getDatabase()
-    await database.collection<WebsiteFormSubmissionDocument>('website_form_submissions').insertOne({
+    await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.submissions).insertOne({
       _id: new ObjectId(),
       reference_code: referenceCode,
       form_type: formType,

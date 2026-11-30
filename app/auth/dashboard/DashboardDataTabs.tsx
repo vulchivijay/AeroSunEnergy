@@ -2,6 +2,8 @@
 
 import { useCallback, useContext, useEffect, useState, type FormEvent } from 'react'
 import { useToast } from '@/app/components/ui/ToastContext'
+import { useLocale } from '@/lib/LocaleContext'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { DashboardSidebarContentContext } from './DashboardHeader'
 import { DashboardRecordsTable } from './DashboardRecordsTable'
 import { DashboardCollectionSidebar } from './DashboardCollectionSidebar'
@@ -24,6 +26,7 @@ import {
 
 export default function DashboardDataTabs() {
   const toast = useToast()
+  const { t } = useLocale()
   const setDashboardSidebarContent = useContext(DashboardSidebarContentContext)
   const [collections, setCollections] = useState<string[]>([])
   const [activeCollection, setActiveCollection] = useState('')
@@ -82,8 +85,8 @@ export default function DashboardDataTabs() {
         setRole(result.role)
         setActiveCollection((current) => {
           if (current && result.collections.includes(current)) return current
-          return result.collections.includes('website_form_submissions')
-            ? 'website_form_submissions'
+          return result.collections.includes(COLLECTIONS.submissions)
+            ? COLLECTIONS.submissions
             : result.collections[0] ?? ''
         })
       } catch (loadError) {
@@ -107,7 +110,7 @@ export default function DashboardDataTabs() {
       collection: activeCollection,
       page: String(page),
     })
-    if (activeCollection === 'website_form_submissions' && formType !== 'all') {
+    if (activeCollection === COLLECTIONS.submissions && formType !== 'all') {
       params.set('formType', formType)
     }
 
@@ -140,16 +143,16 @@ export default function DashboardDataTabs() {
   }, [activeCollection, formType, page, retryCount, toast])
 
   const pageCount = data ? Math.max(1, Math.ceil(data.total / data.pageSize)) : 1
-  const isAccountCollection = activeCollection === 'auth_users' || activeCollection === 'auth_sessions'
+  const isAccountCollection = activeCollection === COLLECTIONS.users || activeCollection === COLLECTIONS.sessions
   const canEditRecords =
-    (role === 'admin' && activeCollection === 'auth_users') ||
+    (role === 'admin' && activeCollection === COLLECTIONS.users) ||
     ((role === 'admin' || role === 'operator') && !isAccountCollection)
   const canCreateRecords = (role === 'admin' || role === 'operator') && !isAccountCollection
   const canDeleteRecords = role === 'admin' || (role === 'operator' && !isAccountCollection)
   const hasUserAccessControls =
-    activeCollection === 'auth_users' && (role === 'admin' || role === 'operator')
+    activeCollection === COLLECTIONS.users && (role === 'admin' || role === 'operator')
   const hasActions = canEditRecords || canDeleteRecords || hasUserAccessControls
-  const isFormSubmissions = activeCollection === 'website_form_submissions'
+  const isFormSubmissions = activeCollection === COLLECTIONS.submissions
   const columns = isFormSubmissions
     ? ['reference_code', 'form_type', 'payload', 'status', 'created_at', 'updated_at']
     : data
@@ -273,12 +276,18 @@ export default function DashboardDataTabs() {
             renderCell={(row, column) =>
               column === 'payload'
                 ? isFormSubmissions
-                  ? renderSubmissionDetails(row)
+                  ? renderSubmissionDetails(row, {
+                      field: t.energySavingsReport.uploadBill,
+                      download: t.energySavingsReport.downloadUploadedBill,
+                      restricted: t.energySavingsReport.billDownloadRestricted,
+                    }, role !== 'monitor')
                   : renderNumericValue(row[column])
                 : column === 'created_at' || column === 'updated_at'
                   ? renderNumericValue(formatSubmissionDate(row[column]))
                   : isFormSubmissions && column === 'form_type'
-                    ? formTypeOptions.find(([value]) => value === row[column])?.[1] ?? formatValue(row[column])
+                    ? row[column] === 'energy_savings_report'
+                      ? t.energySavingsReport.dashboardFormType
+                      : formTypeOptions.find(([value]) => value === row[column])?.[1] ?? formatValue(row[column])
                     : renderNumericValue(row[column])
             }
             onToggleEdit={(row, id, isEditing) => {

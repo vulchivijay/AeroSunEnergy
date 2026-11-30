@@ -8,6 +8,7 @@ import { SolarGstGuide } from './SolarGstGuide'
 import { SolarCalculatorControls } from './SolarCalculatorControls'
 import { SolarCalculationResults } from './SolarCalculationResults'
 import { SolarAssessmentLeadForm } from './SolarAssessmentLeadForm'
+import { CustomSolarProposalGenerator } from './CustomSolarProposalGenerator'
 import type { Calculation, InputMode } from './SolarCalculatorControls'
 
 const AVERAGE_TARIFF_PER_UNIT = 8.5
@@ -262,6 +263,16 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
           />
         </div>
       </div>
+      <CustomSolarProposalGenerator
+        content={e.proposalGenerator}
+        calculatorText={calculatorText}
+        calculation={calculation}
+        propertyType={currentPropertyType}
+        monthlyBill={monthlyBill}
+        capacityUnit={e.capacityUnit}
+        formatCurrency={formatCurrency}
+        formatSystemCapacity={formatSystemCapacity}
+      />
       {showLeadForm && (
         <SolarAssessmentLeadForm
           e={e}

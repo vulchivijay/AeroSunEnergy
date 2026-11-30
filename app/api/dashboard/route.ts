@@ -1,6 +1,7 @@
 import { ObjectId, type Document } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { getSessionToken, getSessionUser } from '@/lib/auth/session'
 
 export const runtime = 'nodejs'
@@ -17,9 +18,10 @@ const formTypes = [
   'invoice_receipt',
   'customer_agreement',
   'installation_checklist',
+  'energy_savings_report',
 ] as const
 const sensitiveField = /password|token|secret|credential|private.?key|api.?key/i
-const accountCollections = new Set(['auth_users', 'auth_sessions'])
+const accountCollections = new Set<string>([COLLECTIONS.users, COLLECTIONS.sessions])
 
 type DashboardRole = 'admin' | 'operator' | 'monitor'
 type DashboardAccess = { role: DashboardRole } | { response: Response }
@@ -181,7 +183,7 @@ async function getDashboard(request: Request): Promise<Response> {
     const searchParams = new URL(request.url).searchParams
     if (searchParams.get('list') === 'collections') {
       return jsonResponse({
-        collections: collectionNames.filter((name) => name !== 'auth_sessions'),
+        collections: collectionNames.filter((name) => name !== COLLECTIONS.sessions),
         role: access.role,
       }, 200)
     }
@@ -190,7 +192,7 @@ async function getDashboard(request: Request): Promise<Response> {
     if (!collectionName || !collectionNameIsValid(collectionName)) {
       return jsonResponse({ error: 'invalid_collection' }, 400)
     }
-    if (collectionName === 'auth_sessions' || !collectionNames.includes(collectionName)) {
+    if (collectionName === COLLECTIONS.sessions || !collectionNames.includes(collectionName)) {
       return jsonResponse({ error: 'collection_not_found' }, 404)
     }
 
@@ -200,11 +202,11 @@ async function getDashboard(request: Request): Promise<Response> {
     }
 
     const formType = searchParams.get('formType')
-    if (formType && (collectionName !== 'website_form_submissions' || !formTypes.some((type) => type === formType))) {
+    if (formType && (collectionName !== COLLECTIONS.submissions || !formTypes.some((type) => type === formType))) {
       return jsonResponse({ error: 'invalid_form_type' }, 400)
     }
 
-    const filter = collectionName === 'website_form_submissions' && formType ? { form_type: formType } : {}
+    const filter = collectionName === COLLECTIONS.submissions && formType ? { form_type: formType } : {}
     const collection = database.collection<Document>(collectionName)
     const total = await collection.countDocuments(filter)
     const pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE))
@@ -284,7 +286,7 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
 
     try {
       const database = await getDatabase()
-      const users = database.collection('auth_users')
+      const users = database.collection(COLLECTIONS.users)
       const userId = new ObjectId(id)
       const target = await users.findOne({ _id: userId }, { projection: { role: 1 } })
       if (!target) return jsonResponse({ error: 'user_not_found' }, 404)
@@ -309,13 +311,13 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
     return jsonResponse({ error: 'invalid_request_body' }, 400)
   }
   if (
-    collectionName === 'auth_sessions' ||
-    (collectionName === 'auth_users' && access.role !== 'admin')
+    collectionName === COLLECTIONS.sessions ||
+    (collectionName === COLLECTIONS.users && access.role !== 'admin')
   ) {
     return jsonResponse({ error: 'managed_collection' }, 403)
   }
-  const preservedUserFields = collectionName === 'auth_users' ? new Set(['role', 'approved']) : new Set<string>()
-  if (collectionName === 'auth_users') {
+  const preservedUserFields = collectionName === COLLECTIONS.users ? new Set(['role', 'approved']) : new Set<string>()
+  if (collectionName === COLLECTIONS.users) {
     const userFields = { ...document }
     delete userFields.role
     delete userFields.approved
@@ -379,8 +381,8 @@ async function deleteDashboardRecord(request: Request): Promise<Response> {
     const objectId = new ObjectId(id)
     const result = await database.collection(collectionName).deleteOne({ _id: objectId })
     if (!result.deletedCount) return jsonResponse({ error: 'record_not_found' }, 404)
-    if (collectionName === 'auth_users') {
-      await database.collection('auth_sessions').deleteMany({ user_id: objectId })
+    if (collectionName === COLLECTIONS.users) {
+      await database.collection(COLLECTIONS.sessions).deleteMany({ user_id: objectId })
     }
     return jsonResponse({ success: true }, 200)
   } catch (error) {

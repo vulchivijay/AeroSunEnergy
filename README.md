@@ -173,19 +173,19 @@ _MONGODB_DB=aerosunenergy-db
 
 Use the exact connection string and authentication options shown for the Firestore MongoDB-compatible endpoint. The app and email queue use the `aerosunenergy-db` database. Do not add `NEXT_PUBLIC_` to these server-only variables.
 
-Create the required indexes before deployment (the application also ensures them on its first database connection):
+Before deploying the renamed collections, pause application writes and run the verified, resumable collection migration:
 
 ```bash
 npm run db:migrate
 ```
 
-This creates indexes for the `auth_users`, `auth_sessions`, `solar_referrals`, and `website_form_submissions` collections. Existing PostgreSQL records are not copied automatically; export and migrate any existing user, session, referral, and form-submission data before switching production traffic.
+The migration preserves document IDs and data while moving `auth_users` to `users`, `auth_sessions` to `sessions`, `solar_referrals` to `referrals`, and `website_form_submissions` to `submissions`. It also moves the energy-bill GridFS collections from `energy_savings_report_bills.files` / `.chunks` to `report_bills.files` / `.chunks`. It verifies each destination before removing any source collection and stops if it finds conflicting destination data. Deploy the application only after the migration completes successfully. The application also ensures its required indexes on first database connection. Any legacy PostgreSQL records still require a separate migration.
 
-Website form submissions are stored in `website_form_submissions` with their form-specific values in the `payload` document. Contact submissions include the solar need, state, monthly electricity-bill range, and optional financing interest alongside the customer's contact details; MongoDB stores these payloads without a separate collection migration.
+Website form submissions are stored in `submissions` with their form-specific values in the `payload` document. Contact submissions include the solar need, state, monthly electricity-bill range, and optional financing interest alongside the customer's contact details.
 
 After a successful form or referral save, the server writes an email request to `aerosunenergy-db.mail` through the same server-side Firestore MongoDB-compatible connection. Configure the Trigger Email extension to watch the `mail` collection in the `aerosunenergy-db` database and configure its SMTP settings. Notifications go to `customercare@aerosunenergy.in` and include submitted details, except banking and signature fields. If the form is stored but its email request cannot be queued, the API reports `email_notification_unavailable` and includes the submission reference.
 
-New accounts are created in the `auth_users` collection with `approved: false` and `role: "monitor"`. They cannot sign in until an administrator or operator sets `approved: true` and chooses `role: "monitor"` or `"operator"` in Firestore. Only an admin can assign the `"admin"` role. Set `approved: false` to suspend sign-in. Admins can read and manage visible collections; operators can read visible collections, manage business records, and approve/assign monitor or operator roles; monitors are read-only. The `auth_sessions` collection is intentionally hidden from the dashboard. Credential and token fields are always redacted from dashboard output. Existing accounts without `approved: true` remain unapproved until reviewed.
+New accounts are created in the `users` collection with `approved: false` and `role: "monitor"`. They cannot sign in until an administrator or operator sets `approved: true` and chooses `role: "monitor"` or `"operator"` in Firestore. Only an admin can assign the `"admin"` role. Set `approved: false` to suspend sign-in. Admins can read and manage visible collections; operators can read visible collections, manage business records, and approve/assign monitor or operator roles; monitors are read-only. The `sessions` collection is intentionally hidden from the dashboard. Credential and token fields are always redacted from dashboard output. Existing accounts without `approved: true` remain unapproved until reviewed.
 
 ### Lint
 

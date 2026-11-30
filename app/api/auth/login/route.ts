@@ -2,6 +2,7 @@ import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
 import { authJson, readAuthJson } from '@/lib/auth/http'
 import { getDatabase, type AuthUserDocument } from '@/lib/auth/database'
+import { COLLECTIONS } from '@/lib/auth/collections'
 import { authErrorCodes, isAuthErrorCode } from '@/lib/auth/errorCodes'
 import { hashPassword, verifyPassword } from '@/lib/auth/password'
 import { createSession, setSessionCookie } from '@/lib/auth/session'
@@ -30,7 +31,7 @@ async function postLogin(request: Request) {
 
   try {
     const user = await (await getDatabase())
-      .collection<AuthUserDocument>('auth_users')
+      .collection<AuthUserDocument>(COLLECTIONS.users)
       .findOne({ email: parsed.data.email })
 
     if (!user) {

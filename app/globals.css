@@ -288,3 +288,30 @@ a {
     border: 0 !important;
   }
 }
+
+@media print {
+  body[data-print-proposal="true"] * {
+    visibility: hidden !important;
+  }
+
+  body[data-print-proposal="true"] .proposal-print-area,
+  body[data-print-proposal="true"] .proposal-print-area * {
+    visibility: visible !important;
+  }
+
+  body[data-print-proposal="true"] .proposal-print-area {
+    position: absolute !important;
+    inset: 0 auto auto 0 !important;
+    z-index: 9999 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #111827 !important;
+  }
+
+  .proposal-print-actions {
+    display: none !important;
+  }
+}

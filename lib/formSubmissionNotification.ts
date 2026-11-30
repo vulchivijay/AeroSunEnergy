@@ -1,12 +1,13 @@
 import type { Db } from 'mongodb'
 import type { WebsiteFormType } from './websiteFormSubmission'
 import type { WebsiteFormSubmissionValue } from './auth/database'
+import { COLLECTIONS } from './auth/collections'
 
-type NotificationFormType = WebsiteFormType | 'referral'
+type NotificationFormType = WebsiteFormType | 'referral' | 'energy_savings_report'
 
 const NOTIFICATION_EMAIL = 'customercare@aerosunenergy.in'
 const EMAIL_QUEUE_DATABASE = 'aerosunenergy-db'
-const EMAIL_QUEUE_COLLECTION = 'mail'
+const EMAIL_QUEUE_COLLECTION = COLLECTIONS.mail
 
 function formatFieldName(field: string): string {
   return field

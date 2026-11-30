@@ -2,6 +2,7 @@ import { createHash, randomBytes } from 'node:crypto'
 import { cookies } from 'next/headers'
 import { ObjectId } from 'mongodb'
 import { getDatabase, type AuthSessionDocument, type AuthUserDocument } from './database'
+import { COLLECTIONS } from './collections'
 
 const SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 30
 const SESSION_COOKIE_NAME =
@@ -21,7 +22,7 @@ export function hashSessionToken(token: string): string {
 export async function createSession(userId: ObjectId): Promise<string> {
   const token = randomBytes(32).toString('hex')
   const database = await getDatabase()
-  const sessions = database.collection<AuthSessionDocument>('auth_sessions')
+  const sessions = database.collection<AuthSessionDocument>(COLLECTIONS.sessions)
   const now = new Date()
   await sessions.deleteMany({ expires_at: { $lte: now } })
   await sessions.insertOne({
@@ -55,13 +56,13 @@ export async function getSessionToken(): Promise<string | null> {
 
 export async function getSessionUser(token: string): Promise<AuthUser | null> {
   const database = await getDatabase()
-  const session = await database.collection<AuthSessionDocument>('auth_sessions').findOne({
+  const session = await database.collection<AuthSessionDocument>(COLLECTIONS.sessions).findOne({
     token_hash: hashSessionToken(token),
     expires_at: { $gt: new Date() },
   })
   if (!session) return null
 
-  const user = await database.collection<AuthUserDocument>('auth_users').findOne({ _id: session.user_id })
+  const user = await database.collection<AuthUserDocument>(COLLECTIONS.users).findOne({ _id: session.user_id })
   if (!user || user.approved !== true) return null
 
   return {

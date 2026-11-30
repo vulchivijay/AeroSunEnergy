@@ -1,5 +1,6 @@
 import { Database, FileText, MailPlus, Users, type LucideIcon } from "lucide-react";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
+import { COLLECTIONS } from "@/lib/auth/collections";
 
 export type DashboardRole = "admin" | "operator" | "monitor";
 export type DashboardRow = Record<string, unknown> & { id?: string };
@@ -27,6 +28,7 @@ export const formTypeOptions = [
   ["invoice_receipt", "Invoice / receipt"],
   ["customer_agreement", "Customer agreement"],
   ["installation_checklist", "Installation checklist"],
+  ["energy_savings_report", "Energy savings report"],
 ] as const;
 
 const formSubmissionFields: Record<string, string[]> = {
@@ -39,12 +41,13 @@ const formSubmissionFields: Record<string, string[]> = {
   invoice_receipt: ["customerName", "invoiceNumber", "projectName", "amount", "paymentMode"],
   customer_agreement: ["customerName", "projectReference", "projectType", "systemCapacity", "quotedAmount"],
   installation_checklist: ["customerName", "companyName", "projectName", "siteLocation", "installationDate", "checklistStatus"],
+  energy_savings_report: ["name", "company", "phone", "email", "location", "uploadedBillId"],
 };
 
 const collectionIcons: Record<string, LucideIcon> = {
-  auth_users: Users,
-  website_form_submissions: MailPlus,
-  solar_referrals: FileText,
+  [COLLECTIONS.users]: Users,
+  [COLLECTIONS.submissions]: MailPlus,
+  [COLLECTIONS.referrals]: FileText,
 };
 
 export function isRecord(value: unknown): value is Record<string, unknown> {
@@ -110,7 +113,11 @@ export function formatSubmissionDate(value: unknown): string {
   return `${day}-${month}-${date.getFullYear()}`;
 }
 
-export function renderSubmissionDetails(row: DashboardRow) {
+export function renderSubmissionDetails(
+  row: DashboardRow,
+  billLabels: { field: string; download: string; restricted: string },
+  canDownloadBill: boolean,
+) {
   const payload = row.payload;
   if (!isRecord(payload)) return "—";
   const fields = formSubmissionFields[String(row.form_type)] ?? [];
@@ -127,9 +134,15 @@ export function renderSubmissionDetails(row: DashboardRow) {
     <dl className="grid gap-x-4 gap-y-1 sm:grid-cols-2">
       {details.map(([field, value]) => (
         <div key={field} className="min-w-0">
-          <dt className="inline text-xs font-semibold text-slate-500 tracking-normal">{formatFieldLabel(field)}: </dt>
+          <dt className="inline text-xs font-semibold text-slate-500 tracking-normal">
+            {field === "uploadedBillId" ? billLabels.field : formatFieldLabel(field)}:
+          </dt>
           <dd className={`inline text-sm text-slate-800 ${field === "message" ? "line-clamp-2" : "break-words"}`}>
-            {renderNumericValue(value)}
+            {field === "uploadedBillId" && typeof value === "string" && /^[a-f\d]{24}$/i.test(value)
+              ? canDownloadBill
+                ? <a href={`/api/energy-savings-reports/bills/${value}`} className="font-semibold text-emerald-800 underline underline-offset-2">{billLabels.download}</a>
+                : billLabels.restricted
+              : renderNumericValue(value)}
           </dd>
         </div>
       ))}
@@ -138,7 +151,7 @@ export function renderSubmissionDetails(row: DashboardRow) {
 }
 
 export function formatCollectionName(collection: string): string {
-  if (collection === "website_form_submissions") return "Form submissions";
+  if (collection === COLLECTIONS.submissions) return "Form submissions";
   return collection.replace(/_/g, " ");
 }
 
