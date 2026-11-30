@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import AuthForm from '@/app/components/auth/AuthForm'
-import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 
 export const metadata: Metadata = {
   title: 'Sign in to access your customer dashboard and project information',
@@ -30,7 +29,6 @@ export const metadata: Metadata = {
 export default function AuthPage() {
   return (
     <>
-      <TrustRibbon />
       <AuthForm mode="login" />
     </>
   )
