@@ -8,9 +8,9 @@ export function ScrollReveal({ children }: { children: ReactNode }) {
 
   return (
     <motion.div
-      initial={reduceMotion ? false : { opacity: 0, y: 28 }}
-      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
+      initial={reduceMotion ? false : { y: 6 }}
+      whileInView={reduceMotion ? undefined : { y: 0 }}
+      viewport={{ once: true, amount: 0.03 }}
       transition={{ duration: 0.6, ease: 'easeOut' }}
     >
       {children}
