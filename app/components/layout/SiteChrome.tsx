@@ -15,6 +15,7 @@ import Notifications from './chrome/Notifications'
 import Navbar from './chrome/SiteNavbar'
 import Footer from './chrome/SiteFooter'
 import BackToTop from './chrome/BackToTop'
+import WhatsAppChatButton from './chrome/WhatsAppChatButton'
 
 const DeferredOverlays = dynamic(() => import('./DeferredOverlays'), {
   ssr: false,
@@ -67,7 +68,10 @@ export default function SiteChrome({
           {!isDashboardRoute && <Navbar />}
           {children}
           {!isDashboardRoute && <Footer />}
-          <BackToTop />
+          <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+            <BackToTop />
+            {!isDashboardRoute && <WhatsAppChatButton />}
+          </div>
         </ToastProvider>
       </LocaleProvider>
     </>
