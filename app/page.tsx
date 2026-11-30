@@ -10,6 +10,7 @@ import { HomeFinancialCalculators } from '@/app/components/pages/home/HomeFinanc
 import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEnergySections';
 import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection';
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
+import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 const homeTitle = 'Solar, Wind & Hybrid Energy in Tirupati | AeroSun Energy';
 const homeDescription =
@@ -47,16 +48,16 @@ export default async function Home() {
 
   return (
     <main>
-      <SchemeBanner t={t} />
-      <HomeSolarOfferingsSections t={t} />
-      <HomeTrustAndRecognitionSections t={t} />
-      <HomeSolarStorySections t={t} />
-      <HomeEvidenceSections t={t} />
-      <HomeFinancialCalculators />
-      <HomeHeroSections t={t} />
-      <HomeWindEnergySections t={t} />
-      <HomeHybridEnergySection t={t} />
-      <HomeBrandsSection t={t} />
+      <ScrollReveal><SchemeBanner t={t} /></ScrollReveal>
+      <ScrollReveal><HomeSolarOfferingsSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeTrustAndRecognitionSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeSolarStorySections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeEvidenceSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeFinancialCalculators /></ScrollReveal>
+      <ScrollReveal><HomeHeroSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeWindEnergySections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeHybridEnergySection t={t} /></ScrollReveal>
+      <ScrollReveal><HomeBrandsSection t={t} /></ScrollReveal>
     </main>
   )
 }

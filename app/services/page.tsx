@@ -15,6 +15,7 @@ import { OptimizedImage } from '@/app/components/ui'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getRequestTranslations } from '@/lib/serverLocale'
 import TirupatiEnergySection from '@/app/components/ui/TirupatiEnergySection'
+import { ScrollReveal } from '@/app/components/ui/ScrollReveal'
 
 const divisionIcons = [Sun, Wind, Zap, Gauge]
 const capabilityIcons = [Compass, DraftingCompass, Settings2, ArrowRight, Gauge, Lightbulb]
@@ -26,7 +27,7 @@ export default async function ServicesPage() {
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <header className="relative isolate min-h-[620px] overflow-hidden bg-[#102a43] text-white sm:min-h-[680px]">
+      <ScrollReveal><header className="relative isolate min-h-[620px] overflow-hidden bg-[#102a43] text-white sm:min-h-[680px]">
         <div className="absolute inset-0 -z-10">
           <OptimizedImage
             src="/images/slider/slider-7.webp"
@@ -84,11 +85,11 @@ export default async function ServicesPage() {
             ))}
           </div>
         </div>
-      </header>
+      </header></ScrollReveal>
 
-      <TrustRibbon />
+      <ScrollReveal><TrustRibbon /></ScrollReveal>
 
-      <section id="service-divisions" className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <ScrollReveal><section id="service-divisions" className="bg-gradient-to-br from-white to-[#f1f2f6]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-3xl">
@@ -127,9 +128,9 @@ export default async function ServicesPage() {
             })}
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white border-y border-slate-200 bg-white">
+      <ScrollReveal><section className="bg-gradient-to-br from-[#f1f2f6] to-white border-y border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
             <div>
@@ -155,9 +156,9 @@ export default async function ServicesPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <ScrollReveal><section className="bg-gradient-to-br from-white to-[#f1f2f6]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="overflow-hidden rounded-xl bg-[linear-gradient(135deg,#102a43_0%,#1d4e89_55%,#2c698d_100%)] p-6 text-white shadow-sm sm:p-8 lg:p-12">
             <div className="mb-8 max-w-3xl">
@@ -185,9 +186,9 @@ export default async function ServicesPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <ScrollReveal><section className="bg-gradient-to-br from-[#f1f2f6] to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="grid gap-6 lg:grid-cols-[1fr_0.92fr]">
             <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
@@ -232,9 +233,9 @@ export default async function ServicesPage() {
             </article>
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6] border-t border-slate-200 bg-white">
+      <ScrollReveal><section className="bg-gradient-to-br from-white to-[#f1f2f6] border-t border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-3xl">
@@ -268,9 +269,9 @@ export default async function ServicesPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section></ScrollReveal>
 
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <ScrollReveal><section className="bg-gradient-to-br from-[#f1f2f6] to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 max-w-3xl">
             <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-sky-50 px-4 py-2 uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{labels.systemTypes}</p>
@@ -302,8 +303,8 @@ export default async function ServicesPage() {
             ))}
           </div>
         </div>
-      </section>
-      <TirupatiEnergySection background="first" />
+      </section></ScrollReveal>
+      <ScrollReveal><TirupatiEnergySection background="first" /></ScrollReveal>
     </main>
   )
 }

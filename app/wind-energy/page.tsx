@@ -5,24 +5,25 @@ import { WindEnergyElectricalSections } from '@/app/components/pages/wind-energy
 import { WindEnergyCapacitySections } from '@/app/components/pages/wind-energy/WindEnergyCapacitySections';
 import { WindEnergyServicesSections } from '@/app/components/pages/wind-energy/WindEnergyServicesSections';
 import { EnergyDevelopmentNotice } from '@/app/components/ui/EnergyDevelopmentNotice';
+import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 export default async function WindEnergyPage() {
   const t = await getRequestTranslations()
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <EnergyDevelopmentNotice>{t.home.wind.notice}</EnergyDevelopmentNotice>
-      <WindEnergyHeroSections t={t} />
+      <ScrollReveal><EnergyDevelopmentNotice>{t.home.wind.notice}</EnergyDevelopmentNotice></ScrollReveal>
+      <ScrollReveal><WindEnergyHeroSections t={t} /></ScrollReveal>
 
       {/* <SharedHeroSlider slides={windSlidesLocalized} ariaLabel={windPage.labels.sliderAriaLabel} interval={5200} /> */}
 
-      <WindEnergyOverviewSections t={t} />
+      <ScrollReveal><WindEnergyOverviewSections t={t} /></ScrollReveal>
 
-      <WindEnergyElectricalSections t={t} />
+      <ScrollReveal><WindEnergyElectricalSections t={t} /></ScrollReveal>
 
-      <WindEnergyCapacitySections t={t} />
+      <ScrollReveal><WindEnergyCapacitySections t={t} /></ScrollReveal>
 
-      <WindEnergyServicesSections t={t} />
+      <ScrollReveal><WindEnergyServicesSections t={t} /></ScrollReveal>
     </main>
   )
 }
