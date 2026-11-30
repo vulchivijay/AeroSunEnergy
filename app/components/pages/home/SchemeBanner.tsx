@@ -12,9 +12,9 @@ import {
   Users,
   Zap,
 } from 'lucide-react'
-import Image from 'next/image'
 import Link from 'next/link'
 import CountdownDays from '@/app/components/home/CountdownDays'
+import OptimizedImage from '@/app/components/ui/OptimizedImage'
 import type { Translations } from '@/lib/LocaleContext'
 
 const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
@@ -32,9 +32,11 @@ export function SchemeBanner({ t }: { t: Translations }) {
       <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-[#ede9fe]/55 blur-3xl" />
 
-      
-      <div className="relative isolate overflow-hidden bg-[linear-gradient(105deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] text-white shadow-xl">
-        <div className="relative grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
+      <div className="relative isolate overflow-hidden text-white shadow-xl" style={{
+          background:
+            'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
+        }}>
+        <div className="relative grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr] bg-black/50">
           <div className="relative z-20 order-2 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
               <Landmark className="h-8 w-8 shrink-0 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
@@ -60,7 +62,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 return (
                   <div key={metric.label} className="min-w-0 rounded-2xl border border-white/15 bg-white/[0.07] p-3 backdrop-blur-sm sm:p-4">
                     <MetricIcon className="h-5 w-5 text-amber-300 sm:h-6 sm:w-6" aria-hidden="true" />
-                    <p className="mt-2 text-base font-bold tracking-wider text-white sm:text-xl">
+                    <p className="mt-2 text-base font-bold text-white sm:text-xl">
                       <DigitalNumber value={metric.value} />
                     </p>
                     <p className="mt-1 text-[10px] leading-4 text-blue-100/80 sm:text-xs">{metric.label}</p>
@@ -73,14 +75,14 @@ export function SchemeBanner({ t }: { t: Translations }) {
               <Link
                 href="/contact"
                 prefetch={false}
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#ffd42a] px-6 text-sm font-bold text-slate-950 shadow-lg transition hover:bg-amber-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 tracking-wide"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#ffd42a] px-6 text-sm font-bold text-slate-950 shadow-lg transition hover:bg-amber-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200"
               >
                 {banner.ctaPrimary}
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
                 href="/know-eligibility"
-                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/55 bg-white/[0.04] px-6 text-sm font-semibold text-white transition hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 tracking-wide"
+                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/55 bg-white/[0.04] px-6 text-sm font-bold text-white transition hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200"
               >
                 {banner.ctaSecondary}
               </Link>
@@ -102,22 +104,23 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
           <div className="relative order-1 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
             <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[18%] h-64 w-64 -translate-x-1/2 rounded-full bg-[#bd8d18] shadow-[0_0_70px_rgba(212,161,22,0.3)] sm:h-80 sm:w-80" />
-            <Image
-              src="/images/narendra-modi.png"
+            <OptimizedImage
+              src="/images/narendra-modi.webp"
               alt={banner.presidentName}
               width={1024}
               height={1536}
               sizes="(min-width: 1024px) 46vw, 100vw"
-              priority
-              className="absolute inset-0 h-full w-full object-contain object-bottom"
+              preload
+              className="absolute inset-0 h-full w-full"
+              style={{ objectFit: 'contain', objectPosition: 'bottom' }}
             />
             <blockquote className="absolute right-3 top-3 z-10 max-w-36 rounded-xl border border-white/40 p-3 shadow-lg backdrop-blur-md sm:right-6 sm:top-6 sm:max-w-48 sm:p-4">
               <span aria-hidden="true" className="block text-3xl font-serif leading-5 text-amber-200">“</span>
               <p className="mt-1 text-[11px] font-medium leading-4 text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>
             </blockquote>
             <div className="absolute bottom-3 left-3 z-10 rounded-full border border-white/20 bg-[#062542]/70 px-4 py-2 backdrop-blur-md sm:bottom-5 sm:left-5">
-              <p className="text-xs font-semibold leading-5 tracking-wider text-white sm:text-sm">{banner.presidentName}</p>
-              <p className="text-[10px] leading-5 tracking-wider text-blue-100/85 sm:text-xs">{banner.presidentCaption}</p>
+              <p className="text-xs font-semibold leading-5 text-white sm:text-sm tracking-[0.1em]">{banner.presidentName}</p>
+              <p className="text-[10px] leading-5 text-blue-100/85 sm:text-xs tracking-[0.1em]">{banner.presidentCaption}</p>
             </div>
           </div>
         </div>

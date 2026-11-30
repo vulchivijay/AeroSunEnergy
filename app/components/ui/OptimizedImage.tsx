@@ -1,7 +1,7 @@
 "use client"
 
 import Image, { ImageProps } from 'next/image'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { generateImagePlaceholder } from '@/lib/imagePlaceholder'
 import { useLocale } from '@/lib/LocaleContext'
 
@@ -22,6 +22,7 @@ export default function OptimizedImage({
   ...rest
 }: Props) {
   const { t } = useLocale()
+  const imageRef = useRef<HTMLImageElement>(null)
   const [settledSrc, setSettledSrc] = useState<string | null>(null)
   const [spinnerSrc, setSpinnerSrc] = useState<string | null>(null)
 
@@ -35,6 +36,13 @@ export default function OptimizedImage({
     return () => window.clearTimeout(timeoutId)
   }, [src, settledSrc])
 
+  useEffect(() => {
+    if (imageRef.current?.complete) {
+      setSettledSrc(src)
+      setSpinnerSrc((current) => current === src ? null : current)
+    }
+  }, [src])
+
   const isLoading = settledSrc !== src
   const showSpinner = spinnerSrc === src && isLoading
 
@@ -44,9 +52,9 @@ export default function OptimizedImage({
 
   return (
     <div
-      className={`relative overflow-hidden ${
+      className={`${className.includes('absolute') ? 'absolute inset-0' : 'relative'} overflow-hidden ${
         rest.fill ? 'h-full w-full' : 'block'
-      } ${className.includes('absolute') ? 'absolute inset-0' : ''}`}
+      }`}
     >
       {isLoading && (
         <div
@@ -66,6 +74,7 @@ export default function OptimizedImage({
       )}
 
       <Image
+        ref={imageRef}
         src={src}
         alt={alt}
         className={`${className} object-cover transition-opacity duration-300 ${
