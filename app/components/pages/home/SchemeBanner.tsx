@@ -12,9 +12,9 @@ import {
   Users,
   Zap,
 } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import CountdownDays from '@/app/components/home/CountdownDays'
-import OptimizedImage from '@/app/components/ui/OptimizedImage'
 import type { Translations } from '@/lib/LocaleContext'
 
 const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
@@ -104,15 +104,14 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
           <div className="relative order-1 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
             <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[18%] h-64 w-64 -translate-x-1/2 rounded-full bg-[#bd8d18] shadow-[0_0_70px_rgba(212,161,22,0.3)] sm:h-80 sm:w-80" />
-            <OptimizedImage
+            <Image
               src="/images/narendra-modi.webp"
               alt={banner.presidentName}
               width={1024}
               height={1536}
               sizes="(min-width: 1024px) 46vw, 100vw"
               preload
-              className="absolute inset-0 h-full w-full"
-              style={{ objectFit: 'contain', objectPosition: 'bottom' }}
+              className="absolute inset-0 h-full w-full object-contain object-bottom"
             />
             <blockquote className="absolute right-3 top-3 z-10 max-w-36 rounded-xl border border-white/40 p-3 shadow-lg backdrop-blur-md sm:right-6 sm:top-6 sm:max-w-48 sm:p-4">
               <span aria-hidden="true" className="block text-3xl font-serif leading-5 text-amber-200">“</span>
@@ -125,7 +124,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
         </div>
       </div>
-      <div className="relative mx-auto max-w-7xl">
+      <div className="relative mx-auto max-w-7xl mb-5 sm:mb-8 lg-mb-10">
         <div className="mt-4 grid items-stretch gap-4 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex items-center gap-3 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-amber-950 shadow-sm">
