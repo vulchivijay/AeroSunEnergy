@@ -54,9 +54,9 @@ export default async function Home() {
       <ScrollReveal><HomeSolarStorySections t={t} /></ScrollReveal>
       <ScrollReveal><HomeEvidenceSections t={t} /></ScrollReveal>
       <ScrollReveal><HomeFinancialCalculators /></ScrollReveal>
-      <ScrollReveal><HomeHeroSections t={t} /></ScrollReveal>
       <ScrollReveal><HomeWindEnergySections t={t} /></ScrollReveal>
       <ScrollReveal><HomeHybridEnergySection t={t} /></ScrollReveal>
+      <ScrollReveal><HomeHeroSections t={t} /></ScrollReveal>
       <ScrollReveal><HomeBrandsSection t={t} /></ScrollReveal>
     </main>
   )

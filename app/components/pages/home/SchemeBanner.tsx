@@ -112,7 +112,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               height={1536}
               sizes="(min-width: 1024px) 46vw, 100vw"
               preload
-              className="absolute inset-0 h-full w-full object-contain object-bottom"
+              className="absolute inset-0 h-full w-full object-contain object-bottom max-sm:object-[35%_bottom]"
             />
             <blockquote className="absolute right-3 top-4 z-20 flex w-[43%] max-w-48 gap-1 sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
