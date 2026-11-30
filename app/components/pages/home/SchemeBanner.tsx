@@ -1,5 +1,6 @@
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import { ArrowUpRight, Info } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import CountdownDays from '@/app/components/home/CountdownDays'
 import type { Translations } from '@/lib/LocaleContext'
@@ -20,7 +21,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
       <div className="relative mx-auto max-w-7xl">
         <div className="relative isolate overflow-hidden rounded-xl border border-slate-700 bg-gradient-to-br from-[#0f1d4a] via-[#172554] to-emerald-900 p-6 text-white shadow-md sm:p-8 lg:p-9">
           <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full border border-amber-200/20" />
-          <div className="relative z-10 grid items-end gap-x-10 gap-y-7 lg:grid-cols-[minmax(0,1fr)_auto]">
+          <div className="relative z-10 grid items-center gap-x-8 gap-y-7 lg:grid-cols-[minmax(0,1fr)_auto_auto]">
             <div className="flex min-w-0 items-start gap-4 sm:gap-6">
               <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-2xl font-bold text-amber-200 shadow-sm sm:h-14 sm:w-14 sm:text-3xl tracking-normal">
                 ₹
@@ -38,6 +39,21 @@ export function SchemeBanner({ t }: { t: Translations }) {
                   {banner.description}
                 </p>
               </div>
+            </div>
+
+            <div className="mx-auto flex w-40 flex-col items-center text-center lg:mx-0">
+              <div className="relative h-44 w-[118px] overflow-hidden rounded-xl border border-amber-200/30 bg-white/10 shadow-lg sm:h-48 sm:w-32 lg:h-52 lg:w-[138px]">
+                <Image
+                  src="/images/narendra-modi.png"
+                  alt={banner.presidentName}
+                  width={1024}
+                  height={1536}
+                  sizes="(min-width: 1024px) 138px, (min-width: 640px) 128px, 118px"
+                  className="h-full w-full object-cover object-top"
+                />
+              </div>
+              <p className="mt-2 text-sm font-semibold text-amber-100">{banner.presidentName}</p>
+              <p className="text-xs text-blue-100/80">{banner.presidentCaption}</p>
             </div>
 
             <div className="flex flex-wrap items-center gap-3 pl-16 lg:justify-end lg:pl-0">
