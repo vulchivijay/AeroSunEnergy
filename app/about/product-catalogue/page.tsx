@@ -5,23 +5,24 @@ import { ProductCatalogueOffGridSections } from '@/app/components/pages/product-
 import { ProductCatalogueWindSections } from '@/app/components/pages/product-catalogue/ProductCatalogueWindSections';
 import { ProductCatalogueConsultationSections } from '@/app/components/pages/product-catalogue/ProductCatalogueConsultationSections';
 import { ProductCatalogueContactSections } from '@/app/components/pages/product-catalogue/ProductCatalogueContactSections';
+import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 export default async function ProductCataloguePage() {
   const t = await getRequestTranslations()
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <ProductCatalogueHeroSections t={t} />
+      <ScrollReveal><ProductCatalogueHeroSections t={t} /></ScrollReveal>
 
-      <ProductCatalogueCommercialSections t={t} />
+      <ScrollReveal><ProductCatalogueCommercialSections t={t} /></ScrollReveal>
 
-      <ProductCatalogueOffGridSections t={t} />
+      <ScrollReveal><ProductCatalogueOffGridSections t={t} /></ScrollReveal>
 
-      <ProductCatalogueWindSections t={t} />
+      <ScrollReveal><ProductCatalogueWindSections t={t} /></ScrollReveal>
 
-      <ProductCatalogueConsultationSections t={t} />
+      <ScrollReveal><ProductCatalogueConsultationSections t={t} /></ScrollReveal>
 
-      <ProductCatalogueContactSections t={t} />
+      <ScrollReveal><ProductCatalogueContactSections t={t} /></ScrollReveal>
     </main>
   )
 }

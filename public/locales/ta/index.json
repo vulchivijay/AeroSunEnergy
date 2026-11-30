@@ -4553,7 +4553,7 @@
         "contactCta": "AeroSun Energy-ஐத் தொடர்புகொள்ளுங்கள்"
       },
       "whySolar": {
-        "eyebrow": "சூரிய மின்சாரம் ஏன்",
+        "eyebrow": "சூரிய மின்சாரத் தேர்வு வழிகாட்டி",
         "title": "திருப்பதியில் சூரிய மின்சாரத்தைத் தேர்வு செய்வதற்கு முன் என்னென்ன பார்க்க வேண்டும்",
         "cards": [
           {
@@ -4911,6 +4911,8 @@
       "title": "PM Surya Ghar",
       "titleAccent": "Muft Bijli Yojana",
       "description": "AeroSun Energy வழங்கும் முழுமையான விண்ணப்ப ஆதரவுடன், மத்திய அரசின் ₹ 78,000 வரையிலான மானியத்தைப் பெற்று உங்கள் கூரை சூரிய மின்சாரத் திட்டத்தைச் செலவுக்கேற்றதாக மாற்றுங்கள்.",
+      "presidentName": "ஸ்ரீ நரேந்திர மோடி",
+      "presidentCaption": "இந்தியாவின் மாண்புமிகு பிரதமர்",
       "ctaPrimary": "இப்போதே விண்ணப்பிக்கவும்",
       "ctaSecondary": "தகுதியை அறியுங்கள்",
       "badgeSuffix": "மானியம் 31 மார்ச் 2027 அன்று முடிவடைகிறது",
@@ -7783,6 +7785,8 @@
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",
     "phone": "+91-8099181075",
     "phoneHref": "+91-8099181075",
+    "whatsappCta": "WhatsApp-இல் உரையாடுங்கள்",
+    "whatsappGreeting": "வணக்கம் AeroSun Energy, உங்கள் புதுப்பிக்கத்தக்க ஆற்றல் தீர்வுகள் பற்றி அறிய விரும்புகிறேன்.",
     "opensInNewTab": "(opens in a new tab)",
     "visitTrustLink": "Visit {trust} (opens in new tab)",
     "newsletterEmailLabel": "Email address for clean energy updates",

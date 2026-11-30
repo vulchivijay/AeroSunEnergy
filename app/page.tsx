@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getRequestTranslations } from '@/lib/serverLocale';
 import { HomeHeroSections } from '@/app/components/pages/home/HomeHeroSections';
+import { SchemeBanner } from '@/app/components/pages/home/SchemeBanner';
 import { HomeSolarOfferingsSections } from '@/app/components/pages/home/HomeSolarOfferingsSections';
 import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/HomeTrustAndRecognitionSections';
 import { HomeSolarStorySections } from '@/app/components/pages/home/HomeSolarStorySections';
@@ -9,6 +10,7 @@ import { HomeFinancialCalculators } from '@/app/components/pages/home/HomeFinanc
 import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEnergySections';
 import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection';
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
+import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 const homeTitle = 'Solar, Wind & Hybrid Energy in Tirupati | AeroSun Energy';
 const homeDescription =
@@ -46,16 +48,16 @@ export default async function Home() {
 
   return (
     <main>
-      <HomeHeroSections t={t} />
-      <HomeSolarOfferingsSections t={t} />
-      <HomeTrustAndRecognitionSections t={t} />
-      <HomeSolarStorySections t={t} />
-      <HomeEvidenceSections t={t} />
-      <HomeFinancialCalculators />
-      <HomeWindEnergySections t={t} />
-      {/* Hybrid Energy Section */}
-      <HomeHybridEnergySection t={t} />
-      <HomeBrandsSection t={t} />
+      <ScrollReveal><SchemeBanner t={t} /></ScrollReveal>
+      <ScrollReveal><HomeSolarOfferingsSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeTrustAndRecognitionSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeSolarStorySections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeEvidenceSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeFinancialCalculators /></ScrollReveal>
+      <ScrollReveal><HomeHeroSections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeWindEnergySections t={t} /></ScrollReveal>
+      <ScrollReveal><HomeHybridEnergySection t={t} /></ScrollReveal>
+      <ScrollReveal><HomeBrandsSection t={t} /></ScrollReveal>
     </main>
   )
 }

@@ -4553,7 +4553,7 @@
         "contactCta": "AeroSun Energy ಅನ್ನು ಸಂಪರ್ಕಿಸಿ"
       },
       "whySolar": {
-        "eyebrow": "ಸೌರ ವಿದ್ಯುತ್ ಏಕೆ",
+        "eyebrow": "ಸೌರ ವಿದ್ಯುತ್ ಆಯ್ಕೆ ಮಾರ್ಗದರ್ಶಿ",
         "title": "ತಿರುಪತಿಯಲ್ಲಿ ಸೌರ ವಿದ್ಯುತ್ ಆಯ್ಕೆಮಾಡುವ ಮೊದಲು ಪರಿಶೀಲಿಸಬೇಕಾದ ವಿಷಯಗಳು",
         "cards": [
           {
@@ -4911,6 +4911,8 @@
       "title": "PM Surya Ghar",
       "titleAccent": "Muft Bijli Yojana",
       "description": "₹ 78,000 ವರೆಗೆ ಕೇಂದ್ರ ಸಬ್ಸಿಡಿ ಮತ್ತು AeroSun Energyಯಿಂದ ಸಂಪೂರ್ಣ ಅರ್ಜಿ ಬೆಂಬಲದೊಂದಿಗೆ ನಿಮ್ಮ ಮೇಲ್ಛಾವಣಿ ಸೌರ ಕನಸನ್ನು ಕೈಗೆಟುಕುವಂತೆ ಮಾಡಿಕೊಳ್ಳಿ.",
+      "presidentName": "ಶ್ರೀ ನರೇಂದ್ರ ಮೋದಿ",
+      "presidentCaption": "ಭಾರತದ ಗೌರವಾನ್ವಿತ ಪ್ರಧಾನಮಂತ್ರಿ",
       "ctaPrimary": "ಈಗಲೇ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
       "ctaSecondary": "ಅರ್ಹತೆ ತಿಳಿಯಿರಿ",
       "badgeSuffix": "ಸಬ್ಸಿಡಿ 31st March 2027ರಂದು ಮುಗಿಯುತ್ತದೆ",
@@ -7783,6 +7785,8 @@
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",
     "phone": "+91-8099181075",
     "phoneHref": "+91-8099181075",
+    "whatsappCta": "WhatsApp ನಲ್ಲಿ ಚಾಟ್ ಮಾಡಿ",
+    "whatsappGreeting": "ನಮಸ್ಕಾರ AeroSun Energy, ನಿಮ್ಮ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಪರಿಹಾರಗಳ ಬಗ್ಗೆ ತಿಳಿದುಕೊಳ್ಳಲು ಬಯಸುತ್ತೇನೆ.",
     "opensInNewTab": "(opens in a new tab)",
     "visitTrustLink": "Visit {trust} (opens in new tab)",
     "newsletterEmailLabel": "Email address for clean energy updates",

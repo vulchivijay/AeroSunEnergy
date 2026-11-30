@@ -85,71 +85,17 @@ function SystemTypeIllustration({ index }: { index: number }) {
 
 export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
   const home = t.home
-
   const offer = home.offer
-
   const solarCards = offer.cards
-
   const systemTypes = home.systemTypes
-
   const whySolar = home.whySolar
   return (
     <>
       <TrustRibbon />
       <section className="bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-8 gap-4">
-            <SectionEyebrow>{offer.eyebrow}</SectionEyebrow>
-            <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
-              {offer.title}
-            </h2>
-          </div>
           <div id="what-we-offer-content">
-            <div className="mb-10 text-lg leading-8 text-black">
-              {offer.description}
-            </div>
-            <div className="grid gap-6 lg:grid-cols-3">
-              {solarCards.map((card, index) => (
-                <FeatureCard
-                  key={card.title}
-                  title={card.title}
-                  description={card.description}
-                  descriptionClassName="line-clamp-3"
-                  points={[]}
-                  accent={getAccentOrDefault(card.accent, ['amber', 'sky', 'violet'] as const, 'emerald')}
-                  label={t.ui.solarSolution}
-                  imageSrc={solarOfferingImages[index]}
-                />
-              ))}
-            </div>
-            <div className="mt-10 grid gap-6 lg:grid-cols-3">
-              {home.moreSolarCards.map((card, index) => (
-                <FeatureCard
-                  key={card.title}
-                  title={card.title}
-                  description={card.description}
-                  descriptionClassName="line-clamp-3"
-                  points={[]}
-                  accent={getAccentOrDefault(card.accent, ['amber', 'sky', 'violet'] as const, 'emerald')}
-                  label={t.ui.solarSolution}
-                  imageSrc={solarOfferingImages[solarCards.length + index]}
-                />
-              ))}
-            </div>
-            <div className="mt-12">
-              <RooftopSolarContentBlock
-                eyebrow={home.rooftopSolar.eyebrow}
-                title={home.rooftopSolar.title}
-                description={home.rooftopSolar.description}
-                benefits={home.rooftopSolar.benefits}
-              />
-              <div className="mt-8">
-                {home.rooftopSolar.panels.map((panel) => (
-                  <SuitableForInfoPanel key={panel.title} title={panel.title} content={panel.content} />
-                ))}
-              </div>
-            </div>
-            <div role="region" aria-labelledby="system-types-title" className="relative isolate mt-12 scroll-mt-24 overflow-hidden rounded-[2rem] px-4 py-8 sm:px-7 sm:py-10 lg:px-9">
+            <div role="region" aria-labelledby="system-types-title" className="relative isolate scroll-mt-24 overflow-hidden rounded-[2rem] px-4 py-8 sm:px-7 sm:py-10 lg:px-9">
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_0%_0%,rgba(255,230,167,0.42),transparent_35%),radial-gradient(ellipse_at_100%_0%,rgba(147,171,89,0.15),transparent_24%)]" />
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,224,153,0.28),transparent_48%)]" aria-hidden="true" />
               <Sun className="pointer-events-none absolute left-1/2 top-5 hidden h-6 w-6 -translate-x-[7.2rem] text-amber-400 sm:block" aria-hidden="true" />
@@ -243,6 +189,56 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
                 {whySolar.map((item, index) => (
                   <SolarBenefitCard key={item.title} title={item.title} description={item.description} index={index} />
                       ))}
+              </div>
+            </div>
+            <div className="mt-12 mb-8 gap-4">
+              <SectionEyebrow>{offer.eyebrow}</SectionEyebrow>
+              <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                {offer.title}
+              </h2>
+            </div>
+            <div className="mb-10 text-lg leading-8 text-black">
+              {offer.description}
+            </div>
+            <div className="grid gap-6 lg:grid-cols-3">
+              {solarCards.map((card, index) => (
+                <FeatureCard
+                  key={card.title}
+                  title={card.title}
+                  description={card.description}
+                  descriptionClassName="line-clamp-3"
+                  points={[]}
+                  accent={getAccentOrDefault(card.accent, ['amber', 'sky', 'violet'] as const, 'emerald')}
+                  label={t.ui.solarSolution}
+                  imageSrc={solarOfferingImages[index]}
+                />
+              ))}
+            </div>
+            <div className="mt-10 grid gap-6 lg:grid-cols-3">
+              {home.moreSolarCards.map((card, index) => (
+                <FeatureCard
+                  key={card.title}
+                  title={card.title}
+                  description={card.description}
+                  descriptionClassName="line-clamp-3"
+                  points={[]}
+                  accent={getAccentOrDefault(card.accent, ['amber', 'sky', 'violet'] as const, 'emerald')}
+                  label={t.ui.solarSolution}
+                  imageSrc={solarOfferingImages[solarCards.length + index]}
+                />
+              ))}
+            </div>
+            <div className="mt-12">
+              <RooftopSolarContentBlock
+                eyebrow={home.rooftopSolar.eyebrow}
+                title={home.rooftopSolar.title}
+                description={home.rooftopSolar.description}
+                benefits={home.rooftopSolar.benefits}
+              />
+              <div className="mt-8">
+                {home.rooftopSolar.panels.map((panel) => (
+                  <SuitableForInfoPanel key={panel.title} title={panel.title} content={panel.content} />
+                ))}
               </div>
             </div>
           </div>

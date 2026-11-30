@@ -6,19 +6,20 @@ import { CompanyProfileInnovationSections } from '@/app/components/pages/company
 import { CompanyProfileCustomersAndQualitySections } from '@/app/components/pages/company-profile/CompanyProfileCustomersAndQualitySections';
 import { CompanyProfilePartnershipAndFutureSections } from '@/app/components/pages/company-profile/CompanyProfilePartnershipAndFutureSections';
 import { CompanyProfileContactSections } from '@/app/components/pages/company-profile/CompanyProfileContactSections';
+import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 export default async function CompanyProfilePage() {
   const t = await getRequestTranslations();
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <CompanyProfileHeroSections t={t} />
-      <CompanyProfileVisionAndMissionSections t={t} />
-      <CompanyProfileSolutionsAndProductsSections t={t} />
-      <CompanyProfileInnovationSections t={t} />
-      <CompanyProfileCustomersAndQualitySections t={t} />
-      <CompanyProfilePartnershipAndFutureSections t={t} />
-      <CompanyProfileContactSections t={t} />
+      <ScrollReveal><CompanyProfileHeroSections t={t} /></ScrollReveal>
+      <ScrollReveal><CompanyProfileVisionAndMissionSections t={t} /></ScrollReveal>
+      <ScrollReveal><CompanyProfileSolutionsAndProductsSections t={t} /></ScrollReveal>
+      <ScrollReveal><CompanyProfileInnovationSections t={t} /></ScrollReveal>
+      <ScrollReveal><CompanyProfileCustomersAndQualitySections t={t} /></ScrollReveal>
+      <ScrollReveal><CompanyProfilePartnershipAndFutureSections t={t} /></ScrollReveal>
+      <ScrollReveal><CompanyProfileContactSections t={t} /></ScrollReveal>
     </main>
   );
 }

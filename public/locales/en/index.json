@@ -4553,7 +4553,7 @@
         "contactCta": "Contact AeroSun Energy"
       },
       "whySolar": {
-        "eyebrow": "Why Solar",
+        "eyebrow": "Solar Selection Guide",
         "title": "What to Review Before Choosing Solar in Tirupati",
         "cards": [
           {
@@ -4911,6 +4911,8 @@
       "title": "PM Surya Ghar",
       "titleAccent": "Muft Bijli Yojana",
       "description": "Make your rooftop solar dream affordable with up to ₹ 78,000 in central subsidy and a complete application support experience from AeroSun Energy.",
+      "presidentName": "Shri Narendra Modi",
+      "presidentCaption": "Hon’ble Prime Minister of India",
       "ctaPrimary": "Apply Now",
       "ctaSecondary": "Know Eligibility",
       "badgeSuffix": "Subsidy ends 31st March 2027",
@@ -7879,6 +7881,8 @@
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",
     "phone": "+91-8099181075",
     "phoneHref": "+91-8099181075",
+    "whatsappCta": "Chat on WhatsApp",
+    "whatsappGreeting": "Hello AeroSun Energy, I have a question about your renewable energy solutions.",
     "opensInNewTab": "(opens in a new tab)",
     "visitTrustLink": "Visit {trust} (opens in new tab)",
     "newsletterEmailLabel": "Email address for clean energy updates",

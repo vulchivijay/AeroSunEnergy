@@ -4553,7 +4553,7 @@
         "contactCta": "AeroSun Energy-യെ ബന്ധപ്പെടുക"
       },
       "whySolar": {
-        "eyebrow": "എന്തുകൊണ്ട് സോളാർ",
+        "eyebrow": "സോളാർ തിരഞ്ഞെടുക്കൽ മാർഗ്ഗദർശി",
         "title": "തിരുപ്പതിയിൽ സോളാർ തിരഞ്ഞെടുക്കുന്നതിന് മുമ്പ് പരിശോധിക്കേണ്ട കാര്യങ്ങൾ",
         "cards": [
           {
@@ -4911,6 +4911,8 @@
       "title": "PM Surya Ghar",
       "titleAccent": "Muft Bijli Yojana",
       "description": "കേന്ദ്ര സബ്സിഡിയായി ₹ 78,000 വരെ ലഭിക്കുകയും AeroSun Energyയിൽ നിന്ന് അപേക്ഷയ്ക്ക് സമഗ്ര പിന്തുണ ലഭിക്കുകയും ചെയ്യുന്നതിനാൽ നിങ്ങളുടെ മേൽക്കൂര സോളാർ പദ്ധതി ചെലവുകുറച്ച് നടപ്പാക്കാം.",
+      "presidentName": "ശ്രീ നരേന്ദ്ര മോദി",
+      "presidentCaption": "ഇന്ത്യയുടെ ബഹുമാനപ്പെട്ട പ്രധാനമന്ത്രി",
       "ctaPrimary": "ഇപ്പോൾ അപേക്ഷിക്കുക",
       "ctaSecondary": "യോഗ്യത അറിയുക",
       "badgeSuffix": "സബ്സിഡി 2027 മാർച്ച് 31-ന് അവസാനിക്കും",
@@ -7783,6 +7785,8 @@
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",
     "phone": "+91-8099181075",
     "phoneHref": "+91-8099181075",
+    "whatsappCta": "WhatsApp-ൽ ചാറ്റ് ചെയ്യുക",
+    "whatsappGreeting": "നമസ്കാരം AeroSun Energy, നിങ്ങളുടെ പുനരുപയോഗ ഊർജ പരിഹാരങ്ങളെക്കുറിച്ച് അറിയാൻ ആഗ്രഹിക്കുന്നു.",
     "opensInNewTab": "(പുതിയ ടാബിൽ തുറക്കും)",
     "visitTrustLink": "{trust} സന്ദർശിക്കുക (പുതിയ ടാബിൽ തുറക്കും)",
     "newsletterEmailLabel": "ശുദ്ധ ഊർജ അപ്ഡേറ്റുകൾക്കുള്ള ഇമെയിൽ വിലാസം",
