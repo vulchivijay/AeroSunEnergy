@@ -1,11 +1,25 @@
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
-import { ArrowUpRight, Info } from 'lucide-react'
+import {
+  ArrowUpRight,
+  BadgeCheck,
+  Coins,
+  FileCheck,
+  House,
+  Info,
+  Landmark,
+  Leaf,
+  Sprout,
+  Users,
+  Zap,
+} from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import CountdownDays from '@/app/components/home/CountdownDays'
 import type { Translations } from '@/lib/LocaleContext'
 
 const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
+const metricIcons = [Coins, House, FileCheck]
+const benefitIcons = [Zap, Leaf, Users, Sprout]
 
 export function SchemeBanner({ t }: { t: Translations }) {
   const banner = t.home.schemeBanner
@@ -14,119 +28,130 @@ export function SchemeBanner({ t }: { t: Translations }) {
   const capacityRows = t.solarPage.capacityTable.rows
 
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 px-4 py-10 text-[#172554] sm:px-6 sm:py-12 lg:px-10 lg:py-14">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-white/55 blur-3xl" />
+    <section className="relative isolate overflow-hidden bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 text-[#172554]">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-[#ede9fe]/55 blur-3xl" />
 
-      <div className="relative mx-auto max-w-7xl">
-        <div className="relative isolate overflow-hidden rounded-xl border border-slate-700 bg-gradient-to-br from-[#0f1d4a] via-[#172554] to-emerald-900 p-6 text-white shadow-md sm:p-8 lg:p-9">
-          <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full border border-amber-200/20" />
-          <div className="relative z-10 grid items-center gap-x-8 gap-y-7 lg:grid-cols-[minmax(0,1fr)_auto_auto]">
-            <div className="flex min-w-0 items-start gap-4 sm:gap-6">
-              <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-2xl font-bold text-amber-200 shadow-sm sm:h-14 sm:w-14 sm:text-3xl tracking-normal">
-                ₹
+      
+      <div className="relative isolate overflow-hidden bg-[linear-gradient(105deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] text-white shadow-xl">
+        <div className="relative grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
+          <div className="relative z-20 order-2 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
+            <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
+              <Landmark className="h-8 w-8 shrink-0 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
+              <span className="h-9 w-px bg-white/25" aria-hidden="true" />
+              <span>
+                <span className="block text-sm font-semibold leading-5 tracking-wider text-white">{banner.badge}</span>
+                <span className="block text-xs leading-5 text-blue-100/80">{banner.badgeSubtitle}</span>
               </span>
-              <div className="min-w-0">
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-200/30 bg-white/10 px-4 py-2 uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
-                  <span aria-hidden="true" className="shrink-0 h-2 w-2 rounded-full bg-current" />
-                  {banner.badge}
-                </div>
-                <h2 className="mt-3 text-white text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
-                  {banner.title}{' '}
-                  <span className="font-semibold text-amber-200 tracking-normal">{banner.titleAccent}</span>
-                </h2>
-                <p className="mt-3 max-w-4xl text-blue-50/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                  {banner.description}
-                </p>
-              </div>
             </div>
 
-            <div className="mx-auto flex w-40 flex-col items-center text-center lg:mx-0">
-              <div className="relative h-44 w-[118px] overflow-hidden rounded-xl border border-amber-200/30 bg-white/10 shadow-lg sm:h-48 sm:w-32 lg:h-52 lg:w-[138px]">
-                <Image
-                  src="/images/narendra-modi.png"
-                  alt={banner.presidentName}
-                  width={1024}
-                  height={1536}
-                  sizes="(min-width: 1024px) 138px, (min-width: 640px) 128px, 118px"
-                  className="h-full w-full object-cover object-top"
-                />
-              </div>
-              <p className="mt-2 text-sm font-semibold text-amber-100">{banner.presidentName}</p>
-              <p className="text-xs text-blue-100/80">{banner.presidentCaption}</p>
+            <h2 className="mt-6 text-4xl font-extrabold !tracking-tight leading-[1.03] sm:text-5xl xl:text-6xl">
+              {banner.title}
+              <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
+            </h2>
+            <p className="mt-4 max-w-xl text-sm leading-6 text-blue-50/90 sm:text-base sm:leading-7">
+              <DigitalNumber value={banner.description} />
+            </p>
+
+            <div className="mt-6 grid grid-cols-3 gap-2 sm:gap-3">
+              {banner.metrics.map((metric, index) => {
+                const MetricIcon = metricIcons[index] ?? BadgeCheck
+
+                return (
+                  <div key={metric.label} className="min-w-0 rounded-2xl border border-white/15 bg-white/[0.07] p-3 backdrop-blur-sm sm:p-4">
+                    <MetricIcon className="h-5 w-5 text-amber-300 sm:h-6 sm:w-6" aria-hidden="true" />
+                    <p className="mt-2 text-base font-bold tracking-wider text-white sm:text-xl">
+                      <DigitalNumber value={metric.value} />
+                    </p>
+                    <p className="mt-1 text-[10px] leading-4 text-blue-100/80 sm:text-xs">{metric.label}</p>
+                  </div>
+                )
+              })}
             </div>
 
-            <div className="flex flex-wrap items-center gap-3 pl-16 lg:justify-end lg:pl-0">
+            <div className="mt-5 flex flex-wrap gap-3">
               <Link
                 href="/contact"
                 prefetch={false}
-                className="inline-flex min-h-12 items-center justify-center rounded-full bg-amber-300 px-5 text-sm font-bold text-slate-950 shadow-sm transition hover:bg-amber-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 tracking-normal"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#ffd42a] px-6 text-sm font-bold text-slate-950 shadow-lg transition hover:bg-amber-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 tracking-wide"
               >
                 {banner.ctaPrimary}
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
                 href="/know-eligibility"
-                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/30 bg-white/10 px-5 text-sm font-bold text-white transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 tracking-normal"
+                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/55 bg-white/[0.04] px-6 text-sm font-semibold text-white transition hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 tracking-wide"
               >
                 {banner.ctaSecondary}
               </Link>
             </div>
+
+            <div className="mt-auto grid grid-cols-2 gap-x-3 gap-y-4 border-t border-white/15 pt-5 sm:grid-cols-4 lg:mt-8">
+              {banner.benefits.map((benefit, index) => {
+                const BenefitIcon = benefitIcons[index] ?? Leaf
+
+                return (
+                  <div key={benefit} className="flex min-w-0 items-center gap-2 text-[10px] leading-4 text-blue-50/90 sm:text-xs">
+                    <BenefitIcon className="h-4 w-4 shrink-0 text-lime-300" aria-hidden="true" />
+                    <span>{benefit}</span>
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+
+          <div className="relative order-1 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
+            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[18%] h-64 w-64 -translate-x-1/2 rounded-full bg-[#bd8d18] shadow-[0_0_70px_rgba(212,161,22,0.3)] sm:h-80 sm:w-80" />
+            <Image
+              src="/images/narendra-modi.png"
+              alt={banner.presidentName}
+              width={1024}
+              height={1536}
+              sizes="(min-width: 1024px) 46vw, 100vw"
+              priority
+              className="absolute inset-0 h-full w-full object-contain object-bottom"
+            />
+            <blockquote className="absolute right-3 top-3 z-10 max-w-36 rounded-xl border border-white/40 p-3 shadow-lg backdrop-blur-md sm:right-6 sm:top-6 sm:max-w-48 sm:p-4">
+              <span aria-hidden="true" className="block text-3xl font-serif leading-5 text-amber-200">“</span>
+              <p className="mt-1 text-[11px] font-medium leading-4 text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>
+            </blockquote>
+            <div className="absolute bottom-3 left-3 z-10 rounded-full border border-white/20 bg-[#062542]/70 px-4 py-2 backdrop-blur-md sm:bottom-5 sm:left-5">
+              <p className="text-xs font-semibold leading-5 tracking-wider text-white sm:text-sm">{banner.presidentName}</p>
+              <p className="text-[10px] leading-5 tracking-wider text-blue-100/85 sm:text-xs">{banner.presidentCaption}</p>
+            </div>
           </div>
         </div>
-
-        <div className="mt-5 grid items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          <div className="relative isolate overflow-hidden rounded-xl border border-emerald-300/70 bg-gradient-to-br from-[#064e3b] to-[#047857] p-5 text-white shadow-sm sm:p-6">
-            <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-12 -z-10 h-36 w-36 rounded-full bg-lime-300/15 blur-2xl" />
-            <div className="uppercase text-emerald-100 text-xs font-semibold tracking-wide leading-5">{banner.cardLabel}</div>
-            <div className="mt-5 text-3xl font-bold tracking-tight text-lime-200 sm:text-4xl">
-              <DigitalNumber value={banner.subsidyAmount} />
-            </div>
-            <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 mt-4 inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs text-emerald-50 tracking-normal">
-              {banner.max} {banner.perHome}
-            </div>
-          </div>
-
-          <div className="relative flex items-center gap-3 overflow-hidden rounded-xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
-            <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-amber-950 shadow-sm">
+      </div>
+      <div className="relative mx-auto max-w-7xl">
+        <div className="mt-4 grid items-stretch gap-4 lg:grid-cols-[1.15fr_0.85fr]">
+          <div className="flex items-center gap-3 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-amber-950 shadow-sm">
               <Info className="h-5 w-5" aria-hidden="true" />
             </span>
-            <p className="text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {t.subsidyNotice}
-            </p>
+            <p className="text-sm leading-6 text-amber-950 sm:text-base sm:leading-7"><DigitalNumber value={t.subsidyNotice} /></p>
           </div>
 
-          <div className="relative isolate flex flex-col overflow-hidden rounded-xl border border-slate-700 bg-gradient-to-br from-[#172554] via-[#1e3a8a] to-[#312e81] p-5 text-white shadow-sm sm:p-6">
-            <div aria-hidden="true" className="pointer-events-none absolute -bottom-16 -right-10 -z-10 h-40 w-40 rounded-full bg-cyan-300/15 blur-2xl" />
-            <div className="uppercase text-cyan-100 text-xs font-semibold tracking-wide leading-5">{banner.badgeSuffix}</div>
-            <div className="mt-auto flex justify-center pt-5">
-              <div className="w-full max-w-40 rounded-xl border border-white/15 bg-white/5 px-4 py-4 text-center">
-                <span
-                  className="block text-4xl font-bold leading-none tabular-nums text-cyan-200 tracking-normal"
-                  style={digitalFontStyle}
-                >
-                  <CountdownDays
-                    targetTime={TARGET_DATE.getTime()}
-                    initialDays="000"
-                  />
-                </span>
-                <span className="mt-2 block uppercase text-indigo-100 text-xs tracking-wide leading-5">
-                  {banner.daysLabel}
-                </span>
-              </div>
+          <div className="flex items-center justify-between gap-5 rounded-2xl border border-slate-700 bg-gradient-to-br from-[#102a43] to-[#0c4a4b] p-5 text-white shadow-sm sm:p-6">
+            <div className="min-w-0">
+              <p className="text-xs font-semibold uppercase leading-5 tracking-wide text-amber-200">{banner.offerLabel}</p>
+              <p className="mt-1 text-sm leading-5 text-white sm:text-base"><DigitalNumber value={banner.offerText} /></p>
+              <p className="mt-2 text-xs font-semibold text-emerald-200"><DigitalNumber value={banner.badgeSuffix} /></p>
             </div>
-          </div>
-
-          <div className="relative isolate flex flex-col overflow-hidden rounded-xl border border-violet-200 bg-gradient-to-br from-white to-violet-100 p-5 shadow-sm sm:p-6">
-            <div aria-hidden="true" className="pointer-events-none absolute -right-8 -top-10 -z-10 h-28 w-28 rounded-full bg-fuchsia-300/30 blur-2xl" />
-            <div className="uppercase text-violet-800 text-xs font-semibold tracking-wide leading-5">{banner.offerLabel}</div>
-            <p className="mt-auto pt-5 text-violet-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{banner.offerText}</p>
+            <div className="shrink-0 rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-center">
+              <span className="block text-3xl font-bold leading-none tabular-nums text-cyan-200" style={digitalFontStyle}>
+                <CountdownDays targetTime={TARGET_DATE.getTime()} initialDays="000" />
+              </span>
+              <span className="mt-2 block text-[10px] font-semibold uppercase leading-4 tracking-wide text-blue-100 sm:text-xs">
+                {banner.daysLabel}
+              </span>
+            </div>
           </div>
         </div>
 
         <div className="mt-6 grid items-stretch gap-5 xl:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] xl:gap-6">
           <div className="flex flex-col items-start justify-center rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
             <p className="text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {capacityGuide.description}
+              <DigitalNumber value={capacityGuide.description} />
             </p>
             <a
               href="https://pmsuryaghar.gov.in/"
@@ -168,7 +193,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </table>
             </div>
             <p className="bg-[#fff4e5] px-5 py-4 text-slate-600 sm:px-6 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {capacityGuide.notice}
+              <DigitalNumber value={capacityGuide.notice} />
             </p>
           </div>
         </div>

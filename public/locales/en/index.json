@@ -4907,12 +4907,25 @@
       }
     ],
     "schemeBanner": {
-      "badge": "Government Subsidy Initiative",
+      "badge": "Government of India Initiative",
+      "badgeSubtitle": "Towards a Greener, Brighter India",
       "title": "PM Surya Ghar",
       "titleAccent": "Muft Bijli Yojana",
       "description": "Make your rooftop solar dream affordable with up to ₹ 78,000 in central subsidy and a complete application support experience from AeroSun Energy.",
       "presidentName": "Shri Narendra Modi",
       "presidentCaption": "Hon’ble Prime Minister of India",
+      "presidentQuote": "Solar energy will light up every home and power a stronger, greener India.",
+      "metrics": [
+        { "value": "₹78,000", "label": "Maximum Subsidy" },
+        { "value": "25+ Years", "label": "Clean Energy Savings" },
+        { "value": "100%", "label": "Application Support" }
+      ],
+      "benefits": [
+        "Lower Electricity Bills",
+        "Clean & Green Energy",
+        "A Brighter Future for Families",
+        "Sustainable India"
+      ],
       "ctaPrimary": "Apply Now",
       "ctaSecondary": "Know Eligibility",
       "badgeSuffix": "Subsidy ends 31st March 2027",
