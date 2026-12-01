@@ -124,14 +124,13 @@ export default async function Contact() {
                       {c.form.title}
                       <span className="mt-1 block text-[#ffd42a]">{c.form.titleAccent}</span>
                     </h2>
-                    <p className="mt-5 max-w-xs text-sm font-medium leading-6 text-blue-50 sm:text-base sm:leading-7">
+                    <p className="my-5 max-w-xs text-sm font-medium leading-6 text-blue-50 sm:text-base sm:leading-7">
                       {c.form.description}
                     </p>
                   </div>
-                  <ul className="mt-7 grid gap-3 sm:grid-cols-3 lg:mt-auto lg:grid-cols-1 lg:gap-4 lg:pt-10">
+                  <ul className="grid gap-3 grid-cols-1 lg:gap-4">
                     {c.form.benefits.map((benefit, index) => {
                       const Icon = contactBenefitIcons[index] ?? Zap
-
                       return (
                         <li key={benefit} className="flex items-center gap-3 text-sm font-semibold leading-5 text-white sm:items-start lg:text-base">
                           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-lime-400 to-emerald-600 text-white shadow-md">

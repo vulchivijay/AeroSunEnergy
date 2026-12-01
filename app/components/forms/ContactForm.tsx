@@ -96,7 +96,7 @@ export default function ContactForm({
 
   return (
     <form
-      className="grid content-start gap-2 bg-gradient-to-br from-white to-[#f8fbff] p-5 sm:p-7 lg:p-8 xl:p-9"
+      className="relative isolate grid content-start gap-2 bg-gradient-to-br from-white to-[#f8fbff] p-5 sm:p-7 lg:p-8 xl:p-9"
       onSubmit={handleSubmit}
     >
       <div className="flex items-center gap-3 pb-1">
@@ -288,19 +288,10 @@ export default function ContactForm({
         </button>
       </div>
 
-      <div className="relative isolate grid grid-cols-3 divide-x divide-slate-200 border-t border-slate-200 pt-4 pb-2">
-        <svg
-          viewBox="0 0 600 60"
-          preserveAspectRatio="none"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-12 w-full opacity-35"
-          aria-hidden="true"
-        >
-          <path d="M0 40C120 12 203 44 311 45C414 46 490 18 600 31V60H0Z" fill="#a3e635" />
-          <path d="M0 50C131 28 220 54 330 53C436 52 504 32 600 42V60H0Z" fill="#20a44a" />
-        </svg>
+      <div className="relative isolate grid grid-cols-3 divide-x divide-slate-200 border-t border-slate-200 pt-4">
+
         {content.trustBadges.map((badge, index) => {
           const Icon = trustIcons[index] ?? BadgeCheck
-
           return (
             <div key={badge} className="relative z-10 flex min-w-0 items-center justify-center gap-1.5 px-2 text-center text-[10px] font-semibold leading-4 text-slate-700 sm:gap-2 sm:text-xs">
               <Icon className="h-5 w-5 shrink-0 text-emerald-700" aria-hidden="true" />
@@ -309,6 +300,16 @@ export default function ContactForm({
           )
         })}
       </div>
+
+      <svg
+        viewBox="0 0 600 60"
+        preserveAspectRatio="none"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-12 w-full opacity-35"
+        aria-hidden="true"
+      >
+        <path d="M0 40C120 12 203 44 311 45C414 46 490 18 600 31V60H0Z" fill="#a3e635" />
+        <path d="M0 50C131 28 220 54 330 53C436 52 504 32 600 42V60H0Z" fill="#20a44a" />
+      </svg>
     </form>
   );
 }
