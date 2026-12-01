@@ -65,9 +65,9 @@ export function ElectricityBillAnalyzer() {
             <ReceiptText className="h-4 w-4" aria-hidden="true" />
             {content.eyebrow}
           </p>
-          <h1 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
+          <h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
             {content.title}
-          </h1>
+          </h2>
           <p className="mt-4 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.description}
           </p>

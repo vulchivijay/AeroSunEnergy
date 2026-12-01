@@ -5,7 +5,7 @@ import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 
 export default function EstimationCalculatorPage() {
   return <>
-    <TrustRibbon />
+    <TrustRibbon headingLevel="h1" />
     <ElectricityBillAnalyzer />
     <div id="solar-savings-estimator" className="scroll-mt-24">
       <SolarEstimation />

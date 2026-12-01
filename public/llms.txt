@@ -1,0 +1,20 @@
+# AeroSun Energy
+
+> AeroSun Energy provides solar, wind, and hybrid renewable energy solutions, including system design, installation, and subsidy assistance in India.
+
+## Key pages
+
+- [Home](https://aerosunenergy.in/): Overview of the company and its energy solutions.
+- [Solar energy](https://aerosunenergy.in/solar-energy): Solar system options and installation information.
+- [Wind energy](https://aerosunenergy.in/wind-energy): Wind energy solutions and installation information.
+- [Hybrid energy](https://aerosunenergy.in/hybrid-energy): Hybrid renewable energy solutions.
+- [Services](https://aerosunenergy.in/services): Installation and related services.
+- [Projects](https://aerosunenergy.in/projects): Project information and examples.
+- [Finance](https://aerosunenergy.in/finance): Financing information.
+- [Eligibility](https://aerosunenergy.in/know-eligibility): Solar subsidy eligibility information.
+- [Contact](https://aerosunenergy.in/contact): Contact details and enquiry form.
+- [About](https://aerosunenergy.in/about): Company information.
+
+## Sitemap
+
+- [XML sitemap](https://aerosunenergy.in/sitemap.xml)

@@ -53,6 +53,7 @@ function HomeHeroSlider({ t }: { t: Translations }) {
                   </>
                 }
                 variant="premium"
+                headingLevel={index === 0 ? 'h1' : 'h2'}
               />
             </div>
           </div>

@@ -38,7 +38,10 @@ export function SharedHeroSlider({
           </div>
           <div className={`${slideOverlay} absolute inset-0`} />
           <div className="group relative flex h-[clamp(640px,56vw,760px)] w-full items-end justify-start p-4 sm:p-8 lg:p-14 xl:p-18">
-            <HeroSlideContent slide={slide} />
+            <HeroSlideContent
+              slide={slide}
+              headingLevel={index === 0 ? 'h1' : 'h2'}
+            />
           </div>
         </div>
       ))}

@@ -66,7 +66,9 @@ export default function SiteChrome({
           {!isDashboardRoute && <Notifications />}
           <DeferredOverlayLoader />
           {!isDashboardRoute && <Navbar />}
-          {children}
+          <div id="main-content" tabIndex={-1} className="scroll-mt-32 outline-none">
+            {children}
+          </div>
           {!isDashboardRoute && <Footer />}
           <div className="fixed bottom-5 left-5 z-50">
             <BackToTop />
