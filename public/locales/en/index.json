@@ -10190,8 +10190,20 @@
     "emailDirect": "Email directly",
     "openEmailDraft": "Open email draft",
     "form": {
-      "title": "Connect With Us To Go Solar",
+      "title": "Connect With Us",
+      "titleAccent": "To Go Solar",
       "description": "Share your contact details and solar requirements. Our team will follow up.",
+      "sustainableFuture": "Let's Build a Sustainable Future Together",
+      "benefits": [
+        "Reduce Your Electricity Bill",
+        "Go Green, Live Better",
+        "Get Government Subsidy Benefits"
+      ],
+      "trustBadges": [
+        "100% Trusted",
+        "Eco Friendly",
+        "Govt. Subsidy Eligible"
+      ],
       "fullName": "Full Name",
       "fullNamePlaceholder": "Full Name",
       "email": "Email Address",

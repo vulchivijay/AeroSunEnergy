@@ -1,10 +1,13 @@
 import Link from 'next/link'
-import { ArrowUpRight } from 'lucide-react'
+import Image from 'next/image'
+import { ArrowUpRight, House, Leaf, Zap } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { OptimizedImage } from '@/app/components/ui'
 import ContactForm from '@/app/components/forms/ContactForm'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getRequestTranslations } from '@/lib/serverLocale'
+
+const contactBenefitIcons = [Zap, Leaf, House]
 
 const channelIconComponents: Record<string, ReactNode> = {
   email: (
@@ -32,6 +35,7 @@ export default async function Contact() {
   const footer = t.footer
   const navbar = t.navbar
   const referralProgram = t.home.referralProgram
+  const location = c.location
 
   const contactUs = c.contactUs
   const contactCardTitle = c.contactCardTitle
@@ -44,7 +48,6 @@ export default async function Contact() {
   const stepIntroCopy = c.stepIntroCopy
   const submitEnquiry = c.submitEnquiry
   const faqIntro = c.faqIntro
-  const location = c.location
   const energyBadge = c.energyBadge
   const energyBadgeAccent = c.energyBadgeAccent
   const energyBadgeSuffix = c.energyBadgeSuffix
@@ -73,25 +76,79 @@ export default async function Contact() {
 
   return (
     <main className="overflow-x-clip">
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]overflow-hidden text-slate-950">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <div className="flex items-center justify-between border-b border-slate-200 pb-5">
-            <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">AeroSun Energy <span className="mx-2 text-amber-600">/</span> {contactUs}</p>
-            <span className="hidden uppercase text-slate-500 sm:block text-xs font-semibold tracking-wide leading-5">{location}</span>
+      <section className="overflow-hidden bg-gradient-to-br from-sky-50 via-white to-emerald-50 text-slate-950">
+        <div className="mx-auto max-w-7xl px-3 py-7 sm:px-6 sm:py-10 lg:px-10 lg:py-14">
+          <div className="mb-5 flex items-center justify-between border-b border-slate-200 pb-4">
+            <p className="text-xs font-semibold uppercase leading-5 tracking-wide text-[#137c63]">
+              AeroSun Energy <span className="mx-2 text-amber-600">/</span> {contactUs}
+            </p>
+            <span className="hidden text-xs font-semibold uppercase leading-5 tracking-wide text-slate-500 sm:block">
+              {location}
+            </span>
           </div>
-          <div className="pt-7 pb-12 sm:pt-9 sm:pb-14 lg:pt-11 lg:pb-16" aria-labelledby="contact-form-title">
-            <div className="overflow-hidden mx-auto max-w-7xl rounded-xl border border-slate-200">
-              <div className="grid lg:grid-cols-[0.8fr_1.2fr]">
-                <div className="bg-[linear-gradient(145deg,#bfdbfe_0%,#ddd6fe_52%,#fbcfe8_100%)] p-6 text-slate-900 sm:p-9">
-                  <p className="uppercase text-indigo-900 text-xs font-semibold tracking-wide leading-5">{contactUs}</p>
-                  <h2 id="contact-form-title" className="mt-3 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{c.form.title}</h2>
-                  <p className="mt-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{c.form.description}</p>
+
+          <div className="overflow-hidden rounded-[1.75rem] border border-sky-100 bg-white shadow-[0_24px_70px_-30px_rgba(15,61,107,0.42)]">
+            <div className="grid lg:grid-cols-[0.88fr_1.12fr]">
+              <aside className="relative isolate flex min-h-[520px] flex-col bg-[#073b79] p-6 text-white sm:p-9 lg:min-h-[690px]">
+                <OptimizedImage
+                  src="/images/slider/slider-1.webp"
+                  alt=""
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="absolute inset-0 h-full w-full object-cover object-[45%_center]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 z-0 bg-gradient-to-t from-[#063367]/55 via-[#07509b]/65 to-[#0b5da5]/10"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 z-[1] h-24 lg:h-28"
+                >
+                  <svg viewBox="0 0 600 120" preserveAspectRatio="none" className="h-full w-full">
+                    <path d="M0 55C105 28 190 49 286 77C397 109 496 74 600 35V120H0Z" fill="#a3e635" />
+                    <path d="M0 73C116 43 213 68 309 91C415 116 518 82 600 55V120H0Z" fill="#20a44a" />
+                    <path d="M0 91C119 67 219 84 328 103C431 121 526 99 600 77V120H0Z" fill="#047857" />
+                  </svg>
                 </div>
-                <ContactForm content={c.form} />
-              </div>
+                <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 z-[5] hidden w-48 lg:block">
+                  <svg viewBox="0 0 192 700" preserveAspectRatio="none" className="h-full w-full">
+                    <path d="M192 0C172 80 164 200 160 320C156 450 126 620 8 700H192V0Z" fill="white" />
+                    <path d="M192 0C172 80 164 200 160 320C156 450 126 620 8 700" fill="none" stroke="#84cc16" strokeWidth="8" />
+                  </svg>
+                </div>
+                <div className="relative z-10 flex flex-1 flex-col pb-24">
+                  <div className="mt-9 max-w-lg">
+                    <h2 id="contact-form-title" className="text-4xl font-extrabold !tracking-tight leading-[1.06] text-white sm:text-5xl">
+                      {c.form.title}
+                      <span className="mt-1 block text-[#ffd42a]">{c.form.titleAccent}</span>
+                    </h2>
+                    <p className="mt-5 max-w-xs text-sm font-medium leading-6 text-blue-50 sm:text-base sm:leading-7">
+                      {c.form.description}
+                    </p>
+                  </div>
+                  <ul className="mt-7 grid gap-3 sm:grid-cols-3 lg:mt-auto lg:grid-cols-1 lg:gap-4 lg:pt-10">
+                    {c.form.benefits.map((benefit, index) => {
+                      const Icon = contactBenefitIcons[index] ?? Zap
+
+                      return (
+                        <li key={benefit} className="flex items-center gap-3 text-sm font-semibold leading-5 text-white sm:items-start lg:text-base">
+                          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-lime-400 to-emerald-600 text-white shadow-md">
+                            <Icon className="h-5 w-5" aria-hidden="true" />
+                          </span>
+                          <span className="max-w-44 pt-1">{benefit}</span>
+                        </li>
+                      )
+                    })}
+                  </ul>
+                </div>
+              </aside>
+              <ContactForm content={c.form} />
             </div>
           </div>
-          <div className="mb-12 sm:mb-14 lg:mb-16 overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(120deg,#102a43_0%,#1d4e89_55%,#2c698d_100%)] text-white">
+          
+          <div className="my-6 sm:my-8 lg:my-10 overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(120deg,#102a43_0%,#1d4e89_55%,#2c698d_100%)] text-white">
             <div className="grid lg:grid-cols-[0.75fr_1.25fr]">
               <div className="flex flex-col justify-center border-b border-slate-700 p-6 sm:p-9 lg:border-b-0 lg:border-r">
                 <p className="uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">{contactUs}</p>
@@ -120,6 +177,7 @@ export default async function Contact() {
               </div>
             </div>
           </div>
+
           <div className="grid min-h-[34rem] overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] lg:grid-cols-[1fr_0.92fr]">
             <div
               className="relative flex flex-col justify-between overflow-hidden p-7 sm:p-11 lg:p-14"
@@ -170,6 +228,7 @@ export default async function Contact() {
               </div>
             </div>
           </div>
+
           <div className="mt-5">
             <div className="grid gap-3 sm:grid-cols-3">
               {contactHighlights.map((item, index) => (
@@ -184,6 +243,7 @@ export default async function Contact() {
             </div>
           </div>
         </div>
+        
         <div className="overflow-hidden bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] text-white px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-7xl rounded-xl border border-slate-200">
             <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
