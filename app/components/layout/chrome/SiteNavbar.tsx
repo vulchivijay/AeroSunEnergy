@@ -128,7 +128,7 @@ export default function Navbar() {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-50 border-b border-slate-700 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] text-white shadow-md ring-1 ring-inset ring-white/10 backdrop-blur-2xl"
+      className={`sticky top-0 ${menuOpen ? 'z-[60]' : 'z-50'} border-b border-slate-700 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] text-white shadow-md ring-1 ring-inset ring-white/10 backdrop-blur-2xl`}
     >
       <a
         href="#main-content"

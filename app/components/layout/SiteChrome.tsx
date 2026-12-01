@@ -8,7 +8,6 @@ import { LocaleProvider } from '@/lib/LocaleContext'
 import en from '@/public/locales/en/index.json'
 import ProductionProtector from './chrome/ProductionProtector'
 import ConsentAwareTracking from './chrome/ConsentAwareTracking'
-import PerformanceMonitor from './chrome/PerformanceMonitor'
 import ToastProvider from './chrome/ToastProvider'
 import NetworkStatus from './chrome/NetworkStatus'
 import Notifications from './chrome/Notifications'
@@ -59,7 +58,6 @@ export default function SiteChrome({
         googleAdsId={googleAdsId}
         gaMeasurementId={gaMeasurementId}
       />
-      {process.env.NODE_ENV !== 'production' ? <PerformanceMonitor /> : null}
       <LocaleProvider>
         <ToastProvider>
           <NetworkStatus />
