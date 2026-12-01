@@ -128,8 +128,14 @@ export default function Navbar() {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-50 border-b border-slate-700 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] text-white shadow-md ring-1 ring-inset ring-white/10 backdrop-blur-2xl"
+      className={`sticky top-0 ${menuOpen ? 'z-[60]' : 'z-50'} border-b border-slate-700 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] text-white shadow-md ring-1 ring-inset ring-white/10 backdrop-blur-2xl`}
     >
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-white focus:px-4 focus:py-3 focus:text-slate-950 focus:shadow-xl focus:outline focus:outline-2 focus:outline-amber-500"
+      >
+        {t.navbar.skipToContent}
+      </a>
       <div className="absolute -left-10 top-1/2 h-28 w-28 -translate-y-1/2 rounded-full bg-sky-300/20 blur-3xl" />
       <div className="absolute -right-12 top-0 h-32 w-32 rounded-full bg-amber-200/20 blur-3xl" />
 
@@ -187,8 +193,8 @@ export default function Navbar() {
           </div>
 
           <a
-            href="/aerosun-energy.pdf"
-            download="aerosun-energy.pdf"
+            href="/aerosun-energy-ads.pdf"
+            download="aerosun-energy-ads.pdf"
             aria-label={t.navbar.downloadVoucher}
             className="inline-flex min-h-11 items-center gap-2 rounded-full border border-amber-300/70 bg-linear-to-r from-amber-500 to-orange-500 px-3 text-sm text-white shadow-sm transition hover:-translate-y-0.5 hover:from-emerald-600 hover:to-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
           >
@@ -276,8 +282,8 @@ export default function Navbar() {
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </Link>
             <a
-              href="/aerosun-energy.pdf"
-              download="aerosun-energy.pdf"
+              href="/aerosun-energy-ads.pdf"
+              download="aerosun-energy-ads.pdf"
               onClick={closeMenu}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-amber-300/70 bg-white/60 px-5 text-sm text-amber-800 shadow-sm transition hover:border-amber-500/60 hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
             >

@@ -221,10 +221,10 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
           <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
           {e.solarCalculatorEyebrow}
         </p>
-        <h1 className="max-w-6xl text-left text-black text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+        <h2 className="max-w-6xl text-left text-black text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
           {e.solarCalculatorTitle}{' '}
           <span className="text-indigo-700">{e.solarCalculatorTitleAccent}</span>
-        </h1>
+        </h2>
       </div>
 
       <div className="mx-auto max-w-7xl overflow-hidden rounded-xl shadow-sm border border-slate-200">

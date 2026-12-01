@@ -4268,6 +4268,7 @@
         "shortLabel": "ML"
       }
     ],
+    "skipToContent": "Skip to main content",
     "links": [
       {
         "label": "Home",
@@ -4954,19 +4955,21 @@
         {
           "value": "100%",
           "label": "Application Support"
+        },
+        {
+          "value": "Green",
+          "label": "Tomorrow"
         }
       ],
       "benefits": [
-        "Lower Electricity Bills",
-        "Clean & Green Energy",
-        "A Brighter Future for Families",
-        "Sustainable India"
+        "Reduce Your Carbon Footprint",
+        "Save on Electricity Bills",
+        "Energy Independence",
+        "A Sustainable Future"
       ],
       "ctaPrimary": "Apply Now",
       "ctaSecondary": "Know Eligibility",
       "learnMore": "Learn more",
-      "cleanEnergy": "CLEAN ENERGY",
-      "strongerIndia": "STRONGER INDIA",
       "badgeSuffix": "Subsidy ends 31st March 2027",
       "cardLabel": "Subsidy",
       "subsidyAmount": "₹ 78,000",

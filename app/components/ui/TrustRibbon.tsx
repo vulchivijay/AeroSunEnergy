@@ -135,8 +135,15 @@ function EnergyLandscape() {
   )
 }
 
-export function TrustRibbon({ className = '' }: { className?: string } = {}) {
+export function TrustRibbon({
+  className = '',
+  headingLevel = 'h2',
+}: {
+  className?: string
+  headingLevel?: 'h1' | 'h2'
+} = {}) {
   const { t } = useLocale()
+  const Heading = headingLevel
   const content = t.home.trustRibbon
 
   return (
@@ -168,7 +175,7 @@ export function TrustRibbon({ className = '' }: { className?: string } = {}) {
               {content.eyebrow}
             </div>
 
-            <h1
+            <Heading
               id="aerosun-banner-title"
               className="mt-3 max-w-[650px] font-serif text-white md:mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight"
             >
@@ -176,7 +183,7 @@ export function TrustRibbon({ className = '' }: { className?: string } = {}) {
               <span className="mt-1 block whitespace-nowrap bg-gradient-to-r from-amber-100 via-orange-200 to-rose-200 bg-clip-text italic text-transparent">
                 {content.titleSecond}
               </span>
-            </h1>
+            </Heading>
 
             <p className="mt-3 max-w-[590px] text-blue-50/95 md:mt-3 text-xs tracking-wide leading-5">
               {content.description}
