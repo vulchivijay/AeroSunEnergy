@@ -1,5 +1,6 @@
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import {
+  ArrowDown,
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
@@ -37,7 +38,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           background:
             'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
         }}>
-        <div className="relative grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr] bg-black/50">
+        <div className="relative grid bg-black/50 pb-16 lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
           <div className="relative z-20 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
               <Landmark className="h-8 w-8 shrink-0 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
@@ -132,8 +133,8 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 <path d="M12 35C25 26 37 25 51 29C63 20 78 19 91 25C106 19 121 20 135 26C149 17 165 18 179 25C194 18 209 20 222 26C238 20 253 22 267 28C283 21 299 23 312 30C325 25 338 28 347 36C351 44 345 50 350 57C345 64 348 72 340 77C342 84 334 89 323 89C311 97 297 91 284 96C270 101 255 94 241 99C226 104 210 96 195 101C180 105 165 96 150 101C135 105 120 96 105 101C90 105 76 96 62 100C48 103 36 96 28 87C18 84 21 76 14 69C19 62 13 55 17 49C11 44 12 39 12 35Z" fill="#fff" />
               </svg>
               <p className="absolute inset-x-4 top-[28%] text-center text-xs font-black italic leading-[1.05] tracking-wider text-emerald-950 sm:text-base lg:text-lg">
-                <span className="block">CLEAN ENERGY</span>
-                <span className="block">STRONGER INDIA</span>
+                <span className="block">{banner.cleanEnergy}</span>
+                <span className="block">{banner.strongerIndia}</span>
               </p>
               <div aria-hidden="true" className="absolute bottom-[11%] left-1/2 flex h-[24%] w-[42%] -translate-x-1/2 flex-col overflow-hidden rounded-sm border border-slate-300/70">
                 <span className="h-1/3 w-full bg-[#FF9933]" />
@@ -161,12 +162,20 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 </svg>
               </div>
             </div>
+            <a
+              href="#scheme-banner-details"
+              className="absolute bottom-2 left-1/2 z-30 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-xs font-semibold text-white/90 transition hover:text-white focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200"
+            >
+              {banner.learnMore}
+              <ArrowDown className="h-5 w-5 animate-bounce" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </div>
-      <div className="relative mx-auto max-w-7xl mb-5 sm:mb-8 lg-mb-10">
+
+      <div id="scheme-banner-details" className="relative mx-auto max-w-7xl py-5 scroll-mt-24 sm:py-8 lg:py-10">
         <div className="mt-4 grid items-stretch gap-4 lg:grid-cols-[1.15fr_0.85fr]">
-          <div className="flex items-center gap-3 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
+          <div className="flex items-center gap-5 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-amber-950 shadow-sm">
               <Info className="h-5 w-5" aria-hidden="true" />
             </span>

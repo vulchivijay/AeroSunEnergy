@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { getRequestTranslations } from '@/lib/serverLocale';
-import { HomeHeroSections } from '@/app/components/pages/home/HomeHeroSections';
 import { SchemeBanner } from '@/app/components/pages/home/SchemeBanner';
 import { HomeSolarOfferingsSections } from '@/app/components/pages/home/HomeSolarOfferingsSections';
 import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/HomeTrustAndRecognitionSections';
@@ -10,6 +9,7 @@ import { HomeFinancialCalculators } from '@/app/components/pages/home/HomeFinanc
 import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEnergySections';
 import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection';
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
+import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
 
 const homeTitle = 'Solar, Wind & Hybrid Energy in Tirupati | AeroSun Energy';
 const homeDescription =
@@ -50,12 +50,12 @@ export default async function Home() {
       <SchemeBanner t={t} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
+      <HomeHeroSections t={t} />
       <HomeSolarStorySections t={t} />
       <HomeEvidenceSections t={t} />
       <HomeFinancialCalculators />
       <HomeWindEnergySections t={t} />
       <HomeHybridEnergySection t={t} />
-      <HomeHeroSections t={t} />
       <HomeBrandsSection t={t} />
     </main>
   )
