@@ -51,12 +51,21 @@ const BING_SITE_VERIFICATION =
 
 export const metadata: Metadata = {
   title: {
-    default: "Explore solar, wind, and hybrid renewable energy solutions | AeroSun Energy Private Limited",
+    default: "Solar Panel Installation & Renewable Energy Solutions | AeroSun Energy",
     template: "%s | AeroSun Energy Private Limited",
   },
   description:
-    "Discover solar, wind, and hybrid renewable energy solutions for homes, farms, and businesses, including rooftop solar, battery storage, and small wind systems.",
+    "Discover reliable rooftop solar, on-grid, off-grid, wind and hybrid energy solutions with AeroSun Energy. Get expert installation, affordable solar systems and PM Surya Ghar subsidy assistance.",
   keywords: [
+    "Solar Panel Installation",
+    "Rooftop Solar Installation",
+    "Residential Solar Systems",
+    "Commercial Solar Installation",
+    "PM Surya Ghar Subsidy",
+    "On Grid Solar System",
+    "Off Grid Solar System",
+    "Hybrid Solar System",
+    "Wind Energy Solutions",
     "solar energy",
     "solar panels",
     "solar panel price in India",

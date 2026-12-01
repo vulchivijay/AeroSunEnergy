@@ -11,9 +11,9 @@ import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
 
-const homeTitle = 'Solar, Wind & Hybrid Energy in Tirupati | AeroSun Energy';
+const homeTitle = 'Solar Panel Installation & Renewable Energy Solutions | AeroSun Energy';
 const homeDescription =
-  'AeroSun Energy helps homes, farms, and businesses in Tirupati plan solar, wind, and hybrid energy systems, with clear quotations and installation support.';
+  'Discover reliable rooftop solar, on-grid, off-grid, wind and hybrid energy solutions with AeroSun Energy. Get expert installation, affordable solar systems and PM Surya Ghar subsidy assistance.';
 
 export const metadata: Metadata = {
   title: { absolute: homeTitle },

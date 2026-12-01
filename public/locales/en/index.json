@@ -4819,7 +4819,10 @@
         "badge": "Regional bill examples",
         "title": "Start with your electricity bill",
         "description": "Sample monthly electricity bills from Kerala, Tamil Nadu, Karnataka and Andhra Pradesh show how household costs vary by usage and location.",
-        "tags": ["Regional examples","Bill comparison"],
+        "tags": [
+          "Regional examples",
+          "Bill comparison"
+        ],
         "image": "/images/slider/slider-21.webp",
         "badgeClass": "text-sky-100",
         "chipClass": "text-sky-50",
@@ -4829,7 +4832,10 @@
         "badge": "3 kW rooftop solar",
         "title": "Estimate monthly solar generation",
         "description": "A 3 kW rooftop system may produce around 12?16 units per day in suitable conditions. Actual generation varies with location, roof, weather and system design.",
-        "tags": ["12?16 units/day*","Site-dependent output"],
+        "tags": [
+          "12?16 units/day*",
+          "Site-dependent output"
+        ],
         "image": "/images/slider/slider-22.webp",
         "badgeClass": "text-emerald-100",
         "chipClass": "text-emerald-50",
@@ -4839,7 +4845,10 @@
         "badge": "Illustrative savings",
         "title": "Explore potential annual savings",
         "description": "These sample estimates compare possible yearly savings across four states. Results depend on household use, electricity tariff, solar output and applicable net-metering rules.",
-        "tags": ["State-wise examples","Not guaranteed"],
+        "tags": [
+          "State-wise examples",
+          "Not guaranteed"
+        ],
         "image": "/images/slider/slider-23.webp",
         "badgeClass": "text-pink-100",
         "chipClass": "text-pink-50",
@@ -4849,7 +4858,10 @@
         "badge": "Warranty and care",
         "title": "Know what is covered by your system",
         "description": "The image summarizes example panel, inverter and balance-of-system coverage, plus cleaning benefits. Actual warranty terms and services depend on the selected products and plan.",
-        "tags": ["Product-specific terms","Check written coverage"],
+        "tags": [
+          "Product-specific terms",
+          "Check written coverage"
+        ],
         "image": "/images/slider/slider-24.webp",
         "badgeClass": "text-sky-100",
         "chipClass": "text-sky-50",
@@ -4859,7 +4871,10 @@
         "badge": "3 kW cost estimate",
         "title": "Understand the parts of a solar quote",
         "description": "This illustrative on-grid estimate separates system price, GST and any eligible subsidy or finance. Final pricing depends on components, installation and current scheme rules.",
-        "tags": ["Indicative pricing","Eligibility varies"],
+        "tags": [
+          "Indicative pricing",
+          "Eligibility varies"
+        ],
         "image": "/images/slider/slider-25.webp",
         "badgeClass": "text-emerald-100",
         "chipClass": "text-emerald-50",
@@ -4869,7 +4884,10 @@
         "badge": "Solar for households",
         "title": "Understand potential bill savings",
         "description": "Solar generation can reduce how much electricity a home buys from the grid. These bill examples are illustrative; actual savings depend on usage, tariff, system size and output.",
-        "tags": ["Home solar","Usage-based estimates"],
+        "tags": [
+          "Home solar",
+          "Usage-based estimates"
+        ],
         "image": "/images/slider/slider-26.webp",
         "badgeClass": "text-amber-100",
         "chipClass": "text-amber-50",
@@ -4879,7 +4897,10 @@
         "badge": "Know your baseline",
         "title": "Compare your monthly electricity use",
         "description": "Use recent bills and monthly consumption as a starting point for a solar assessment. State examples are illustrative and do not replace a site-specific estimate.",
-        "tags": ["Monthly usage","Local tariff"],
+        "tags": [
+          "Monthly usage",
+          "Local tariff"
+        ],
         "image": "/images/slider/slider-21.webp",
         "badgeClass": "text-emerald-100",
         "chipClass": "text-emerald-50",
@@ -4889,7 +4910,10 @@
         "badge": "Plan your system size",
         "title": "Match solar capacity to your home",
         "description": "A 3 kW system is one example of rooftop generation. A site assessment should consider roof area, shading, orientation and household electricity use.",
-        "tags": ["Rooftop assessment","Right-size the system"],
+        "tags": [
+          "Rooftop assessment",
+          "Right-size the system"
+        ],
         "image": "/images/slider/slider-22.webp",
         "badgeClass": "text-violet-100",
         "chipClass": "text-violet-50",
@@ -4899,7 +4923,10 @@
         "badge": "Savings depend on the details",
         "title": "Turn estimates into a tailored plan",
         "description": "Annual bill savings are estimates, not guarantees. A final projection needs your actual consumption, tariff, site conditions and applicable utility rules.",
-        "tags": ["Personalized estimate","Current rules apply"],
+        "tags": [
+          "Personalized estimate",
+          "Current rules apply"
+        ],
         "image": "/images/slider/slider-23.webp",
         "badgeClass": "text-sky-100",
         "chipClass": "text-sky-50",
@@ -4916,9 +4943,18 @@
       "presidentCaption": "Hon’ble Prime Minister of India",
       "presidentQuote": "Solar energy will light up every home and power a stronger, greener India.",
       "metrics": [
-        { "value": "₹ 78,000", "label": "Maximum Subsidy" },
-        { "value": "25+ Years", "label": "Clean Energy Savings" },
-        { "value": "100%", "label": "Application Support" }
+        {
+          "value": "₹ 78,000",
+          "label": "Maximum Subsidy"
+        },
+        {
+          "value": "25+ Years",
+          "label": "Clean Energy Savings"
+        },
+        {
+          "value": "100%",
+          "label": "Application Support"
+        }
       ],
       "benefits": [
         "Lower Electricity Bills",
@@ -12627,14 +12663,14 @@
           "@type": "WebPage",
           "@id": "https://aerosunenergy.in/#webpage",
           "url": "https://aerosunenergy.in",
-          "name": "Solar, Wind & Hybrid Energy in Tirupati | AeroSun Energy",
+          "name": "Solar Panel Installation & Renewable Energy Solutions | AeroSun Energy",
           "isPartOf": {
             "@id": "https://aerosunenergy.in/#website"
           },
           "about": {
             "@id": "https://aerosunenergy.in/#organization"
           },
-          "description": "AeroSun Energy helps homes, farms, and businesses in Tirupati plan solar, wind, and hybrid energy systems, with clear quotations and installation support.",
+          "description": "Discover reliable rooftop solar, on-grid, off-grid, wind and hybrid energy solutions with AeroSun Energy. Get expert installation, affordable solar systems and PM Surya Ghar subsidy assistance.",
           "inLanguage": "en-IN"
         },
         {
