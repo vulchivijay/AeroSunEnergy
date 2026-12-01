@@ -203,8 +203,8 @@ export function NavbarNavigationLink({
     <div
       key={link.href}
       className="group/nav relative z-20 h-full min-w-0"
-      onMouseLeave={() => {
-        if (submenuDismissed) setDismissedDesktopSubmenu(null)
+      onMouseEnter={() => {
+        if (dismissedDesktopSubmenu) setDismissedDesktopSubmenu(null)
       }}
     >
       {parentLink}
