@@ -2,7 +2,6 @@ import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { OptimizedImage } from '@/app/components/ui'
-import { SolarEstimation } from '@/app/components/forms/SolarEstimation'
 import ContactForm from '@/app/components/forms/ContactForm'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getRequestTranslations } from '@/lib/serverLocale'
@@ -185,8 +184,6 @@ export default async function Contact() {
             </div>
           </div>
         </div>
-        <SolarEstimation showGstGuide={false} />
-
         <div className="overflow-hidden bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] text-white px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-7xl rounded-xl border border-slate-200">
             <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
@@ -213,8 +210,6 @@ export default async function Contact() {
           </div>
         </div>
       </section>
-
-      <TrustRibbon />
 
       <section className="bg-gradient-to-br from-[#f1f2f6] to-white border-y border-slate-200 bg-slate-50 px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16" aria-labelledby="contact-referral-title">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">

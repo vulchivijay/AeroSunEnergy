@@ -162,15 +162,17 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 </svg>
               </div>
             </div>
-            <a
-              href="#scheme-banner-details"
-              className="absolute bottom-2 left-1/2 z-30 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-xs font-semibold text-white/90 transition hover:text-white focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200"
-            >
-              {banner.learnMore}
-              <ArrowDown className="h-5 w-5 animate-bounce" aria-hidden="true" />
-            </a>
           </div>
         </div>
+        <a
+          href="#scheme-banner-details"
+          className="absolute bottom-2 left-1/2 z-30 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-xs text-white/90 transition hover:text-white focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200"
+        >
+          <span className="flex h-12 w-8 items-center justify-center rounded-full border border-white/60 bg-white/10">
+            <ArrowDown className="h-6 w-5 animate-bounce" aria-hidden="true" />
+          </span>
+          {banner.learnMore}
+        </a>
       </div>
 
       <div id="scheme-banner-details" className="relative mx-auto max-w-7xl py-5 scroll-mt-24 sm:py-8 lg:py-10">
