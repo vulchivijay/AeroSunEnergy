@@ -6,7 +6,6 @@ import { SolarEstimation } from '@/app/components/forms/SolarEstimation'
 import ContactForm from '@/app/components/forms/ContactForm'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getRequestTranslations } from '@/lib/serverLocale'
-import { ScrollReveal } from '@/app/components/ui/ScrollReveal'
 
 const channelIconComponents: Record<string, ReactNode> = {
   email: (
@@ -77,7 +76,7 @@ export default async function Contact() {
     <main className="overflow-x-clip">
       <section className="bg-gradient-to-br from-white to-[#f1f2f6]overflow-hidden text-slate-950">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <ScrollReveal><div className="flex items-center justify-between border-b border-slate-200 pb-5">
+          <div className="flex items-center justify-between border-b border-slate-200 pb-5">
             <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">AeroSun Energy <span className="mx-2 text-amber-600">/</span> {contactUs}</p>
             <span className="hidden uppercase text-slate-500 sm:block text-xs font-semibold tracking-wide leading-5">{location}</span>
           </div>
@@ -92,8 +91,8 @@ export default async function Contact() {
                 <ContactForm content={c.form} />
               </div>
             </div>
-          </div></ScrollReveal>
-          <ScrollReveal><div className="mb-12 sm:mb-14 lg:mb-16 overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(120deg,#102a43_0%,#1d4e89_55%,#2c698d_100%)] text-white">
+          </div>
+          <div className="mb-12 sm:mb-14 lg:mb-16 overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(120deg,#102a43_0%,#1d4e89_55%,#2c698d_100%)] text-white">
             <div className="grid lg:grid-cols-[0.75fr_1.25fr]">
               <div className="flex flex-col justify-center border-b border-slate-700 p-6 sm:p-9 lg:border-b-0 lg:border-r">
                 <p className="uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">{contactUs}</p>
@@ -121,8 +120,8 @@ export default async function Contact() {
                 ))}
               </div>
             </div>
-          </div></ScrollReveal>
-          <ScrollReveal><div className="grid min-h-[34rem] overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] lg:grid-cols-[1fr_0.92fr]">
+          </div>
+          <div className="grid min-h-[34rem] overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] lg:grid-cols-[1fr_0.92fr]">
             <div
               className="relative flex flex-col justify-between overflow-hidden p-7 sm:p-11 lg:p-14"
             >
@@ -171,8 +170,8 @@ export default async function Contact() {
                 {projectStory}
               </div>
             </div>
-          </div></ScrollReveal>
-          <ScrollReveal><div className="mt-5">
+          </div>
+          <div className="mt-5">
             <div className="grid gap-3 sm:grid-cols-3">
               {contactHighlights.map((item, index) => (
                 <article key={item.label} className="flex gap-4 border-t-2 border-[#137c63]/25 bg-white p-5">
@@ -184,11 +183,11 @@ export default async function Contact() {
                 </article>
               ))}
             </div>
-          </div></ScrollReveal>
+          </div>
         </div>
-        <ScrollReveal><SolarEstimation showGstGuide={false} /></ScrollReveal>
+        <SolarEstimation showGstGuide={false} />
 
-        <ScrollReveal><div className="overflow-hidden bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] text-white px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+        <div className="overflow-hidden bg-[linear-gradient(135deg,#dbeafe_0%,#e0f2fe_55%,#ecfdf5_100%)] text-white px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mx-auto max-w-7xl rounded-xl border border-slate-200">
             <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
               <div>
@@ -212,12 +211,12 @@ export default async function Contact() {
               ))}
             </div>
           </div>
-        </div></ScrollReveal>
+        </div>
       </section>
 
-      <ScrollReveal><TrustRibbon /></ScrollReveal>
+      <TrustRibbon />
 
-      <ScrollReveal><section className="bg-gradient-to-br from-[#f1f2f6] to-white border-y border-slate-200 bg-slate-50 px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16" aria-labelledby="contact-referral-title">
+      <section className="bg-gradient-to-br from-[#f1f2f6] to-white border-y border-slate-200 bg-slate-50 px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16" aria-labelledby="contact-referral-title">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-3xl">
             <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{referralProgram.eyebrow}</p>
@@ -234,9 +233,9 @@ export default async function Contact() {
             <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
-      </section></ScrollReveal>
+      </section>
 
-      <ScrollReveal><section
+      <section
         className="relative isolate bg-[#f3f6f3] px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-20"
         aria-labelledby="contact-faq-title"
       >
@@ -288,7 +287,7 @@ export default async function Contact() {
             ))}
           </div>
         </div>
-      </section></ScrollReveal>
+      </section>
     </main>
   )
 }

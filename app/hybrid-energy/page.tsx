@@ -5,24 +5,23 @@ import { HybridEnergyCategoriesSections } from '@/app/components/pages/hybrid-en
 import { HybridEnergySolutionsAndServicesSections } from '@/app/components/pages/hybrid-energy/HybridEnergySolutionsAndServicesSections';
 import { HybridEnergyApplicationsAndPrioritiesSections } from '@/app/components/pages/hybrid-energy/HybridEnergyApplicationsAndPrioritiesSections';
 import { EnergyDevelopmentNotice } from '@/app/components/ui/EnergyDevelopmentNotice';
-import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 export default async function HybridEnergyPage() {
   const t = await getRequestTranslations()
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <ScrollReveal><EnergyDevelopmentNotice>{t.home.hybrid.notice}</EnergyDevelopmentNotice></ScrollReveal>
-      <ScrollReveal><HybridEnergyHeroSections t={t} /></ScrollReveal>
+      <EnergyDevelopmentNotice>{t.home.hybrid.notice}</EnergyDevelopmentNotice>
+      <HybridEnergyHeroSections t={t} />
 
       {/* <SharedHeroSlider slides={hybridSlidesLocalized} ariaLabel={hybridPage.labels.sliderAriaLabel} /> */}
 
-      <ScrollReveal><HybridEnergyCategoriesSections t={t} /></ScrollReveal>
+      <HybridEnergyCategoriesSections t={t} />
 
-      <ScrollReveal><HybridEnergySolutionsAndServicesSections t={t} /></ScrollReveal>
+      <HybridEnergySolutionsAndServicesSections t={t} />
 
-      <ScrollReveal><HybridEnergyApplicationsAndPrioritiesSections t={t} /></ScrollReveal>
-      <ScrollReveal><TirupatiEnergySection /></ScrollReveal>
+      <HybridEnergyApplicationsAndPrioritiesSections t={t} />
+      <TirupatiEnergySection />
     </main>
   )
 }

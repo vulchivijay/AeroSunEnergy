@@ -5,25 +5,24 @@ import { SolarOfferingsSections } from '@/app/components/pages/solar-energy/Sola
 import { SolarSystemTypesSections } from '@/app/components/pages/solar-energy/SolarSystemTypesSections';
 import { SolarSubsidySections } from '@/app/components/pages/solar-energy/SolarSubsidySections';
 import { SolarComparisonAndMeasurementSections } from '@/app/components/pages/solar-energy/SolarComparisonAndMeasurementSections';
-import { ScrollReveal } from '@/app/components/ui/ScrollReveal';
 
 export default async function SolarEnergyPage() {
   const t = await getRequestTranslations()
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <ScrollReveal><SolarHeroSections t={t} /></ScrollReveal>
+      <SolarHeroSections t={t} />
 
       {/* <SharedHeroSlider slides={solarSlidesLocalized} ariaLabel={solarPage.hero.eyebrow} /> */}
 
-      <ScrollReveal><SolarOfferingsSections t={t} /></ScrollReveal>
+      <SolarOfferingsSections t={t} />
 
-      <ScrollReveal><SolarSystemTypesSections t={t} /></ScrollReveal>
+      <SolarSystemTypesSections t={t} />
 
-      <ScrollReveal><SolarSubsidySections t={t} /></ScrollReveal>
+      <SolarSubsidySections t={t} />
 
-      <ScrollReveal><SolarComparisonAndMeasurementSections t={t} /></ScrollReveal>
-      <ScrollReveal><TirupatiEnergySection background="first" /></ScrollReveal>
+      <SolarComparisonAndMeasurementSections t={t} />
+      <TirupatiEnergySection background="first" />
     </main>
   )
 }
