@@ -6333,6 +6333,351 @@
       "description": "A solar mounting system connects panels to a roof or ground foundation. Good planning considers the building, site conditions, and installation details before work begins.",
       "cta": "Request a site assessment"
     },
+    "fabricationGuide": {
+      "eyebrow": "Fabrication, foundations & anchors",
+      "title": "Solar stand dimensions and foundation reference",
+      "note": "The measurements below are indicative examples, not construction drawings or project-specific specifications. Final member sizes, connections, anchors, and foundations must be designed or checked by a qualified structural professional for the actual roof or soil, wind and other loads, materials, and local requirements.",
+      "columns": {
+        "component": "Component",
+        "measurement": "Measurement"
+      },
+      "stand": {
+        "title": "Solar stand structure dimensions",
+        "groups": [
+          {
+            "title": "Residential Solar Stand Structure",
+            "items": [
+              {
+                "title": "Standard Rooftop Structure (1–10 kW)",
+                "rows": [
+                  ["Front leg", "1.5 ft–2 ft"],
+                  ["Rear leg", "3 ft–5 ft"],
+                  ["Rail", "40×40×2 mm GI"],
+                  ["Channel", "41×41×2.5 mm"],
+                  ["Tilt angle", "15°–25°"],
+                  ["Ground clearance", "1.5 ft–3 ft"]
+                ]
+              },
+              {
+                "title": "Premium Elevated Structure",
+                "rows": [
+                  ["Column", "80×80×3 mm"],
+                  ["Main beam", "100×50×3 mm"],
+                  ["Height", "6 ft–12 ft"],
+                  ["Span", "10 ft–20 ft"]
+                ],
+                "details": ["Parking below", "Seating area below", "Water tank clearance"]
+              }
+            ]
+          },
+          {
+            "title": "Commercial Solar Stand Structure",
+            "items": [
+              {
+                "title": "Office / School / Hospital",
+                "rows": [
+                  ["Column", "80×80×3 mm"],
+                  ["Beam", "100×50×3 mm"],
+                  ["Purlin", "40×40×2 mm"],
+                  ["Height", "2 ft–6 ft"],
+                  ["Span", "15 ft–30 ft"]
+                ]
+              },
+              {
+                "title": "Commercial Elevated Parking Structure",
+                "rows": [
+                  ["Column", "100×100×4 mm"],
+                  ["Main beam", "150×75×4 mm"],
+                  ["Parking height", "10 ft–14 ft"],
+                  ["Bay width", "8 ft–10 ft"]
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Industrial Solar Stand Structure",
+            "items": [
+              {
+                "title": "Factory Rooftop",
+                "rows": [
+                  ["Column", "100×100×4 mm"],
+                  ["Beam", "150×75×4 mm"],
+                  ["Purlin", "80×40×2.5 mm"],
+                  ["Height", "3 ft–8 ft"]
+                ]
+              },
+              {
+                "title": "Heavy-Duty Industrial Elevated Structure",
+                "rows": [
+                  ["Column", "150×150×6 mm"],
+                  ["Beam", "200×100×6 mm"],
+                  ["Height", "10 ft–25 ft"],
+                  ["Span", "20 ft–40 ft"]
+                ],
+                "details": ["Factory roofs", "Warehouses", "HVAC clearance", "Truck movement"]
+              }
+            ]
+          },
+          {
+            "title": "Solar Carport Structure",
+            "items": [
+              {
+                "title": "Single Car",
+                "rows": [
+                  ["Width", "9 ft–10 ft"],
+                  ["Length", "16 ft–18 ft"],
+                  ["Height", "8 ft–10 ft"]
+                ]
+              },
+              {
+                "title": "Double Car",
+                "rows": [
+                  ["Width", "18 ft–20 ft"],
+                  ["Length", "18 ft–20 ft"],
+                  ["Height", "10 ft–12 ft"]
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Agricultural Solar Structure",
+            "items": [
+              {
+                "title": "Solar Pump Structure",
+                "rows": [
+                  ["Height", "8 ft–10 ft"],
+                  ["Column", "80×80×3 mm"],
+                  ["Beam", "100×50×3 mm"]
+                ]
+              },
+              {
+                "title": "Agrivoltaics",
+                "rows": [
+                  ["Clearance from ground", "10 ft–15 ft"],
+                  ["Column", "100×100×4 mm"],
+                  ["Row spacing", "15 ft–25 ft"]
+                ],
+                "details": ["Tractor movement", "Farming below panels", "Maintenance access"]
+              }
+            ]
+          }
+        ],
+        "materialGrades": {
+          "title": "Structure Material Grades",
+          "headers": ["Type", "Thickness"],
+          "rows": [
+            ["Economy", "2.0 mm"],
+            ["Standard", "2.5 mm"],
+            ["Premium", "3.0 mm"],
+            ["Industrial", "4.0 mm+"]
+          ]
+        },
+        "recommendations": {
+          "title": "AeroSun Recommended Structure Standards",
+          "groups": [
+            {
+              "title": "Home (Best Value)",
+              "rows": [
+                ["GI rail", "40×40×2.5 mm"],
+                ["Channel", "41×41×2.5 mm"],
+                ["Rear height", "4 ft"],
+                ["Front height", "2 ft"],
+                ["Tilt", "20°"]
+              ]
+            },
+            {
+              "title": "Commercial",
+              "rows": [
+                ["Column", "80×80×3 mm"],
+                ["Beam", "100×50×3 mm"],
+                ["Height", "4 ft–6 ft"]
+              ]
+            },
+            {
+              "title": "Industrial",
+              "rows": [
+                ["Column", "100×100×4 mm"],
+                ["Beam", "150×75×4 mm"],
+                ["Design", "Wind-resistant, site-specific design"],
+                ["Finish", "Hot-dip galvanized"]
+              ]
+            }
+          ]
+        }
+      },
+      "foundation": {
+        "title": "Solar Structure Foundation & Anchor Guide",
+        "note": "Foundation sizes, anchor types, and embedment depths depend on the existing structure, soil investigation, loads, and installation method. Treat these values as discussion references only and obtain project-specific engineering approval before construction.",
+        "groups": [
+          {
+            "title": "Residential Rooftop Structure (1–10 kW)",
+            "items": [
+              {
+                "title": "RCC Roof Mounted",
+                "rows": [
+                  ["Base plate", "150×150×8 mm"],
+                  ["Chemical anchor", "M10–M12"],
+                  ["Anchors per leg", "2–4"],
+                  ["Embedment depth", "100–150 mm"],
+                  ["Concrete grade", "Existing RCC roof"]
+                ],
+                "details": ["Most common residential installation", "No heavy civil work is usually required"]
+              },
+              {
+                "title": "Ballast Foundation (No Roof Drilling)",
+                "rows": [
+                  ["RCC block", "450×450×450 mm"],
+                  ["Block weight", "80–120 kg"],
+                  ["Structure fixing", "Embedded GI bracket"]
+                ],
+                "details": ["Waterproofing friendly", "Ideal for apartment rooftops"]
+              }
+            ]
+          },
+          {
+            "title": "Elevated Residential Structure",
+            "items": [
+              {
+                "title": "Typical Foundation Reference",
+                "rows": [
+                  ["Pedestal size", "450×450×450 mm"],
+                  ["Foundation depth", "450–600 mm"],
+                  ["Anchor bolt", "M12–M16"],
+                  ["Base plate", "200×200×10 mm"],
+                  ["Possible height", "6 ft; 8 ft; 10 ft"]
+                ],
+                "details": ["Common for terrace parking and utility areas below panels"]
+              }
+            ]
+          },
+          {
+            "title": "Commercial Structure Foundation",
+            "items": [
+              {
+                "title": "RCC Pedestal Foundation",
+                "rows": [
+                  ["Pedestal", "600×600×600 mm"],
+                  ["Foundation depth", "600–900 mm"],
+                  ["Anchor bolt", "M16"],
+                  ["Base plate", "250×250×12 mm"],
+                  ["Column options", "80×80×3 mm or 100×100×4 mm"]
+                ]
+              },
+              {
+                "title": "Solar Carport Foundation",
+                "rows": [
+                  ["Footing width", "900–1,200 mm"],
+                  ["Footing depth", "1,200–1,500 mm"],
+                  ["PCC layer", "100 mm"],
+                  ["RCC grade", "M25"],
+                  ["Anchor bolt", "M20–M24"],
+                  ["Column options", "100×100×4 mm or 150×150×6 mm"]
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Industrial Structure Foundation",
+            "items": [
+              {
+                "title": "Heavy-Duty Roof Foundation",
+                "rows": [
+                  ["Pedestal", "600×600×600 mm"],
+                  ["Anchor bolt", "M16–M20"],
+                  ["Base plate", "300×300×12 mm"]
+                ]
+              },
+              {
+                "title": "Ground-Mounted Solar Plant — Small Plants (100 kW–1 MW)",
+                "rows": [
+                  ["Footing", "900×900×1,200 mm"],
+                  ["Anchor bolt", "M20"],
+                  ["Base plate", "300×300×16 mm"],
+                  ["RCC grade", "M25"]
+                ]
+              },
+              {
+                "title": "Ground-Mounted Solar Plant — Utility Scale (1 MW+)",
+                "rows": [
+                  ["Pile diameter", "150–250 mm"],
+                  ["Pile depth", "1.5–3 m"],
+                  ["Hot-dip galvanized pile", "Yes"],
+                  ["Concrete grade", "M25–M30"],
+                  ["Foundation type", "Driven pile, bore pile, or RCC footing"]
+                ],
+                "details": ["Select the foundation type based on project-specific soil conditions"]
+              }
+            ]
+          }
+        ],
+        "anchorSelection": {
+          "title": "Anchor Bolt Selection",
+          "headers": ["Structure type", "Anchor size"],
+          "rows": [
+            ["Residential", "M10–M12"],
+            ["Elevated residential", "M12–M16"],
+            ["Commercial", "M16"],
+            ["Industrial", "M16–M20"],
+            ["Carport", "M20–M24"],
+            ["Ground mounted", "M20–M30"]
+          ]
+        },
+        "basePlateSelection": {
+          "title": "Base Plate Selection",
+          "headers": ["Column size", "Base plate"],
+          "rows": [
+            ["40×40 mm", "150×150×8 mm"],
+            ["80×80 mm", "200×200×10 mm"],
+            ["100×100 mm", "250×250×12 mm"],
+            ["150×150 mm", "300×300×16 mm"]
+          ]
+        },
+        "recommendations": {
+          "title": "AeroSun Recommended Standard",
+          "groups": [
+            {
+              "title": "Residential Premium Structure",
+              "rows": [
+                ["Rail", "41×41×2.5 mm GI"],
+                ["Base plate", "150×150×8 mm"],
+                ["Anchor", "M12 chemical anchor"],
+                ["Tilt", "20°"]
+              ]
+            },
+            {
+              "title": "Commercial Premium Structure",
+              "rows": [
+                ["Column", "80×80×3 mm"],
+                ["Base plate", "200×200×10 mm"],
+                ["Anchor", "M16 chemical anchor"],
+                ["Pedestal", "600×600×600 mm"]
+              ]
+            },
+            {
+              "title": "Industrial Premium Structure",
+              "rows": [
+                ["Column", "100×100×4 mm"],
+                ["Base plate", "250×250×12 mm"],
+                ["Anchor", "M20"],
+                ["Foundation", "900×900×1,200 mm"]
+              ]
+            }
+          ]
+        },
+        "customerSummary": {
+          "title": "Customer-Friendly Summary",
+          "headers": ["Project type", "Foundation", "Anchor"],
+          "rows": [
+            ["Home rooftop", "Existing RCC roof", "M10–M12"],
+            ["Elevated home", "450 mm RCC pedestal", "M12–M16"],
+            ["Commercial", "600 mm RCC pedestal", "M16"],
+            ["Industrial", "900 mm RCC footing", "M20"],
+            ["Carport", "1.2 m deep footing", "M20–M24"],
+            ["Ground mount", "RCC / pile foundation", "M20–M30"]
+          ]
+        }
+      }
+    },
     "intro": {
       "eyebrow": "Site-specific planning",
       "title": "Start with the roof, not a standard frame",
@@ -6873,6 +7218,11 @@
       ],
       "questionsTitle": "Planning checklist",
       "questions": ["How much roof space do I need?", "Which system size suits my electricity use?", "What could the system cost after any approved subsidy?"]
+    },
+    "discoveryLink": {
+      "title": "Planning a solar project?",
+      "description": "Explore structure types, typical measurements, space requirements, and recommendations for homes, businesses, industry, and agriculture.",
+      "label": "Explore solar structures"
     },
     "structureServices": {
       "title": "Solar structure services",

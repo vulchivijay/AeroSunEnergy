@@ -80,6 +80,167 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
         </div>
       </header>
 
+      <section id="stand-foundation-guide" className="bg-slate-50">
+        <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20 lg:px-10">
+          <div className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
+              {page.fabricationGuide.eyebrow}
+            </p>
+            <h2 className="mt-3 text-2xl font-bold !tracking-tight text-slate-900 sm:text-3xl">
+              {page.fabricationGuide.title}
+            </h2>
+            <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-slate-700">
+              {page.fabricationGuide.note}
+            </p>
+          </div>
+
+          <div className="mt-10">
+            <h3 className="text-xl font-bold text-slate-900">{page.fabricationGuide.stand.title}</h3>
+            <div className="mt-6 space-y-8">
+              {page.fabricationGuide.stand.groups.map((group) => (
+                <section key={group.title} aria-label={group.title}>
+                  <h4 className="text-lg font-semibold text-slate-900">{group.title}</h4>
+                  <div className="mt-4 grid gap-5 lg:grid-cols-2">
+                    {group.items.map((item) => (
+                      <article key={item.title} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+                        <h5 className="border-b border-slate-200 px-5 py-4 font-semibold text-slate-900">
+                          {item.title}
+                        </h5>
+                        <ContentTable
+                          headers={[page.fabricationGuide.columns.component, page.fabricationGuide.columns.measurement]}
+                          rows={item.rows}
+                        />
+                        {item.details && (
+                          <ul className="grid gap-2 border-t border-slate-200 px-5 py-4 sm:grid-cols-2">
+                            {item.details.map((detail) => (
+                              <li key={detail} className="text-sm leading-5 text-slate-600">{detail}</li>
+                            ))}
+                          </ul>
+                        )}
+                      </article>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+
+            <div className="mt-8 grid gap-8 xl:grid-cols-2">
+              <article>
+                <h4 className="mb-3 text-lg font-semibold text-slate-900">
+                  {page.fabricationGuide.stand.materialGrades.title}
+                </h4>
+                <ContentTable
+                  headers={page.fabricationGuide.stand.materialGrades.headers}
+                  rows={page.fabricationGuide.stand.materialGrades.rows}
+                />
+              </article>
+              <article>
+                <h4 className="mb-3 text-lg font-semibold text-slate-900">
+                  {page.fabricationGuide.stand.recommendations.title}
+                </h4>
+                <div className="grid gap-4 sm:grid-cols-3">
+                  {page.fabricationGuide.stand.recommendations.groups.map((group) => (
+                    <div key={group.title} className="min-w-0">
+                      <h5 className="mb-2 font-semibold text-slate-800">{group.title}</h5>
+                      <ContentTable
+                        headers={[page.fabricationGuide.columns.component, page.fabricationGuide.columns.measurement]}
+                        rows={group.rows}
+                      />
+                    </div>
+                  ))}
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <section className="mt-14 border-t border-slate-200 pt-10" aria-labelledby="foundation-anchor-title">
+            <div className="max-w-3xl">
+              <h3 id="foundation-anchor-title" className="text-xl font-bold text-slate-900">
+                {page.fabricationGuide.foundation.title}
+              </h3>
+              <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-slate-700">
+                {page.fabricationGuide.foundation.note}
+              </p>
+            </div>
+            <div className="mt-8 space-y-8">
+              {page.fabricationGuide.foundation.groups.map((group) => (
+                <section key={group.title} aria-label={group.title}>
+                  <h4 className="text-lg font-semibold text-slate-900">{group.title}</h4>
+                  <div className="mt-4 grid gap-5 lg:grid-cols-2">
+                    {group.items.map((item) => (
+                      <article key={item.title} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+                        <h5 className="border-b border-slate-200 px-5 py-4 font-semibold text-slate-900">
+                          {item.title}
+                        </h5>
+                        <ContentTable
+                          headers={[page.fabricationGuide.columns.component, page.fabricationGuide.columns.measurement]}
+                          rows={item.rows}
+                        />
+                        {item.details && (
+                          <ul className="grid gap-2 border-t border-slate-200 px-5 py-4 sm:grid-cols-2">
+                            {item.details.map((detail) => (
+                              <li key={detail} className="text-sm leading-5 text-slate-600">{detail}</li>
+                            ))}
+                          </ul>
+                        )}
+                      </article>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+
+            <div className="mt-10 grid gap-8 xl:grid-cols-2">
+              <article>
+                <h4 className="mb-3 text-lg font-semibold text-slate-900">
+                  {page.fabricationGuide.foundation.anchorSelection.title}
+                </h4>
+                <ContentTable
+                  headers={page.fabricationGuide.foundation.anchorSelection.headers}
+                  rows={page.fabricationGuide.foundation.anchorSelection.rows}
+                />
+              </article>
+              <article>
+                <h4 className="mb-3 text-lg font-semibold text-slate-900">
+                  {page.fabricationGuide.foundation.basePlateSelection.title}
+                </h4>
+                <ContentTable
+                  headers={page.fabricationGuide.foundation.basePlateSelection.headers}
+                  rows={page.fabricationGuide.foundation.basePlateSelection.rows}
+                />
+              </article>
+            </div>
+
+            <div className="mt-10">
+              <h4 className="mb-3 text-lg font-semibold text-slate-900">
+                {page.fabricationGuide.foundation.recommendations.title}
+              </h4>
+              <div className="grid gap-5 lg:grid-cols-3">
+                {page.fabricationGuide.foundation.recommendations.groups.map((group) => (
+                  <article key={group.title} className="min-w-0">
+                    <h5 className="mb-2 font-semibold text-slate-800">{group.title}</h5>
+                    <ContentTable
+                      headers={[page.fabricationGuide.columns.component, page.fabricationGuide.columns.measurement]}
+                      rows={group.rows}
+                    />
+                  </article>
+                ))}
+              </div>
+            </div>
+
+            <article className="mt-10">
+              <h4 className="mb-3 text-lg font-semibold text-slate-900">
+                {page.fabricationGuide.foundation.customerSummary.title}
+              </h4>
+              <ContentTable
+                headers={page.fabricationGuide.foundation.customerSummary.headers}
+                rows={page.fabricationGuide.foundation.customerSummary.rows}
+              />
+            </article>
+          </section>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20 lg:px-10">
         <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">{page.intro.eyebrow}</p>

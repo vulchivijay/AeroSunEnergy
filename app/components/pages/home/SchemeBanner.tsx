@@ -66,7 +66,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               <DigitalNumber value={banner.description} />
             </p>
 
-            <div className="mt-6 grid grid-cols-2 gap-y-4 min-[480px]:grid-cols-4 min-[480px]:divide-x min-[480px]:divide-white/35">
+            <div className="mt-6 grid grid-cols-2 gap-y-4 md:grid-cols-4 md:divide-x md:divide-white/35 lg:grid-cols-2 lg:divide-x-0 2xl:grid-cols-4 2xl:divide-x 2xl:divide-white/35">
               {banner.metrics.map((metric, index) => {
                 const MetricIcon = metricIcons[index] ?? BadgeCheck
 
@@ -101,11 +101,11 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </Link>
             </div>
 
-            <div className="mt-auto grid grid-cols-2 gap-y-2 rounded-2xl border border-white/80 bg-[#fffdf3] px-2 py-3 text-[#173c3b] shadow-md min-[480px]:grid-cols-4 min-[480px]:divide-x min-[480px]:divide-emerald-900/20 sm:rounded-full sm:px-3">
+            <div className="mt-5 grid grid-cols-1 gap-y-1 rounded-2xl border border-white/80 bg-[#fffdf3] px-2 py-3 text-[#173c3b] shadow-md sm:grid-cols-2 sm:gap-y-2 sm:divide-x sm:divide-emerald-900/20 sm:px-3 2xl:grid-cols-4 2xl:divide-x 2xl:divide-emerald-900/20 2xl:rounded-full">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
-                  <div key={benefit} className="flex min-w-0 items-center gap-1.5 px-2 text-sm leading-5 sm:gap-2 sm:text-base sm:leading-5">
+                  <div key={benefit} className="flex min-h-10 min-w-0 items-center gap-2 px-3 text-sm leading-5 sm:text-base">
                     <BenefitIcon className="h-4 w-4 shrink-0 text-[#138808]" aria-hidden="true" />
                     <span>{benefit}</span>
                   </div>
