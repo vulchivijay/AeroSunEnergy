@@ -4533,6 +4533,14 @@
         "installation": "நிறுவல் & ஆதரவு"
       }
     },
+    "statsRibbon": {
+      "ariaLabel": "AeroSun Energy பற்றிய புள்ளிவிவரங்கள்",
+      "peopleQuoted": "விலைமதிப்பீடு பெற்றவர்கள்",
+      "customers": "வாடிக்கையாளர்கள்",
+      "customersInstalled": "நிறுவல் முடிந்த வாடிக்கையாளர்கள்",
+      "maxCapacity": "அதிகபட்சமாக நிறுவக்கூடிய திறன்",
+      "unavailable": "கிடைக்கவில்லை"
+    },
     "trustSections": {
       "company": {
         "eyebrow": "உண்மையான குழு, தெளிவான விவரங்கள்",

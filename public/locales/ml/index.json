@@ -4533,6 +4533,14 @@
         "installation": "സ്ഥാപനവും പിന്തുണയും"
       }
     },
+    "statsRibbon": {
+      "ariaLabel": "AeroSun Energy കണക്കുകൾ",
+      "peopleQuoted": "ക്വട്ടേഷൻ ലഭിച്ചവർ",
+      "customers": "ഉപഭോക്താക്കൾ",
+      "customersInstalled": "സ്ഥാപനം പൂർത്തിയായ ഉപഭോക്താക്കൾ",
+      "maxCapacity": "സ്ഥാപിക്കാവുന്ന പരമാവധി ശേഷി",
+      "unavailable": "ലഭ്യമല്ല"
+    },
     "trustSections": {
       "company": {
         "eyebrow": "യഥാർത്ഥ ടീം, വ്യക്തമായ വിവരങ്ങൾ",

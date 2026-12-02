@@ -4533,6 +4533,14 @@
         "installation": "Installation and beyond"
       }
     },
+    "statsRibbon": {
+      "ariaLabel": "AeroSun Energy at a glance",
+      "peopleQuoted": "People quoted",
+      "customers": "Customers",
+      "customersInstalled": "Customers installed",
+      "maxCapacity": "Max installable capacity",
+      "unavailable": "Unavailable"
+    },
     "trustSections": {
       "company": {
         "eyebrow": "A real team, clear details",

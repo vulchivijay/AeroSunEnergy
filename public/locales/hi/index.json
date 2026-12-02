@@ -304,6 +304,14 @@
         "installation": "स्थापना व सहायता"
       }
     },
+    "statsRibbon": {
+      "ariaLabel": "AeroSun Energy के आंकड़े",
+      "peopleQuoted": "कोटेशन पाने वाले लोग",
+      "customers": "ग्राहक",
+      "customersInstalled": "जिन ग्राहकों का इंस्टॉलेशन हुआ",
+      "maxCapacity": "अधिकतम इंस्टॉल योग्य क्षमता",
+      "unavailable": "उपलब्ध नहीं"
+    },
     "trustSections": {
       "company": {
         "eyebrow": "वास्तविक टीम, स्पष्ट जानकारी",

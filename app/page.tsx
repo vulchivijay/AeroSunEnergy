@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getRequestTranslations } from '@/lib/serverLocale';
 import { SchemeBanner } from '@/app/components/pages/home/SchemeBanner';
+import { HomeStatsRibbon } from '@/app/components/pages/home/HomeStatsRibbon';
 import { HomeSolarOfferingsSections } from '@/app/components/pages/home/HomeSolarOfferingsSections';
 import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/HomeTrustAndRecognitionSections';
 import { HomeSolarStorySections } from '@/app/components/pages/home/HomeSolarStorySections';
@@ -48,6 +49,7 @@ export default async function Home() {
   return (
     <main>
       <SchemeBanner t={t} />
+      <HomeStatsRibbon t={t} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <HomeHeroSections t={t} />

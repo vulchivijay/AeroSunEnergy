@@ -4533,6 +4533,14 @@
         "installation": "ಅಳವಡಿಕೆ ಮತ್ತು ಬೆಂಬಲ"
       }
     },
+    "statsRibbon": {
+      "ariaLabel": "AeroSun Energy ಅಂಕಿಅಂಶಗಳು",
+      "peopleQuoted": "ಕೊಟೇಶನ್ ಪಡೆದವರು",
+      "customers": "ಗ್ರಾಹಕರು",
+      "customersInstalled": "ಅಳವಡಿಕೆ ಪೂರ್ಣಗೊಂಡ ಗ್ರಾಹಕರು",
+      "maxCapacity": "ಅಳವಡಿಸಬಹುದಾದ ಗರಿಷ್ಠ ಸಾಮರ್ಥ್ಯ",
+      "unavailable": "ಲಭ್ಯವಿಲ್ಲ"
+    },
     "trustSections": {
       "company": {
         "eyebrow": "ನೈಜ ತಂಡ, ಸ್ಪಷ್ಟ ಮಾಹಿತಿ",

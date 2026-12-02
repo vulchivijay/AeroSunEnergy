@@ -304,6 +304,14 @@
         "installation": "స్థాపన & మద్దతు"
       }
     },
+    "statsRibbon": {
+      "ariaLabel": "AeroSun Energy గణాంకాలు",
+      "peopleQuoted": "కోట్ పొందిన వ్యక్తులు",
+      "customers": "కస్టమర్లు",
+      "customersInstalled": "సిస్టమ్ ఏర్పాటు చేసిన కస్టమర్లు",
+      "maxCapacity": "గరిష్ఠంగా ఏర్పాటు చేయగల సామర్థ్యం",
+      "unavailable": "అందుబాటులో లేదు"
+    },
     "trustSections": {
       "company": {
         "eyebrow": "నిజమైన బృందం, స్పష్టమైన వివరాలు",
