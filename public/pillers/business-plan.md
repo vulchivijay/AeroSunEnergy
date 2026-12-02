@@ -1839,7 +1839,7 @@ I recommend concentrating on five customer acquisition channels.
 
 Start in:
 
-- Tirupati.
+- Andhra Pradesh service area.
 - Chittoor.
 - Madanapalle.
 - Puttur.

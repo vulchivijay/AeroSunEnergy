@@ -14,7 +14,7 @@ import {
 import { OptimizedImage } from '@/app/components/ui'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getRequestTranslations } from '@/lib/serverLocale'
-import TirupatiEnergySection from '@/app/components/ui/TirupatiEnergySection'
+import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection'
 
 const divisionIcons = [Sun, Wind, Zap, Gauge]
 const capabilityIcons = [Compass, DraftingCompass, Settings2, ArrowRight, Gauge, Lightbulb]
@@ -303,7 +303,7 @@ export default async function ServicesPage() {
           </div>
         </div>
       </section>
-      <TirupatiEnergySection background="first" />
+      <RenewableEnergySection background="first" />
     </main>
   )
 }

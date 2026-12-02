@@ -1,4 +1,4 @@
-import TirupatiEnergySection from "@/app/components/ui/TirupatiEnergySection";
+import RenewableEnergySection from "@/app/components/ui/RenewableEnergySection";
 import { WindSectionEyebrow } from "@/app/components/ui";
 import type { Translations } from '@/lib/LocaleContext';
 
@@ -87,7 +87,7 @@ export function WindEnergyServicesSections({ t }: { t: Translations }) {
           </div>
         </div>
       </section>
-      <TirupatiEnergySection background="second" />
+      <RenewableEnergySection background="second" />
     </>
   )
 }

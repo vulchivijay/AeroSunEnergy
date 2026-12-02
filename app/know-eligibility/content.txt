@@ -101,7 +101,7 @@ These are scheme-category exclusions, not a statement that the underlying renewa
 
 ## 1.5 Example for AeroSun customers
 
-**Customer A – Residential home in Tirupati**
+**Customer A – Residential home in Andhra Pradesh**
 
 - Residential electricity connection.
 - 3 kW rooftop solar.
@@ -111,7 +111,7 @@ These are scheme-category exclusions, not a statement that the underlying renewa
 
 Potential central assistance: ₹78,000.
 
-**Customer B – Commercial shop in Tirupati**
+**Customer B – Commercial shop in Andhra Pradesh**
 
 - Commercial electricity connection.
 - 5 kW rooftop solar.

@@ -30,11 +30,12 @@ export async function HomeStatsRibbon({ t }: { t: Translations }) {
   const numberFormat = new Intl.NumberFormat('en-IN')
   const stats = [
     {
-      label: content.peopleQuoted,
+      label: content.quotationRequested,
       value: peopleQuotedCount === null ? content.unavailable : numberFormat.format(peopleQuotedCount),
     },
-    { label: content.customers, value: '0' },
-    { label: content.customersInstalled, value: '0' },
+    { label: content.happyCustomers, value: '0' },
+    { label: content.installationsCompleted, value: '0' },
+    { label: content.inProgressProjects, value: '1' },
     { label: content.maxCapacity, value: '0 kW' },
   ]
 
@@ -47,10 +48,10 @@ export async function HomeStatsRibbon({ t }: { t: Translations }) {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(245,158,11,0.2),transparent_58%)]"
       />
-      <div className="relative mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-white/15 md:grid-cols-4 md:divide-y-0">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-white/15 md:grid-cols-5 md:divide-y-0">
         {stats.map((stat) => (
           <div key={stat.label} className="px-3 py-5 text-center sm:px-6 sm:py-6">
-            <p className="text-3xl font-bold tabular-nums tracking-tight text-amber-300 sm:text-4xl">
+            <p className="font-[family-name:var(--font-digital)] text-3xl font-bold tabular-nums tracking-tight text-amber-300 sm:text-4xl">
               {stat.value}
             </p>
             <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-emerald-50/85 sm:text-xs">

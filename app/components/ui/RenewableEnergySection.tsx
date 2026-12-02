@@ -5,13 +5,13 @@ import Image from 'next/image'
 import { ArrowUpRight } from 'lucide-react'
 import { useLocale } from '@/lib/LocaleContext'
 
-export default function TirupatiEnergySection({
+export default function RenewableEnergySection({
   background = 'second',
 }: {
   background?: 'first' | 'second'
 }) {
   const { t } = useLocale()
-  const content = t.tirupatiSeo
+  const content = t.renewableEnergySeo
   const backgroundClassName =
     background === 'first'
       ? 'bg-gradient-to-br from-white to-[#f1f2f6]'
@@ -22,7 +22,7 @@ export default function TirupatiEnergySection({
       <div className="mx-auto max-w-[1648px]">
         <div className="relative isolate min-h-[42.5rem] overflow-hidden border border-white/20 bg-[#091b49] shadow-xl shadow-slate-900/20 sm:min-h-[37.5rem] lg:min-h-[33.75rem]">
           <Image
-            src="/images/tirupati-energy-scene.svg?v=13"
+            src="/images/renewable-energy-scene.svg?v=13"
             alt=""
             fill
             unoptimized
