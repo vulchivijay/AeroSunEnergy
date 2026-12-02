@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getRequestTranslations } from '@/lib/serverLocale';
 import { SchemeBanner } from '@/app/components/pages/home/SchemeBanner';
+import { HomeStatsRibbon } from '@/app/components/pages/home/HomeStatsRibbon';
 import { HomeSolarOfferingsSections } from '@/app/components/pages/home/HomeSolarOfferingsSections';
 import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/HomeTrustAndRecognitionSections';
 import { HomeSolarStorySections } from '@/app/components/pages/home/HomeSolarStorySections';
@@ -10,6 +11,7 @@ import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEner
 import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection';
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
+import { TrustRibbon } from '@/app/components/ui/TrustRibbon';
 
 const homeTitle = 'Solar Panel Installation & Renewable Energy Solutions | AeroSun Energy';
 const homeDescription =
@@ -48,6 +50,7 @@ export default async function Home() {
   return (
     <main>
       <SchemeBanner t={t} />
+      <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <HomeHeroSections t={t} />

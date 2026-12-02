@@ -1,5 +1,5 @@
 import { getRequestTranslations } from '@/lib/serverLocale';
-import TirupatiEnergySection from '@/app/components/ui/TirupatiEnergySection';
+import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection';
 import { SolarHeroSections } from '@/app/components/pages/solar-energy/SolarHeroSections';
 import { SolarOfferingsSections } from '@/app/components/pages/solar-energy/SolarOfferingsSections';
 import { SolarSystemTypesSections } from '@/app/components/pages/solar-energy/SolarSystemTypesSections';
@@ -23,7 +23,7 @@ export default async function SolarEnergyPage() {
       <SolarSubsidySections t={t} />
 
       <SolarComparisonAndMeasurementSections t={t} />
-      <TirupatiEnergySection background="first" />
+      <RenewableEnergySection background="first" />
       <SolarStructuringLinkSection content={t.solarStructuringPage.discoveryLink} />
     </main>
   )

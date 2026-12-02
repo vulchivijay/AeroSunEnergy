@@ -37,9 +37,6 @@
     <filter id="sunGlow" x="1018" y="0" width="600" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
       <feGaussianBlur stdDeviation="30"/>
     </filter>
-    <clipPath id="rearPanel">
-      <path d="m1010 366 215-24 35 50-220 32-30-58Z"/>
-    </clipPath>
     <clipPath id="frontPanel">
       <path d="m1185 350 345-44 60 77-360 42-45-75Z"/>
     </clipPath>
@@ -63,10 +60,13 @@
   <path stroke="#EBA17E" stroke-opacity=".34" stroke-width="4" d="M815 328c84-27 154-52 226-74 31-10 55-17 83-17h142c42 0 79 9 121 20 50 13 95 26 143 35"/>
 
   <g transform="translate(42 12) scale(.9 1)">
-    <path d="m1010 366 215-24 35 50-220 32-30-58Z" fill="url(#panel)" stroke="#D3E5F8" stroke-width="3"/>
-    <g clip-path="url(#rearPanel)" stroke="#8CC9F5" stroke-opacity=".8" stroke-width="2">
-      <path d="M1046 362 1077 419M1082 358 1113 413M1118 354 1150 408M1153 350 1187 403M1189 346 1223 397"/>
-      <path d="M1018 381 1234 354M1025 395 1243 367M1033 410 1251 380"/>
+    <g stroke="#0A1C3A" stroke-linecap="round" stroke-width="10">
+      <path d="M1254 419v24M1417 401v42M1565 384v43"/>
+    </g>
+    <g stroke="#CAD7E7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1254 419v24M1417 401v42M1565 384v43" stroke-width="5"/>
+      <path d="M1238 444h32M1400 444h34M1548 428h34" stroke="#7186A4" stroke-width="7"/>
+      <path d="M1254 433l-12 10M1417 425l-16 18M1565 411l-14 17" stroke="#A8BAD2" stroke-width="4"/>
     </g>
     <path d="m1185 350 345-44 60 77-360 42-45-75Z" fill="url(#panel)" stroke="#D7E9FA" stroke-width="3"/>
     <g clip-path="url(#frontPanel)" stroke="#95D0F5" stroke-opacity=".82" stroke-width="2">

@@ -460,7 +460,7 @@ Do not assume that a high salary automatically means a customer will purchase so
 
 ### C. Where to find your first customers
 
-Start with Tirupati and nearby serviceable areas rather than advertising across all of India immediately.
+Start with a clearly defined service area rather than advertising across all of India immediately.
 
 Test these channels:
 
@@ -836,7 +836,7 @@ Company information and sector comparisons are available in Tata Power's annual 
 
 ### B. Your most important competitors may be local businesses
 
-For a new solar company in Tirupati, local competitors may matter more than national brands.
+For a new solar company in its service region, local competitors may matter more than national brands.
 
 They include:
 - Local rooftop-solar installers.
@@ -845,7 +845,7 @@ They include:
 - Vendors participating in eligible government residential-solar programmes.
 - Contractors who compete mainly on low prices.
 
-I have not verified a current list of individual Tirupati competitors, so I will not invent company names or market shares.
+I have not verified a current list of individual regional competitors, so I will not invent company names or market shares.
 
 **Strategic implication:** AeroSun needs to compare its actual quotation, installation quality, lead times, warranties and customer service against local alternatives—not just against large corporations.
 
@@ -996,7 +996,7 @@ These are achievable differentiators for a smaller company and do not require co
 
 ## 7. My recommendation: A 90-day competitive validation plan
 
-Before committing substantial capital, run a small market test in Tirupati and nearby areas.
+Before committing substantial capital, run a small market test in the intended service area.
 
 **First 30 days**
 - Identify 10 local solar installers and equipment suppliers.
@@ -1059,7 +1059,7 @@ For AeroSun, I recommend prioritising five outcomes:
 4. Establish reliable installation and after-sales service.
 5. Grow revenue without taking unnecessary financial risks.
 
-Below is a practical plan designed for the Indian market, with particular relevance to a new renewable-energy business in Tirupati, Andhra Pradesh.
+Below is a practical plan designed for the Indian market, with particular relevance to a renewable-energy business serving local and regional markets.
 
 ## 1. Red flags → Green flags
 
@@ -1105,7 +1105,7 @@ The official [PM-Surya Ghar scheme information](https://www.myscheme.gov.in/sche
 - Use an appropriately approved metering arrangement.
 - Document testing and commissioning.
 
-For Tirupati-area customers, verify the applicable process with [APSPDCL](https://www.apspdcl.in/) and the relevant Andhra Pradesh regulatory requirements. [aperc.gov.in](https://aperc.gov.in/admin/upload/FinalOrderdated22.02.2024onSRTPVRegulation.pdf.pdf?utm_source=chatgpt.com)
+For customers in the service area, verify the applicable process with [APSPDCL](https://www.apspdcl.in/) and the relevant Andhra Pradesh regulatory requirements. [aperc.gov.in](https://aperc.gov.in/admin/upload/FinalOrderdated22.02.2024onSRTPVRegulation.pdf.pdf?utm_source=chatgpt.com)
 
 ---
 
@@ -1267,7 +1267,7 @@ Use the company’s exact registered name consistently: **AeroSun Energy Private
 
 ### 5. Start customer acquisition
 
-Target customers in and around Tirupati initially:
+Target customers in the initial service area:
 
 - Houses and apartment buildings
 - Shops, offices, and warehouses
@@ -2048,7 +2048,7 @@ AeroSun ఒక Private Limited Company కాబట్టి కంపెనీ 
 
 ## 6.1 ఒక కస్టమర్‌ను ఊహించండి
 
-తిరుపతిలో ఒక ఇంటి యజమాని నెలకు 300 యూనిట్ల విద్యుత్ వినియోగిస్తున్నారని అనుకుందాం.
+సేవా ప్రాంతంలోని ఒక ఇంటి యజమాని నెలకు 300 యూనిట్ల విద్యుత్ వినియోగిస్తున్నారని అనుకుందాం.
 
 ఆయన మీకు ఇలా చెబుతారు:
 
@@ -2126,7 +2126,7 @@ AeroSun ఈ సూత్రాన్ని ఆధునిక పద్ధతి
 
 ## 7.2 ఒక వాస్తవిక ఉదాహరణ
 
-మీరు తిరుపతిలో ఐదుగురు ఎలక్ట్రికల్ కాంట్రాక్టర్లతో సంబంధాలు ఏర్పరచుకున్నారని అనుకుందాం.
+మీరు మీ సేవా ప్రాంతంలో ఐదుగురు ఎలక్ట్రికల్ కాంట్రాక్టర్లతో సంబంధాలు ఏర్పరచుకున్నారని అనుకుందాం.
 
 వారిలో ప్రతి ఒక్కరు నెలకు రెండు అర్హతగల సోలార్ లీడ్స్ ఇస్తే, మొత్తం 10 లీడ్స్ వస్తాయి.
 
@@ -2451,7 +2451,7 @@ AeroSun ఒక కాంట్రాక్టర్‌కు ₹2 లక్ష�
 
 చేయాల్సిన పనులు:
 
-- తిరుపతి పరిసరాల్లో 20 మంది సంభావ్య కస్టమర్లతో మాట్లాడండి.
+- మీ సేవా ప్రాంతంలో 20 మంది సంభావ్య కస్టమర్లతో మాట్లాడండి.
 - కనీసం ఐదు మంది సరఫరాదారుల ధరలు, వారంటీలు పరిశీలించండి.
 - స్థానిక పోటీదారుల కోటేషన్లను పోల్చండి.
 - సైట్ సర్వే ఫారం తయారు చేయండి.

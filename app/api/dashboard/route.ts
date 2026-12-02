@@ -165,10 +165,12 @@ async function readJsonBody(request: Request): Promise<ParsedBody> {
     : { response: jsonResponse({ error: 'invalid_request_body' }, 400) }
 }
 
-async function getExistingCollectionNames(database: Awaited<ReturnType<typeof getDatabase>>): Promise<string[]> {
+async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof getDatabase>>): Promise<string[]> {
   const collections = await database.listCollections({}, { nameOnly: true }).toArray()
-  return collections
-    .map((collection) => collection.name)
+  return [...new Set([
+    ...Object.values(COLLECTIONS),
+    ...collections.map((collection) => collection.name),
+  ])]
     .filter(collectionNameIsValid)
     .sort((left, right) => left.localeCompare(right))
 }
@@ -179,7 +181,7 @@ async function getDashboard(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    const collectionNames = await getExistingCollectionNames(database)
+    const collectionNames = await getAvailableCollectionNames(database)
     const searchParams = new URL(request.url).searchParams
     if (searchParams.get('list') === 'collections') {
       return jsonResponse({
@@ -254,7 +256,7 @@ async function createDashboardRecord(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    const collections = await getExistingCollectionNames(database)
+    const collections = await getAvailableCollectionNames(database)
     if (!collections.includes(collectionName)) return jsonResponse({ error: 'collection_not_found' }, 404)
     const result = await database.collection(collectionName).insertOne(document)
     return jsonResponse({ id: result.insertedId.toString() }, 201)
@@ -335,7 +337,7 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    const collections = await getExistingCollectionNames(database)
+    const collections = await getAvailableCollectionNames(database)
     if (!collections.includes(collectionName)) return jsonResponse({ error: 'collection_not_found' }, 404)
     const collection = database.collection<Document>(collectionName)
     const recordId = new ObjectId(id)
@@ -376,7 +378,7 @@ async function deleteDashboardRecord(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    const collections = await getExistingCollectionNames(database)
+    const collections = await getAvailableCollectionNames(database)
     if (!collections.includes(collectionName)) return jsonResponse({ error: 'collection_not_found' }, 404)
     const objectId = new ObjectId(id)
     const result = await database.collection(collectionName).deleteOne({ _id: objectId })

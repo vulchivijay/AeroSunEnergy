@@ -1,5 +1,5 @@
 import { getAccentOrDefault } from "@/lib/utils/utils";
-import { FeatureCard, SuitableForInfoPanel, RooftopSolarContentBlock, SectionEyebrow, SolarBenefitCard, solarOfferingImages, TrustRibbon } from "@/app/components/ui";
+import { FeatureCard, SuitableForInfoPanel, RooftopSolarContentBlock, SectionEyebrow, SolarBenefitCard, solarOfferingImages } from "@/app/components/ui";
 import { ArrowLeftRight, BadgeIndianRupee, BatteryCharging, MapPin, Network, ShieldCheck, Sun } from "lucide-react";
 import type { Translations } from '@/lib/LocaleContext';
 import { SolarStructuringLinkSection } from '@/app/components/pages/solar-structuring/SolarStructuringLinkSection'
@@ -92,7 +92,6 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
   const whySolar = home.whySolar
   return (
     <>
-      <TrustRibbon />
       <section className="bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl">
           <div id="what-we-offer-content">

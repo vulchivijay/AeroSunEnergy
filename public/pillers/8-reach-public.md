@@ -8,7 +8,7 @@ Since you’re building AeroSun around solar installation, engineering and monit
 
 For example:
 
-Tirupati → Chittoor → Nellore → Bengaluru/Chennai corridor
+Local service area → nearby districts → neighboring states
 
 Your message can be simple:
 
@@ -86,7 +86,7 @@ Once you get customers, every installation should generate marketing material.
 
 For example:
 
-AeroSun Solar Installation – Tirupati
+AeroSun Solar Installation – Andhra Pradesh
 
 Customer Residential
 
@@ -210,9 +210,9 @@ Month 2: Build local awareness
 
 Start targeting searches/intents around:
 
-Solar installation Tirupati
-Rooftop solar Tirupati
-Solar company Tirupati
+Solar installation in your service area
+Rooftop solar in Andhra Pradesh
+Solar company near me
 3 kW solar price
 5 kW solar price
 Commercial solar installation

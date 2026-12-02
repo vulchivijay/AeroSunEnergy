@@ -1,5 +1,5 @@
 import { getRequestTranslations } from '@/lib/serverLocale';
-import TirupatiEnergySection from '@/app/components/ui/TirupatiEnergySection';
+import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection';
 import { HybridEnergyHeroSections } from '@/app/components/pages/hybrid-energy/HybridEnergyHeroSections';
 import { HybridEnergyCategoriesSections } from '@/app/components/pages/hybrid-energy/HybridEnergyCategoriesSections';
 import { HybridEnergySolutionsAndServicesSections } from '@/app/components/pages/hybrid-energy/HybridEnergySolutionsAndServicesSections';
@@ -21,7 +21,7 @@ export default async function HybridEnergyPage() {
       <HybridEnergySolutionsAndServicesSections t={t} />
 
       <HybridEnergyApplicationsAndPrioritiesSections t={t} />
-      <TirupatiEnergySection />
+      <RenewableEnergySection />
     </main>
   )
 }

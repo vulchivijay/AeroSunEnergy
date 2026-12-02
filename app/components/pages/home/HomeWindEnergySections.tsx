@@ -1,5 +1,5 @@
 import { getAccentOrDefault } from "@/lib/utils/utils";
-import TirupatiEnergySection from "@/app/components/ui/TirupatiEnergySection";
+import RenewableEnergySection from "@/app/components/ui/RenewableEnergySection";
 import { WindCapacityTable, WindContentBlock, WindFeatureCard, WindInfoPanel, WindSectionEyebrow } from "@/app/components/ui";
 import { EnergyDevelopmentNotice } from "@/app/components/ui/EnergyDevelopmentNotice";
 import { windSolutionImages } from "@/app/components/ui/EnergyContentImages";
@@ -11,7 +11,7 @@ export function HomeWindEnergySections({ t }: { t: Translations }) {
   const wind = home.wind
   return (
     <>
-      <TirupatiEnergySection />
+      <RenewableEnergySection />
       <section className="bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 gap-4">
