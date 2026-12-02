@@ -22,6 +22,7 @@ import type { Translations } from '@/lib/LocaleContext'
 const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
 const metricIcons = [IndianRupee, CalendarDays, ShieldCheck, Leaf]
 const benefitIcons = [Leaf, House, Zap, Globe2]
+const sunRayAngles = Array.from({ length: 16 }, (_, index) => index * 22.5)
 
 export function SchemeBanner({ t }: { t: Translations }) {
   const banner = t.home.schemeBanner
@@ -65,7 +66,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               <DigitalNumber value={banner.description} />
             </p>
 
-            <div className="mt-6 grid grid-cols-2 gap-y-4 min-[480px]:grid-cols-4 min-[480px]:divide-x min-[480px]:divide-white/35">
+            <div className="mt-6 grid grid-cols-2 gap-y-4 md:grid-cols-4 md:divide-x md:divide-white/35 lg:grid-cols-2 lg:divide-x-0 2xl:grid-cols-4 2xl:divide-x 2xl:divide-white/35">
               {banner.metrics.map((metric, index) => {
                 const MetricIcon = metricIcons[index] ?? BadgeCheck
 
@@ -100,11 +101,11 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </Link>
             </div>
 
-            <div className="mt-auto grid grid-cols-2 gap-y-2 rounded-2xl border border-white/80 bg-[#fffdf3] px-2 py-3 text-[#173c3b] shadow-md min-[480px]:grid-cols-4 min-[480px]:divide-x min-[480px]:divide-emerald-900/20 sm:rounded-full sm:px-3">
+            <div className="mt-5 grid grid-cols-1 gap-y-1 rounded-2xl border border-white/80 bg-[#fffdf3] px-2 py-3 text-[#173c3b] shadow-md sm:grid-cols-2 sm:gap-y-2 sm:divide-x sm:divide-emerald-900/20 sm:px-3 2xl:grid-cols-4 2xl:divide-x 2xl:divide-emerald-900/20 2xl:rounded-full">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
-                  <div key={benefit} className="flex min-w-0 items-center gap-1.5 px-2 text-sm leading-5 sm:gap-2 sm:text-base sm:leading-5">
+                  <div key={benefit} className="flex min-h-10 min-w-0 items-center gap-2 px-3 text-sm leading-5 sm:text-base">
                     <BenefitIcon className="h-4 w-4 shrink-0 text-[#138808]" aria-hidden="true" />
                     <span>{benefit}</span>
                   </div>
@@ -114,7 +115,37 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
-            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[18%] h-64 w-64 -translate-x-1/2 rounded-full bg-[#bd8d18] shadow-[0_0_70px_rgba(212,161,22,0.3)] sm:h-80 sm:w-80" />
+            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[8%] z-[11] h-64 w-64 -translate-x-1/2 sm:top-[18%] sm:h-80 sm:w-80">
+              {sunRayAngles.map((angle, index) => {
+                const isLongRay = index % 2 === 1
+                const animationClass = isLongRay
+                  ? 'h-6 motion-safe:animate-[sun-ray-long_1.8s_ease-in-out_infinite]'
+                  : 'h-4 motion-safe:animate-[sun-ray-short_1.8s_ease-in-out_infinite]'
+
+                return (
+                  <span
+                    key={angle}
+                    className="absolute inset-0"
+                    style={{ transform: `rotate(${angle}deg)` }}
+                  >
+                    <span
+                      className={`absolute left-1/2 top-0 block w-[2px] -translate-x-1/2 -translate-y-full rounded-full bg-[#ffd58a] shadow-[0_0_6px_rgba(255,196,107,0.9)] ${animationClass}`}
+                      style={{ animationDelay: `${-(index % 8) * 0.12}s` }}
+                    />
+                  </span>
+                )
+              })}
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#ffc46b] via-[#f47b3f] to-[#b83232] shadow-[0_0_70px_rgba(234,88,12,0.3)]" />
+            </div>
+            <Image
+              src="/images/scheme-banner-flag.png"
+              alt=""
+              width={1536}
+              height={1024}
+              sizes="(min-width: 1024px) 46vw, 100vw"
+              unoptimized
+              className="pointer-events-none absolute -bottom-30 right-0 z-10 h-auto w-full object-contain"
+            />
             <Image
               src="/images/narendra-modi.webp"
               alt={banner.presidentName}
@@ -122,7 +153,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               height={1536}
               sizes="(min-width: 1024px) 46vw, 100vw"
               preload
-              className="absolute inset-0 z-20 h-full w-full object-contain object-bottom max-sm:object-[35%_bottom]"
+              className="absolute inset-0 z-20 h-full w-full object-contain object-[45%_bottom] max-sm:object-[30%_bottom]"
             />
             <blockquote className="absolute right-3 top-4 z-20 flex w-[43%] max-w-48 gap-1 sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>

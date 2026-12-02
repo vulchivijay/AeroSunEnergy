@@ -6,7 +6,7 @@ import Link from 'next/link'
 import { Fragment, useEffect, useState, type FormEvent } from 'react'
 import Logo from '@/app/components/brand/Logo'
 import { useLocale } from '@/lib/LocaleContext'
-import { ArrowRight, Sun, Wind, Zap } from 'lucide-react'
+import { ArrowRight, Flame, Heart, Sun, Wind, Zap } from 'lucide-react'
 import { submitWebsiteForm } from '@/lib/websiteFormSubmission'
 import { useToast } from '@/app/components/ui/ToastContext'
 import { FooterContactInformation } from './FooterContactInformation'
@@ -252,8 +252,16 @@ export default function Footer() {
             </Fragment>
 						))}
         </div>
-        <p className="text-white/50 tabular-nums text-xs font-normal tracking-normal leading-6 sm:leading-7">
-          {footer.attribution} <DigitalNumber value={footer.copyright.replace('{year}', String(currentYear))} />
+        <p className="flex flex-wrap items-center justify-center gap-x-1 text-white/50 tabular-nums text-xs font-normal tracking-normal leading-6 sm:leading-7">
+          <span>{footer.attribution.beforeLove}</span>
+          <Heart className="h-3.5 w-3.5 shrink-0 text-rose-400" aria-hidden="true" />
+          <span className="sr-only">{footer.attribution.loveLabel}</span>
+          <span>{footer.attribution.between}</span>
+          <Flame className="h-3.5 w-3.5 shrink-0 text-amber-400" aria-hidden="true" />
+          <span className="sr-only">{footer.attribution.passionLabel}</span>
+          <span>{footer.attribution.afterPassion}</span>
+          <DigitalNumber value={footer.copyright.replace('{year}', String(currentYear))} />{' '}
+          {footer.allRightsReserved}
         </p>
       </div>
       <div className="border-t border-slate-700 px-5 py-4 sm:px-8 lg:px-10">

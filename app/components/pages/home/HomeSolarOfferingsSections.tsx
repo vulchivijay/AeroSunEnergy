@@ -2,6 +2,7 @@ import { getAccentOrDefault } from "@/lib/utils/utils";
 import { FeatureCard, SuitableForInfoPanel, RooftopSolarContentBlock, SectionEyebrow, SolarBenefitCard, solarOfferingImages, TrustRibbon } from "@/app/components/ui";
 import { ArrowLeftRight, BadgeIndianRupee, BatteryCharging, MapPin, Network, ShieldCheck, Sun } from "lucide-react";
 import type { Translations } from '@/lib/LocaleContext';
+import { SolarStructuringLinkSection } from '@/app/components/pages/solar-structuring/SolarStructuringLinkSection'
 
 function SystemTypeIllustration({ index }: { index: number }) {
   const isOffGrid = index === 1
@@ -241,6 +242,7 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
                 ))}
               </div>
             </div>
+            <SolarStructuringLinkSection content={t.solarStructuringPage.discoveryLink} />
           </div>
         </div>
       </section>

@@ -5,6 +5,7 @@ import { SolarOfferingsSections } from '@/app/components/pages/solar-energy/Sola
 import { SolarSystemTypesSections } from '@/app/components/pages/solar-energy/SolarSystemTypesSections';
 import { SolarSubsidySections } from '@/app/components/pages/solar-energy/SolarSubsidySections';
 import { SolarComparisonAndMeasurementSections } from '@/app/components/pages/solar-energy/SolarComparisonAndMeasurementSections';
+import { SolarStructuringLinkSection } from '@/app/components/pages/solar-structuring/SolarStructuringLinkSection'
 
 export default async function SolarEnergyPage() {
   const t = await getRequestTranslations()
@@ -23,6 +24,7 @@ export default async function SolarEnergyPage() {
 
       <SolarComparisonAndMeasurementSections t={t} />
       <TirupatiEnergySection background="first" />
+      <SolarStructuringLinkSection content={t.solarStructuringPage.discoveryLink} />
     </main>
   )
 }

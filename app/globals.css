@@ -82,6 +82,24 @@ a {
   }
 }
 
+@keyframes sun-ray-short {
+  0%, 100% {
+    height: 0.75rem;
+  }
+  50% {
+    height: 1.25rem;
+  }
+}
+
+@keyframes sun-ray-long {
+  0%, 100% {
+    height: 1.25rem;
+  }
+  50% {
+    height: 2rem;
+  }
+}
+
 .animate-slow-ping {
   animation: slow-ping 3s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
