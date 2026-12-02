@@ -11,6 +11,7 @@ import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEner
 import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection';
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
+import { TrustRibbon } from '@/app/components/ui/TrustRibbon';
 
 const homeTitle = 'Solar Panel Installation & Renewable Energy Solutions | AeroSun Energy';
 const homeDescription =
@@ -49,7 +50,7 @@ export default async function Home() {
   return (
     <main>
       <SchemeBanner t={t} />
-      <HomeStatsRibbon t={t} />
+      <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <HomeHeroSections t={t} />

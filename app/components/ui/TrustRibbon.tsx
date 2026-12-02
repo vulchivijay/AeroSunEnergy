@@ -1,9 +1,13 @@
 'use client'
 
 import { useLocale } from '@/lib/LocaleContext'
+import type { ReactNode } from 'react'
 import WindTurbineIllustration from './WindTurbineIllustration'
 
 type StepKind = 'consultation' | 'quotation' | 'system' | 'installation'
+
+const TRUST_RIBBON_BACKGROUND =
+  'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)'
 
 const steps: { number: string; kind: StepKind }[] = [
   { number: '1', kind: 'consultation' },
@@ -138,9 +142,11 @@ function EnergyLandscape() {
 export function TrustRibbon({
   className = '',
   headingLevel = 'h2',
+  leadingContent,
 }: {
   className?: string
   headingLevel?: 'h1' | 'h2'
+  leadingContent?: ReactNode
 } = {}) {
   const { t } = useLocale()
   const Heading = headingLevel
@@ -152,23 +158,22 @@ export function TrustRibbon({
       className={className}
     >
       <div
-        className="relative isolate min-h-[900px] w-full overflow-hidden bg-[#08164e] text-white sm:min-h-[760px] md:aspect-[3/1] md:min-h-[360px]"
-        style={{
-          background:
-            'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
-        }}
+        className="relative isolate w-full overflow-hidden bg-[#08164e] text-white"
+        style={{ background: TRUST_RIBBON_BACKGROUND }}
       >
-        <div
-          className="pointer-events-none absolute inset-0 z-0 opacity-[0.08]"
-          style={{
-            backgroundImage:
-              'repeating-linear-gradient(125deg,rgba(255,255,255,.14) 0,rgba(255,255,255,.14) 1px,transparent 1px,transparent 10px)',
-          }}
-          aria-hidden="true"
-        />
-        <EnergyLandscape />
+        {leadingContent}
+        <div className="relative isolate min-h-[900px] w-full overflow-hidden sm:min-h-[760px] md:aspect-[3/1] md:min-h-[360px]">
+          <div
+            className="pointer-events-none absolute inset-0 z-0 opacity-[0.08]"
+            style={{
+              backgroundImage:
+                'repeating-linear-gradient(125deg,rgba(255,255,255,.14) 0,rgba(255,255,255,.14) 1px,transparent 1px,transparent 10px)',
+            }}
+            aria-hidden="true"
+          />
+          <EnergyLandscape />
 
-        <div className="relative z-10 grid min-h-[900px] gap-8 px-6 py-9 sm:min-h-[760px] sm:px-10 sm:py-12 md:absolute md:inset-0 md:min-h-0 md:grid-cols-[48.5%_49.5%] md:items-center md:gap-0 md:px-[3.3%] md:py-[2.5%] lg:px-[3.5%]">
+          <div className="relative z-10 grid min-h-[900px] gap-8 px-6 py-9 sm:min-h-[760px] sm:px-10 sm:py-12 md:absolute md:inset-0 md:min-h-0 md:grid-cols-[48.5%_49.5%] md:items-center md:gap-0 md:px-[3.3%] md:py-[2.5%] lg:px-[3.5%]">
           <div className="max-w-[620px] self-center md:-translate-y-6">
             <div className="inline-flex items-center gap-3 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-xs uppercase text-sky-100 shadow-md backdrop-blur-md text-xs tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
@@ -260,6 +265,7 @@ export function TrustRibbon({
               ))}
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>

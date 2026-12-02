@@ -4540,7 +4540,7 @@
       "inProgressProjects": "Projects in progress",
       "installationsCompleted": "Installations completed",
       "maxCapacity": "Max capacity",
-      "unavailable": "Unavailable"
+      "unavailable": "0"
     },
     "trustSections": {
       "company": {
@@ -6359,23 +6359,57 @@
               {
                 "title": "Standard Rooftop Structure (1–10 kW)",
                 "rows": [
-                  ["Front leg", "1.5 ft–2 ft"],
-                  ["Rear leg", "3 ft–5 ft"],
-                  ["Rail", "40×40×2 mm GI"],
-                  ["Channel", "41×41×2.5 mm"],
-                  ["Tilt angle", "15°–25°"],
-                  ["Ground clearance", "1.5 ft–3 ft"]
+                  [
+                    "Front leg",
+                    "1.5 ft–2 ft"
+                  ],
+                  [
+                    "Rear leg",
+                    "3 ft–5 ft"
+                  ],
+                  [
+                    "Rail",
+                    "40×40×2 mm GI"
+                  ],
+                  [
+                    "Channel",
+                    "41×41×2.5 mm"
+                  ],
+                  [
+                    "Tilt angle",
+                    "15°–25°"
+                  ],
+                  [
+                    "Ground clearance",
+                    "1.5 ft–3 ft"
+                  ]
                 ]
               },
               {
                 "title": "Premium Elevated Structure",
                 "rows": [
-                  ["Column", "80×80×3 mm"],
-                  ["Main beam", "100×50×3 mm"],
-                  ["Height", "6 ft–12 ft"],
-                  ["Span", "10 ft–20 ft"]
+                  [
+                    "Column",
+                    "80×80×3 mm"
+                  ],
+                  [
+                    "Main beam",
+                    "100×50×3 mm"
+                  ],
+                  [
+                    "Height",
+                    "6 ft–12 ft"
+                  ],
+                  [
+                    "Span",
+                    "10 ft–20 ft"
+                  ]
                 ],
-                "details": ["Parking below", "Seating area below", "Water tank clearance"]
+                "details": [
+                  "Parking below",
+                  "Seating area below",
+                  "Water tank clearance"
+                ]
               }
             ]
           },
@@ -6385,20 +6419,47 @@
               {
                 "title": "Office / School / Hospital",
                 "rows": [
-                  ["Column", "80×80×3 mm"],
-                  ["Beam", "100×50×3 mm"],
-                  ["Purlin", "40×40×2 mm"],
-                  ["Height", "2 ft–6 ft"],
-                  ["Span", "15 ft–30 ft"]
+                  [
+                    "Column",
+                    "80×80×3 mm"
+                  ],
+                  [
+                    "Beam",
+                    "100×50×3 mm"
+                  ],
+                  [
+                    "Purlin",
+                    "40×40×2 mm"
+                  ],
+                  [
+                    "Height",
+                    "2 ft–6 ft"
+                  ],
+                  [
+                    "Span",
+                    "15 ft–30 ft"
+                  ]
                 ]
               },
               {
                 "title": "Commercial Elevated Parking Structure",
                 "rows": [
-                  ["Column", "100×100×4 mm"],
-                  ["Main beam", "150×75×4 mm"],
-                  ["Parking height", "10 ft–14 ft"],
-                  ["Bay width", "8 ft–10 ft"]
+                  [
+                    "Column",
+                    "100×100×4 mm"
+                  ],
+                  [
+                    "Main beam",
+                    "150×75×4 mm"
+                  ],
+                  [
+                    "Parking height",
+                    "10 ft–14 ft"
+                  ],
+                  [
+                    "Bay width",
+                    "8 ft–10 ft"
+                  ]
                 ]
               }
             ]
@@ -6409,21 +6470,50 @@
               {
                 "title": "Factory Rooftop",
                 "rows": [
-                  ["Column", "100×100×4 mm"],
-                  ["Beam", "150×75×4 mm"],
-                  ["Purlin", "80×40×2.5 mm"],
-                  ["Height", "3 ft–8 ft"]
+                  [
+                    "Column",
+                    "100×100×4 mm"
+                  ],
+                  [
+                    "Beam",
+                    "150×75×4 mm"
+                  ],
+                  [
+                    "Purlin",
+                    "80×40×2.5 mm"
+                  ],
+                  [
+                    "Height",
+                    "3 ft–8 ft"
+                  ]
                 ]
               },
               {
                 "title": "Heavy-Duty Industrial Elevated Structure",
                 "rows": [
-                  ["Column", "150×150×6 mm"],
-                  ["Beam", "200×100×6 mm"],
-                  ["Height", "10 ft–25 ft"],
-                  ["Span", "20 ft–40 ft"]
+                  [
+                    "Column",
+                    "150×150×6 mm"
+                  ],
+                  [
+                    "Beam",
+                    "200×100×6 mm"
+                  ],
+                  [
+                    "Height",
+                    "10 ft–25 ft"
+                  ],
+                  [
+                    "Span",
+                    "20 ft–40 ft"
+                  ]
                 ],
-                "details": ["Factory roofs", "Warehouses", "HVAC clearance", "Truck movement"]
+                "details": [
+                  "Factory roofs",
+                  "Warehouses",
+                  "HVAC clearance",
+                  "Truck movement"
+                ]
               }
             ]
           },
@@ -6433,17 +6523,35 @@
               {
                 "title": "Single Car",
                 "rows": [
-                  ["Width", "9 ft–10 ft"],
-                  ["Length", "16 ft–18 ft"],
-                  ["Height", "8 ft–10 ft"]
+                  [
+                    "Width",
+                    "9 ft–10 ft"
+                  ],
+                  [
+                    "Length",
+                    "16 ft–18 ft"
+                  ],
+                  [
+                    "Height",
+                    "8 ft–10 ft"
+                  ]
                 ]
               },
               {
                 "title": "Double Car",
                 "rows": [
-                  ["Width", "18 ft–20 ft"],
-                  ["Length", "18 ft–20 ft"],
-                  ["Height", "10 ft–12 ft"]
+                  [
+                    "Width",
+                    "18 ft–20 ft"
+                  ],
+                  [
+                    "Length",
+                    "18 ft–20 ft"
+                  ],
+                  [
+                    "Height",
+                    "10 ft–12 ft"
+                  ]
                 ]
               }
             ]
@@ -6454,31 +6562,68 @@
               {
                 "title": "Solar Pump Structure",
                 "rows": [
-                  ["Height", "8 ft–10 ft"],
-                  ["Column", "80×80×3 mm"],
-                  ["Beam", "100×50×3 mm"]
+                  [
+                    "Height",
+                    "8 ft–10 ft"
+                  ],
+                  [
+                    "Column",
+                    "80×80×3 mm"
+                  ],
+                  [
+                    "Beam",
+                    "100×50×3 mm"
+                  ]
                 ]
               },
               {
                 "title": "Agrivoltaics",
                 "rows": [
-                  ["Clearance from ground", "10 ft–15 ft"],
-                  ["Column", "100×100×4 mm"],
-                  ["Row spacing", "15 ft–25 ft"]
+                  [
+                    "Clearance from ground",
+                    "10 ft–15 ft"
+                  ],
+                  [
+                    "Column",
+                    "100×100×4 mm"
+                  ],
+                  [
+                    "Row spacing",
+                    "15 ft–25 ft"
+                  ]
                 ],
-                "details": ["Tractor movement", "Farming below panels", "Maintenance access"]
+                "details": [
+                  "Tractor movement",
+                  "Farming below panels",
+                  "Maintenance access"
+                ]
               }
             ]
           }
         ],
         "materialGrades": {
           "title": "Structure Material Grades",
-          "headers": ["Type", "Thickness"],
+          "headers": [
+            "Type",
+            "Thickness"
+          ],
           "rows": [
-            ["Economy", "2.0 mm"],
-            ["Standard", "2.5 mm"],
-            ["Premium", "3.0 mm"],
-            ["Industrial", "4.0 mm+"]
+            [
+              "Economy",
+              "2.0 mm"
+            ],
+            [
+              "Standard",
+              "2.5 mm"
+            ],
+            [
+              "Premium",
+              "3.0 mm"
+            ],
+            [
+              "Industrial",
+              "4.0 mm+"
+            ]
           ]
         },
         "recommendations": {
@@ -6487,28 +6632,64 @@
             {
               "title": "Home (Best Value)",
               "rows": [
-                ["GI rail", "40×40×2.5 mm"],
-                ["Channel", "41×41×2.5 mm"],
-                ["Rear height", "4 ft"],
-                ["Front height", "2 ft"],
-                ["Tilt", "20°"]
+                [
+                  "GI rail",
+                  "40×40×2.5 mm"
+                ],
+                [
+                  "Channel",
+                  "41×41×2.5 mm"
+                ],
+                [
+                  "Rear height",
+                  "4 ft"
+                ],
+                [
+                  "Front height",
+                  "2 ft"
+                ],
+                [
+                  "Tilt",
+                  "20°"
+                ]
               ]
             },
             {
               "title": "Commercial",
               "rows": [
-                ["Column", "80×80×3 mm"],
-                ["Beam", "100×50×3 mm"],
-                ["Height", "4 ft–6 ft"]
+                [
+                  "Column",
+                  "80×80×3 mm"
+                ],
+                [
+                  "Beam",
+                  "100×50×3 mm"
+                ],
+                [
+                  "Height",
+                  "4 ft–6 ft"
+                ]
               ]
             },
             {
               "title": "Industrial",
               "rows": [
-                ["Column", "100×100×4 mm"],
-                ["Beam", "150×75×4 mm"],
-                ["Design", "Wind-resistant, site-specific design"],
-                ["Finish", "Hot-dip galvanized"]
+                [
+                  "Column",
+                  "100×100×4 mm"
+                ],
+                [
+                  "Beam",
+                  "150×75×4 mm"
+                ],
+                [
+                  "Design",
+                  "Wind-resistant, site-specific design"
+                ],
+                [
+                  "Finish",
+                  "Hot-dip galvanized"
+                ]
               ]
             }
           ]
@@ -6524,22 +6705,52 @@
               {
                 "title": "RCC Roof Mounted",
                 "rows": [
-                  ["Base plate", "150×150×8 mm"],
-                  ["Chemical anchor", "M10–M12"],
-                  ["Anchors per leg", "2–4"],
-                  ["Embedment depth", "100–150 mm"],
-                  ["Concrete grade", "Existing RCC roof"]
+                  [
+                    "Base plate",
+                    "150×150×8 mm"
+                  ],
+                  [
+                    "Chemical anchor",
+                    "M10–M12"
+                  ],
+                  [
+                    "Anchors per leg",
+                    "2–4"
+                  ],
+                  [
+                    "Embedment depth",
+                    "100–150 mm"
+                  ],
+                  [
+                    "Concrete grade",
+                    "Existing RCC roof"
+                  ]
                 ],
-                "details": ["Most common residential installation", "No heavy civil work is usually required"]
+                "details": [
+                  "Most common residential installation",
+                  "No heavy civil work is usually required"
+                ]
               },
               {
                 "title": "Ballast Foundation (No Roof Drilling)",
                 "rows": [
-                  ["RCC block", "450×450×450 mm"],
-                  ["Block weight", "80–120 kg"],
-                  ["Structure fixing", "Embedded GI bracket"]
+                  [
+                    "RCC block",
+                    "450×450×450 mm"
+                  ],
+                  [
+                    "Block weight",
+                    "80–120 kg"
+                  ],
+                  [
+                    "Structure fixing",
+                    "Embedded GI bracket"
+                  ]
                 ],
-                "details": ["Waterproofing friendly", "Ideal for apartment rooftops"]
+                "details": [
+                  "Waterproofing friendly",
+                  "Ideal for apartment rooftops"
+                ]
               }
             ]
           },
@@ -6549,13 +6760,30 @@
               {
                 "title": "Typical Foundation Reference",
                 "rows": [
-                  ["Pedestal size", "450×450×450 mm"],
-                  ["Foundation depth", "450–600 mm"],
-                  ["Anchor bolt", "M12–M16"],
-                  ["Base plate", "200×200×10 mm"],
-                  ["Possible height", "6 ft; 8 ft; 10 ft"]
+                  [
+                    "Pedestal size",
+                    "450×450×450 mm"
+                  ],
+                  [
+                    "Foundation depth",
+                    "450–600 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M12–M16"
+                  ],
+                  [
+                    "Base plate",
+                    "200×200×10 mm"
+                  ],
+                  [
+                    "Possible height",
+                    "6 ft; 8 ft; 10 ft"
+                  ]
                 ],
-                "details": ["Common for terrace parking and utility areas below panels"]
+                "details": [
+                  "Common for terrace parking and utility areas below panels"
+                ]
               }
             ]
           },
@@ -6565,22 +6793,55 @@
               {
                 "title": "RCC Pedestal Foundation",
                 "rows": [
-                  ["Pedestal", "600×600×600 mm"],
-                  ["Foundation depth", "600–900 mm"],
-                  ["Anchor bolt", "M16"],
-                  ["Base plate", "250×250×12 mm"],
-                  ["Column options", "80×80×3 mm or 100×100×4 mm"]
+                  [
+                    "Pedestal",
+                    "600×600×600 mm"
+                  ],
+                  [
+                    "Foundation depth",
+                    "600–900 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M16"
+                  ],
+                  [
+                    "Base plate",
+                    "250×250×12 mm"
+                  ],
+                  [
+                    "Column options",
+                    "80×80×3 mm or 100×100×4 mm"
+                  ]
                 ]
               },
               {
                 "title": "Solar Carport Foundation",
                 "rows": [
-                  ["Footing width", "900–1,200 mm"],
-                  ["Footing depth", "1,200–1,500 mm"],
-                  ["PCC layer", "100 mm"],
-                  ["RCC grade", "M25"],
-                  ["Anchor bolt", "M20–M24"],
-                  ["Column options", "100×100×4 mm or 150×150×6 mm"]
+                  [
+                    "Footing width",
+                    "900–1,200 mm"
+                  ],
+                  [
+                    "Footing depth",
+                    "1,200–1,500 mm"
+                  ],
+                  [
+                    "PCC layer",
+                    "100 mm"
+                  ],
+                  [
+                    "RCC grade",
+                    "M25"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M20–M24"
+                  ],
+                  [
+                    "Column options",
+                    "100×100×4 mm or 150×150×6 mm"
+                  ]
                 ]
               }
             ]
@@ -6591,54 +6852,128 @@
               {
                 "title": "Heavy-Duty Roof Foundation",
                 "rows": [
-                  ["Pedestal", "600×600×600 mm"],
-                  ["Anchor bolt", "M16–M20"],
-                  ["Base plate", "300×300×12 mm"]
+                  [
+                    "Pedestal",
+                    "600×600×600 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M16–M20"
+                  ],
+                  [
+                    "Base plate",
+                    "300×300×12 mm"
+                  ]
                 ]
               },
               {
                 "title": "Ground-Mounted Solar Plant — Small Plants (100 kW–1 MW)",
                 "rows": [
-                  ["Footing", "900×900×1,200 mm"],
-                  ["Anchor bolt", "M20"],
-                  ["Base plate", "300×300×16 mm"],
-                  ["RCC grade", "M25"]
+                  [
+                    "Footing",
+                    "900×900×1,200 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M20"
+                  ],
+                  [
+                    "Base plate",
+                    "300×300×16 mm"
+                  ],
+                  [
+                    "RCC grade",
+                    "M25"
+                  ]
                 ]
               },
               {
                 "title": "Ground-Mounted Solar Plant — Utility Scale (1 MW+)",
                 "rows": [
-                  ["Pile diameter", "150–250 mm"],
-                  ["Pile depth", "1.5–3 m"],
-                  ["Hot-dip galvanized pile", "Yes"],
-                  ["Concrete grade", "M25–M30"],
-                  ["Foundation type", "Driven pile, bore pile, or RCC footing"]
+                  [
+                    "Pile diameter",
+                    "150–250 mm"
+                  ],
+                  [
+                    "Pile depth",
+                    "1.5–3 m"
+                  ],
+                  [
+                    "Hot-dip galvanized pile",
+                    "Yes"
+                  ],
+                  [
+                    "Concrete grade",
+                    "M25–M30"
+                  ],
+                  [
+                    "Foundation type",
+                    "Driven pile, bore pile, or RCC footing"
+                  ]
                 ],
-                "details": ["Select the foundation type based on project-specific soil conditions"]
+                "details": [
+                  "Select the foundation type based on project-specific soil conditions"
+                ]
               }
             ]
           }
         ],
         "anchorSelection": {
           "title": "Anchor Bolt Selection",
-          "headers": ["Structure type", "Anchor size"],
+          "headers": [
+            "Structure type",
+            "Anchor size"
+          ],
           "rows": [
-            ["Residential", "M10–M12"],
-            ["Elevated residential", "M12–M16"],
-            ["Commercial", "M16"],
-            ["Industrial", "M16–M20"],
-            ["Carport", "M20–M24"],
-            ["Ground mounted", "M20–M30"]
+            [
+              "Residential",
+              "M10–M12"
+            ],
+            [
+              "Elevated residential",
+              "M12–M16"
+            ],
+            [
+              "Commercial",
+              "M16"
+            ],
+            [
+              "Industrial",
+              "M16–M20"
+            ],
+            [
+              "Carport",
+              "M20–M24"
+            ],
+            [
+              "Ground mounted",
+              "M20–M30"
+            ]
           ]
         },
         "basePlateSelection": {
           "title": "Base Plate Selection",
-          "headers": ["Column size", "Base plate"],
+          "headers": [
+            "Column size",
+            "Base plate"
+          ],
           "rows": [
-            ["40×40 mm", "150×150×8 mm"],
-            ["80×80 mm", "200×200×10 mm"],
-            ["100×100 mm", "250×250×12 mm"],
-            ["150×150 mm", "300×300×16 mm"]
+            [
+              "40×40 mm",
+              "150×150×8 mm"
+            ],
+            [
+              "80×80 mm",
+              "200×200×10 mm"
+            ],
+            [
+              "100×100 mm",
+              "250×250×12 mm"
+            ],
+            [
+              "150×150 mm",
+              "300×300×16 mm"
+            ]
           ]
         },
         "recommendations": {
@@ -6647,42 +6982,106 @@
             {
               "title": "Residential Premium Structure",
               "rows": [
-                ["Rail", "41×41×2.5 mm GI"],
-                ["Base plate", "150×150×8 mm"],
-                ["Anchor", "M12 chemical anchor"],
-                ["Tilt", "20°"]
+                [
+                  "Rail",
+                  "41×41×2.5 mm GI"
+                ],
+                [
+                  "Base plate",
+                  "150×150×8 mm"
+                ],
+                [
+                  "Anchor",
+                  "M12 chemical anchor"
+                ],
+                [
+                  "Tilt",
+                  "20°"
+                ]
               ]
             },
             {
               "title": "Commercial Premium Structure",
               "rows": [
-                ["Column", "80×80×3 mm"],
-                ["Base plate", "200×200×10 mm"],
-                ["Anchor", "M16 chemical anchor"],
-                ["Pedestal", "600×600×600 mm"]
+                [
+                  "Column",
+                  "80×80×3 mm"
+                ],
+                [
+                  "Base plate",
+                  "200×200×10 mm"
+                ],
+                [
+                  "Anchor",
+                  "M16 chemical anchor"
+                ],
+                [
+                  "Pedestal",
+                  "600×600×600 mm"
+                ]
               ]
             },
             {
               "title": "Industrial Premium Structure",
               "rows": [
-                ["Column", "100×100×4 mm"],
-                ["Base plate", "250×250×12 mm"],
-                ["Anchor", "M20"],
-                ["Foundation", "900×900×1,200 mm"]
+                [
+                  "Column",
+                  "100×100×4 mm"
+                ],
+                [
+                  "Base plate",
+                  "250×250×12 mm"
+                ],
+                [
+                  "Anchor",
+                  "M20"
+                ],
+                [
+                  "Foundation",
+                  "900×900×1,200 mm"
+                ]
               ]
             }
           ]
         },
         "customerSummary": {
           "title": "Customer-Friendly Summary",
-          "headers": ["Project type", "Foundation", "Anchor"],
+          "headers": [
+            "Project type",
+            "Foundation",
+            "Anchor"
+          ],
           "rows": [
-            ["Home rooftop", "Existing RCC roof", "M10–M12"],
-            ["Elevated home", "450 mm RCC pedestal", "M12–M16"],
-            ["Commercial", "600 mm RCC pedestal", "M16"],
-            ["Industrial", "900 mm RCC footing", "M20"],
-            ["Carport", "1.2 m deep footing", "M20–M24"],
-            ["Ground mount", "RCC / pile foundation", "M20–M30"]
+            [
+              "Home rooftop",
+              "Existing RCC roof",
+              "M10–M12"
+            ],
+            [
+              "Elevated home",
+              "450 mm RCC pedestal",
+              "M12–M16"
+            ],
+            [
+              "Commercial",
+              "600 mm RCC pedestal",
+              "M16"
+            ],
+            [
+              "Industrial",
+              "900 mm RCC footing",
+              "M20"
+            ],
+            [
+              "Carport",
+              "1.2 m deep footing",
+              "M20–M24"
+            ],
+            [
+              "Ground mount",
+              "RCC / pile foundation",
+              "M20–M30"
+            ]
           ]
         }
       }
@@ -6835,31 +7234,67 @@
             {
               "title": "RCC Roof Fixed-Tilt Structure",
               "specs": [
-                { "component": "Main rail", "size": "40×40×2 mm GI/Aluminum" },
-                { "component": "Support leg", "size": "40×40×2 mm GI" },
-                { "component": "Front height", "size": "0.3–0.6 m" },
-                { "component": "Rear height", "size": "0.8–1.5 m" },
-                { "component": "Tilt angle", "size": "10°–30°" }
+                {
+                  "component": "Main rail",
+                  "size": "40×40×2 mm GI/Aluminum"
+                },
+                {
+                  "component": "Support leg",
+                  "size": "40×40×2 mm GI"
+                },
+                {
+                  "component": "Front height",
+                  "size": "0.3–0.6 m"
+                },
+                {
+                  "component": "Rear height",
+                  "size": "0.8–1.5 m"
+                },
+                {
+                  "component": "Tilt angle",
+                  "size": "10°–30°"
+                }
               ],
               "details": [
                 {
                   "title": "Roof area required",
-                  "items": ["1 kW → 80–100 sq.ft", "3 kW → 250–300 sq.ft", "5 kW → 400–500 sq.ft", "10 kW → 800–1,000 sq.ft"]
+                  "items": [
+                    "1 kW → 80–100 sq.ft",
+                    "3 kW → 250–300 sq.ft",
+                    "5 kW → 400–500 sq.ft",
+                    "10 kW → 800–1,000 sq.ft"
+                  ]
                 }
               ]
             },
             {
               "title": "Elevated Residential Structure",
               "specs": [
-                { "component": "Column", "size": "80×80×3 mm GI" },
-                { "component": "Beam", "size": "100×50×3 mm GI" },
-                { "component": "Height", "size": "1.8–3.5 m" },
-                { "component": "Span", "size": "3–6 m" }
+                {
+                  "component": "Column",
+                  "size": "80×80×3 mm GI"
+                },
+                {
+                  "component": "Beam",
+                  "size": "100×50×3 mm GI"
+                },
+                {
+                  "component": "Height",
+                  "size": "1.8–3.5 m"
+                },
+                {
+                  "component": "Span",
+                  "size": "3–6 m"
+                }
               ],
               "details": [
                 {
                   "title": "Use cases",
-                  "items": ["Terrace parking", "Seating area below", "Water tank clearance"]
+                  "items": [
+                    "Terrace parking",
+                    "Seating area below",
+                    "Water tank clearance"
+                  ]
                 }
               ]
             }
@@ -6871,31 +7306,65 @@
             {
               "title": "Commercial RCC Roof Structure",
               "specs": [
-                { "component": "Column", "size": "80×80×3 mm GI" },
-                { "component": "Main beam", "size": "100×50×3 mm GI" },
-                { "component": "Purlin", "size": "40×40×2 mm GI" },
-                { "component": "Height", "size": "0.8–2 m" }
+                {
+                  "component": "Column",
+                  "size": "80×80×3 mm GI"
+                },
+                {
+                  "component": "Main beam",
+                  "size": "100×50×3 mm GI"
+                },
+                {
+                  "component": "Purlin",
+                  "size": "40×40×2 mm GI"
+                },
+                {
+                  "component": "Height",
+                  "size": "0.8–2 m"
+                }
               ],
               "details": [
                 {
                   "title": "Space requirement",
-                  "items": ["100 kW → 8,000–10,000 sq.ft", "250 kW → 20,000–25,000 sq.ft", "500 kW → 40,000–50,000 sq.ft"]
+                  "items": [
+                    "100 kW → 8,000–10,000 sq.ft",
+                    "250 kW → 20,000–25,000 sq.ft",
+                    "500 kW → 40,000–50,000 sq.ft"
+                  ]
                 }
               ]
             },
             {
               "title": "Solar Carport Structure",
               "specs": [
-                { "component": "Column height", "size": "3–5 m" },
-                { "component": "Column size", "size": "100×100×4 mm GI" },
-                { "component": "Beam size", "size": "150×75×4 mm GI" },
-                { "component": "Parking width", "size": "2.5–3 m per vehicle" },
-                { "component": "Parking length", "size": "5–6 m per vehicle" }
+                {
+                  "component": "Column height",
+                  "size": "3–5 m"
+                },
+                {
+                  "component": "Column size",
+                  "size": "100×100×4 mm GI"
+                },
+                {
+                  "component": "Beam size",
+                  "size": "150×75×4 mm GI"
+                },
+                {
+                  "component": "Parking width",
+                  "size": "2.5–3 m per vehicle"
+                },
+                {
+                  "component": "Parking length",
+                  "size": "5–6 m per vehicle"
+                }
               ],
               "details": [
                 {
                   "title": "Typical area",
-                  "items": ["Single car → 150–200 sq.ft", "Double car → 300–400 sq.ft"]
+                  "items": [
+                    "Single car → 150–200 sq.ft",
+                    "Double car → 300–400 sq.ft"
+                  ]
                 }
               ]
             }
@@ -6907,25 +7376,54 @@
             {
               "title": "Factory Tin-Shed Rooftop Structure",
               "specs": [
-                { "component": "Rail", "size": "41×41×2.5 mm" },
-                { "component": "Roof clamps", "size": "Custom mounted" },
-                { "component": "Height", "size": "0.15–0.6 m" },
-                { "component": "Tilt", "size": "Roof dependent" }
+                {
+                  "component": "Rail",
+                  "size": "41×41×2.5 mm"
+                },
+                {
+                  "component": "Roof clamps",
+                  "size": "Custom mounted"
+                },
+                {
+                  "component": "Height",
+                  "size": "0.15–0.6 m"
+                },
+                {
+                  "component": "Tilt",
+                  "size": "Roof dependent"
+                }
               ],
               "details": []
             },
             {
               "title": "Heavy Industrial Elevated Structure",
               "specs": [
-                { "component": "Columns", "size": "100×100×4 mm to 150×150×6 mm" },
-                { "component": "Beams", "size": "150×75×4 mm to 200×100×6 mm" },
-                { "component": "Height", "size": "3–8 m" },
-                { "component": "Bay spacing", "size": "4–8 m" }
+                {
+                  "component": "Columns",
+                  "size": "100×100×4 mm to 150×150×6 mm"
+                },
+                {
+                  "component": "Beams",
+                  "size": "150×75×4 mm to 200×100×6 mm"
+                },
+                {
+                  "component": "Height",
+                  "size": "3–8 m"
+                },
+                {
+                  "component": "Bay spacing",
+                  "size": "4–8 m"
+                }
               ],
               "details": [
                 {
                   "title": "Used above",
-                  "items": ["Factory roofs", "Pipelines", "HVAC equipment", "Utility corridors"]
+                  "items": [
+                    "Factory roofs",
+                    "Pipelines",
+                    "HVAC equipment",
+                    "Utility corridors"
+                  ]
                 }
               ]
             }
@@ -6937,24 +7435,50 @@
             {
               "title": "Small Ground Mount",
               "specs": [
-                { "component": "Pile depth", "size": "1.5–2 m" },
-                { "component": "Column", "size": "80×80×3 mm" },
-                { "component": "Height", "size": "0.8–2 m" }
+                {
+                  "component": "Pile depth",
+                  "size": "1.5–2 m"
+                },
+                {
+                  "component": "Column",
+                  "size": "80×80×3 mm"
+                },
+                {
+                  "component": "Height",
+                  "size": "0.8–2 m"
+                }
               ],
               "details": []
             },
             {
               "title": "Utility Scale Ground Mount",
               "specs": [
-                { "component": "Pile depth", "size": "2–4 m" },
-                { "component": "Column", "size": "100×100×4 mm to 150×150×6 mm" },
-                { "component": "Table length", "size": "10–40 m" },
-                { "component": "Height", "size": "1–3 m" }
+                {
+                  "component": "Pile depth",
+                  "size": "2–4 m"
+                },
+                {
+                  "component": "Column",
+                  "size": "100×100×4 mm to 150×150×6 mm"
+                },
+                {
+                  "component": "Table length",
+                  "size": "10–40 m"
+                },
+                {
+                  "component": "Height",
+                  "size": "1–3 m"
+                }
               ],
               "details": [
                 {
                   "title": "Approximate land required",
-                  "items": ["100 kW → 0.5 acre", "500 kW → 2.5 acres", "1 MW → 4–5 acres", "5 MW → 20–25 acres"]
+                  "items": [
+                    "100 kW → 0.5 acre",
+                    "500 kW → 2.5 acres",
+                    "1 MW → 4–5 acres",
+                    "5 MW → 20–25 acres"
+                  ]
                 }
               ]
             }
@@ -6966,15 +7490,31 @@
             {
               "title": "Agrivoltaic Structure",
               "specs": [
-                { "component": "Height", "size": "3–5 m" },
-                { "component": "Column size", "size": "100×100×4 mm GI" },
-                { "component": "Row spacing", "size": "5–8 m" },
-                { "component": "Ground clearance", "size": "2.5–4 m" }
+                {
+                  "component": "Height",
+                  "size": "3–5 m"
+                },
+                {
+                  "component": "Column size",
+                  "size": "100×100×4 mm GI"
+                },
+                {
+                  "component": "Row spacing",
+                  "size": "5–8 m"
+                },
+                {
+                  "component": "Ground clearance",
+                  "size": "2.5–4 m"
+                }
               ],
               "details": [
                 {
                   "title": "Allows",
-                  "items": ["Tractor movement", "Crop cultivation", "Irrigation access"]
+                  "items": [
+                    "Tractor movement",
+                    "Crop cultivation",
+                    "Irrigation access"
+                  ]
                 }
               ]
             }
@@ -6986,19 +7526,35 @@
         "items": [
           {
             "title": "Residential",
-            "details": ["40×40×2 mm GI", "25° tilt", "0.5–1.2 m elevation"]
+            "details": [
+              "40×40×2 mm GI",
+              "25° tilt",
+              "0.5–1.2 m elevation"
+            ]
           },
           {
             "title": "Commercial",
-            "details": ["80×80×3 mm GI", "15°–20° tilt", "1–2 m elevation"]
+            "details": [
+              "80×80×3 mm GI",
+              "15°–20° tilt",
+              "1–2 m elevation"
+            ]
           },
           {
             "title": "Industrial",
-            "details": ["100×100×4 mm GI and above", "Wind-engineered design", "3–6 m elevation"]
+            "details": [
+              "100×100×4 mm GI and above",
+              "Wind-engineered design",
+              "3–6 m elevation"
+            ]
           },
           {
             "title": "Solar Carport",
-            "details": ["100×100×4 mm columns", "4 m clear height", "6 m parking span"]
+            "details": [
+              "100×100×4 mm columns",
+              "4 m clear height",
+              "6 m parking span"
+            ]
           }
         ]
       }
@@ -7009,66 +7565,239 @@
       "note": "All figures are indicative planning ranges for India. Actual requirements vary by site, design, equipment, local conditions, and applicable rules; these charts are not an engineering specification or quotation.",
       "measurement": {
         "title": "Solar Structure Measurement Reference Chart",
-        "headers": ["Structure Type", "Capacity Range", "Column Size (GI)", "Beam Size (GI)", "Height", "Tilt Angle", "Area Required"],
+        "headers": [
+          "Structure Type",
+          "Capacity Range",
+          "Column Size (GI)",
+          "Beam Size (GI)",
+          "Height",
+          "Tilt Angle",
+          "Area Required"
+        ],
         "rows": [
-          ["Residential RCC Roof", "1–10 kW", "40×40×2 mm", "40×40×2 mm", "0.5–1.5 m", "10°–30°", "80–100 sq.ft/kW"],
-          ["Residential Elevated", "3–20 kW", "80×80×3 mm", "100×50×3 mm", "1.8–3.5 m", "15°–25°", "100–120 sq.ft/kW"],
-          ["Tin Shed Roof", "3–100 kW", "Roof clamps", "41×41×2.5 mm rail", "0.15–0.6 m", "Roof pitch", "80–100 sq.ft/kW"],
-          ["Commercial Rooftop", "10–500 kW", "80×80×3 mm", "100×50×3 mm", "0.8–2 m", "10°–20°", "90–110 sq.ft/kW"],
-          ["Solar Carport", "5–500 kW", "100×100×4 mm", "150×75×4 mm", "3–5 m", "5°–15°", "150–200 sq.ft/car"],
-          ["Industrial Rooftop", "100 kW–5 MW", "100×100×4 mm", "150×75×4 mm", "1–3 m", "10°–20°", "90–110 sq.ft/kW"],
-          ["Industrial Elevated", "100 kW–10 MW", "100×100×4 mm to 150×150×6 mm", "150×75×4 mm to 200×100×6 mm", "3–8 m", "10°–20°", "Site specific"],
-          ["Ground Mounted", "100 kW–50 MW", "80×80×3 mm to 150×150×6 mm", "100×50×3 mm to 200×100×6 mm", "1–3 m", "15°–30°", "4–5 acres/MW"],
-          ["Agrivoltaics", "100 kW–10 MW", "100×100×4 mm", "150×75×4 mm", "3–5 m", "15°–25°", "5–8 m row spacing"]
+          [
+            "Residential RCC Roof",
+            "1–10 kW",
+            "40×40×2 mm",
+            "40×40×2 mm",
+            "0.5–1.5 m",
+            "10°–30°",
+            "80–100 sq.ft/kW"
+          ],
+          [
+            "Residential Elevated",
+            "3–20 kW",
+            "80×80×3 mm",
+            "100×50×3 mm",
+            "1.8–3.5 m",
+            "15°–25°",
+            "100–120 sq.ft/kW"
+          ],
+          [
+            "Tin Shed Roof",
+            "3–100 kW",
+            "Roof clamps",
+            "41×41×2.5 mm rail",
+            "0.15–0.6 m",
+            "Roof pitch",
+            "80–100 sq.ft/kW"
+          ],
+          [
+            "Commercial Rooftop",
+            "10–500 kW",
+            "80×80×3 mm",
+            "100×50×3 mm",
+            "0.8–2 m",
+            "10°–20°",
+            "90–110 sq.ft/kW"
+          ],
+          [
+            "Solar Carport",
+            "5–500 kW",
+            "100×100×4 mm",
+            "150×75×4 mm",
+            "3–5 m",
+            "5°–15°",
+            "150–200 sq.ft/car"
+          ],
+          [
+            "Industrial Rooftop",
+            "100 kW–5 MW",
+            "100×100×4 mm",
+            "150×75×4 mm",
+            "1–3 m",
+            "10°–20°",
+            "90–110 sq.ft/kW"
+          ],
+          [
+            "Industrial Elevated",
+            "100 kW–10 MW",
+            "100×100×4 mm to 150×150×6 mm",
+            "150×75×4 mm to 200×100×6 mm",
+            "3–8 m",
+            "10°–20°",
+            "Site specific"
+          ],
+          [
+            "Ground Mounted",
+            "100 kW–50 MW",
+            "80×80×3 mm to 150×150×6 mm",
+            "100×50×3 mm to 200×100×6 mm",
+            "1–3 m",
+            "15°–30°",
+            "4–5 acres/MW"
+          ],
+          [
+            "Agrivoltaics",
+            "100 kW–10 MW",
+            "100×100×4 mm",
+            "150×75×4 mm",
+            "3–5 m",
+            "15°–25°",
+            "5–8 m row spacing"
+          ]
         ]
       },
       "rooftopSpace": {
         "title": "Rooftop Space Requirement Chart",
-        "headers": ["Solar Capacity", "Approx. Area Required"],
+        "headers": [
+          "Solar Capacity",
+          "Approx. Area Required"
+        ],
         "rows": [
-          ["1 kW", "80–100 sq.ft"],
-          ["3 kW", "250–300 sq.ft"],
-          ["5 kW", "400–500 sq.ft"],
-          ["10 kW", "800–1,000 sq.ft"],
-          ["25 kW", "2,000–2,500 sq.ft"],
-          ["50 kW", "4,000–5,000 sq.ft"],
-          ["100 kW", "8,000–10,000 sq.ft"],
-          ["500 kW", "40,000–50,000 sq.ft"]
+          [
+            "1 kW",
+            "80–100 sq.ft"
+          ],
+          [
+            "3 kW",
+            "250–300 sq.ft"
+          ],
+          [
+            "5 kW",
+            "400–500 sq.ft"
+          ],
+          [
+            "10 kW",
+            "800–1,000 sq.ft"
+          ],
+          [
+            "25 kW",
+            "2,000–2,500 sq.ft"
+          ],
+          [
+            "50 kW",
+            "4,000–5,000 sq.ft"
+          ],
+          [
+            "100 kW",
+            "8,000–10,000 sq.ft"
+          ],
+          [
+            "500 kW",
+            "40,000–50,000 sq.ft"
+          ]
         ]
       },
       "groundLand": {
         "title": "Ground-Mounted Land Requirement",
-        "headers": ["Plant Size", "Land Required"],
+        "headers": [
+          "Plant Size",
+          "Land Required"
+        ],
         "rows": [
-          ["100 kW", "0.5 acre"],
-          ["250 kW", "1.0–1.5 acres"],
-          ["500 kW", "2.5 acres"],
-          ["1 MW", "4–5 acres"],
-          ["5 MW", "20–25 acres"],
-          ["10 MW", "40–50 acres"]
+          [
+            "100 kW",
+            "0.5 acre"
+          ],
+          [
+            "250 kW",
+            "1.0–1.5 acres"
+          ],
+          [
+            "500 kW",
+            "2.5 acres"
+          ],
+          [
+            "1 MW",
+            "4–5 acres"
+          ],
+          [
+            "5 MW",
+            "20–25 acres"
+          ],
+          [
+            "10 MW",
+            "40–50 acres"
+          ]
         ]
       },
       "materials": {
         "title": "Recommended Structure Materials",
-        "headers": ["Category", "Material", "Indicative Life Expectancy"],
+        "headers": [
+          "Category",
+          "Material",
+          "Indicative Life Expectancy"
+        ],
         "rows": [
-          ["Residential", "Aluminum / HDGI", "25+ years"],
-          ["Commercial", "HDGI", "25–30 years"],
-          ["Industrial", "Heavy HDGI", "30+ years"],
-          ["Ground mount", "HDGI pile structure", "30+ years"],
-          ["Coastal areas", "Hot-dip galvanized steel (120+ micron)", "30+ years"]
+          [
+            "Residential",
+            "Aluminum / HDGI",
+            "25+ years"
+          ],
+          [
+            "Commercial",
+            "HDGI",
+            "25–30 years"
+          ],
+          [
+            "Industrial",
+            "Heavy HDGI",
+            "30+ years"
+          ],
+          [
+            "Ground mount",
+            "HDGI pile structure",
+            "30+ years"
+          ],
+          [
+            "Coastal areas",
+            "Hot-dip galvanized steel (120+ micron)",
+            "30+ years"
+          ]
         ]
       },
       "quickRecommendations": {
         "title": "Quick Recommendation",
-        "headers": ["Application", "Recommended structure"],
+        "headers": [
+          "Application",
+          "Recommended structure"
+        ],
         "rows": [
-          ["Home (1–10 kW)", "Fixed-tilt RCC structure"],
-          ["Commercial (10–500 kW)", "Elevated HDGI structure"],
-          ["Industrial (100 kW+)", "Heavy-duty HDGI structure"],
-          ["Parking areas", "Solar carport structure"],
-          ["Unused land", "Ground-mounted solar plant"],
-          ["Agricultural land", "Elevated agrivoltaic structure"]
+          [
+            "Home (1–10 kW)",
+            "Fixed-tilt RCC structure"
+          ],
+          [
+            "Commercial (10–500 kW)",
+            "Elevated HDGI structure"
+          ],
+          [
+            "Industrial (100 kW+)",
+            "Heavy-duty HDGI structure"
+          ],
+          [
+            "Parking areas",
+            "Solar carport structure"
+          ],
+          [
+            "Unused land",
+            "Ground-mounted solar plant"
+          ],
+          [
+            "Agricultural land",
+            "Elevated agrivoltaic structure"
+          ]
         ]
       }
     },
@@ -7078,54 +7807,144 @@
       "intro": "Start with your available space and project use. System sizing, bill impact, and structure choice depend on actual consumption, site conditions, tariffs, equipment, and a technical assessment. Figures below are examples, not savings guarantees.",
       "residential": {
         "title": "Residential Solar (Homes & Villas)",
-        "headers": ["System Size", "Indicative Monthly Bill Offset", "Roof Space Required", "Suggested Structure"],
+        "headers": [
+          "System Size",
+          "Indicative Monthly Bill Offset",
+          "Roof Space Required",
+          "Suggested Structure"
+        ],
         "rows": [
-          ["1 kW", "₹1,000–₹1,500", "80–100 sq.ft", "RCC roof mount"],
-          ["3 kW", "₹3,000–₹5,000", "250–300 sq.ft", "RCC roof mount"],
-          ["5 kW", "₹5,000–₹8,000", "400–500 sq.ft", "Elevated structure"],
-          ["10 kW", "₹10,000+", "800–1,000 sq.ft", "Elevated structure"]
+          [
+            "1 kW",
+            "₹1,000–₹1,500",
+            "80–100 sq.ft",
+            "RCC roof mount"
+          ],
+          [
+            "3 kW",
+            "₹3,000–₹5,000",
+            "250–300 sq.ft",
+            "RCC roof mount"
+          ],
+          [
+            "5 kW",
+            "₹5,000–₹8,000",
+            "400–500 sq.ft",
+            "Elevated structure"
+          ],
+          [
+            "10 kW",
+            "₹10,000+",
+            "800–1,000 sq.ft",
+            "Elevated structure"
+          ]
         ],
         "bestFor": "Best suited for independent houses, villas, apartments, and farmhouses."
       },
       "commercial": {
         "title": "Commercial Solar (Offices, Schools, Hotels & Shops)",
-        "headers": ["System Size", "Roof Area Required", "Structure Type"],
+        "headers": [
+          "System Size",
+          "Roof Area Required",
+          "Structure Type"
+        ],
         "rows": [
-          ["10 kW", "800–1,000 sq.ft", "Commercial roof mount"],
-          ["25 kW", "2,000–2,500 sq.ft", "Elevated roof structure"],
-          ["50 kW", "4,000–5,000 sq.ft", "Elevated roof structure"],
-          ["100 kW", "8,000–10,000 sq.ft", "Commercial HDGI structure"]
+          [
+            "10 kW",
+            "800–1,000 sq.ft",
+            "Commercial roof mount"
+          ],
+          [
+            "25 kW",
+            "2,000–2,500 sq.ft",
+            "Elevated roof structure"
+          ],
+          [
+            "50 kW",
+            "4,000–5,000 sq.ft",
+            "Elevated roof structure"
+          ],
+          [
+            "100 kW",
+            "8,000–10,000 sq.ft",
+            "Commercial HDGI structure"
+          ]
         ],
         "bestFor": "Best suited for offices, educational institutions, hospitals, hotels, and commercial buildings."
       },
       "industrial": {
         "title": "Industrial Solar (Factories & Warehouses)",
-        "headers": ["Plant Capacity", "Area Required", "Structure Type"],
+        "headers": [
+          "Plant Capacity",
+          "Area Required",
+          "Structure Type"
+        ],
         "rows": [
-          ["100 kW", "8,000–10,000 sq.ft", "Heavy-duty roof structure"],
-          ["250 kW", "20,000–25,000 sq.ft", "Industrial structure"],
-          ["500 kW", "40,000–50,000 sq.ft", "Industrial structure"],
-          ["1 MW", "4–5 acres (ground mount)", "Ground-mounted solar plant"]
+          [
+            "100 kW",
+            "8,000–10,000 sq.ft",
+            "Heavy-duty roof structure"
+          ],
+          [
+            "250 kW",
+            "20,000–25,000 sq.ft",
+            "Industrial structure"
+          ],
+          [
+            "500 kW",
+            "40,000–50,000 sq.ft",
+            "Industrial structure"
+          ],
+          [
+            "1 MW",
+            "4–5 acres (ground mount)",
+            "Ground-mounted solar plant"
+          ]
         ],
         "bestFor": "Best suited for factories, warehouses, manufacturing plants, and cold-storage facilities."
       },
       "carParking": {
         "title": "Solar Car Parking Structures",
-        "headers": ["Parking Capacity", "Area Required"],
+        "headers": [
+          "Parking Capacity",
+          "Area Required"
+        ],
         "rows": [
-          ["1 car", "150–200 sq.ft"],
-          ["2 cars", "300–400 sq.ft"],
-          ["10 cars", "1,500–2,000 sq.ft"]
+          [
+            "1 car",
+            "150–200 sq.ft"
+          ],
+          [
+            "2 cars",
+            "300–400 sq.ft"
+          ],
+          [
+            "10 cars",
+            "1,500–2,000 sq.ft"
+          ]
         ],
         "benefitTitle": "Benefits",
-        "benefits": ["Shade for vehicles", "Potential to lower electricity bills", "Better use of parking space"]
+        "benefits": [
+          "Shade for vehicles",
+          "Potential to lower electricity bills",
+          "Better use of parking space"
+        ]
       },
       "agricultural": {
         "title": "Agricultural Solar Structures",
-        "headers": ["Application", "Typical Structure Height"],
+        "headers": [
+          "Application",
+          "Typical Structure Height"
+        ],
         "rows": [
-          ["Solar water pump", "2–3 m"],
-          ["Farming + solar (agrivoltaics)", "3–5 m"]
+          [
+            "Solar water pump",
+            "2–3 m"
+          ],
+          [
+            "Farming + solar (agrivoltaics)",
+            "3–5 m"
+          ]
         ],
         "note": "Agrivoltaic designs can support crop cultivation and solar power generation on the same land, subject to crop, site, and design requirements."
       },
@@ -7134,12 +7953,30 @@
         "applicationHeader": "Application",
         "structureHeader": "Suggested structure",
         "rows": [
-          ["Home owners", "Rooftop solar structure"],
-          ["Commercial buildings", "Elevated commercial structure"],
-          ["Factories & industries", "Heavy-duty industrial structure"],
-          ["Parking areas", "Solar carport structure"],
-          ["Farms & agriculture", "Agrivoltaic solar structure"],
-          ["Large land parcels", "Ground-mounted solar plant"]
+          [
+            "Home owners",
+            "Rooftop solar structure"
+          ],
+          [
+            "Commercial buildings",
+            "Elevated commercial structure"
+          ],
+          [
+            "Factories & industries",
+            "Heavy-duty industrial structure"
+          ],
+          [
+            "Parking areas",
+            "Solar carport structure"
+          ],
+          [
+            "Farms & agriculture",
+            "Agrivoltaic solar structure"
+          ],
+          [
+            "Large land parcels",
+            "Ground-mounted solar plant"
+          ]
         ],
         "cta": "Not sure which structure suits your site? Contact AeroSun Energy to discuss an assessment and a design based on your available space and electricity use."
       }
@@ -7148,44 +7985,154 @@
       "eyebrow": "Indicative pricing",
       "title": "Solar System Price Guide",
       "note": "These customer-facing ranges are indicative only, not a quotation or price commitment. Final pricing varies by brand, roof type, inverter, battery, structure, location, and subsidy eligibility. Confirm the current scope and price with a site-specific quotation.",
-      "headers": ["System Size", "Indicative Monthly Bill", "Roof Space", "Approx. Price*", "Suitable For"],
+      "headers": [
+        "System Size",
+        "Indicative Monthly Bill",
+        "Roof Space",
+        "Approx. Price*",
+        "Suitable For"
+      ],
       "rows": [
-        ["1 kW", "₹1,000–₹1,500", "80–100 sq.ft", "₹55,000–₹75,000", "Small homes"],
-        ["2 kW", "₹2,000–₹3,000", "160–200 sq.ft", "₹1.0–₹1.4 lakh", "Apartments"],
-        ["3 kW", "₹3,000–₹5,000", "250–300 sq.ft", "₹1.4–₹2.0 lakh", "Homes"],
-        ["5 kW", "₹5,000–₹8,000", "400–500 sq.ft", "₹2.2–₹3.2 lakh", "Large homes"],
-        ["10 kW", "₹10,000+", "800–1,000 sq.ft", "₹4.5–₹6.5 lakh", "Villas & small businesses"],
-        ["25 kW", "₹25,000+", "2,000–2,500 sq.ft", "₹10–₹15 lakh", "Commercial buildings"],
-        ["50 kW", "₹50,000+", "4,000–5,000 sq.ft", "₹20–₹30 lakh", "Hotels, schools, offices"],
-        ["100 kW", "₹1 lakh+", "8,000–10,000 sq.ft", "₹40–₹60 lakh", "Industries"]
+        [
+          "1 kW",
+          "₹1,000–₹1,500",
+          "80–100 sq.ft",
+          "₹55,000–₹75,000",
+          "Small homes"
+        ],
+        [
+          "2 kW",
+          "₹2,000–₹3,000",
+          "160–200 sq.ft",
+          "₹1.0–₹1.4 lakh",
+          "Apartments"
+        ],
+        [
+          "3 kW",
+          "₹3,000–₹5,000",
+          "250–300 sq.ft",
+          "₹1.4–₹2.0 lakh",
+          "Homes"
+        ],
+        [
+          "5 kW",
+          "₹5,000–₹8,000",
+          "400–500 sq.ft",
+          "₹2.2–₹3.2 lakh",
+          "Large homes"
+        ],
+        [
+          "10 kW",
+          "₹10,000+",
+          "800–1,000 sq.ft",
+          "₹4.5–₹6.5 lakh",
+          "Villas & small businesses"
+        ],
+        [
+          "25 kW",
+          "₹25,000+",
+          "2,000–2,500 sq.ft",
+          "₹10–₹15 lakh",
+          "Commercial buildings"
+        ],
+        [
+          "50 kW",
+          "₹50,000+",
+          "4,000–5,000 sq.ft",
+          "₹20–₹30 lakh",
+          "Hotels, schools, offices"
+        ],
+        [
+          "100 kW",
+          "₹1 lakh+",
+          "8,000–10,000 sq.ft",
+          "₹40–₹60 lakh",
+          "Industries"
+        ]
       ],
       "systemComparison": {
         "title": "System Comparison",
-        "headers": ["Type", "Relative Initial Cost", "Potential Electricity Savings", "Battery Backup"],
+        "headers": [
+          "Type",
+          "Relative Initial Cost",
+          "Potential Electricity Savings",
+          "Battery Backup"
+        ],
         "rows": [
-          ["On-grid solar", "₹₹", "High", "No"],
-          ["Hybrid solar", "₹₹₹", "Very high", "Yes"],
-          ["Off-grid solar", "₹₹₹₹", "Energy independence*", "Yes"]
+          [
+            "On-grid solar",
+            "₹₹",
+            "High",
+            "No"
+          ],
+          [
+            "Hybrid solar",
+            "₹₹₹",
+            "Very high",
+            "Yes"
+          ],
+          [
+            "Off-grid solar",
+            "₹₹₹₹",
+            "Energy independence*",
+            "Yes"
+          ]
         ]
       },
       "structureComparison": {
         "title": "Structure Comparison",
-        "headers": ["Structure Type", "Best For", "Relative Cost"],
+        "headers": [
+          "Structure Type",
+          "Best For",
+          "Relative Cost"
+        ],
         "rows": [
-          ["RCC rooftop mount", "Homes", "₹"],
-          ["Elevated structure", "Homes & commercial", "₹₹"],
-          ["Solar carport", "Parking areas", "₹₹₹"],
-          ["Industrial structure", "Factories", "₹₹₹"],
-          ["Ground mounted", "Large projects", "₹₹₹₹"]
+          [
+            "RCC rooftop mount",
+            "Homes",
+            "₹"
+          ],
+          [
+            "Elevated structure",
+            "Homes & commercial",
+            "₹₹"
+          ],
+          [
+            "Solar carport",
+            "Parking areas",
+            "₹₹₹"
+          ],
+          [
+            "Industrial structure",
+            "Factories",
+            "₹₹₹"
+          ],
+          [
+            "Ground mounted",
+            "Large projects",
+            "₹₹₹₹"
+          ]
         ]
       },
       "popularChoices": {
         "title": "Popular Customer Choices",
         "items": [
-          ["Most homeowners", "3–5 kW on-grid solar"],
-          ["Most businesses", "10–25 kW on-grid solar"],
-          ["Most industries", "50–100 kW solar systems"],
-          ["Power during outages", "Consider hybrid solar with battery storage"]
+          [
+            "Most homeowners",
+            "3–5 kW on-grid solar"
+          ],
+          [
+            "Most businesses",
+            "10–25 kW on-grid solar"
+          ],
+          [
+            "Most industries",
+            "50–100 kW solar systems"
+          ],
+          [
+            "Power during outages",
+            "Consider hybrid solar with battery storage"
+          ]
         ]
       },
       "disclaimer": "*Indicative prices and bill figures can change with brand selection, location, roof conditions, system design, usage, tariffs, and applicable subsidy rules. Ask AeroSun Energy for a site-specific assessment and quotation."
@@ -7194,31 +8141,99 @@
       "title": "Residential Solar Price Guide (With Subsidy Benefits)",
       "subtitle": "Residential Rooftop Solar Systems",
       "note": "Subsidy values and eligibility depend on current government guidelines, installation type, and approvals. The figures below are indicative examples only; verify current eligibility and amounts before making a decision.",
-      "headers": ["System Size", "Indicative Monthly Bill", "Roof Space", "Approx. Subsidy*", "Indicative Customer Investment**"],
+      "headers": [
+        "System Size",
+        "Indicative Monthly Bill",
+        "Roof Space",
+        "Approx. Subsidy*",
+        "Indicative Customer Investment**"
+      ],
       "rows": [
-        ["1 kW", "₹1,000–₹1,500", "80–100 sq.ft", "As per applicable scheme", "Contact for quote"],
-        ["2 kW", "₹2,000–₹3,000", "160–200 sq.ft", "Up to ₹60,000", "₹40,000–₹80,000"],
-        ["3 kW", "₹3,000–₹5,000", "250–300 sq.ft", "Up to ₹78,000", "₹70,000–₹1.4 lakh"],
-        ["5 kW", "₹5,000–₹8,000", "400–500 sq.ft", "Up to ₹78,000", "₹1.5–₹2.5 lakh"],
-        ["10 kW", "₹10,000+", "800–1,000 sq.ft", "Up to ₹78,000", "₹4–₹6 lakh"]
+        [
+          "1 kW",
+          "₹1,000–₹1,500",
+          "80–100 sq.ft",
+          "As per applicable scheme",
+          "Contact for quote"
+        ],
+        [
+          "2 kW",
+          "₹2,000–₹3,000",
+          "160–200 sq.ft",
+          "Up to ₹60,000",
+          "₹40,000–₹80,000"
+        ],
+        [
+          "3 kW",
+          "₹3,000–₹5,000",
+          "250–300 sq.ft",
+          "Up to ₹78,000",
+          "₹70,000–₹1.4 lakh"
+        ],
+        [
+          "5 kW",
+          "₹5,000–₹8,000",
+          "400–500 sq.ft",
+          "Up to ₹78,000",
+          "₹1.5–₹2.5 lakh"
+        ],
+        [
+          "10 kW",
+          "₹10,000+",
+          "800–1,000 sq.ft",
+          "Up to ₹78,000",
+          "₹4–₹6 lakh"
+        ]
       ],
       "benefitsTitle": "Potential benefits",
-      "benefits": ["Lower electricity bills, depending on usage and tariff", "Government subsidy support, if eligible under the current scheme", "Net-metering application assistance, where available", "Solar equipment is commonly designed for a 25+ year service life; savings depend on ongoing system performance and costs"],
+      "benefits": [
+        "Lower electricity bills, depending on usage and tariff",
+        "Government subsidy support, if eligible under the current scheme",
+        "Net-metering application assistance, where available",
+        "Solar equipment is commonly designed for a 25+ year service life; savings depend on ongoing system performance and costs"
+      ],
       "recommendedTitle": "Commonly considered system sizes",
       "recommended": [
-        ["Small families", "3 kW system"],
-        ["Independent houses", "5 kW system"],
-        ["Villas and higher-consumption homes", "10 kW system"]
+        [
+          "Small families",
+          "3 kW system"
+        ],
+        [
+          "Independent houses",
+          "5 kW system"
+        ],
+        [
+          "Villas and higher-consumption homes",
+          "10 kW system"
+        ]
       ],
       "billComparison": {
         "title": "Simple Customer Comparison",
-        "headers": ["Indicative Monthly Bill", "Example System Size"],
+        "headers": [
+          "Indicative Monthly Bill",
+          "Example System Size"
+        ],
         "rows": [
-          ["₹2,000–₹3,000", "2 kW"],
-          ["₹3,000–₹5,000", "3 kW"],
-          ["₹5,000–₹8,000", "5 kW"],
-          ["₹8,000–₹12,000", "7.5 kW"],
-          ["₹12,000+", "10 kW+"]
+          [
+            "₹2,000–₹3,000",
+            "2 kW"
+          ],
+          [
+            "₹3,000–₹5,000",
+            "3 kW"
+          ],
+          [
+            "₹5,000–₹8,000",
+            "5 kW"
+          ],
+          [
+            "₹8,000–₹12,000",
+            "7.5 kW"
+          ],
+          [
+            "₹12,000+",
+            "10 kW+"
+          ]
         ]
       },
       "footerNotes": [
@@ -7226,7 +8241,11 @@
         "**Final investment depends on brand selection, roof type, structure requirements, inverter capacity, site conditions, and any subsidy actually approved."
       ],
       "questionsTitle": "Planning checklist",
-      "questions": ["How much roof space do I need?", "Which system size suits my electricity use?", "What could the system cost after any approved subsidy?"]
+      "questions": [
+        "How much roof space do I need?",
+        "Which system size suits my electricity use?",
+        "What could the system cost after any approved subsidy?"
+      ]
     },
     "discoveryLink": {
       "title": "Planning a solar project?",
@@ -7253,15 +8272,26 @@
       "items": [
         {
           "title": "Hot-Dip Galvanized Iron (HDGI)",
-          "details": ["High strength", "Long service life", "Commonly selected for industrial projects"]
+          "details": [
+            "High strength",
+            "Long service life",
+            "Commonly selected for industrial projects"
+          ]
         },
         {
           "title": "Aluminum",
-          "details": ["Lightweight", "Rust resistant", "Often used on residential rooftops"]
+          "details": [
+            "Lightweight",
+            "Rust resistant",
+            "Often used on residential rooftops"
+          ]
         },
         {
           "title": "Mild Steel",
-          "details": ["Lower upfront cost", "Requires suitable protection and periodic maintenance"]
+          "details": [
+            "Lower upfront cost",
+            "Requires suitable protection and periodic maintenance"
+          ]
         }
       ]
     },
@@ -7271,19 +8301,31 @@
       "items": [
         {
           "title": "Fixed Tilt",
-          "details": ["Lowest cost option", "Most common mounting method"]
+          "details": [
+            "Lowest cost option",
+            "Most common mounting method"
+          ]
         },
         {
           "title": "Seasonal Tilt",
-          "details": ["The panel angle is adjusted a few times per year"]
+          "details": [
+            "The panel angle is adjusted a few times per year"
+          ]
         },
         {
           "title": "Single-Axis Tracker",
-          "details": ["Tracks the sun from east to west", "May provide 15–25% more generation, depending on site and system conditions"]
+          "details": [
+            "Tracks the sun from east to west",
+            "May provide 15–25% more generation, depending on site and system conditions"
+          ]
         },
         {
           "title": "Dual-Axis Tracker",
-          "details": ["Tracks the sun in multiple directions", "Potential for the highest generation", "Highest cost among these options"]
+          "details": [
+            "Tracks the sun in multiple directions",
+            "Potential for the highest generation",
+            "Highest cost among these options"
+          ]
         }
       ]
     },
@@ -7295,14 +8337,38 @@
         "structure": "Suitable structure"
       },
       "rows": [
-        { "application": "Home RCC roof", "structure": "Fixed-tilt aluminum or HDGI" },
-        { "application": "Home tin roof", "structure": "Roof-clamp structure" },
-        { "application": "Commercial roof", "structure": "Elevated HDGI structure" },
-        { "application": "Mall parking", "structure": "Solar carport" },
-        { "application": "Factory roof", "structure": "Heavy-duty HDGI" },
-        { "application": "Large industry", "structure": "Ground-mount structure" },
-        { "application": "Agriculture", "structure": "Solar pump or agrivoltaic structure" },
-        { "application": "Utility scale", "structure": "Ground mount with trackers" }
+        {
+          "application": "Home RCC roof",
+          "structure": "Fixed-tilt aluminum or HDGI"
+        },
+        {
+          "application": "Home tin roof",
+          "structure": "Roof-clamp structure"
+        },
+        {
+          "application": "Commercial roof",
+          "structure": "Elevated HDGI structure"
+        },
+        {
+          "application": "Mall parking",
+          "structure": "Solar carport"
+        },
+        {
+          "application": "Factory roof",
+          "structure": "Heavy-duty HDGI"
+        },
+        {
+          "application": "Large industry",
+          "structure": "Ground-mount structure"
+        },
+        {
+          "application": "Agriculture",
+          "structure": "Solar pump or agrivoltaic structure"
+        },
+        {
+          "application": "Utility scale",
+          "structure": "Ground mount with trackers"
+        }
       ]
     },
     "serviceCategories": {
