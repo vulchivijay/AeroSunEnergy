@@ -30,20 +30,20 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
         >
           <span
             data-brand-name
-            className="relative whitespace-nowrap pr-2 text-2xl font-bold tracking-wider text-[#20A44A] sm:text-3xl"
+            className="relative whitespace-nowrap text-2xl font-bold tracking-wider text-[#20A44A] sm:text-3xl"
           >
             {t.logo.wordmark}
-            <sup
-              className="absolute right-0 top-1 text-[9px] font-normal text-white"
-            >
-              {t.logo.trademark}
-            </sup>
           </span>
           <span
             data-brand-name
             className={`whitespace-nowrap text-2xl font-bold tracking-wider text-[#F59E0B] sm:text-3xl`}
           >
             {t.logo.wordmarkSuffix}
+            <sup
+              className="absolute -right-2 top-4 text-[9px] font-normal text-white"
+            >
+              {t.logo.trademark}
+            </sup>
           </span>
         </div>
         <div

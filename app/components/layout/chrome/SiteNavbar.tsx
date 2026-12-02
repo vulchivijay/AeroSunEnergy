@@ -141,7 +141,7 @@ export default function Navbar() {
 
       <div className="relative border-b border-slate-600 bg-white/5 text-white/90 backdrop-blur-xl">
         <div className="mx-auto flex min-h-8 w-full flex-col items-start gap-1 px-3 py-1 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:gap-3 lg:px-8 text-xs tracking-wide leading-5">
-          <span className="flex min-w-0 shrink-0 items-center gap-2 whitespace-nowrap">
+          <span className="hidden min-w-0 shrink-0 items-center gap-2 whitespace-nowrap sm:flex">
             <Building2 className="h-3.5 w-3.5 shrink-0 text-[#d6b45e]" strokeWidth={1.8} aria-hidden="true" />
             {t.navbar.companyRegistration}
           </span>

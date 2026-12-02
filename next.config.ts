@@ -3,7 +3,9 @@ import type { NextConfig } from 'next'
 const SITE_URL = 'https://aerosunenergy.in'
 
 const nextConfig: NextConfig = {
-  devIndicators: false,
+  devIndicators: {
+    position: 'bottom-left',
+  },
   experimental: {
     inlineCss: true,
   },
