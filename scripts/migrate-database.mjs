@@ -140,20 +140,28 @@ async function migrateCollection(database, sourceName, targetName) {
 try {
   await client.connect()
   const database = client.db(databaseName)
-  await ensureIndexes(database)
 
-  const sourceCollections = []
-  for (const [sourceName, targetName] of collectionRenames) {
-    const source = await migrateCollection(database, sourceName, targetName)
-    if (source) sourceCollections.push(source)
+  const legacyCollectionsExist = await Promise.all(
+    collectionRenames.map(([sourceName]) => collectionExists(database, sourceName)),
+  )
+  if (!legacyCollectionsExist.some(Boolean)) {
+    console.log('No legacy collections found; migration is already complete or not required.')
+  } else {
+    await ensureIndexes(database)
+
+    const sourceCollections = []
+    for (const [sourceName, targetName] of collectionRenames) {
+      const source = await migrateCollection(database, sourceName, targetName)
+      if (source) sourceCollections.push(source)
+    }
+
+    for (const source of sourceCollections) {
+      await source.drop()
+      console.log(`Removed migrated source collection ${source.collectionName}.`)
+    }
+
+    console.log('Collection migrations and indexes are ready.')
   }
-
-  for (const source of sourceCollections) {
-    await source.drop()
-    console.log(`Removed migrated source collection ${source.collectionName}.`)
-  }
-
-  console.log('Collection migrations and indexes are ready.')
 } finally {
   await client.close()
 }

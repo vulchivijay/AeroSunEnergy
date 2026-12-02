@@ -3035,7 +3035,20 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "శీఘ్ర లింకులు",
-    "referralProgram": "రిఫరల్ ప్రోగ్రామ్",
+    "quickLinkItems": [
+      {
+        "label": "సోలార్ కాలిక్యులేటర్",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "శక్తి ఆదా నివేదిక",
+        "href": "/energy-savings-report"
+      },
+      {
+        "label": "రిఫరల్ ప్రోగ్రామ్",
+        "href": "/referral-programme"
+      }
+    ],
     "quickEnquiries": "శీఘ్ర ప్రశ్నలు",
     "saveEarth": "భూమిని కాపాడండి",
     "saveSanatanaDharma": "సనాతన ధర్మాన్ని కాపాడండి",

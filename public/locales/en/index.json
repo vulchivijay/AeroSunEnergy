@@ -7853,7 +7853,20 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "Quick Links",
-    "referralProgram": "Referral Programme",
+    "quickLinkItems": [
+      {
+        "label": "Solar Calculator",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "Energy Savings Report",
+        "href": "/energy-savings-report"
+      },
+      {
+        "label": "Referral Programme",
+        "href": "/referral-programme"
+      }
+    ],
     "quickEnquiries": "Quick Enquiries",
     "saveEarth": "Save Earth",
     "saveSanatanaDharma": "Save Sanatana Dharma",

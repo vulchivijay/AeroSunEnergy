@@ -173,13 +173,13 @@ _MONGODB_DB=aerosunenergy-db
 
 Use the exact connection string and authentication options shown for the Firestore MongoDB-compatible endpoint. The app and email queue use the `aerosunenergy-db` database. Do not add `NEXT_PUBLIC_` to these server-only variables.
 
-Before deploying the renamed collections, pause application writes and run the verified, resumable collection migration:
+The collection rename is a one-time migration. Before the first deployment that uses the renamed collections, pause application writes and run the verified, resumable migration:
 
 ```bash
 npm run db:migrate
 ```
 
-The migration preserves document IDs and data while moving `auth_users` to `users`, `auth_sessions` to `sessions`, `solar_referrals` to `referrals`, and `website_form_submissions` to `submissions`. It also moves the energy-bill GridFS collections from `energy_savings_report_bills.files` / `.chunks` to `report_bills.files` / `.chunks`. It verifies each destination before removing any source collection and stops if it finds conflicting destination data. Deploy the application only after the migration completes successfully. The application also ensures its required indexes on first database connection. Any legacy PostgreSQL records still require a separate migration.
+The migration preserves document IDs and data while moving `auth_users` to `users`, `auth_sessions` to `sessions`, `solar_referrals` to `referrals`, and `website_form_submissions` to `submissions`. It also moves the energy-bill GridFS collections from `energy_savings_report_bills.files` / `.chunks` to `report_bills.files` / `.chunks`. It verifies each destination before removing any source collection and stops if it finds conflicting destination data. Deploy the application only after the migration completes successfully. Do not add `npm run db:migrate` to Cloud Build or routine deployments; once the collection migration has completed, later builds and Cloud Run revisions do not need to run it again. If the script is invoked again after the legacy collections have been removed, it detects that state and skips migration and index work. The application ensures its required indexes on first database connection. Any legacy PostgreSQL records still require a separate migration.
 
 Website form submissions are stored in `submissions` with their form-specific values in the `payload` document. Contact submissions include the solar need, state, monthly electricity-bill range, and optional financing interest alongside the customer's contact details.
 

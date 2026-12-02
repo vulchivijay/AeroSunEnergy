@@ -7757,7 +7757,20 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "ദ്രുത ലിങ്കുകൾ",
-    "referralProgram": "റഫറൽ പ്രോഗ്രാം",
+    "quickLinkItems": [
+      {
+        "label": "സോളാർ കാൽക്കുലേറ്റർ",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ഊർജ്ജ ലാഭ റിപ്പോർട്ട്",
+        "href": "/energy-savings-report"
+      },
+      {
+        "label": "റഫറൽ പ്രോഗ്രാം",
+        "href": "/referral-programme"
+      }
+    ],
     "quickEnquiries": "ദ്രുത അന്വേഷണങ്ങൾ",
     "saveEarth": "ഭൂമിയെ സംരക്ഷിക്കുക",
     "saveSanatanaDharma": "സനാതന ധർമ്മം സംരക്ഷിക്കുക",

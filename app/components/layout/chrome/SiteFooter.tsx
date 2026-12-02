@@ -60,7 +60,7 @@ export default function Footer() {
 	const navLinks = t.navbar.links
 	const queries = t.navbar.quiries || []
 	const quickEnquiries = queries
-	const visibleNavLinks = [...navLinks.filter((link) => link.href !== '/policies'), { label: footer.referralProgram, href: '/referral-programme' }]
+	const visibleNavLinks = [...navLinks.filter((link) => link.href !== '/policies'), ...footer.quickLinkItems]
 	const comingSoonBadge = (
   <span className="inline-flex items-center gap-1.5 border-l border-amber-200/30 pl-2 uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">
     <span className="h-px w-2 bg-amber-200/70" aria-hidden="true" />
