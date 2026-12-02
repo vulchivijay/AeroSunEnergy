@@ -1,20 +1,14 @@
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { getDatabase } from '@/lib/auth/database'
 import type { Translations } from '@/lib/LocaleContext'
+import { BadgeCheck, FileText, HardHat, UsersRound, Zap } from 'lucide-react'
 
 async function getPeopleQuotedCount(): Promise<number | null> {
   try {
     const database = await getDatabase()
-    const emails = await database
+    return await database
       .collection(COLLECTIONS.submissions)
-      .distinct<string | number>('payload.customer_email', { form_type: 'customer_enquiry' })
-
-    return new Set(
-      emails
-        .filter((email): email is string => typeof email === 'string')
-        .map((email) => email.trim().toLowerCase())
-        .filter(Boolean),
-    ).size
+      .countDocuments({ form_type: 'customer_enquiry' })
   } catch (error) {
     console.error(
       'Unable to load the public quote count.',
@@ -30,13 +24,15 @@ export async function HomeStatsRibbon({ t }: { t: Translations }) {
   const numberFormat = new Intl.NumberFormat('en-IN')
   const stats = [
     {
+      id: 'quotation-requested',
+      icon: FileText,
       label: content.quotationRequested,
       value: peopleQuotedCount === null ? content.unavailable : numberFormat.format(peopleQuotedCount),
     },
-    { label: content.happyCustomers, value: '0' },
-    { label: content.installationsCompleted, value: '0' },
-    { label: content.inProgressProjects, value: '1' },
-    { label: content.maxCapacity, value: '0 kW' },
+    { id: 'happy-customers', icon: UsersRound, label: content.happyCustomers, value: '0' },
+    { id: 'projects-in-progress', icon: HardHat, label: content.inProgressProjects, value: '1' },
+    { id: 'installations-completed', icon: BadgeCheck, label: content.installationsCompleted, value: '0' },
+    { id: 'max-capacity', icon: Zap, label: content.maxCapacity, value: '0 kW' },
   ]
 
   return (
@@ -50,13 +46,14 @@ export async function HomeStatsRibbon({ t }: { t: Translations }) {
       />
       <div className="relative mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-white/15 md:grid-cols-5 md:divide-y-0">
         {stats.map((stat) => (
-          <div key={stat.label} className="px-3 py-5 text-center sm:px-6 sm:py-6">
-            <p className="font-[family-name:var(--font-digital)] text-3xl font-bold tabular-nums tracking-tight text-amber-300 sm:text-4xl">
-              {stat.value}
-            </p>
-            <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-emerald-50/85 sm:text-xs">
-              {stat.label}
-            </p>
+          <div key={stat.id} className="px-3 py-5 text-center sm:px-6 sm:py-6">
+            <div className="flex items-center justify-center gap-2">
+              <stat.icon aria-hidden="true" className="h-8 w-8 shrink-0 text-amber-300" strokeWidth={1.8} />
+              <p className="font-[family-name:var(--font-digital)] text-3xl font-bold tabular-nums tracking-tight text-amber-300 sm:text-4xl">
+                {stat.value}
+              </p>
+            </div>
+            <p className="sr-only">{stat.label}</p>
           </div>
         ))}
       </div>

@@ -4537,8 +4537,8 @@
       "ariaLabel": "AeroSun Energy at a glance",
       "quotationRequested": "Quotation requested",
       "happyCustomers": "Happy customers",
-      "installationsCompleted": "Installations completed",
       "inProgressProjects": "Projects in progress",
+      "installationsCompleted": "Installations completed",
       "maxCapacity": "Max capacity",
       "unavailable": "Unavailable"
     },

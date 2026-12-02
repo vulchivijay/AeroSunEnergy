@@ -224,6 +224,10 @@ const nextConfig: NextConfig = {
         ],
       },
       { source: '/:path*', headers: productionCacheHeaders },
+      {
+        source: '/',
+        headers: [{ key: 'Cache-Control', value: 'private, no-store, no-cache, must-revalidate' }],
+      },
       { source: '/_next/static/:path*', headers: productionCacheHeaders },
       { source: '/images/:path*', headers: productionCacheHeaders },
       { source: '/favicon.ico', headers: productionCacheHeaders },
