@@ -4325,6 +4325,14 @@
       {
         "label": "நிதி",
         "href": "/finance"
+      },
+      {
+        "label": "சோலார் கால்குலேட்டர்",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ஆற்றல் சேமிப்பு அறிக்கை",
+        "href": "/energy-savings-report"
       }
     ],
     "startProject": "திட்டத்தைத் தொடங்குங்கள்",
@@ -7759,14 +7767,6 @@
     "quickLinks": "விரைவு இணைப்புகள்",
     "quickLinkItems": [
       {
-        "label": "சோலார் கால்குலேட்டர்",
-        "href": "/solar-calculator"
-      },
-      {
-        "label": "ஆற்றல் சேமிப்பு அறிக்கை",
-        "href": "/energy-savings-report"
-      },
-      {
         "label": "பரிந்துரைத் திட்டம்",
         "href": "/referral-programme"
       }
@@ -7781,7 +7781,7 @@
     "devNoticeGitHub": "GitHub",
     "devNoticeAnd": "and",
     "registrationNotice": "(Registration is in process)",
-    "allRightsReserved": "All rights reserved.",
+    "allRightsReserved": "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
     "ourSolutions": "எங்கள் தீர்வுகள்",
     "contactInformation": "Contact Information",
     "stayPowered": "Stay Powered by Clean Energy",
@@ -7874,8 +7874,14 @@
         "href": "/cancellation"
       }
     ],
-    "attribution": "Built with Love and passion by Vulchi Vijaya Kumar Raju (Kshatriya's).",
-    "copyright": "© {year} AeroSun Energy Private Limited. All Rights Reserved."
+    "attribution": {
+      "beforeLove": "Built with",
+      "between": "and",
+      "afterPassion": "by Vulchi Vijaya Kumar Raju (Kshatriya's).",
+      "loveLabel": "love",
+      "passionLabel": "passion"
+    },
+    "copyright": "AeroSun Energy Private Limited © {year}."
   },
   "ui": {
     "windSolution": "காற்றாலைத் தீர்வு",

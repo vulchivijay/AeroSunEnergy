@@ -4325,6 +4325,14 @@
       {
         "label": "Finance",
         "href": "/finance"
+      },
+      {
+        "label": "Solar Calculator",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "Energy Savings Report",
+        "href": "/energy-savings-report"
       }
     ],
     "startProject": "Start a Project",
@@ -7855,14 +7863,6 @@
     "quickLinks": "Quick Links",
     "quickLinkItems": [
       {
-        "label": "Solar Calculator",
-        "href": "/solar-calculator"
-      },
-      {
-        "label": "Energy Savings Report",
-        "href": "/energy-savings-report"
-      },
-      {
         "label": "Referral Programme",
         "href": "/referral-programme"
       }
@@ -7970,8 +7970,14 @@
         "href": "/cancellation"
       }
     ],
-    "attribution": "Built with Love and passion by Vulchi Vijaya Kumar Raju (Kshatriya's).",
-    "copyright": "© {year} AeroSun Energy Private Limited. All Rights Reserved."
+    "attribution": {
+      "beforeLove": "Built with",
+      "between": "and",
+      "afterPassion": "by Vulchi Vijaya Kumar Raju (Kshatriya's).",
+      "loveLabel": "love",
+      "passionLabel": "passion"
+    },
+    "copyright": "AeroSun Energy Private Limited © {year}."
   },
   "ui": {
     "windSolution": "Wind solution",

@@ -4325,6 +4325,14 @@
       {
         "label": "ಹಣಕಾಸು",
         "href": "/finance"
+      },
+      {
+        "label": "ಸೋಲಾರ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ಶಕ್ತಿ ಉಳಿತಾಯ ವರದಿ",
+        "href": "/energy-savings-report"
       }
     ],
     "startProject": "ಯೋಜನೆ ಆರಂಭಿಸಿ",
@@ -7759,14 +7767,6 @@
     "quickLinks": "ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು",
     "quickLinkItems": [
       {
-        "label": "ಸೋಲಾರ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
-        "href": "/solar-calculator"
-      },
-      {
-        "label": "ಶಕ್ತಿ ಉಳಿತಾಯ ವರದಿ",
-        "href": "/energy-savings-report"
-      },
-      {
         "label": "ರೆಫರಲ್ ಕಾರ್ಯಕ್ರಮ",
         "href": "/referral-programme"
       }
@@ -7781,7 +7781,7 @@
     "devNoticeGitHub": "GitHub",
     "devNoticeAnd": "and",
     "registrationNotice": "(Registration is in process)",
-    "allRightsReserved": "All rights reserved.",
+    "allRightsReserved": "ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
     "ourSolutions": "ನಮ್ಮ ಪರಿಹಾರಗಳು",
     "contactInformation": "Contact Information",
     "stayPowered": "Stay Powered by Clean Energy",
@@ -7874,8 +7874,14 @@
         "href": "/cancellation"
       }
     ],
-    "attribution": "Built with Love and passion by Vulchi Vijaya Kumar Raju (Kshatriya's).",
-    "copyright": "© {year} AeroSun Energy Private Limited. All Rights Reserved."
+    "attribution": {
+      "beforeLove": "Built with",
+      "between": "and",
+      "afterPassion": "by Vulchi Vijaya Kumar Raju (Kshatriya's).",
+      "loveLabel": "love",
+      "passionLabel": "passion"
+    },
+    "copyright": "AeroSun Energy Private Limited © {year}."
   },
   "ui": {
     "windSolution": "ಗಾಳಿ ಶಕ್ತಿ ಪರಿಹಾರ",

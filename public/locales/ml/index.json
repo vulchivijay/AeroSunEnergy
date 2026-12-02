@@ -4325,6 +4325,14 @@
       {
         "label": "ധനസഹായം",
         "href": "/finance"
+      },
+      {
+        "label": "സോളാർ കാൽക്കുലേറ്റർ",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ഊർജ്ജ ലാഭ റിപ്പോർട്ട്",
+        "href": "/energy-savings-report"
       }
     ],
     "startProject": "പദ്ധതി ആരംഭിക്കുക",
@@ -7759,14 +7767,6 @@
     "quickLinks": "ദ്രുത ലിങ്കുകൾ",
     "quickLinkItems": [
       {
-        "label": "സോളാർ കാൽക്കുലേറ്റർ",
-        "href": "/solar-calculator"
-      },
-      {
-        "label": "ഊർജ്ജ ലാഭ റിപ്പോർട്ട്",
-        "href": "/energy-savings-report"
-      },
-      {
         "label": "റഫറൽ പ്രോഗ്രാം",
         "href": "/referral-programme"
       }
@@ -7874,8 +7874,14 @@
         "href": "/cancellation"
       }
     ],
-    "attribution": "Vulchi Vijaya Kumar Raju (Kshatriya's) സ്നേഹത്തോടെയും ആവേശത്തോടെയും നിർമ്മിച്ചത്.",
-    "copyright": "© {year} AeroSun Energy Private Limited. എല്ലാ അവകാശങ്ങളും സംവരണം ചെയ്തിരിക്കുന്നു."
+    "attribution": {
+      "beforeLove": "Vulchi Vijaya Kumar Raju (Kshatriya's)",
+      "between": "യും",
+      "afterPassion": "യും ചേർത്ത് നിർമ്മിച്ചത്.",
+      "loveLabel": "സ്നേഹം",
+      "passionLabel": "ആവേശം"
+    },
+    "copyright": "AeroSun Energy Private Limited © {year}."
   },
   "ui": {
     "windSolution": "കാറ്റാടി പരിഹാരം",

@@ -96,6 +96,14 @@
       {
         "label": "वित्तपोषण",
         "href": "/finance"
+      },
+      {
+        "label": "सोलर कैलकुलेटर",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ऊर्जा बचत रिपोर्ट",
+        "href": "/energy-savings-report"
       }
     ],
     "startProject": "प्रोजेक्ट शुरू करें",
@@ -3037,14 +3045,6 @@
     "quickLinks": "त्वरित लिंक",
     "quickLinkItems": [
       {
-        "label": "सोलर कैलकुलेटर",
-        "href": "/solar-calculator"
-      },
-      {
-        "label": "ऊर्जा बचत रिपोर्ट",
-        "href": "/energy-savings-report"
-      },
-      {
         "label": "रेफ़रल कार्यक्रम",
         "href": "/referral-programme"
       }
@@ -3058,7 +3058,7 @@
     "devNoticeChatGPT": "ChatGPT",
     "devNoticeGitHub": "GitHub",
     "devNoticeAnd": "और",
-    "copyright": "© 2026 AeroSun™ Energy Private Limited",
+    "copyright": "AeroSun Energy Private Limited © {year}.",
     "registrationNotice": "(पंजीकरण प्रक्रिया में है)",
     "allRightsReserved": "सभी अधिकार सुरक्षित।",
     "ourSolutions": "हमारे समाधान",
@@ -3153,7 +3153,13 @@
         "href": "/cancellation"
       }
     ],
-    "attribution": "वल्ची विजया कुमार राजू (क्षत्रिय) द्वारा प्यार और जुनून के साथ निर्मित।"
+    "attribution": {
+      "beforeLove": "वल्ची विजया कुमार राजू (क्षत्रिय) द्वारा",
+      "between": "और",
+      "afterPassion": "के साथ निर्मित।",
+      "loveLabel": "प्यार",
+      "passionLabel": "जुनून"
+    }
   },
   "ui": {
     "windSolution": "पवन समाधान",

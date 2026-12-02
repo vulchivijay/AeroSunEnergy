@@ -96,6 +96,14 @@
       {
         "label": "ఫైనాన్స్",
         "href": "/finance"
+      },
+      {
+        "label": "సోలార్ కాలిక్యులేటర్",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "శక్తి ఆదా నివేదిక",
+        "href": "/energy-savings-report"
       }
     ],
     "startProject": "ప్రాజెక్ట్ ప్రారంభించండి",
@@ -3037,14 +3045,6 @@
     "quickLinks": "శీఘ్ర లింకులు",
     "quickLinkItems": [
       {
-        "label": "సోలార్ కాలిక్యులేటర్",
-        "href": "/solar-calculator"
-      },
-      {
-        "label": "శక్తి ఆదా నివేదిక",
-        "href": "/energy-savings-report"
-      },
-      {
         "label": "రిఫరల్ ప్రోగ్రామ్",
         "href": "/referral-programme"
       }
@@ -3058,7 +3058,7 @@
     "devNoticeChatGPT": "ChatGPT",
     "devNoticeGitHub": "GitHub",
     "devNoticeAnd": "మరియు",
-    "copyright": "© 2026 AeroSun™ Energy Private Limited",
+    "copyright": "AeroSun Energy Private Limited © {year}.",
     "registrationNotice": "(నమోదు ప్రక్రియలో ఉంది)",
     "allRightsReserved": "అన్ని హక్కులు పరిరక్షితమైనవి.",
     "ourSolutions": "మా పరిష్కారాలు",
@@ -3153,7 +3153,13 @@
         "href": "/cancellation"
       }
     ],
-    "attribution": "వల్చి విజయ కుమార్ రాజు (క్షత్రియులు) ప్రేమ మరియు అభిరుచితో నిర్మించారు."
+    "attribution": {
+      "beforeLove": "వల్చి విజయ కుమార్ రాజు (క్షత్రియులు)",
+      "between": "మరియు",
+      "afterPassion": "తో నిర్మించారు.",
+      "loveLabel": "ప్రేమ",
+      "passionLabel": "అభిరుచి"
+    }
   },
   "ui": {
     "windSolution": "విండ్ పరిష్కారం",
