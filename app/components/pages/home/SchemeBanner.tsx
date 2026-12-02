@@ -66,7 +66,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               <DigitalNumber value={banner.description} />
             </p>
 
-            <div className="mt-6 grid grid-cols-2 gap-y-4 md:grid-cols-4 md:divide-x md:divide-white/35 lg:grid-cols-2 lg:divide-x-0 2xl:grid-cols-4 2xl:divide-x 2xl:divide-white/35">
+            <div className="mt-6 grid grid-cols-2 gap-y-4 md:grid-cols-4 md:divide-x md:divide-white/35 lg:grid-cols-4 lg:divide-x-0 2xl:grid-cols-4 2xl:divide-x 2xl:divide-white/35">
               {banner.metrics.map((metric, index) => {
                 const MetricIcon = metricIcons[index] ?? BadgeCheck
 
