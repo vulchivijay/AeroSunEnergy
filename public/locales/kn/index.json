@@ -7757,7 +7757,20 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು",
-    "referralProgram": "ರೆಫರಲ್ ಕಾರ್ಯಕ್ರಮ",
+    "quickLinkItems": [
+      {
+        "label": "ಸೋಲಾರ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ಶಕ್ತಿ ಉಳಿತಾಯ ವರದಿ",
+        "href": "/energy-savings-report"
+      },
+      {
+        "label": "ರೆಫರಲ್ ಕಾರ್ಯಕ್ರಮ",
+        "href": "/referral-programme"
+      }
+    ],
     "quickEnquiries": "ತ್ವರಿತ ವಿಚಾರಣೆಗಳು",
     "saveEarth": "Save Earth",
     "saveSanatanaDharma": "Save Sanatana Dharma",

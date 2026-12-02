@@ -7757,7 +7757,20 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "விரைவு இணைப்புகள்",
-    "referralProgram": "பரிந்துரைத் திட்டம்",
+    "quickLinkItems": [
+      {
+        "label": "சோலார் கால்குலேட்டர்",
+        "href": "/solar-calculator"
+      },
+      {
+        "label": "ஆற்றல் சேமிப்பு அறிக்கை",
+        "href": "/energy-savings-report"
+      },
+      {
+        "label": "பரிந்துரைத் திட்டம்",
+        "href": "/referral-programme"
+      }
+    ],
     "quickEnquiries": "விரைவு விசாரணைகள்",
     "saveEarth": "Save Earth",
     "saveSanatanaDharma": "Save Sanatana Dharma",
