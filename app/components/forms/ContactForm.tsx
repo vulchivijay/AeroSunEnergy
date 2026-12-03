@@ -27,6 +27,7 @@ import {
   indianStates,
   solarNeedOptions,
 } from "@/lib/contactFormOptions";
+import { trackGoogleAdsConversion } from "@/lib/googleAdsConversion";
 import { submitWebsiteForm } from "@/lib/websiteFormSubmission";
 
 type ContactFormContent = Translations["contact"]["form"];
@@ -83,6 +84,7 @@ export default function ContactForm({
           formData.get("interestedInFinancing") ?? "",
         ).trim(),
       });
+      trackGoogleAdsConversion();
       toast.success(
         `${content.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
       );

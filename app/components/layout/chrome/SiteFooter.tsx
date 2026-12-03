@@ -7,6 +7,7 @@ import { Fragment, useEffect, useState, type FormEvent } from 'react'
 import Logo from '@/app/components/brand/Logo'
 import { useLocale } from '@/lib/LocaleContext'
 import { ArrowRight, Flame, Heart, Sun, Wind, Zap } from 'lucide-react'
+import { trackGoogleAdsConversion } from '@/lib/googleAdsConversion'
 import { submitWebsiteForm } from '@/lib/websiteFormSubmission'
 import { useToast } from '@/app/components/ui/ToastContext'
 import { FooterContactInformation } from './FooterContactInformation'
@@ -86,6 +87,7 @@ export default function Footer() {
 		setNewsletterPending(true)
 		try {
 			await submitWebsiteForm('newsletter', { email: newsletterEmail.trim() })
+			trackGoogleAdsConversion()
 			toast.success(footer.newsletterStatus)
 			setNewsletterEmail('')
 		} catch {

@@ -28,7 +28,7 @@ export function trackGoogleAdsConversion() {
   })
 }
 
-export function trackGoogleAdsPageViewConversion() {
+export function trackGoogleAdsQuoteConversion() {
   if (typeof window === 'undefined') {
     return
   }

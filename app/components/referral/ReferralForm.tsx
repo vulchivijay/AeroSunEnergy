@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useToast } from "@/app/components/ui/ToastContext";
 import { INDIAN_MOBILE_HTML_PATTERN } from "@/lib/validation/contact";
+import { trackGoogleAdsConversion } from "@/lib/googleAdsConversion";
 import type { Translations } from "@/lib/LocaleContext";
 
 type ReferralFormContent =
@@ -57,6 +58,7 @@ export default function ReferralForm({
         return;
       }
 
+      trackGoogleAdsConversion();
       toast.success(
         `${content.successTitle} ${content.successDescription} ${content.referenceLabel}: ${result.referenceCode}`,
       );
