@@ -184,8 +184,16 @@ async function getDashboard(request: Request): Promise<Response> {
     const collectionNames = await getAvailableCollectionNames(database)
     const searchParams = new URL(request.url).searchParams
     if (searchParams.get('list') === 'collections') {
+      const collections = collectionNames.filter((name) => name !== COLLECTIONS.sessions)
+      const counts = Object.fromEntries(await Promise.all(
+        collections.map(async (name) => [
+          name,
+          await database.collection(name).countDocuments(),
+        ]),
+      ))
       return jsonResponse({
-        collections: collectionNames.filter((name) => name !== COLLECTIONS.sessions),
+        collections,
+        counts,
         role: access.role,
       }, 200)
     }

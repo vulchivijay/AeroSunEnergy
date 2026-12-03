@@ -14,6 +14,7 @@ export type DashboardResponse = {
 };
 export type CollectionsResponse = {
   collections: string[];
+  counts: Record<string, number>;
   role: DashboardRole;
 };
 
@@ -62,6 +63,8 @@ export function isCollectionsResponse(value: unknown): value is CollectionsRespo
   return isRecord(value) &&
     Array.isArray(value.collections) &&
     value.collections.every((collection) => typeof collection === "string") &&
+    isRecord(value.counts) &&
+    Object.values(value.counts).every((count) => Number.isSafeInteger(count) && Number(count) >= 0) &&
     isDashboardRole(value.role);
 }
 
