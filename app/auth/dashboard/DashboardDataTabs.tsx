@@ -29,6 +29,7 @@ export default function DashboardDataTabs() {
   const { t } = useLocale()
   const setDashboardSidebarContent = useContext(DashboardSidebarContentContext)
   const [collections, setCollections] = useState<string[]>([])
+  const [collectionCounts, setCollectionCounts] = useState<Record<string, number>>({})
   const [activeCollection, setActiveCollection] = useState('')
   const [role, setRole] = useState<DashboardRole>('monitor')
   const [formType, setFormType] = useState('all')
@@ -60,12 +61,13 @@ export default function DashboardDataTabs() {
     setDashboardSidebarContent?.(
       <DashboardCollectionSidebar
         collections={collections}
+        counts={collectionCounts}
         activeCollection={activeCollection}
         role={role}
         onChooseCollection={chooseCollection}
       />,
     )
-  }, [activeCollection, chooseCollection, collections, role, setDashboardSidebarContent])
+  }, [activeCollection, chooseCollection, collectionCounts, collections, role, setDashboardSidebarContent])
 
   useEffect(() => {
     const controller = new AbortController()
@@ -82,6 +84,7 @@ export default function DashboardDataTabs() {
           throw new Error('Collections could not be loaded.')
         }
         setCollections(result.collections)
+        setCollectionCounts(result.counts)
         setRole(result.role)
         setActiveCollection((current) => {
           if (current && result.collections.includes(current)) return current

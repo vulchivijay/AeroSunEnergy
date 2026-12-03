@@ -9,11 +9,13 @@ import {
 
 export function DashboardCollectionSidebar({
   collections,
+  counts,
   activeCollection,
   role,
   onChooseCollection,
 }: {
   collections: string[];
+  counts: Record<string, number>;
   activeCollection: string;
   role: DashboardRole;
   onChooseCollection: (collection: string) => void;
@@ -37,7 +39,10 @@ export function DashboardCollectionSidebar({
               } tracking-normal`}
             >
               <Icon className="mr-2 h-4 w-4 shrink-0" aria-hidden="true" />
-              {formatCollectionName(collection)}
+              <span>{formatCollectionName(collection)}</span>
+              <span className="ml-auto rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold tabular-nums text-slate-700">
+                {counts[collection] ?? 0}
+              </span>
             </button>
           );
         })}
