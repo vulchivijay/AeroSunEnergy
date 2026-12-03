@@ -2,6 +2,7 @@
 
 import { useId, useState, type FormEvent } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
+import { trackGoogleAdsQuoteConversion } from '@/lib/googleAdsConversion'
 import { submitWebsiteForm } from '@/lib/websiteFormSubmission'
 import { useToast } from '@/app/components/ui/ToastContext'
 import { SolarGstGuide } from './SolarGstGuide'
@@ -184,6 +185,7 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
         twentyFiveYearSavings,
         roofArea: calculation.roofArea,
       })
+      trackGoogleAdsQuoteConversion()
       toast.success(`${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
       if (whatsAppWindow) {
         whatsAppWindow.opener = null

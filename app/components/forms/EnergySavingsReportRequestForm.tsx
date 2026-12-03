@@ -2,6 +2,7 @@
 
 import { useId, useState, type ChangeEvent, type FormEvent } from 'react'
 import type { Translations } from '@/lib/LocaleContext'
+import { trackGoogleAdsConversion } from '@/lib/googleAdsConversion'
 
 type ReportContent = Translations['energySavingsReport']
 
@@ -74,6 +75,7 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
       if (isSubmissionResult(result)) {
         if (typeof result.referenceCode === 'string') setReferenceCode(result.referenceCode)
         if (response.ok && typeof result.referenceCode === 'string') {
+          trackGoogleAdsConversion()
           setMessage(content.success)
           setMessageIsError(false)
           form.reset()

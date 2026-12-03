@@ -1,10 +1,8 @@
 'use client'
 
 import Script from 'next/script'
-import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
-import { trackGoogleAdsPageViewConversion } from '@/lib/googleAdsConversion'
 
 const TRACKING_COOKIE_KEY = 'aerosun_cookie_consent'
 
@@ -18,7 +16,6 @@ export default function ConsentAwareTracking({
   gaMeasurementId?: string
 }) {
   const { t } = useLocale()
-  const pathname = usePathname()
   const adsTagIds = googleAdsId
     ? [googleAdsId]
     : t.componentData.consentAwareTracking.adsTagIds
@@ -43,12 +40,6 @@ export default function ConsentAwareTracking({
       window.removeEventListener('storage', syncConsent)
     }
   }, [])
-
-  useEffect(() => {
-    if (hasConsent) {
-      trackGoogleAdsPageViewConversion()
-    }
-  }, [hasConsent, pathname])
 
   if (!hasConsent) return null
 
