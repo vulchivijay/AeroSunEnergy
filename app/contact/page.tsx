@@ -163,7 +163,7 @@ export default async function Contact() {
                 <h2 className="mt-4 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{contactCardTitle}</h2>
                 <p className="mt-4 text-sky-100/85 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{connectionPrompt}</p>
               </div>
-              <div className="grid grid-cols-2">
+              <div className="grid grid-cols-1">
                 {channels.map((channel, index) => (
                   <a
                     key={channel.label}

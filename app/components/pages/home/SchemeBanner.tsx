@@ -144,7 +144,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               height={1024}
               sizes="(min-width: 1024px) 46vw, 100vw"
               unoptimized
-              className="pointer-events-none absolute -bottom-30 right-0 z-10 h-auto w-full object-contain"
+              className="pointer-events-none absolute -bottom-35 right-0 z-10 h-auto w-full object-contain"
             />
             <Image
               src="/images/narendra-modi.webp"

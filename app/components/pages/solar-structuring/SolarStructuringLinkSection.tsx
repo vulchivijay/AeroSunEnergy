@@ -8,7 +8,7 @@ export function SolarStructuringLinkSection({
   content: Translations['solarStructuringPage']['discoveryLink']
 }) {
   return (
-    <div className="mt-10 flex flex-col gap-5 rounded-2xl bg-[#0b4327] p-6 text-white shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
+    <div className="my-10 mx-auto max-w-7xl flex flex-col gap-5 rounded-2xl bg-[#0b4327] p-6 text-white shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
       <div className="max-w-3xl">
         <h2 className="text-xl font-semibold !tracking-tight sm:text-2xl">{content.title}</h2>
         <p className="mt-2 text-sm leading-6 text-white/80 sm:text-base">{content.description}</p>

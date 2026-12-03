@@ -13,15 +13,10 @@ export default async function SolarEnergyPage() {
   return (
     <main className="overflow-hidden bg-white text-slate-900">
       <SolarHeroSections t={t} />
-
       {/* <SharedHeroSlider slides={solarSlidesLocalized} ariaLabel={solarPage.hero.eyebrow} /> */}
-
       <SolarOfferingsSections t={t} />
-
       <SolarSystemTypesSections t={t} />
-
       <SolarSubsidySections t={t} />
-
       <SolarComparisonAndMeasurementSections t={t} />
       <RenewableEnergySection background="first" />
       <SolarStructuringLinkSection content={t.solarStructuringPage.discoveryLink} />
