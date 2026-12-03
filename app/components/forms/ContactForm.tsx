@@ -303,15 +303,7 @@ export default function ContactForm({
         })}
       </div>
 
-      <svg
-        viewBox="0 0 600 60"
-        preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-12 w-full opacity-35"
-        aria-hidden="true"
-      >
-        <path d="M0 40C120 12 203 44 311 45C414 46 490 18 600 31V60H0Z" fill="#a3e635" />
-        <path d="M0 50C131 28 220 54 330 53C436 52 504 32 600 42V60H0Z" fill="#20a44a" />
-      </svg>
+      
     </form>
   );
 }

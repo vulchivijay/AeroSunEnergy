@@ -88,7 +88,7 @@ export default async function Contact() {
           </div>
 
           <div className="overflow-hidden rounded-[1.75rem] border border-sky-100 bg-white shadow-[0_24px_70px_-30px_rgba(15,61,107,0.42)]">
-            <div className="grid lg:grid-cols-[0.88fr_1.12fr]">
+            <div className="relative grid lg:grid-cols-[0.88fr_1.12fr]">
               <aside className="relative isolate flex min-h-[520px] flex-col bg-[#073b79] p-6 text-white sm:p-9 lg:min-h-[690px]">
                 <OptimizedImage
                   src="/images/slider/slider-1.webp"
@@ -143,7 +143,16 @@ export default async function Contact() {
                   </ul>
                 </div>
               </aside>
-              <ContactForm content={c.form} />
+              <ContactForm content={c.form} /> 
+              <svg
+                viewBox="0 0 600 60"
+                preserveAspectRatio="none"
+                className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-12 w-full opacity-35"
+                aria-hidden="true"
+              >
+                <path d="M0 40C120 12 203 44 311 45C414 46 490 18 600 31V60H0Z" fill="#a3e635" />
+                <path d="M0 50C131 28 220 54 330 53C436 52 504 32 600 42V60H0Z" fill="#20a44a" />
+              </svg>
             </div>
           </div>
           
