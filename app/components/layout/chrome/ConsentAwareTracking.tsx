@@ -44,7 +44,7 @@ export default function ConsentAwareTracking({
 
   if (!hasConsent) return null
 
-  const gtagId = gaMeasurementId || adsTagIds[0]
+  const gtagId = googleAdsId || gaMeasurementId || adsTagIds[0]
 
   return (
     <>
@@ -63,11 +63,6 @@ export default function ConsentAwareTracking({
           />
         </>
       )}
-      <Script
-        id="google-gtag"
-        src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}
-        strategy="afterInteractive"
-      />
       <Script id="google-gtag-config" strategy="afterInteractive">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -77,6 +72,11 @@ export default function ConsentAwareTracking({
           ${adsTagIds.map((id) => `gtag('config', ${JSON.stringify(id)});`).join('\n')}
         `}
       </Script>
+      <Script
+        id="google-gtag"
+        src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}
+        strategy="afterInteractive"
+      />
     </>
   )
 }
