@@ -40,7 +40,7 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
           >
             {t.logo.wordmarkSuffix}
             <sup
-              className="absolute -right-2 top-4 text-[9px] font-normal text-white"
+              className={`absolute text-[9px] font-normal text-white ${compact ? "-right-2.5 top-4" : "-right-8.5 top-3"}`}
             >
               {t.logo.trademark}
             </sup>
