@@ -173,7 +173,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
       </div>
 
-      <div id="scheme-banner-details" className="relative mx-auto max-w-7xl py-5 scroll-mt-24 sm:py-8 lg:py-10">
+      <div id="scheme-banner-details" className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="grid items-stretch gap-4 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex items-center gap-5 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-amber-950 shadow-sm">

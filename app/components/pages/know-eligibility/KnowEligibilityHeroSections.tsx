@@ -1,4 +1,3 @@
-import { TrustRibbon } from "@/app/components/ui/TrustRibbon";
 import type { Translations } from '@/lib/LocaleContext';
 
 export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
@@ -42,7 +41,6 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
           </div>
         </div>
       </header>
-      <TrustRibbon />
     </>
   )
 }

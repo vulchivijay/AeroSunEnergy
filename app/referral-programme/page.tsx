@@ -1,5 +1,4 @@
 import { ArrowUpRight, Gift } from 'lucide-react'
-import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import ReferralForm from '@/app/components/referral/ReferralForm'
 import { getRequestTranslations } from '@/lib/serverLocale'
 import type { Translations } from '@/lib/LocaleContext'
@@ -68,8 +67,6 @@ function ReferralProgramSection({
           </aside>
         </div>
       </section>
-
-      <TrustRibbon />
 
       <section
         id="referral-program"

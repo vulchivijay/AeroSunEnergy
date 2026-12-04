@@ -13,15 +13,10 @@ export default async function WindEnergyPage() {
     <main className="overflow-hidden bg-white text-slate-900">
       <EnergyDevelopmentNotice>{t.home.wind.notice}</EnergyDevelopmentNotice>
       <WindEnergyHeroSections t={t} />
-
       {/* <SharedHeroSlider slides={windSlidesLocalized} ariaLabel={windPage.labels.sliderAriaLabel} interval={5200} /> */}
-
       <WindEnergyOverviewSections t={t} />
-
       <WindEnergyElectricalSections t={t} />
-
       <WindEnergyCapacitySections t={t} />
-
       <WindEnergyServicesSections t={t} />
     </main>
   )
