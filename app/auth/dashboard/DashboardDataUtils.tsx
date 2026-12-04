@@ -20,7 +20,6 @@ export type CollectionsResponse = {
 
 export const formTypeOptions = [
   ["all", "All form types"],
-  ["contact", "Contact"],
   ["newsletter", "Newsletter"],
   ["solar_assessment", "Solar assessment"],
   ["customer_enquiry", "Customer enquiry"],
@@ -48,8 +47,32 @@ const formSubmissionFields: Record<string, string[]> = {
 const collectionIcons: Record<string, LucideIcon> = {
   [COLLECTIONS.users]: Users,
   [COLLECTIONS.submissions]: MailPlus,
+  [COLLECTIONS.contactSubmissions]: MailPlus,
+  [COLLECTIONS.newsletterSubmissions]: MailPlus,
+  [COLLECTIONS.solarAssessmentSubmissions]: MailPlus,
+  [COLLECTIONS.customerEnquirySubmissions]: MailPlus,
+  [COLLECTIONS.warrantyPolicySubmissions]: MailPlus,
+  [COLLECTIONS.purchaseOrderSubmissions]: MailPlus,
+  [COLLECTIONS.invoiceReceiptSubmissions]: MailPlus,
+  [COLLECTIONS.customerAgreementSubmissions]: MailPlus,
+  [COLLECTIONS.installationChecklistSubmissions]: MailPlus,
+  [COLLECTIONS.energySavingsReportSubmissions]: MailPlus,
   [COLLECTIONS.referrals]: FileText,
 };
+
+export const submissionCollectionNames: ReadonlySet<string> = new Set([
+  COLLECTIONS.submissions,
+  COLLECTIONS.contactSubmissions,
+  COLLECTIONS.newsletterSubmissions,
+  COLLECTIONS.solarAssessmentSubmissions,
+  COLLECTIONS.customerEnquirySubmissions,
+  COLLECTIONS.warrantyPolicySubmissions,
+  COLLECTIONS.purchaseOrderSubmissions,
+  COLLECTIONS.invoiceReceiptSubmissions,
+  COLLECTIONS.customerAgreementSubmissions,
+  COLLECTIONS.installationChecklistSubmissions,
+  COLLECTIONS.energySavingsReportSubmissions,
+]);
 
 export function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -155,6 +178,16 @@ export function renderSubmissionDetails(
 
 export function formatCollectionName(collection: string): string {
   if (collection === COLLECTIONS.submissions) return "Form submissions";
+  if (collection === COLLECTIONS.contactSubmissions) return "Contact submissions";
+  if (collection === COLLECTIONS.newsletterSubmissions) return "Newsletter submissions";
+  if (collection === COLLECTIONS.solarAssessmentSubmissions) return "Solar assessment submissions";
+  if (collection === COLLECTIONS.customerEnquirySubmissions) return "Customer enquiry submissions";
+  if (collection === COLLECTIONS.warrantyPolicySubmissions) return "Warranty policy submissions";
+  if (collection === COLLECTIONS.purchaseOrderSubmissions) return "Purchase order submissions";
+  if (collection === COLLECTIONS.invoiceReceiptSubmissions) return "Invoice receipt submissions";
+  if (collection === COLLECTIONS.customerAgreementSubmissions) return "Customer agreement submissions";
+  if (collection === COLLECTIONS.installationChecklistSubmissions) return "Installation checklist submissions";
+  if (collection === COLLECTIONS.energySavingsReportSubmissions) return "Energy savings report submissions";
   return collection.replace(/_/g, " ");
 }
 
