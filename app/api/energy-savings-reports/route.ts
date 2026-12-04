@@ -115,6 +115,13 @@ async function postReport(request: Request): Promise<Response> {
   const submittedPhone = getStringField(formData, 'phone')
   const email = getStringField(formData, 'email')
   const location = getStringField(formData, 'location')
+  const browserLanguage = getStringField(formData, 'browserLanguage')
+  const submittedLatitude = getStringField(formData, 'latitude')
+  const submittedLongitude = getStringField(formData, 'longitude')
+  const submittedLocationAccuracy = getStringField(formData, 'locationAccuracy')
+  const latitude = Number(submittedLatitude)
+  const longitude = Number(submittedLongitude)
+  const locationAccuracy = Number(submittedLocationAccuracy)
   const phone = normalizeIndianMobileNumber(submittedPhone)
   const uploadedBills = formData.getAll('electricityBill')
 
@@ -161,7 +168,24 @@ async function postReport(request: Request): Promise<Response> {
     phone,
     email,
     location,
+    browserLanguage,
     uploadedBillId: uploadedBillId.toHexString(),
+  }
+  if (
+    submittedLatitude &&
+    submittedLongitude &&
+    Number.isFinite(latitude) &&
+    Number.isFinite(longitude) &&
+    latitude >= -90 &&
+    latitude <= 90 &&
+    longitude >= -180 &&
+    longitude <= 180
+  ) {
+    payload.latitude = latitude
+    payload.longitude = longitude
+    if (Number.isFinite(locationAccuracy) && locationAccuracy >= 0) {
+      payload.locationAccuracy = locationAccuracy
+    }
   }
 
   try {

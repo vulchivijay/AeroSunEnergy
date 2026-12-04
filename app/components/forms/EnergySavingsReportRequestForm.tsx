@@ -1,7 +1,7 @@
 'use client'
 
 import { useId, useState, type ChangeEvent, type FormEvent } from 'react'
-import type { Translations } from '@/lib/LocaleContext'
+import { useLocale, type Translations } from '@/lib/LocaleContext'
 import { trackGoogleAdsConversion } from '@/lib/googleAdsConversion'
 
 type ReportContent = Translations['energySavingsReport']
@@ -17,6 +17,7 @@ function isSubmissionResult(value: unknown): value is SubmissionResult {
 }
 
 export function EnergySavingsReportRequestForm({ content }: { content: ReportContent }) {
+  const { browserLanguage, location, locationError, requestLocation } = useLocale()
   const nameId = useId()
   const companyId = useId()
   const phoneId = useId()
@@ -135,6 +136,14 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
       </header>
 
       <form onSubmit={(event) => void handleSubmit(event)} className="mt-6 grid gap-4 sm:grid-cols-2">
+        <input type="hidden" name="browserLanguage" value={browserLanguage} />
+        {location && (
+          <>
+            <input type="hidden" name="latitude" value={location.latitude} />
+            <input type="hidden" name="longitude" value={location.longitude} />
+            <input type="hidden" name="locationAccuracy" value={location.accuracy} />
+          </>
+        )}
         <label htmlFor={nameId} className="block text-sm font-semibold text-slate-800">
           {content.name}
           <span className="ml-1 text-red-600" aria-hidden="true">*</span>
@@ -189,8 +198,19 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
           />
         </label>
         <label htmlFor={locationId} className="block text-sm font-semibold text-slate-800 sm:col-span-2">
-          {content.location}
-          <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+          <span className="flex items-center justify-between gap-3">
+            <span>
+              {content.location}
+              <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+            </span>
+            <button
+              type="button"
+              onClick={requestLocation}
+              className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800 transition hover:bg-emerald-100"
+            >
+              Use my location
+            </button>
+          </span>
           <input
             id={locationId}
             name="location"
@@ -199,8 +219,15 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             minLength={2}
             maxLength={150}
             required
+            value={location ? `${location.latitude.toFixed(5)}, ${location.longitude.toFixed(5)}` : undefined}
+            readOnly={Boolean(location)}
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
           />
+          {locationError && (
+            <span className="mt-1 block text-xs font-normal text-red-700">
+              {locationError}
+            </span>
+          )}
         </label>
         <label htmlFor={billId} className="block text-sm font-semibold text-slate-800 sm:col-span-2">
           {content.uploadBill}

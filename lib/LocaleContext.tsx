@@ -55,6 +55,23 @@ function getStoredLocale(): Locale {
   return getLocalStorageLocale() ?? getCookieLocale() ?? 'en'
 }
 
+function getBrowserLocale(): Locale {
+  if (typeof navigator === 'undefined') return 'en'
+
+  const candidates = [...(navigator.languages ?? []), navigator.language]
+  for (const candidate of candidates) {
+    const language = candidate?.toLowerCase().split(/[-_]/)[0]
+    if (language && isLocale(language)) return language
+  }
+  return 'en'
+}
+
+export type BrowserLocation = {
+  latitude: number
+  longitude: number
+  accuracy: number
+}
+
 function saveLocaleCookie(locale: Locale) {
   const secure = window.location.protocol === 'https:' ? '; Secure' : ''
   document.cookie =
@@ -129,12 +146,20 @@ export async function getBasicElectricalConceptData(locale: Locale): Promise<Con
 interface LocaleContextValue {
   locale: Locale
   setLocale: (l: Locale) => void
+  browserLanguage: string
+  location: BrowserLocation | null
+  locationError: string | null
+  requestLocation: () => void
   t: Translations
 }
 
 const LocaleContext = createContext<LocaleContextValue>({
   locale: 'en',
   setLocale: () => {},
+  browserLanguage: 'en',
+  location: null,
+  locationError: null,
+  requestLocation: () => {},
   t: en,
 })
 
@@ -149,12 +174,32 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     locale: Locale
     translations: Translations
   } | null>(null)
+  const [browserLanguage] = useState(() =>
+    typeof navigator === 'undefined' ? 'en' : navigator.language,
+  )
+  const [location, setLocation] = useState<BrowserLocation | null>(null)
+  const [locationError, setLocationError] = useState<string | null>(null)
 
   useEffect(() => {
     const preferredLocale = getLocalStorageLocale()
     const cookieLocale = getCookieLocale()
     if (preferredLocale && preferredLocale !== cookieLocale) {
       saveLocaleCookie(preferredLocale)
+      router.refresh()
+    }
+  }, [router])
+
+  useEffect(() => {
+    if (getLocalStorageLocale() || getCookieLocale()) return
+    const detectedLocale = getBrowserLocale()
+    if (detectedLocale !== 'en') {
+      try {
+        window.localStorage.setItem(LOCALE_STORAGE_KEY, detectedLocale)
+      } catch {
+        console.error(`Unable to save locale preference "${detectedLocale}".`)
+      }
+      saveLocaleCookie(detectedLocale)
+      window.dispatchEvent(new Event(LOCALE_CHANGE_EVENT))
       router.refresh()
     }
   }, [router])
@@ -198,6 +243,32 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     router.refresh()
   }, [router])
 
+  const requestLocation = useCallback(() => {
+    setLocationError(null)
+    if (!('geolocation' in navigator)) {
+      setLocationError('Geolocation is not supported by this browser.')
+      return
+    }
+
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        setLocation({
+          latitude: position.coords.latitude,
+          longitude: position.coords.longitude,
+          accuracy: position.coords.accuracy,
+        })
+      },
+      (error) => {
+        setLocationError(error.message || 'Unable to get your location.')
+      },
+      {
+        enableHighAccuracy: false,
+        timeout: 10000,
+        maximumAge: 300000,
+      },
+    )
+  }, [])
+
   const translations = locale === 'en'
     ? en
     : localizedTranslations?.locale === locale
@@ -205,8 +276,16 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
       : en
 
   const contextValue = useMemo(
-    () => ({ locale, setLocale, t: translations }),
-    [locale, setLocale, translations],
+    () => ({
+      locale,
+      setLocale,
+      browserLanguage,
+      location,
+      locationError,
+      requestLocation,
+      t: translations,
+    }),
+    [locale, setLocale, browserLanguage, location, locationError, requestLocation, translations],
   )
 
   return (
