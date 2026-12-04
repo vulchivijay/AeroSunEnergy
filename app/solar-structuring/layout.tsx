@@ -8,6 +8,13 @@ export const metadata: Metadata = {
   title,
   description,
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'solar mounting structure',
     'rooftop solar structure planning',
     'solar panel mounting system',

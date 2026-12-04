@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Learn how solar, wind, and hybrid renewable energy can reduce emissions and support a cleaner future through practical energy solutions.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'Save Earth initiative',
     'renewable energy and climate action',
     'solar for environment',

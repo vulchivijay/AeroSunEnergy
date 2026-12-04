@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Request a solar quote or contact AeroSun Energy for renewable energy advice, rooftop solar installation, wind systems, hybrid power, and project support.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'contact AeroSun Energy',
     'solar energy consultation',
     'renewable energy consultation',

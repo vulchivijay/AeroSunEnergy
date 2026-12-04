@@ -57,6 +57,13 @@ export const metadata: Metadata = {
   description:
     "Discover reliable rooftop solar, on-grid, off-grid, wind and hybrid energy solutions with AeroSun Energy. Get expert installation, affordable solar systems and PM Surya Ghar subsidy assistance.",
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     "Solar Panel Installation",
     "Rooftop Solar Installation",
     "Residential Solar Systems",

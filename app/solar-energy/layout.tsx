@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Explore rooftop, off-grid, commercial, and agricultural solar systems, including panels, inverters, and battery storage for homes, farms, and businesses.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'industrial solar solutions India',
     'off-grid solar systems India',
     'agricultural solar pumps',

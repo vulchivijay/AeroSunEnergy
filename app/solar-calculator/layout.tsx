@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Estimate rooftop solar system size, installation cost, energy savings, payback, and return on investment for your home or business with our solar calculator.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'solar estimation calculator',
     'solar savings calculator',
     'rooftop solar estimate',

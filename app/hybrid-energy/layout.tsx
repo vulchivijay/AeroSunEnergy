@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Explore hybrid solar, wind, and battery systems for reliable power at homes, farms, businesses, and microgrids, with on-grid and off-grid options.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'solar wind hybrid systems India',
     'solar battery hybrid systems',
     'off-grid hybrid power systems',

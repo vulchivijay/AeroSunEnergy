@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Explore PM Surya Ghar solar loans, rooftop solar financing, eligibility, subsidy details, repayment terms, and application steps. Confirm current offers with your bank.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'PM Surya Ghar solar loan',
     'rooftop solar financing',
     'solar loan eligibility in India',

@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Explore renewable energy services for solar, wind, and hybrid projects, including consultation, system design, installation, maintenance, and technical support.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'renewable energy services',
     'solar energy services India',
     'wind energy services',
