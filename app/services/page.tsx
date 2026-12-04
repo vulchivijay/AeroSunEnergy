@@ -12,7 +12,6 @@ import {
   Zap,
 } from 'lucide-react'
 import { OptimizedImage } from '@/app/components/ui'
-import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getRequestTranslations } from '@/lib/serverLocale'
 import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection'
 
@@ -29,7 +28,7 @@ export default async function ServicesPage() {
       <header className="relative isolate min-h-[620px] overflow-hidden bg-[#102a43] text-white sm:min-h-[680px]">
         <div className="absolute inset-0 -z-10">
           <OptimizedImage
-            src="/images/slider/slider-7.webp"
+            src="/images/slider/slider-34.webp"
             alt={labels.heroImageAlt}
             fill
             priority
@@ -85,8 +84,6 @@ export default async function ServicesPage() {
           </div>
         </div>
       </header>
-
-      <TrustRibbon />
 
       <section id="service-divisions" className="bg-gradient-to-br from-white to-[#f1f2f6]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">

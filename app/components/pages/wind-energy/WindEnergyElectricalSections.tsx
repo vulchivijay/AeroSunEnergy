@@ -37,11 +37,8 @@ async function WindComparisonTable({ rows }: { rows: { system: string; detail: s
 
 export function WindEnergyElectricalSections({ t }: { t: Translations }) {
   const windPage = t.windPage
-
   const systemConfigsLocalized = windPage.electrical.rows
-
   const keyBenefitsLocalized = windPage.benefits.items
-
   const strategicPointsLocalized = windPage.benefits.feasibilityItems
   return (
     <>
@@ -51,25 +48,26 @@ export function WindEnergyElectricalSections({ t }: { t: Translations }) {
             <WindSectionEyebrow>{windPage.electrical.eyebrow}</WindSectionEyebrow>
             <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{windPage.electrical.title}</h2>
           </div>
-
           <WindComparisonTable rows={systemConfigsLocalized} />
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-        <WindContentBlock
-          eyebrow={windPage.hero.eyebrow}
-          title={windPage.overview.title}
-          description={windPage.hero.subtitle}
-          benefits={keyBenefitsLocalized.map((benefit) => ({
-                  title: benefit.split(' ').slice(0, 3).join(' ') || 'Benefit',
-                  description: benefit,
-                }))}
-          imageSrc={windSolutionImages[0]}
-        />
+      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+          <WindContentBlock
+            eyebrow={windPage.hero.eyebrow}
+            title={windPage.overview.title}
+            description={windPage.hero.subtitle}
+            benefits={keyBenefitsLocalized.map((benefit) => ({
+                    title: benefit.split(' ').slice(0, 3).join(' ') || 'Benefit',
+                    description: benefit,
+                  }))}
+            imageSrc={windSolutionImages[0]}
+          />
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-2">
-          <WindInfoPanel title={windPage.benefits.title} content={keyBenefitsLocalized} index={0} accent="sky" />
-          <WindInfoPanel title={windPage.benefits.feasibility} content={strategicPointsLocalized} index={1} accent="emerald" />
+          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+            <WindInfoPanel title={windPage.benefits.title} content={keyBenefitsLocalized} index={0} accent="sky" />
+            <WindInfoPanel title={windPage.benefits.feasibility} content={strategicPointsLocalized} index={1} accent="emerald" />
+          </div>
         </div>
       </section>
     </>

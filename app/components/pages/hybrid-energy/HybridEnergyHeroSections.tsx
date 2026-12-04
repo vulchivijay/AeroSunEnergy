@@ -1,7 +1,6 @@
 import { getSliderImagePath } from "@/lib/sliderImages";
 import type { HeroSliderSlide } from "@/app/components/ui/SharedHeroSlider";
 import { OptimizedImage } from "@/app/components/ui";
-import { TrustRibbon } from "@/app/components/ui/TrustRibbon";
 import type { Translations } from '@/lib/LocaleContext';
 
 export function HybridEnergyHeroSections({ t }: { t: Translations }) {
@@ -88,7 +87,6 @@ export function HybridEnergyHeroSections({ t }: { t: Translations }) {
           </div>
         </div>
       </header>
-      <TrustRibbon />
     </>
   )
 }

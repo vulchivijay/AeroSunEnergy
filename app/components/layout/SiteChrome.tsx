@@ -46,6 +46,10 @@ export default function SiteChrome({
   const pathname = usePathname() ?? ''
   const isDashboardRoute = pathname === '/auth/dashboard' || pathname.startsWith('/auth/dashboard/')
 
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+  }, [pathname])
+
   return (
     <>
       {process.env.NODE_ENV === 'production' ? <ProductionProtector /> : null}
