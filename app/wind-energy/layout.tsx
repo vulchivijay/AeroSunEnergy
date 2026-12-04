@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   description:
     'Discover small wind turbines, distributed wind systems, and solar-wind hybrid power for farms, businesses, and rural energy projects.',
   keywords: [
+    "Free energy",
+    "Free electricity",
+    "Free solar quotation",
+    "Free solar installation",
+    "Free solar consultation",
+    "Solar calculator",
+    "Solar loan calculator",
     'small wind turbines India',
     'wind turbine for farms',
     'distributed wind energy systems',
