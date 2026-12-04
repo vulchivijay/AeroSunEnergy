@@ -198,7 +198,7 @@ async function postReport(request: Request): Promise<Response> {
           metadata: { referenceCode, contentType: detectedContentType },
         }),
       )
-      await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.submissions).insertOne({
+      await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.energySavingsReportSubmissions).insertOne({
         _id: new ObjectId(),
         reference_code: referenceCode,
         form_type: 'energy_savings_report',

@@ -20,6 +20,7 @@ import {
   isRecord,
   renderNumericValue,
   renderSubmissionDetails,
+  submissionCollectionNames,
   type DashboardResponse,
   type DashboardRole,
 } from './DashboardDataUtils'
@@ -155,7 +156,7 @@ export default function DashboardDataTabs() {
   const hasUserAccessControls =
     activeCollection === COLLECTIONS.users && (role === 'admin' || role === 'operator')
   const hasActions = canEditRecords || canDeleteRecords || hasUserAccessControls
-  const isFormSubmissions = activeCollection === COLLECTIONS.submissions
+  const isFormSubmissions = submissionCollectionNames.has(activeCollection)
   const columns = isFormSubmissions
     ? ['reference_code', 'form_type', 'payload', 'status', 'created_at', 'updated_at']
     : data

@@ -26,10 +26,16 @@ export async function submitWebsiteForm(
   formType: WebsiteFormType,
   data: Record<string, unknown>,
 ): Promise<string> {
-  const response = await fetch('/api/form-submissions', {
+  const endpoint = formType === 'contact'
+    ? '/api/contact-submissions'
+    : '/api/form-submissions'
+  const body = formType === 'contact'
+    ? JSON.stringify(data)
+    : JSON.stringify({ formType, data })
+  const response = await fetch(endpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ formType, data }),
+    body,
   })
 
   let result: unknown

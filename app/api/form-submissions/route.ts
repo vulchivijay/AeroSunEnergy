@@ -6,13 +6,11 @@ import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmis
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
-import { electricityBillOptions, financingOptions, indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
 
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 64 * 1024
 const formTypes = [
-  'contact',
   'newsletter',
   'solar_assessment',
   'customer_enquiry',
@@ -24,6 +22,17 @@ const formTypes = [
 ] as const
 
 type FormType = (typeof formTypes)[number]
+
+const submissionCollections: Record<FormType, string> = {
+  newsletter: COLLECTIONS.newsletterSubmissions,
+  solar_assessment: COLLECTIONS.solarAssessmentSubmissions,
+  customer_enquiry: COLLECTIONS.customerEnquirySubmissions,
+  warranty_policy: COLLECTIONS.warrantyPolicySubmissions,
+  purchase_order: COLLECTIONS.purchaseOrderSubmissions,
+  invoice_receipt: COLLECTIONS.invoiceReceiptSubmissions,
+  customer_agreement: COLLECTIONS.customerAgreementSubmissions,
+  installation_checklist: COLLECTIONS.installationChecklistSubmissions,
+}
 
 const customerEnquiryFields = new Set([
   'quotation_reference',
@@ -95,18 +104,6 @@ const customerEnquiryFields = new Set([
 ])
 
 const allowedFields: Record<FormType, (field: string) => boolean> = {
-  contact: (field) => [
-    'fullName',
-    'email',
-    'phone',
-    'projectType',
-    'usage',
-    'message',
-    'solarNeed',
-    'state',
-    'monthlyAverageElectricityBill',
-    'interestedInFinancing',
-  ].includes(field),
   newsletter: (field) => field === 'email',
   solar_assessment: (field) => [
     'name',
@@ -150,7 +147,6 @@ const allowedFields: Record<FormType, (field: string) => boolean> = {
 }
 
 const requiredFields: Record<FormType, string[]> = {
-  contact: ['fullName', 'email'],
   newsletter: ['email'],
   solar_assessment: ['name', 'phone', 'pinCode', 'propertyType', 'monthlyBill'],
   customer_enquiry: ['quotation_reference', 'customer_name', 'customer_email', 'mobile_number', 'project_name', 'pin_code', 'price_total', 'accept_terms'],
@@ -249,24 +245,12 @@ function getErrorCode(error: unknown): string {
 }
 
 function hasRequiredValues(formType: FormType, data: Record<string, SubmissionValue>): boolean {
-  const required = formType === 'contact'
-    ? [
-      ...requiredFields.contact,
-      ...(hasSolarQualificationFields(data)
-        ? ['phone', 'solarNeed', 'state', 'monthlyAverageElectricityBill']
-        : ['projectType', 'message']),
-    ]
-    : requiredFields[formType]
+  const required = requiredFields[formType]
 
   return required.every((field) => {
     const value = data[field]
     return typeof value === 'string' ? value.trim().length > 0 : value === true || (typeof value === 'number' && Number.isFinite(value))
   })
-}
-
-function hasSolarQualificationFields(data: Record<string, SubmissionValue>): boolean {
-  return ['solarNeed', 'state', 'monthlyAverageElectricityBill', 'interestedInFinancing']
-    .some((field) => data[field] !== undefined)
 }
 
 function isValidEmail(value: unknown): boolean {
@@ -284,7 +268,7 @@ function isValidSubmission(formType: FormType, data: Record<string, SubmissionVa
   if (!hasRequiredValues(formType, data)) return false
 
   const emailField = formType === 'customer_enquiry' ? 'customer_email' : 'email'
-  if (['contact', 'newsletter', 'customer_enquiry', 'warranty_policy', 'purchase_order', 'invoice_receipt', 'customer_agreement', 'installation_checklist'].includes(formType)) {
+  if (['newsletter', 'customer_enquiry', 'warranty_policy', 'purchase_order', 'invoice_receipt', 'customer_agreement', 'installation_checklist'].includes(formType)) {
     if (!isValidEmail(data[emailField])) return false
   }
 
@@ -302,36 +286,6 @@ function isValidSubmission(formType: FormType, data: Record<string, SubmissionVa
     data.name.trim().length < 2 ||
     typeof data.pinCode !== 'string' ||
     !/^[1-9]\d{5}$/.test(data.pinCode)
-  )) {
-    return false
-  }
-
-  if (formType === 'contact' && (
-    typeof data.fullName !== 'string' ||
-    data.fullName.trim().length < 2
-  )) {
-    return false
-  }
-
-  if (formType === 'contact' && hasSolarQualificationFields(data)) {
-    if (
-      typeof data.phone !== 'string' ||
-      typeof data.solarNeed !== 'string' ||
-      !solarNeedOptions.some((option) => option.value === data.solarNeed) ||
-      typeof data.state !== 'string' ||
-      !indianStates.some((state) => state === data.state) ||
-      typeof data.monthlyAverageElectricityBill !== 'string' ||
-      !electricityBillOptions.some((option) => option.value === data.monthlyAverageElectricityBill) ||
-      (data.interestedInFinancing !== undefined &&
-        data.interestedInFinancing !== '' &&
-        (typeof data.interestedInFinancing !== 'string' ||
-          !financingOptions.some((option) => option.value === data.interestedInFinancing)))
-    ) {
-      return false
-    }
-  } else if (formType === 'contact' && (
-    typeof data.message !== 'string' ||
-    data.message.trim().length < 10
   )) {
     return false
   }
@@ -389,7 +343,7 @@ async function postSubmission(request: Request) {
   try {
     const now = new Date()
     const database = await getDatabase()
-    await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.submissions).insertOne({
+    await database.collection<WebsiteFormSubmissionDocument>(submissionCollections[formType]).insertOne({
       _id: new ObjectId(),
       reference_code: referenceCode,
       form_type: formType,
