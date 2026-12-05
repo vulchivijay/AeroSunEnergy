@@ -46,12 +46,12 @@ import {
 const suitableForIcons: LucideIcon[] = [House, Building2, Store, Factory, Laptop, HeartPulse]
 
 const suitableForStyles = [
-  { icon: 'bg-sky-50 text-sky-600', number: 'text-sky-500' },
-  { icon: 'bg-violet-50 text-violet-600', number: 'text-violet-500' },
-  { icon: 'bg-orange-50 text-orange-600', number: 'text-orange-500' },
-  { icon: 'bg-violet-50 text-violet-600', number: 'text-violet-500' },
-  { icon: 'bg-sky-50 text-sky-600', number: 'text-sky-500' },
-  { icon: 'bg-rose-50 text-rose-600', number: 'text-rose-500' },
+  { icon: 'bg-sky-50 text-sky-600', number: 'text-sky-700' },
+  { icon: 'bg-violet-50 text-violet-600', number: 'text-violet-700' },
+  { icon: 'bg-orange-50 text-orange-600', number: 'text-orange-700' },
+  { icon: 'bg-violet-50 text-violet-600', number: 'text-violet-700' },
+  { icon: 'bg-sky-50 text-sky-600', number: 'text-sky-700' },
+  { icon: 'bg-rose-50 text-rose-600', number: 'text-rose-700' },
 ] as const
 
 export function SuitableForPanel({
