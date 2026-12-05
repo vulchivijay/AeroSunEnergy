@@ -1,0 +1,29 @@
+import type { MetadataRoute } from 'next'
+
+const SITE_URL = 'https://aerosunenergy.in'
+const LAST_MODIFIED = new Date('2026-12-05')
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [
+    { url: SITE_URL, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 1 },
+    { url: `${SITE_URL}/about`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/about/research`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/about/company-profile`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/about/product-catalogue`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/services`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/finance`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/solar-calculator`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/energy-savings-report`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/solar-structuring`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/wind-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/hybrid-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/projects`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/save-earth`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${SITE_URL}/contact`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/referral-programme`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/know-eligibility`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/policies`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${SITE_URL}/cancellation`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
+  ]
+}
