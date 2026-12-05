@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
 import type { Translations } from '@/lib/LocaleContext';
 
@@ -175,17 +174,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                     <path d="M0 56c72-25 122 1 190-5s112-21 170-9v28H0z" fill={`hsl(${brand.hue} 74% 77%)`} fillOpacity=".58" />
                   </svg>
                   <div className="relative z-10 flex min-h-0 flex-1 flex-col">
-                    <div className="flex h-34 w-full max-w-[13rem] items-center lg:h-36 lg:max-w-[15rem]">
-                      <Image
-                        src={`/brands/${brand.file}`}
-                        alt={brandName}
-                        width={220}
-                        height={100}
-                        sizes="220px"
-                        className="h-auto w-auto max-h-full max-w-full object-contain object-left transition-transform duration-300 group-hover:scale-[1.03]"
-                      />
-                    </div>
-                    <h3 className="mt-2 text-left text-slate-900 text-xl sm:text-2xl font-bold !tracking-tight leading-snug lg:text-[2rem]">
+                    <h3 className="text-left text-slate-900 text-xl sm:text-2xl font-bold !tracking-tight leading-snug lg:text-[2rem]">
                       {brandName}
                     </h3>
                     <div className="mt-3 h-px w-full lg:mt-4" style={{ backgroundColor: `hsl(${brand.hue} 42% 70%)` }} aria-hidden="true" />

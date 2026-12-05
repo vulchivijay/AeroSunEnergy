@@ -23,6 +23,12 @@ const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
 const metricIcons = [IndianRupee, CalendarDays, ShieldCheck, Leaf]
 const benefitIcons = [Leaf, House, Zap, Globe2]
 const sunRayAngles = Array.from({ length: 16 }, (_, index) => index * 22.5)
+const bannerSparklePositions = [
+  [5, 12], [17, 47], [33, 17], [39, 87], [52, 22],
+  [68, 12], [77, 47], [94, 24], [8, 78], [23, 16],
+  [35, 43], [47, 60], [56, 80], [64, 34], [71, 86],
+  [83, 12], [90, 66], [98, 42], [4, 53], [44, 9],
+] as const
 
 export function SchemeBanner({ t }: { t: Translations }) {
   const banner = t.home.schemeBanner
@@ -39,18 +45,60 @@ export function SchemeBanner({ t }: { t: Translations }) {
           background:
             'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
         }}>
+        <div className="pointer-events-none absolute left-1/2 top-4 z-10 h-16 w-16 -translate-x-1/2" aria-hidden="true">
+          <span className="absolute left-2 top-2 h-2 w-2 rounded-full bg-amber-100 shadow-[0_0_12px_rgba(255,237,196,0.95)] motion-safe:animate-[scheme-energy-float_3.4s_ease-in-out_infinite]" />
+          <span className="absolute bottom-2 left-5 h-1.5 w-1.5 rounded-full bg-emerald-100 shadow-[0_0_10px_rgba(209,250,229,0.95)] motion-safe:animate-[scheme-energy-float_3.8s_ease-in-out_infinite]" style={{ animationDelay: '-2s' }} />
+        </div>
+        <div className="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
+          {bannerSparklePositions.map(([left, top], index) => {
+            const size = index % 5 === 0 ? 3 : 2
+            const color = ['#fff0c2', '#ffffff', '#baf7dd'][index % 3]
+
+            return (
+              <span
+                key={`${left}-${top}`}
+                className="absolute rounded-full motion-safe:animate-[scheme-energy-float_4s_ease-in-out_infinite]"
+                style={{
+                  left: `${left}%`,
+                  top: `${top}%`,
+                  width: size,
+                  height: size,
+                  backgroundColor: color,
+                  boxShadow: `0 0 ${size * 5}px ${color}`,
+                  animationDelay: `${-((index * 7) % bannerSparklePositions.length) * 0.2}s`,
+                }}
+              />
+            )
+          })}
+          <span className="absolute left-[14%] top-[27%] h-1.5 w-1.5 rounded-full bg-amber-100 shadow-[0_0_10px_rgba(255,237,196,0.9)] motion-safe:animate-[scheme-energy-float_3.6s_ease-in-out_infinite]" style={{ animationDelay: '-1.4s' }} />
+          <span className="absolute left-[29%] top-[63%] h-1 w-1 rounded-full bg-white shadow-[0_0_8px_rgba(255,255,255,0.9)] motion-safe:animate-[scheme-energy-float_4.2s_ease-in-out_infinite]" style={{ animationDelay: '-2.2s' }} />
+          <span className="absolute left-[44%] top-[35%] h-2 w-2 rounded-full bg-emerald-100 shadow-[0_0_12px_rgba(209,250,229,0.9)] motion-safe:animate-[scheme-energy-float_3.3s_ease-in-out_infinite]" style={{ animationDelay: '-0.7s' }} />
+          <span className="absolute left-[59%] top-[72%] h-1.5 w-1.5 rounded-full bg-amber-50 shadow-[0_0_10px_rgba(255,251,235,0.9)] motion-safe:animate-[scheme-energy-float_4.5s_ease-in-out_infinite]" style={{ animationDelay: '-2.7s' }} />
+          <span className="absolute left-[73%] top-[29%] h-1 w-1 rounded-full bg-white shadow-[0_0_8px_rgba(255,255,255,0.9)] motion-safe:animate-[scheme-energy-float_3.9s_ease-in-out_infinite]" style={{ animationDelay: '-1.8s' }} />
+          <span className="absolute left-[87%] top-[53%] h-1.5 w-1.5 rounded-full bg-emerald-100 shadow-[0_0_10px_rgba(209,250,229,0.9)] motion-safe:animate-[scheme-energy-float_4.1s_ease-in-out_infinite]" style={{ animationDelay: '-3.1s' }} />
+          <span className="absolute left-[20%] top-[82%] h-1 w-1 rounded-full bg-amber-100 shadow-[0_0_8px_rgba(255,237,196,0.9)] motion-safe:animate-[scheme-energy-float_3.7s_ease-in-out_infinite]" style={{ animationDelay: '-2.5s' }} />
+          <span className="absolute left-[81%] top-[84%] h-2 w-2 rounded-full bg-white shadow-[0_0_12px_rgba(255,255,255,0.9)] motion-safe:animate-[scheme-energy-float_4.3s_ease-in-out_infinite]" style={{ animationDelay: '-1.1s' }} />
+        </div>
+        <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden" aria-hidden="true">
+          <span className="absolute left-[-10%] top-[18%] h-0.5 w-36 bg-gradient-to-r from-transparent via-amber-100/90 to-white shadow-[0_0_12px_rgba(255,255,255,0.95)] motion-safe:animate-[scheme-shooting-star_10s_linear_infinite]">
+            <span className="absolute -right-1 -top-1.5 h-3.5 w-3.5 rounded-full bg-white shadow-[0_0_18px_rgba(255,255,255,1)]" />
+          </span>
+        </div>
         <div
           className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-white/90 transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl"
         >
           <span className="flex h-12 w-8 items-center justify-center rounded-full border border-amber-200 bg-[#20a44a]">
-            <ArrowDown className="h-6 w-5 text-slate-200 animate-bounce" aria-hidden="true" />
+            <ArrowDown className="h-6 w-5 text-slate-200 motion-safe:animate-bounce" aria-hidden="true" />
           </span>
           {banner.learnMore}
         </div>
         <div className="relative overflow-hidden grid bg-black/50 lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
           <div className="relative z-20 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
-              <Landmark className="h-8 w-8 shrink-0 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
+              <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
+                <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
+                <Landmark className="relative h-8 w-8 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
+              </span>
               <span className="h-9 w-px bg-white/25" aria-hidden="true" />
               <span>
                 <span className="block text-sm font-semibold leading-5 tracking-wider text-white">{banner.badge}</span>
@@ -119,8 +167,8 @@ export function SchemeBanner({ t }: { t: Translations }) {
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
                 const animationClass = isLongRay
-                  ? 'h-6 motion-safe:animate-[sun-ray-long_1.8s_ease-in-out_infinite]'
-                  : 'h-4 motion-safe:animate-[sun-ray-short_1.8s_ease-in-out_infinite]'
+                  ? 'h-12 motion-safe:animate-[sun-ray-long_1.8s_ease-in-out_infinite]'
+                  : 'h-8 motion-safe:animate-[sun-ray-short_1.8s_ease-in-out_infinite]'
 
                 return (
                   <span
@@ -130,7 +178,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                   >
                     <span
                       className={`absolute left-1/2 top-0 block w-[2px] -translate-x-1/2 -translate-y-full rounded-full bg-[#ffd58a] shadow-[0_0_6px_rgba(255,196,107,0.9)] ${animationClass}`}
-                      style={{ animationDelay: `${-(index % 8) * 0.12}s` }}
+                      style={{ animationDelay: `${-(((index * 7) % sunRayAngles.length) * 0.1125)}s` }}
                     />
                   </span>
                 )
@@ -168,6 +216,15 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 <p className="text-[9px] leading-4 tracking-[0.1em] text-blue-100/85 sm:text-[11px]">{banner.presidentCaption}</p>
               </div>
             </blockquote>
+            <div className="pointer-events-none absolute bottom-12 right-5 z-30 h-20 w-20" aria-hidden="true">
+              <span className="absolute bottom-1 right-2 h-2.5 w-2.5 rounded-full bg-amber-200 shadow-[0_0_14px_rgba(253,230,138,0.9)] motion-safe:animate-[scheme-energy-float_3.2s_ease-in-out_infinite]" />
+              <span className="absolute bottom-7 right-12 h-2 w-2 rounded-full bg-emerald-200 shadow-[0_0_12px_rgba(167,243,208,0.9)] motion-safe:animate-[scheme-energy-float_4s_ease-in-out_infinite]" style={{ animationDelay: '-1.2s' }} />
+              <span className="absolute bottom-12 right-3 h-1.5 w-1.5 rounded-full bg-white shadow-[0_0_10px_rgba(255,255,255,0.9)] motion-safe:animate-[scheme-energy-float_3.6s_ease-in-out_infinite]" style={{ animationDelay: '-2s' }} />
+              <span className="absolute left-3 top-5 h-1.5 w-1.5 rounded-full bg-amber-100 shadow-[0_0_10px_rgba(255,237,196,0.9)] motion-safe:animate-[scheme-energy-float_3.8s_ease-in-out_infinite]" style={{ animationDelay: '-0.8s' }} />
+              <span className="absolute left-12 bottom-10 h-1 w-1 rounded-full bg-white shadow-[0_0_8px_rgba(255,255,255,0.9)] motion-safe:animate-[scheme-energy-float_4.4s_ease-in-out_infinite]" style={{ animationDelay: '-2.4s' }} />
+              <span className="absolute right-10 top-0 h-1.5 w-1.5 rounded-full bg-emerald-100 shadow-[0_0_9px_rgba(209,250,229,0.9)] motion-safe:animate-[scheme-energy-float_3.4s_ease-in-out_infinite]" style={{ animationDelay: '-1.6s' }} />
+              <span className="absolute right-0 bottom-16 h-1 w-1 rounded-full bg-amber-50 shadow-[0_0_8px_rgba(255,251,235,0.9)] motion-safe:animate-[scheme-energy-float_4.2s_ease-in-out_infinite]" style={{ animationDelay: '-3s' }} />
+            </div>
           </div>
         </div>
 
