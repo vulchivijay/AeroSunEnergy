@@ -33,6 +33,17 @@ test('hero carousel advances and returns with its accessible controls', async ({
   await openHome(page)
 
   const carousel = page.locator('main [role="region"][tabindex="0"]')
+  await carousel.hover()
+  const track = carousel.locator(':scope > div').first()
+  const waitForCenteredTrack = () => expect.poll(() =>
+    track.evaluate((element) => {
+      const containerWidth = element.parentElement?.clientWidth ?? 0
+      const translation = new DOMMatrixReadOnly(getComputedStyle(element).transform).m41
+      return Math.abs(translation + containerWidth) < 1
+    }),
+  ).toBe(true)
+  await waitForCenteredTrack()
+
   const activeSlide = carousel.locator('[role="group"][aria-hidden="false"]')
 
   const initialLabel = await activeSlide.getAttribute('aria-label')
@@ -44,8 +55,10 @@ test('hero carousel advances and returns with its accessible controls', async ({
   await carousel.getByRole('button', { name: 'Next slide' }).click()
   const nextPosition = initialPosition % totalSlides + 1
   await expect(activeSlide).toHaveAttribute('aria-label', `${nextPosition} of ${totalSlides}`)
+  await waitForCenteredTrack()
   await carousel.getByRole('button', { name: 'Previous slide' }).click()
   await expect(activeSlide).toHaveAttribute('aria-label', `${initialPosition} of ${totalSlides}`)
+  await waitForCenteredTrack()
 })
 
 test('keeps key homepage calls to action linked to their intended pages', async ({ page }) => {
