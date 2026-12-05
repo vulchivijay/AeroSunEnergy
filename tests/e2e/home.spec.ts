@@ -15,7 +15,7 @@ test.beforeEach(async ({ context }) => {
 })
 
 async function openHome(page: Page) {
-  return page.goto('/', { waitUntil: 'domcontentloaded' })
+  return page.goto('/', { waitUntil: 'load' })
 }
 
 test('renders the home page with its primary heading and SEO metadata', async ({ page }) => {
@@ -34,6 +34,7 @@ test('hero carousel advances and returns with its accessible controls', async ({
 
   const carousel = page.locator('main [role="region"][tabindex="0"]')
   await carousel.hover()
+  await expect(carousel).toHaveAttribute('aria-live', 'polite')
   const track = carousel.locator(':scope > div').first()
   const waitForCenteredTrack = () => expect.poll(() =>
     track.evaluate((element) => {
