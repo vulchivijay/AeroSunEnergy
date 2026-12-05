@@ -34,6 +34,7 @@ async function submitIndexNow() {
   const payload = {
     host,
     key,
+    keyLocation: `https://${host}/${key}.txt`,
     urlList: [sitemapUrl],
   };
 
