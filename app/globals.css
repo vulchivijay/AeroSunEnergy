@@ -113,6 +113,24 @@ a {
   }
 }
 
+@keyframes scheme-shooting-star {
+  0%, 40%, 100% {
+    transform: translate3d(-8vw, 18px, 0) rotate(-12deg) scale(0.65);
+    opacity: 0;
+  }
+  44% {
+    opacity: 0.8;
+  }
+  70% {
+    transform: translate3d(50vw, -8px, 0) rotate(-12deg) scale(1);
+    opacity: 1;
+  }
+  88% {
+    transform: translate3d(112vw, -24px, 0) rotate(-12deg) scale(0.9);
+    opacity: 0;
+  }
+}
+
 .animate-slow-ping {
   animation: slow-ping 3s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
