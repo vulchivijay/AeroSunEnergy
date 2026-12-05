@@ -86,19 +86,30 @@ a {
 
 @keyframes sun-ray-short {
   0%, 100% {
-    height: 0.75rem;
+    height: 1.5rem;
   }
   50% {
-    height: 1.25rem;
+    height: 2.5rem;
   }
 }
 
 @keyframes sun-ray-long {
   0%, 100% {
-    height: 1.25rem;
+    height: 2.5rem;
   }
   50% {
-    height: 2rem;
+    height: 4rem;
+  }
+}
+
+@keyframes scheme-energy-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.75);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate3d(0, -16px, 0) scale(1.15);
+    opacity: 0.95;
   }
 }
 
