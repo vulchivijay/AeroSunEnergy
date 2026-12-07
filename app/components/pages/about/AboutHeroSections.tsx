@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { OptimizedImage } from "@/app/components/ui";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
 import type { Translations } from '@/lib/LocaleContext';
@@ -18,9 +17,6 @@ export function AboutHeroSections({ t }: { t: Translations }) {
       intro: a.heroDescription,
       explore: a.ctaExplore,
       leadership: a.ctaLeadership,
-      companyProfile: a.ctaCompanyProfile,
-      productCatalogue: a.ctaProductCatalogue,
-      researchDevelopment: t.navbar.dashboardPages.researchDevelopment,
       storyBadge: a.storyBadge,
       storyHeading: a.storyHeading,
       governanceBadge: a.governanceBadge,
@@ -75,15 +71,6 @@ export function AboutHeroSections({ t }: { t: Translations }) {
               <a href="#leadership" className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal">
                 {pageStrings.leadership}
               </a>
-              <Link href="/about/company-profile" className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal">
-                {pageStrings.companyProfile}
-              </Link>
-              <Link href="/about/product-catalogue" className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal">
-                {pageStrings.productCatalogue}
-              </Link>
-              <Link href="/about/research" className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal">
-                {pageStrings.researchDevelopment}
-              </Link>
             </div>
           </div>
 

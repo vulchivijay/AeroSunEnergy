@@ -1,4 +1,5 @@
 import { getRequestTranslations } from '@/lib/serverLocale';
+import { AboutSubpagesNavigation } from '@/app/components/pages/about/AboutSubpagesNavigation';
 import { AboutHeroSections } from '@/app/components/pages/about/AboutHeroSections';
 import { AboutStoryAndGovernanceSections } from '@/app/components/pages/about/AboutStoryAndGovernanceSections';
 import { AboutLeadershipAndStrengthsSections } from '@/app/components/pages/about/AboutLeadershipAndStrengthsSections';
@@ -12,6 +13,7 @@ export default async function AboutPage() {
   return (
     <main className="overflow-hidden bg-white text-slate-900">
       <AboutHeroSections t={t} />
+      <AboutSubpagesNavigation t={t} />
       <AboutStoryAndGovernanceSections t={t} />
       <AboutLeadershipAndStrengthsSections t={t} />
       <AboutRoadmapSections t={t} />
