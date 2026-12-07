@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Check your eligibility for rooftop solar and available subsidies',
+  title: 'Check your eligibility for rooftop solar and available subsidies | AeroSun Energy Private Limited',
   description:
-    'Check rooftop solar eligibility, system-size needs, PM Surya Ghar subsidy requirements, and project suitability for homes and businesses.',
+    'Check rooftop solar eligibility, system-size needs, PM Surya Ghar subsidy requirements, and project suitability for homes and businesses. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     'solar eligibility check',
     'rooftop solar eligibility India',

@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contact our team for renewable energy advice and project support',
+  title: 'Contact our team for renewable energy advice and project support | AeroSun Energy Private Limited',
   description:
-    'Request a solar quote or contact AeroSun Energy for renewable energy advice, rooftop solar installation, wind systems, hybrid power, and project support.',
+    'Request a solar quote or contact AeroSun Energy for renewable energy advice, rooftop solar installation, wind systems, hybrid power, and project support. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     "Free energy",
     "Free electricity",

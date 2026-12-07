@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Estimate your solar system cost, savings, and payback',
+  title: 'Estimate your solar system cost, savings, and payback | AeroSun Energy Private Limited',
   description:
-    'Estimate rooftop solar system size, installation cost, energy savings, payback, and return on investment for your home or business with our solar calculator.',
+    'Estimate rooftop solar system size, installation cost, energy savings, payback, and return on investment for your home or business with our solar calculator. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     "Free energy",
     "Free electricity",

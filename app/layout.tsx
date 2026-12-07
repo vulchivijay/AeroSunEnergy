@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     template: "%s | AeroSun Energy Private Limited",
   },
   description:
-    "Discover reliable rooftop solar, on-grid, off-grid, wind and hybrid energy solutions with AeroSun Energy. Get expert installation, affordable solar systems and PM Surya Ghar subsidy assistance.",
+    "Discover reliable rooftop solar, on-grid, off-grid, wind and hybrid energy solutions with AeroSun Energy. Get expert installation, affordable solar systems and PM Surya Ghar subsidy assistance. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.",
   keywords: [
     "Free energy",
     "Free electricity",

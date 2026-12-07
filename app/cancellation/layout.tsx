@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Review our solar project cancellation and refund policy',
+  title: 'Review our solar project cancellation and refund policy | AeroSun Energy Private Limited',
   description:
-    'Review solar project cancellation eligibility, refund terms, timelines, non-refundable charges, and how to submit a cancellation request to AeroSun Energy.',
+    'Review solar project cancellation eligibility, refund terms, timelines, non-refundable charges, and how to submit a cancellation request to AeroSun Energy. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     'AeroSun Energy cancellation policy',
     'AeroSun Energy refund policy',

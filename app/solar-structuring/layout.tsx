@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-const title = 'Solar Mounting Structure Planning and Roof Readiness'
+const title = 'Solar Mounting Structure Planning and Roof Readiness Assessment | AeroSun Energy Private Limited'
 const description =
-  'Learn how roof condition, site loads, mounting options, water management, and installation checks inform a site-specific solar structure plan.'
+  'Learn how roof condition, site loads, mounting options, water management, and installation checks inform a site-specific solar structure plan. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.'
 
 export const metadata: Metadata = {
   title,
