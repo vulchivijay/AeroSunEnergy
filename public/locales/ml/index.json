@@ -4276,21 +4276,7 @@
       },
       {
         "label": "ഞങ്ങളെക്കുറിച്ച്",
-        "href": "/about",
-        "children": [
-          {
-            "label": "കമ്പനി പ്രൊഫൈൽ",
-            "href": "/about/company-profile"
-          },
-          {
-            "label": "ഉൽപ്പന്ന കാറ്റലോഗ്",
-            "href": "/about/product-catalogue"
-          },
-          {
-            "label": "ഗവേഷണവും വികസനവും",
-            "href": "/about/research"
-          }
-        ]
+        "href": "/about"
       },
       {
         "label": "സൗരോർജ്ജം",
@@ -4359,7 +4345,6 @@
       "researchDevelopment": "ഗവേഷണവും വികസനവും",
       "termsConditions": "നിബന്ധനകളും വ്യവസ്ഥകളും"
     },
-    "aboutSubmenuLabel": "ഞങ്ങളെക്കുറിച്ചുള്ള ഉപമെനു തുറക്കുക അല്ലെങ്കിൽ അടയ്ക്കുക",
     "startProjectTitle": "AeroSun Energyയുമായി പുനരുപയോഗ ഊർജ പദ്ധതി ആരംഭിക്കുക",
     "startProjectAriaLabel": "നിങ്ങളുടെ പദ്ധതി ആരംഭിക്കാൻ AeroSun Energyയെ ബന്ധപ്പെടുക",
     "brandName": "AeroSun Energy Private Limited",
@@ -8250,6 +8235,12 @@
     "ctaLeadership": "Meet the leadership",
     "ctaCompanyProfile": "Read our company profile",
     "ctaProductCatalogue": "Browse product catalogue",
+    "subpagesNavigation": {
+      "eyebrow": "AeroSun-നെ അറിയുക",
+      "title": "ഞങ്ങളുടെ സ്ഥാപനത്തെക്കുറിച്ച് കൂടുതൽ അറിയുക",
+      "description": "ഞങ്ങളുടെ കമ്പനി പ്രൊഫൈൽ, പുനരുപയോഗ ഊർജ ഉൽപ്പന്നങ്ങളും സേവനങ്ങളും, തുടർന്നുകൊണ്ടിരിക്കുന്ന ഗവേഷണവും വികസനവും പരിചയപ്പെടുക.",
+      "researchDescription": "പുനരുപയോഗ ഊർജ മേഖലയിലെ ഞങ്ങളുടെ എഞ്ചിനീയറിംഗ് മുൻഗണനകളും സാങ്കേതിക വികസനവും അറിയുക."
+    },
     "storyBadge": "The person behind the vision",
     "storyHeading": "Technology roots. A cleaner-energy future.",
     "governanceBadge": "Governance & compliance",

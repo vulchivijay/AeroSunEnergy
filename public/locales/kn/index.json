@@ -4276,21 +4276,7 @@
       },
       {
         "label": "ನಮ್ಮ ಬಗ್ಗೆ",
-        "href": "/about",
-        "children": [
-          {
-            "label": "ಕಂಪನಿ ವಿವರ",
-            "href": "/about/company-profile"
-          },
-          {
-            "label": "ಉತ್ಪನ್ನಗಳ ಪಟ್ಟಿ",
-            "href": "/about/product-catalogue"
-          },
-          {
-            "label": "ಸಂಶೋಧನೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿ",
-            "href": "/about/research"
-          }
-        ]
+        "href": "/about"
       },
       {
         "label": "ಸೌರಶಕ್ತಿ",
@@ -4359,7 +4345,6 @@
       "researchDevelopment": "ಸಂಶೋಧನೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿ",
       "termsConditions": "ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳು"
     },
-    "aboutSubmenuLabel": "ನಮ್ಮ ಬಗ್ಗೆ ಉಪಮೆನುವನ್ನು ತೆರೆಯಿರಿ ಅಥವಾ ಮುಚ್ಚಿರಿ",
     "startProjectTitle": "Start a renewable energy project with AeroSun Energy",
     "startProjectAriaLabel": "Contact AeroSun Energy to start your project",
     "brandName": "AeroSun Energy Private Limited",
@@ -8250,6 +8235,12 @@
     "ctaLeadership": "Meet the leadership",
     "ctaCompanyProfile": "Read our company profile",
     "ctaProductCatalogue": "Browse product catalogue",
+    "subpagesNavigation": {
+      "eyebrow": "AeroSun ಕುರಿತು ತಿಳಿಯಿರಿ",
+      "title": "ನಮ್ಮ ಸಂಸ್ಥೆಯ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
+      "description": "ನಮ್ಮ ಕಂಪನಿ ಪ್ರೊಫೈಲ್, ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ಸೇವೆಗಳು ಹಾಗೂ ನಡೆಯುತ್ತಿರುವ ಸಂಶೋಧನೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಯ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.",
+      "researchDescription": "ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಕ್ಷೇತ್ರದಲ್ಲಿನ ನಮ್ಮ ಎಂಜಿನಿಯರಿಂಗ್ ಆದ್ಯತೆಗಳು ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಅಭಿವೃದ್ಧಿಯನ್ನು ಅನ್ವೇಷಿಸಿ."
+    },
     "storyBadge": "The person behind the vision",
     "storyHeading": "Technology roots. A cleaner-energy future.",
     "governanceBadge": "Governance & compliance",

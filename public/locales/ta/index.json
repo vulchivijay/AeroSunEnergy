@@ -4276,21 +4276,7 @@
       },
       {
         "label": "எங்களைப் பற்றி",
-        "href": "/about",
-        "children": [
-          {
-            "label": "நிறுவன விவரம்",
-            "href": "/about/company-profile"
-          },
-          {
-            "label": "தயாரிப்பு பட்டியல்",
-            "href": "/about/product-catalogue"
-          },
-          {
-            "label": "ஆராய்ச்சி & மேம்பாடு",
-            "href": "/about/research"
-          }
-        ]
+        "href": "/about"
       },
       {
         "label": "சூரிய ஆற்றல்",
@@ -4359,7 +4345,6 @@
       "researchDevelopment": "ஆராய்ச்சி & மேம்பாடு",
       "termsConditions": "விதிமுறைகள் & நிபந்தனைகள்"
     },
-    "aboutSubmenuLabel": "எங்களைப் பற்றிய துணைமெனுவைத் திறக்கவும் அல்லது மூடவும்",
     "startProjectTitle": "Start a renewable energy project with AeroSun Energy",
     "startProjectAriaLabel": "Contact AeroSun Energy to start your project",
     "brandName": "AeroSun Energy Private Limited",
@@ -8250,6 +8235,12 @@
     "ctaLeadership": "Meet the leadership",
     "ctaCompanyProfile": "Read our company profile",
     "ctaProductCatalogue": "Browse product catalogue",
+    "subpagesNavigation": {
+      "eyebrow": "AeroSun பற்றி அறிக",
+      "title": "எங்கள் நிறுவனத்தைப் பற்றி மேலும் அறிக",
+      "description": "எங்கள் நிறுவன விவரம், புதுப்பிக்கத்தக்க ஆற்றல் தயாரிப்புகள் மற்றும் சேவைகள், தொடர்ந்து நடைபெறும் ஆராய்ச்சி மற்றும் மேம்பாடு பற்றி அறியுங்கள்.",
+      "researchDescription": "புதுப்பிக்கத்தக்க ஆற்றல் துறையில் எங்கள் பொறியியல் முன்னுரிமைகள் மற்றும் தொழில்நுட்ப மேம்பாட்டை அறியுங்கள்."
+    },
     "storyBadge": "The person behind the vision",
     "storyHeading": "Technology roots. A cleaner-energy future.",
     "governanceBadge": "Governance & compliance",

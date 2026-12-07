@@ -47,21 +47,7 @@
       },
       {
         "label": "మా గురించి",
-        "href": "/about",
-        "children": [
-          {
-            "label": "కంపెనీ ప్రొఫైల్",
-            "href": "/about/company-profile"
-          },
-          {
-            "label": "ఉత్పత్తుల కేటలాగ్",
-            "href": "/about/product-catalogue"
-          },
-          {
-            "label": "పరిశోధన & అభివృద్ధి",
-            "href": "/about/research"
-          }
-        ]
+        "href": "/about"
       },
       {
         "label": "సౌర శక్తి",
@@ -130,7 +116,6 @@
       "researchDevelopment": "పరిశోధన & అభివృద్ధి",
       "termsConditions": "నిబంధనలు & షరతులు"
     },
-    "aboutSubmenuLabel": "మా గురించి ఉపమెనూను తెరవండి లేదా మూసివేయండి",
     "startProjectTitle": "AeroSun Energy తో పునరుత్పాదక శక్తి ప్రాజెక్ట్ ప్రారంభించండి",
     "startProjectAriaLabel": "మీ ప్రాజెక్ట్ ప్రారంభించడానికి AeroSun Energy ని సంప్రదించండి",
     "brandName": "AeroSun Energy Private Limited",
@@ -4016,6 +4001,12 @@
     "ctaLeadership": "నాయకత్వంతో సంప్రదించండి",
     "ctaCompanyProfile": "మా కంపెనీ ప్రొఫైల్‌ను చదవండి",
     "ctaProductCatalogue": "ఉత్పత్తి కేటలాగ్‌ను బ్రౌజ్ చేయండి",
+    "subpagesNavigation": {
+      "eyebrow": "AeroSun గురించి తెలుసుకోండి",
+      "title": "మా సంస్థ గురించి మరింత తెలుసుకోండి",
+      "description": "మా కంపెనీ ప్రొఫైల్, పునరుత్పాదక ఇంధన ఉత్పత్తులు మరియు సేవలు, అలాగే కొనసాగుతున్న పరిశోధన మరియు అభివృద్ధి గురించి తెలుసుకోండి.",
+      "researchDescription": "పునరుత్పాదక ఇంధన రంగంలో మా ఇంజినీరింగ్ ప్రాధాన్యతలు మరియు సాంకేతిక అభివృద్ధి గురించి తెలుసుకోండి."
+    },
     "storyBadge": "దృష్టికి వెనుక ఉన్న వ్యక్తి",
     "storyHeading": "సాంకేతిక మూలాలు. పరిశుభ్రమైన శక్తి భవిష్యత్తు.",
     "governanceBadge": "పాలన & సమ్మతి",

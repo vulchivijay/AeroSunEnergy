@@ -47,21 +47,7 @@
       },
       {
         "label": "हमारे बारे में",
-        "href": "/about",
-        "children": [
-          {
-            "label": "कंपनी प्रोफ़ाइल",
-            "href": "/about/company-profile"
-          },
-          {
-            "label": "उत्पाद कैटलॉग",
-            "href": "/about/product-catalogue"
-          },
-          {
-            "label": "अनुसंधान एवं विकास",
-            "href": "/about/research"
-          }
-        ]
+        "href": "/about"
       },
       {
         "label": "सौर ऊर्जा",
@@ -130,7 +116,6 @@
       "researchDevelopment": "अनुसंधान एवं विकास",
       "termsConditions": "नियम एवं शर्तें"
     },
-    "aboutSubmenuLabel": "हमारे बारे में सबमेनू खोलें या बंद करें",
     "startProjectTitle": "AeroSun Energy के साथ नवीकरणीय ऊर्जा प्रोजेक्ट शुरू करें",
     "startProjectAriaLabel": "अपना प्रोजेक्ट शुरू करने के लिए AeroSun Energy से संपर्क करें",
     "brandName": "AeroSun Energy Private Limited",
@@ -4016,6 +4001,12 @@
     "ctaLeadership": "नेतृत्व से मिलें",
     "ctaCompanyProfile": "हमारी कंपनी प्रोफाइल पढ़ें",
     "ctaProductCatalogue": "प्रोडक्ट कैटलॉग देखें",
+    "subpagesNavigation": {
+      "eyebrow": "AeroSun के बारे में जानें",
+      "title": "हमारी कंपनी को और करीब से जानें",
+      "description": "हमारी कंपनी प्रोफ़ाइल, नवीकरणीय ऊर्जा उत्पादों और सेवाओं तथा अनुसंधान एवं विकास के बारे में जानें।",
+      "researchDescription": "नवीकरणीय ऊर्जा में हमारी इंजीनियरिंग प्राथमिकताओं और तकनीकी विकास के बारे में जानें।"
+    },
     "storyBadge": "दृष्टि के पीछे का व्यक्ति",
     "storyHeading": "तकनीकी जड़ें। स्वच्छ ऊर्जा भविष्य।",
     "governanceBadge": "शासन एवं अनुपालन",

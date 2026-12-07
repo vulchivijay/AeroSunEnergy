@@ -4276,21 +4276,7 @@
       },
       {
         "label": "About",
-        "href": "/about",
-        "children": [
-          {
-            "label": "Company Profile",
-            "href": "/about/company-profile"
-          },
-          {
-            "label": "Product Catalogue",
-            "href": "/about/product-catalogue"
-          },
-          {
-            "label": "Research & development",
-            "href": "/about/research"
-          }
-        ]
+        "href": "/about"
       },
       {
         "label": "Solar Energy",
@@ -4359,7 +4345,6 @@
       "researchDevelopment": "Research & development",
       "termsConditions": "Terms & conditions"
     },
-    "aboutSubmenuLabel": "Toggle About submenu",
     "startProjectTitle": "Start a renewable energy project with AeroSun Energy",
     "startProjectAriaLabel": "Contact AeroSun Energy to start your project",
     "brandName": "AeroSun Energy Private Limited",
@@ -8788,6 +8773,12 @@
     "ctaLeadership": "Meet the leadership",
     "ctaCompanyProfile": "Read our company profile",
     "ctaProductCatalogue": "Browse product catalogue",
+    "subpagesNavigation": {
+      "eyebrow": "Explore AeroSun",
+      "title": "More about our company",
+      "description": "Learn about our company, renewable-energy products and services, and ongoing research and development.",
+      "researchDescription": "Explore the engineering priorities and technology development shaping our renewable-energy work."
+    },
     "storyBadge": "The person behind the vision",
     "storyHeading": "Technology roots. A cleaner-energy future.",
     "governanceBadge": "Governance & compliance",

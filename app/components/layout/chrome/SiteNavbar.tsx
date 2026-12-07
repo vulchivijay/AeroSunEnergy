@@ -27,8 +27,6 @@ export default function Navbar() {
   const pathname = usePathname() || '/'
   const [menuOpen, setMenuOpen] = useState(false)
   const [langOpen, setLangOpen] = useState(false)
-  const [expandedMobileSubmenu, setExpandedMobileSubmenu] = useState<string | null>(null)
-  const [dismissedDesktopSubmenu, setDismissedDesktopSubmenu] = useState<string | null>(null)
   const headerRef = useRef<HTMLElement>(null)
   const languageOptions = t.navbar.languages as {
     code: Locale
@@ -82,7 +80,6 @@ export default function Navbar() {
   function closeMenu() {
     setMenuOpen(false)
     setLangOpen(false)
-    setExpandedMobileSubmenu(null)
   }
 
   
@@ -170,7 +167,7 @@ export default function Navbar() {
           <div className="relative grid min-w-0 grid-flow-col auto-cols-fr items-stretch justify-center gap-1">
             <span className="pointer-events-none absolute left-[8%] right-[8%] top-[1.375rem] h-px bg-gradient-to-r from-transparent via-white/25 to-transparent" aria-hidden="true" />
             {navLinks.map((link) => (
-              <NavbarNavigationLink key={link.href} link={link} getNavigationIcon={getNavigationIcon} isActive={isActive} pathname={pathname} closeMenu={closeMenu} comingSoonLabel={t.navbar.comingSoon} goToLabel={t.navbar.goTo} aboutSubmenuLabel={t.navbar.aboutSubmenuLabel} expandedMobileSubmenu={expandedMobileSubmenu} setExpandedMobileSubmenu={setExpandedMobileSubmenu} dismissedDesktopSubmenu={dismissedDesktopSubmenu} setDismissedDesktopSubmenu={setDismissedDesktopSubmenu} />
+              <NavbarNavigationLink key={link.href} link={link} getNavigationIcon={getNavigationIcon} isActive={isActive} pathname={pathname} closeMenu={closeMenu} comingSoonLabel={t.navbar.comingSoon} goToLabel={t.navbar.goTo} />
             ))}
           </div>
         </nav>
@@ -249,7 +246,7 @@ export default function Navbar() {
             {t.navbar.exploreLabel}
           </p>
           {navLinks.map((link) => (
-            <NavbarNavigationLink key={link.href} link={link} mobile getNavigationIcon={getNavigationIcon} isActive={isActive} pathname={pathname} closeMenu={closeMenu} comingSoonLabel={t.navbar.comingSoon} goToLabel={t.navbar.goTo} aboutSubmenuLabel={t.navbar.aboutSubmenuLabel} expandedMobileSubmenu={expandedMobileSubmenu} setExpandedMobileSubmenu={setExpandedMobileSubmenu} dismissedDesktopSubmenu={dismissedDesktopSubmenu} setDismissedDesktopSubmenu={setDismissedDesktopSubmenu} />
+            <NavbarNavigationLink key={link.href} link={link} mobile getNavigationIcon={getNavigationIcon} isActive={isActive} pathname={pathname} closeMenu={closeMenu} comingSoonLabel={t.navbar.comingSoon} goToLabel={t.navbar.goTo} />
           ))}
           <div className="border-t border-slate-700 px-2 pt-4">
             <button
