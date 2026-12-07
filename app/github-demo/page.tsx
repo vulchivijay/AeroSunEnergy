@@ -81,118 +81,143 @@ git push -u origin HEAD`}</CommandBlock>
           </section>
 
           <section
-            aria-labelledby="developer-to-main"
+            aria-labelledby="resolve-pr-conflicts"
             className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
           >
             <h2
-              id="developer-to-main"
+              id="resolve-pr-conflicts"
               className="text-xl font-semibold text-slate-950 sm:text-2xl"
             >
-              2. Merge developer into main and push main
+              2. Resolve PR conflicts by merging main into developer
             </h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">
-              Fetch the latest remote references, update local <code>main</code>
-              with a fast-forward only, then merge the remote
-              <code> developer</code> branch into it.
-            </p>
-            <div className="mt-5">
-              <CommandBlock>{`git fetch origin
-git switch main
-git pull --ff-only origin main
-git merge --no-ff --no-edit origin/developer
-# Run the relevant tests
-git push origin main`}</CommandBlock>
-            </div>
-            <ul className="mt-5 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700 marker:text-emerald-800">
-              <li>
-                <code>git fetch origin</code> updates remote-tracking
-                references without changing your working files.
-              </li>
-              <li>
-                <code>git switch main</code> selects the local
-                <code> main</code> branch. Make sure your worktree is clean
-                before switching.
-              </li>
-              <li>
-                <code>git pull --ff-only origin main</code> updates local
-                <code> main</code> only when Git can fast-forward it. It stops
-                rather than creating an unexpected merge.
-              </li>
-              <li>
-                <code>git merge --no-ff --no-edit origin/developer</code>{' '}
-                merges the remote <code>developer</code> changes into
-                <code> main</code> and records a merge commit.
-              </li>
-              <li>
-                Run the project’s tests before <code>git push origin main</code>
-                publishes the merge to GitHub.
-              </li>
-            </ul>
-
-            <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
-              <h3 className="font-semibold text-slate-950">
-                If the merge has conflicts
-              </h3>
-              <p className="mt-2 text-sm leading-6 text-slate-600">
-                Edit each conflicted file and combine the intended changes
-                from both branches. Then stage the resolved files and continue
-                the merge:
-              </p>
-              <div className="mt-4">
-                <CommandBlock>{`git status
-git add -- path/to/resolved-file
-git merge --continue`}</CommandBlock>
-              </div>
-              <p className="mt-3 text-sm leading-6 text-slate-600">
-                To abandon an unfinished merge and return to the pre-merge
-                state, run <code>git merge --abort</code>. Do not choose
-                <code> --ours</code> or <code>--theirs</code> blindly; either
-                can discard changes you meant to keep.
-              </p>
-            </div>
-          </section>
-
-          <section
-            aria-labelledby="main-to-developer"
-            className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
-          >
-            <h2
-              id="main-to-developer"
-              className="text-xl font-semibold text-slate-950 sm:text-2xl"
-            >
-              3. Merge main back into developer
-            </h2>
-            <p className="mt-2 text-sm leading-6 text-slate-600">
-              After the merge to <code>main</code> is pushed, update local
-              <code> developer</code> and fast-forward it to the resulting
-              remote <code>main</code> commit.
+              When a pull request from <code>developer</code> to
+              <code> main</code> reports conflicts, merge the latest
+              <code> origin/main</code> into the local PR branch. Resolve
+              conflicts, test the result, and push <code>developer</code> so
+              the pull request updates.
             </p>
             <div className="mt-5">
               <CommandBlock>{`git fetch origin
 git switch developer
 git pull --ff-only origin developer
-git merge --ff-only origin/main
+git merge --no-ff --no-edit origin/main
+# Resolve conflicts if Git stops, then run tests
 git push origin developer`}</CommandBlock>
             </div>
             <ul className="mt-5 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700 marker:text-emerald-800">
               <li>
-                The first three commands refresh remote references and ensure
-                local <code>developer</code> is current before merging.
+                <code>git fetch origin</code> refreshes
+                <code> origin/main</code> and <code>origin/developer</code>{' '}
+                without changing your working files.
               </li>
               <li>
-                <code>git merge --ff-only origin/main</code> advances
-                <code> developer</code> to <code>main</code> only if the
-                resulting history allows a fast-forward. This avoids creating
-                an unnecessary second merge commit.
+                <code>git switch developer</code> selects the pull request’s
+                source branch. Start with a clean worktree.
               </li>
               <li>
-                <code>git push origin developer</code> updates the remote
-                <code> developer</code> branch.
+                <code>git pull --ff-only origin developer</code> updates the
+                local source branch only when Git can fast-forward it.
               </li>
               <li>
-                If fast-forward is refused because both branches gained
-                unique commits, stop and inspect the history. Use a regular
-                merge only after reviewing and resolving the divergence.
+                <code>git merge --no-ff --no-edit origin/main</code> brings
+                the target branch into <code>developer</code> and records a
+                merge commit. If the merge is clean, test and push. If there
+                are conflicts, resolve them before continuing.
+              </li>
+              <li>
+                <code>git push origin developer</code> updates the pull
+                request’s source branch and lets GitHub recalculate its
+                conflict status.
+              </li>
+            </ul>
+
+            <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
+              <h3 className="font-semibold text-slate-950">
+                Example: resolve the metadata add/add conflict
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-600">
+                In the recent branch sync, both branches had added
+                <code> lib/seoMetadata.ts</code>. Compare the versions first;
+                the goal is to preserve developer-only content and manually
+                carry over main-only SEO corrections.
+              </p>
+              <div className="mt-4">
+                <CommandBlock>{`git status
+git diff origin/main origin/developer -- lib/seoMetadata.ts
+git show origin/main:lib/seoMetadata.ts
+git show origin/developer:lib/seoMetadata.ts`}</CommandBlock>
+              </div>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                After comparing both versions, <code>--ours</code> means the
+                checked-out <code>developer</code> version and
+                <code> --theirs</code> means incoming <code>main</code>. In
+                this particular conflict, the developer file was kept as the
+                base and main’s distinct SEO updates were reapplied manually:
+              </p>
+              <div className="mt-4">
+                <CommandBlock>{`git checkout --ours -- lib/seoMetadata.ts
+# Manually integrate main-only changes and retain developer-only content
+git add -- lib/seoMetadata.ts
+git commit -m "Merge origin/main into developer"`}</CommandBlock>
+              </div>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                Only use <code>git checkout --ours</code> after reviewing the
+                conflict and when you intend to rebuild the final file from
+                that side. It replaces the conflicted file contents; it does
+                not automatically combine changes. For other conflicts,
+                edit and stage each resolved file, then use
+                <code> git merge --continue</code>. Use
+                <code> git merge --abort</code> to cancel an unfinished merge.
+              </p>
+            </div>
+          </section>
+
+          <section
+            aria-labelledby="publish-main-sync-developer"
+            className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
+          >
+            <h2
+              id="publish-main-sync-developer"
+              className="text-xl font-semibold text-slate-950 sm:text-2xl"
+            >
+              3. Push developer to main, then sync main back
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600">
+              Once the conflict-resolved <code>developer</code> merge commit
+              is on origin, promote that commit to <code>main</code>. Then
+              fast-forward local <code>developer</code> from
+              <code> origin/main</code> and push it so both remote branches
+              stay aligned.
+            </p>
+            <div className="mt-5">
+              <CommandBlock>{`git fetch origin
+git push origin developer:main
+
+git switch main
+git pull --ff-only origin main
+
+git switch developer
+git pull --ff-only origin main
+git push origin developer`}</CommandBlock>
+            </div>
+            <ul className="mt-5 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700 marker:text-emerald-800">
+              <li>
+                <code>git push origin developer:main</code> pushes the
+                developer tip to remote <code>main</code>. Git accepts this
+                only if it can fast-forward the target; repository branch
+                protection may require merging through the pull request
+                instead.
+              </li>
+              <li>
+                <code>git pull --ff-only origin main</code>, while on local
+                <code> developer</code>, advances it from remote
+                <code> main</code> only when a fast-forward is possible.
+              </li>
+              <li>
+                The final <code>git push origin developer</code> publishes
+                that updated local branch. If any push is rejected, fetch and
+                inspect the new remote state rather than force-pushing.
               </li>
             </ul>
           </section>

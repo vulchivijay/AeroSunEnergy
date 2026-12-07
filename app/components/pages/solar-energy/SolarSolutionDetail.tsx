@@ -59,27 +59,28 @@ export function SolarSolutionDetail({
             <div className="absolute inset-0 bg-gradient-to-t from-[#102a43]/80 via-transparent to-[#102a43]/25" />
           </div>
 
-          <div className="mx-auto flex min-h-[520px] max-w-7xl flex-col justify-center px-4 py-12 sm:min-h-[580px] sm:px-6 sm:py-16 lg:px-10">
+          <div className="mx-auto flex min-h-[520px] max-w-7xl flex-col px-4 py-12 sm:min-h-[580px] sm:px-6 sm:py-16 lg:px-10">
+            <div className="flex flex-1 items-center">
+              <div className="max-w-4xl">
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
+                  <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
+                  {content.eyebrow}
+                </span>
+                <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+                  {content.title}
+                </h1>
+                <p className="mt-6 max-w-3xl text-white/80 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  {content.subtitle}
+                </p>
+              </div>
+            </div>
             <Link
               href="/solar-energy"
-              className="mb-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm text-white/90 transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="mt-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm text-white/90 transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <ArrowUpRight className="h-4 w-4 rotate-[-135deg]" aria-hidden="true" />
               {labels.backToOverview}
             </Link>
-
-            <div className="max-w-4xl">
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
-                <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
-                {content.eyebrow}
-              </span>
-              <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
-                {content.title}
-              </h1>
-              <p className="mt-6 max-w-3xl text-white/80 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                {content.subtitle}
-              </p>
-            </div>
           </div>
         </header>
 

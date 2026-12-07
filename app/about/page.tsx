@@ -13,12 +13,12 @@ export default async function AboutPage() {
   return (
     <main className="overflow-hidden bg-white text-slate-900">
       <AboutHeroSections t={t} />
-      <AboutSubpagesNavigation t={t} />
       <AboutStoryAndGovernanceSections t={t} />
       <AboutLeadershipAndStrengthsSections t={t} />
       <AboutRoadmapSections t={t} />
       <AboutServicesAndCommitmentsSections t={t} />
       <AboutWorkAndImpactSections t={t} />
+      <AboutSubpagesNavigation t={t} />
     </main>
   )
 }
