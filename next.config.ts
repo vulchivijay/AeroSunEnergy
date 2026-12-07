@@ -31,6 +31,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/services/estimation',
+        destination: '/solar-calculator',
+        permanent: true,
+      },
+      {
         source: '/login',
         destination: '/auth/login',
         permanent: true,
@@ -42,6 +47,11 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/privacy-policy',
+        destination: '/policies',
+        permanent: true,
+      },
+      {
+        source: '/terms',
         destination: '/policies',
         permanent: true,
       },
@@ -166,16 +176,16 @@ const nextConfig: NextConfig = {
     ]
   },
   async headers() {
-    const dashboardHeaders = [
+    const authHeaders = [
       {
-        source: '/auth/dashboard',
+        source: '/auth',
         headers: [
           { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive, nosnippet' },
           { key: 'Cache-Control', value: 'private, no-store, no-cache, must-revalidate' },
         ],
       },
       {
-        source: '/auth/dashboard/:path*',
+        source: '/auth/:path*',
         headers: [
           { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive, nosnippet' },
           { key: 'Cache-Control', value: 'private, no-store, no-cache, must-revalidate' },
@@ -205,7 +215,7 @@ const nextConfig: NextConfig = {
       },
     ]
 
-    if (process.env.NODE_ENV !== 'production') return [...docsHeaders, ...dashboardHeaders]
+    if (process.env.NODE_ENV !== 'production') return [...docsHeaders, ...authHeaders]
 
     const productionCacheHeaders = [
       { key: 'Cache-Control', value: 'public, max-age=86400, must-revalidate' },
@@ -232,7 +242,7 @@ const nextConfig: NextConfig = {
       { source: '/images/:path*', headers: productionCacheHeaders },
       { source: '/favicon.ico', headers: productionCacheHeaders },
       { source: '/api/:path*', headers: [{ key: 'Cache-Control', value: 'no-store' }] },
-      ...dashboardHeaders,
+      ...authHeaders,
     ]
   },
 }
