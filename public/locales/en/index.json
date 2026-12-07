@@ -6334,6 +6334,103 @@
       }
     ]
   },
+  "solarSolutions": {
+    "residentialSolar": {
+      "eyebrow": "Residential solar",
+      "title": "Residential Solar Installation for Homes",
+      "subtitle": "Explore solar panels for home use and rooftop solar systems, including 3kW, 5kW, and 10kW options, planned around your roof, grid connection, and backup needs.",
+      "sectionTitle": "A home solar system shaped around your needs",
+      "description": "We assess roof conditions, household electricity use, utility connection, and backup requirements to compare on-grid, off-grid, and hybrid configurations.",
+      "benefits": [
+        "Match system capacity to typical household use and available roof space.",
+        "Compare grid-connected and battery-backed designs based on your priorities.",
+        "Get support through site assessment, planning, installation, and handover."
+      ]
+    },
+    "commercialSolar": {
+      "eyebrow": "Commercial solar",
+      "title": "Commercial Solar Installation for Businesses",
+      "subtitle": "Plan commercial rooftop solar for offices, schools, hospitals, warehouses, and other buildings around operating hours, electricity demand, and site conditions.",
+      "sectionTitle": "A practical fit for your business site",
+      "description": "Rooftop and ground-mounted options can be assessed for offices, warehouses, retail, hospitality, schools, and other commercial facilities.",
+      "benefits": [
+        "Review consumption patterns and available installation area before sizing.",
+        "Compare grid-connected, hybrid, and storage options for your operating needs.",
+        "Plan approvals, installation, monitoring, and ongoing maintenance together."
+      ]
+    },
+    "industrialSolar": {
+      "eyebrow": "Industrial solar",
+      "title": "Industrial Solar Solutions for Factories",
+      "subtitle": "Explore factory solar installation and industrial rooftop solar planned around site constraints, manufacturing loads, and electrical infrastructure.",
+      "sectionTitle": "Designed around industrial energy demands",
+      "description": "A site-specific assessment considers load profiles, roof or ground conditions, interconnection requirements, and how solar can work alongside existing power sources.",
+      "benefits": [
+        "Assess daytime and shift-based loads to inform system design.",
+        "Evaluate rooftop and ground-mounted layouts for larger sites.",
+        "Coordinate electrical integration, commissioning, and maintenance planning."
+      ]
+    },
+    "solarBatteryStorage": {
+      "eyebrow": "Solar battery storage",
+      "title": "Solar Battery Storage for Backup Power",
+      "subtitle": "Explore lithium battery storage and battery energy storage systems for home battery backup, hybrid solar systems, and solar backup power.",
+      "sectionTitle": "Storage planned for your energy priorities",
+      "description": "Battery capacity, inverter compatibility, usage patterns, and backup requirements all matter when planning a safe and useful solar storage system.",
+      "benefits": [
+        "Assess which essential loads need backup and for how long.",
+        "Compare battery and inverter configurations for new or existing solar systems.",
+        "Plan controls, installation, and safe operation with qualified professionals."
+      ]
+    },
+    "solarWaterPumps": {
+      "eyebrow": "Solar water pumps",
+      "title": "Solar pumping for farms and rural sites",
+      "subtitle": "Explore solar-powered water pumping for irrigation and water access, with equipment selected for your source, flow, and site conditions.",
+      "sectionTitle": "Pumping designed around your water needs",
+      "description": "Pump selection depends on factors such as water source, required flow, pumping head, seasonal demand, and available installation space.",
+      "benefits": [
+        "Assess the water source, delivery point, and daily pumping requirement.",
+        "Compare suitable pump, controller, and solar array configurations.",
+        "Get guidance on installation and applicable assistance schemes, where available."
+      ]
+    },
+    "solarWindHybrid": {
+      "eyebrow": "Solar-wind hybrid",
+      "title": "Solar Wind Hybrid System for Reliable Power",
+      "subtitle": "Explore hybrid renewable energy and off-grid power systems that coordinate solar, wind, battery storage, and other sources to suit local resources and energy needs.",
+      "sectionTitle": "A balanced design for variable resources",
+      "description": "Solar and wind can produce at different times, but performance depends on local resource conditions, system controls, storage, and the site's load profile.",
+      "benefits": [
+        "Assess solar and wind resources before selecting system capacity.",
+        "Coordinate generation, battery storage, and other power sources.",
+        "Plan controls and essential-load priorities for your site."
+      ]
+    },
+    "microgridSolutions": {
+      "eyebrow": "Microgrid solutions",
+      "title": "Reliable power planning with microgrids",
+      "subtitle": "Explore site-level energy systems that can coordinate solar, storage, grid supply, and backup generation for facilities or communities.",
+      "sectionTitle": "Energy systems coordinated at the site level",
+      "description": "Microgrid planning starts with the site's loads, generation resources, distribution network, operating requirements, and desired relationship with the main grid.",
+      "benefits": [
+        "Map critical loads, existing infrastructure, and local generation resources.",
+        "Evaluate storage and backup options for the required operating modes.",
+        "Plan controls, protection, and staged implementation around site needs."
+      ]
+    }
+  },
+  "solarSolutionsUi": {
+    "overviewEyebrow": "Explore solar solutions",
+    "overviewTitle": "Solar options for homes, businesses, farms, and communities",
+    "overviewDescription": "Choose a solution to explore system options, planning considerations, and next steps for your site.",
+    "detailEyebrow": "Solution details",
+    "backToOverview": "All solar solutions",
+    "contactHeading": "Planning a solar project?",
+    "contactDescription": "Talk with our team about your site, energy use, and the right next steps for a solar assessment.",
+    "contactCta": "Request a consultation",
+    "calculatorCta": "Estimate solar savings"
+  },
   "solarStructuringPage": {
     "hero": {
       "eyebrow": "Rooftop Solar / Structure Planning",

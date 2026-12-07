@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 
 const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-05')
+const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-07')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -15,6 +16,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/solar-calculator`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/energy-savings-report`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/solar-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/solar-energy/residential-solar`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy/commercial-solar`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy/industrial-solar`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy/solar-battery-storage`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy/solar-water-pumps`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy/solar-wind-hybrid`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/solar-energy/microgrid-solutions`, lastModified: SOLAR_SOLUTIONS_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/solar-structuring`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/wind-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/hybrid-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },

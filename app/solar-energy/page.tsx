@@ -6,6 +6,7 @@ import { SolarSystemTypesSections } from '@/app/components/pages/solar-energy/So
 import { SolarSubsidySections } from '@/app/components/pages/solar-energy/SolarSubsidySections';
 import { SolarComparisonAndMeasurementSections } from '@/app/components/pages/solar-energy/SolarComparisonAndMeasurementSections';
 import { SolarStructuringLinkSection } from '@/app/components/pages/solar-structuring/SolarStructuringLinkSection'
+import { SolarSolutionsNavigation } from '@/app/components/pages/solar-energy/SolarSolutionsNavigation'
 
 export default async function SolarEnergyPage() {
   const t = await getRequestTranslations()
@@ -14,6 +15,7 @@ export default async function SolarEnergyPage() {
     <main className="overflow-hidden bg-white text-slate-900">
       <SolarHeroSections t={t} />
       {/* <SharedHeroSlider slides={solarSlidesLocalized} ariaLabel={solarPage.hero.eyebrow} /> */}
+      <SolarSolutionsNavigation solutions={t.solarSolutions} labels={t.solarSolutionsUi} />
       <SolarOfferingsSections t={t} />
       <SolarSystemTypesSections t={t} />
       <SolarSubsidySections t={t} />
