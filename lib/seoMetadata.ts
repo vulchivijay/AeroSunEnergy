@@ -147,11 +147,12 @@ function createPublicSeoMetadata({
   }
 }
 
-const HOME_SEO_TITLE = 'Solar Panels in Tirupati | Solar Services | AeroSun Energy'
+const HOME_SEO_TITLE = 'Solar Panels and Renewable Energy in Tirupati | Solar Services | AeroSun Energy'
 const HOME_SEO_DESCRIPTION =
   'Rooftop solar, batteries and hybrid systems for homes, farms and businesses in Tirupati. Get PM Surya Ghar guidance and request a quote from AeroSun Energy.'
 const HOME_SEO_KEYWORDS = [
   'Solar Panels in Tirupati',
+  'Solar Panels and Renewable Energy in Tirupati',
   'Solar Energy Solutions',
   'Solar Installation',
   'Rooftop Solar',
@@ -342,7 +343,7 @@ export const pageSeoMetadata = {
     keywords: [
       'about AeroSun Energy',
       'AeroSun Energy company profile',
-      'Solar Panels in Tirupati',
+      'Solar Panels and Renewable Energy in Tirupati',
       'renewable energy company in India',
       'solar and wind energy solutions',
       'hybrid energy systems',
@@ -505,6 +506,20 @@ export const pageSeoMetadata = {
       'government solar scheme',
     ],
     openGraphDescription: 'Explore PM Surya Ghar loan guidance, solar financing, EMI estimates and application steps. Confirm current eligibility, terms and offers with your bank.',
+  }),
+  githubDemo: createSeoMetadata({
+    canonical: '/github-demo',
+    title: 'GitHub Demo: Git Branch Command Guide | AeroSun Energy',
+    description:
+      'Hard-coded Git commands with detailed explanations for committing, pushing, merging main and developer, resolving conflicts, and syncing local branches with origin.',
+    robots: {
+      index: false,
+      follow: false,
+      googleBot: {
+        index: false,
+        follow: false,
+      },
+    },
   }),
   hybridEnergy: createPublicSeoMetadata({
     canonical: '/hybrid-energy',
