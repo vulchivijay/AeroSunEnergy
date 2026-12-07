@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Explore our solar, wind, and hybrid energy services',
+  title: 'Explore our solar, wind, and hybrid energy services | AeroSun Energy Private Limited',
   description:
-    'Explore renewable energy services for solar, wind, and hybrid projects, including consultation, system design, installation, maintenance, and technical support.',
+    'Explore renewable energy services for solar, wind, and hybrid projects, including consultation, system design, installation, maintenance, and technical support. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     "Free energy",
     "Free electricity",

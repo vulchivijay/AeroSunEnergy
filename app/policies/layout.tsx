@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Review our privacy, cookie, and website policies',
+  title: 'Review our privacy, cookie, and website policies | AeroSun Energy Private Limited',
   description:
-    'Read our privacy, cookie, and website policies to learn how AeroSun Energy handles personal information, analytics, enquiries, and customer data.',
+    'Read our privacy, cookie, and website policies to learn how AeroSun Energy handles personal information, analytics, enquiries, and customer data. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     'AeroSun Energy privacy policy',
     'renewable energy privacy policy',

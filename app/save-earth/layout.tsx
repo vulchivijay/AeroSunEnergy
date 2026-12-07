@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Discover how clean energy can support climate action',
+  title: 'Discover how clean energy can support climate action | AeroSun Energy Private Limited',
   description:
     'Learn how solar, wind, and hybrid renewable energy can reduce emissions and support a cleaner future through practical energy solutions.',
   keywords: [

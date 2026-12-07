@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Explore solar financing and PM Surya Ghar loan options',
+  title: 'Explore solar financing and PM Surya Ghar loan options | AeroSun Energy Private Limited',
   description:
-    'Explore PM Surya Ghar solar loans, rooftop solar financing, eligibility, subsidy details, repayment terms, and application steps. Confirm current offers with your bank.',
+    'Explore PM Surya Ghar solar loans, rooftop solar financing, eligibility, subsidy details, repayment terms, and application steps. Confirm current offers with your bank. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     "Free energy",
     "Free electricity",

@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Refer a friend for solar and earn referral rewards',
+  title: 'Refer a friend for solar and earn referral rewards | AeroSun Energy Private Limited',
   description:
-    'Refer a friend for solar with AeroSun Energy. Learn how to submit a referral, receive a reference code, and review the current incentive terms.',
+    'Refer a friend for solar with AeroSun Energy. Learn how to submit a referral, receive a reference code, and review the current incentive terms. Free energy, Free electricity, and free solar consultation available. Explore our solar calculator and solar loan calculator for your home or business.',
   keywords: [
     'AeroSun Energy referral programme',
     'solar referral programme',
