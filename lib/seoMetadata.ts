@@ -147,10 +147,11 @@ function createPublicSeoMetadata({
   }
 }
 
-const HOME_SEO_TITLE = 'Solar Panels and Renewable Energy in Tirupati | Solar Services | AeroSun Energy'
+const HOME_SEO_TITLE = 'Solar Company in Tirupati | Solar Services | AeroSun Energy'
 const HOME_SEO_DESCRIPTION =
   'Rooftop solar, batteries and hybrid systems for homes, farms and businesses in Tirupati. Get PM Surya Ghar guidance and request a quote from AeroSun Energy.'
 const HOME_SEO_KEYWORDS = [
+  'Solar Company in Tirupati',
   'Solar Panels in Tirupati',
   'Solar Panels and Renewable Energy in Tirupati',
   'Solar Energy Solutions',
@@ -343,6 +344,7 @@ export const pageSeoMetadata = {
     keywords: [
       'about AeroSun Energy',
       'AeroSun Energy company profile',
+      'solar company in Tirupati',
       'Solar Panels and Renewable Energy in Tirupati',
       'renewable energy company in India',
       'solar and wind energy solutions',
