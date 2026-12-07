@@ -1,5 +1,6 @@
 import { Building2, Download, Sun, Tractor, Zap } from "lucide-react";
 import type { Translations } from '@/lib/LocaleContext';
+import { BackToAboutLink } from '@/app/components/pages/about/BackToAboutLink';
 
 function SectionHeading({
   number,
@@ -67,6 +68,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+          <BackToAboutLink label={t.about.backToAbout} />
           <p className="inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/75 px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
             <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {c.hero.badge}

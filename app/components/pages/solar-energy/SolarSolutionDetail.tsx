@@ -60,6 +60,13 @@ export function SolarSolutionDetail({
           </div>
 
           <div className="mx-auto flex min-h-[520px] max-w-7xl flex-col px-4 py-12 sm:min-h-[580px] sm:px-6 sm:py-16 lg:px-10">
+            <Link
+              href="/solar-energy"
+              className="mb-6 flex w-fit items-center gap-2 text-sm font-semibold text-white/90 transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            >
+              <ArrowUpRight className="h-4 w-4 rotate-[-135deg]" aria-hidden="true" />
+              {labels.backToOverview}
+            </Link>
             <div className="flex flex-1 items-center">
               <div className="max-w-4xl">
                 <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
@@ -74,13 +81,6 @@ export function SolarSolutionDetail({
                 </p>
               </div>
             </div>
-            <Link
-              href="/solar-energy"
-              className="mt-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm text-white/90 transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-            >
-              <ArrowUpRight className="h-4 w-4 rotate-[-135deg]" aria-hidden="true" />
-              {labels.backToOverview}
-            </Link>
           </div>
         </header>
 

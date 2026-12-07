@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { Translations } from '@/lib/LocaleContext'
+import { BackToAboutLink } from '@/app/components/pages/about/BackToAboutLink'
 
 export function ResearchPageSections({ t }: { t: Translations }) {
   const research = t.about.companyProfile
@@ -12,6 +13,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
+          <BackToAboutLink label={t.about.backToAbout} />
           <p className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/75 px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.innovationEyebrow}
