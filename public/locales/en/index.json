@@ -10038,6 +10038,7 @@
     "saving": "Saving submission…",
     "success": "Your request has been saved.",
     "error": "We couldn’t save your submission. Check your connection and try again.",
+    "duplicate": "This email address and mobile number have already been used for a submission.",
     "referenceLabel": "Submission reference"
   },
   "footer": {

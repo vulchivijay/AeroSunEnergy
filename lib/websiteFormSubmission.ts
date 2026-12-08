@@ -13,6 +13,10 @@ type SubmissionResponse = {
   referenceCode: string
 }
 
+export function isDuplicateSubmissionError(error: unknown): boolean {
+  return error instanceof Error && error.message === 'duplicate_submission'
+}
+
 function isSubmissionResponse(value: unknown): value is SubmissionResponse {
   return (
     typeof value === 'object' &&
@@ -46,6 +50,14 @@ export async function submitWebsiteForm(
   }
 
   if (!response.ok || !isSubmissionResponse(result)) {
+    if (
+      typeof result === 'object' &&
+      result !== null &&
+      'error' in result &&
+      result.error === 'duplicate_submission'
+    ) {
+      throw new Error('duplicate_submission')
+    }
     throw new Error('The form submission could not be saved.')
   }
 

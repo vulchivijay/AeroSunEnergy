@@ -1,8 +1,8 @@
 export const COLLECTIONS = {
   users: 'users',
   sessions: 'sessions',
+  submissionIdentities: 'submission_identities',
   referrals: 'referrals',
-  submissions: 'submissions',
   contactSubmissions: 'contact_submissions',
   newsletterSubmissions: 'newsletter_submissions',
   solarAssessmentSubmissions: 'solar_assessment_submissions',

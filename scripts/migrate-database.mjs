@@ -17,7 +17,8 @@ const collectionRenames = [
   ['auth_users', 'users'],
   ['auth_sessions', 'sessions'],
   ['solar_referrals', 'referrals'],
-  ['website_form_submissions', 'submissions'],
+  ['website_form_submissions', 'contact_submissions'],
+  ['submissions', 'contact_submissions'],
   ['energy_savings_report_bills.files', 'report_bills.files'],
   ['energy_savings_report_bills.chunks', 'report_bills.chunks'],
 ]
@@ -48,13 +49,13 @@ async function ensureIndexes(database) {
       { status: 1, created_at: -1 },
       { name: 'ix_solar_referrals_status_created_at' },
     ),
-    database.collection('submissions').createIndex(
+    database.collection('contact_submissions').createIndex(
       { reference_code: 1 },
-      { unique: true, name: 'uq_website_form_submissions_reference_code' },
+      { unique: true, name: 'uq_contact_submissions_reference_code' },
     ),
-    database.collection('submissions').createIndex(
-      { form_type: 1, status: 1, created_at: -1 },
-      { name: 'ix_website_form_submissions_type_status_created' },
+    database.collection('contact_submissions').createIndex(
+      { status: 1, created_at: -1 },
+      { name: 'ix_contact_submissions_status_created' },
     ),
     database.collection('report_bills.files').createIndex(
       { filename: 1, uploadDate: 1 },

@@ -5,6 +5,10 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { queueFormNotification } from '@/lib/formSubmissionNotification'
+import {
+  getSubmissionIdentityForForm,
+  saveSubmissionUnlessDuplicate,
+} from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
@@ -343,15 +347,21 @@ async function postSubmission(request: Request) {
   try {
     const now = new Date()
     const database = await getDatabase()
-    await database.collection<WebsiteFormSubmissionDocument>(submissionCollections[formType]).insertOne({
-      _id: new ObjectId(),
-      reference_code: referenceCode,
-      form_type: formType,
-      payload: data,
-      status: 'new',
-      created_at: now,
-      updated_at: now,
-    })
+    const identity = getSubmissionIdentityForForm(formType, data)
+    const saved = await saveSubmissionUnlessDuplicate(database, identity.email, identity.phone, () =>
+      database.collection<WebsiteFormSubmissionDocument>(submissionCollections[formType]).insertOne({
+        _id: new ObjectId(),
+        reference_code: referenceCode,
+        form_type: formType,
+        payload: data,
+        status: 'new',
+        created_at: now,
+        updated_at: now,
+      }),
+    )
+    if (saved.duplicate) {
+      return jsonResponse({ error: 'duplicate_submission' }, 409)
+    }
 
     try {
       await queueFormNotification(database, formType, referenceCode, data, now)

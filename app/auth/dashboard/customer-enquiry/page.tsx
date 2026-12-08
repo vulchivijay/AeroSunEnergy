@@ -3,7 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { useLocale } from "@/lib/LocaleContext";
 import { FormDataNotice } from "@/app/components/forms/FormDataNotice";
-import { submitWebsiteForm } from "@/lib/websiteFormSubmission";
+import { isDuplicateSubmissionError, submitWebsiteForm } from "@/lib/websiteFormSubmission";
 import { useToast } from "@/app/components/ui/ToastContext";
 import {
   CustomerEnquiryTextField as TextField,
@@ -52,8 +52,8 @@ export default function CustomerEnquiryPage() {
       const referenceCode = await submitWebsiteForm("customer_enquiry", submissionData);
 
       toast.success(`${page.feedback} ${t.formSubmission.referenceLabel}: ${referenceCode}`);
-    } catch {
-      toast.error(t.formSubmission.error);
+    } catch (error) {
+      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error);
     } finally {
       setIsSubmitting(false);
     }

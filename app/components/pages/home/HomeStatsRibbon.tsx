@@ -6,7 +6,7 @@ import { BadgeCheck, FileText, HardHat, UsersRound, Zap } from 'lucide-react'
 async function getQuotationCounts(): Promise<{ requested: number; inProgress: number }> {
   try {
     const database = await getDatabase()
-    const quotations = database.collection(COLLECTIONS.submissions)
+    const quotations = database.collection(COLLECTIONS.contactSubmissions)
     const [requested, inProgress] = await Promise.all([
       quotations.countDocuments(),
       quotations.countDocuments({

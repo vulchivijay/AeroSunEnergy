@@ -5,6 +5,7 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { queueFormNotification } from '@/lib/formSubmissionNotification'
+import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 import { electricityBillOptions, financingOptions, indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
 
@@ -105,15 +106,20 @@ async function postContact(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.contactSubmissions).insertOne({
-      _id: new ObjectId(),
-      reference_code: referenceCode,
-      form_type: 'contact',
-      payload,
-      status: 'new',
-      created_at: now,
-      updated_at: now,
-    })
+    const saved = await saveSubmissionUnlessDuplicate(database, payload.email, payload.phone, () =>
+      database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.contactSubmissions).insertOne({
+        _id: new ObjectId(),
+        reference_code: referenceCode,
+        form_type: 'contact',
+        payload,
+        status: 'new',
+        created_at: now,
+        updated_at: now,
+      }),
+    )
+    if (saved.duplicate) {
+      return jsonResponse({ error: 'duplicate_submission' }, 409)
+    }
 
     try {
       await queueFormNotification(database, 'contact', referenceCode, payload, now)

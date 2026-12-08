@@ -47,7 +47,7 @@ export function DashboardCollectionOverview({
           </p>
         </div>
         <div className="flex flex-wrap items-end gap-3">
-          {activeCollection === COLLECTIONS.submissions && (
+          {activeCollection === COLLECTIONS.contactSubmissions && (
             <label className="grid gap-1.5 uppercase text-slate-500 text-xs sm:text-sm font-semibold tracking-normal leading-5">
               Filter by form
               <select

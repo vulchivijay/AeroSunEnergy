@@ -17,7 +17,7 @@ function isSubmissionResult(value: unknown): value is SubmissionResult {
 }
 
 export function EnergySavingsReportRequestForm({ content }: { content: ReportContent }) {
-  const { browserLanguage, location, locationError, requestLocation } = useLocale()
+  const { t, browserLanguage, location, locationError, requestLocation } = useLocale()
   const nameId = useId()
   const companyId = useId()
   const phoneId = useId()
@@ -94,6 +94,7 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
           const knownErrors: Record<string, string> = {
             bill_required: content.billRequiredError,
             bill_too_large: content.fileSizeError,
+            duplicate_submission: t.formSubmission.duplicate,
             invalid_form_fields: content.invalidFieldsError,
             request_too_large: content.fileSizeError,
             unsupported_bill_type: content.fileTypeError,

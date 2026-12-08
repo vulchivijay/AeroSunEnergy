@@ -20,6 +20,7 @@ export type CollectionsResponse = {
 
 export const formTypeOptions = [
   ["all", "All form types"],
+  ["contact", "Contact"],
   ["newsletter", "Newsletter"],
   ["solar_assessment", "Solar assessment"],
   ["customer_enquiry", "Customer enquiry"],
@@ -46,7 +47,6 @@ const formSubmissionFields: Record<string, string[]> = {
 
 const collectionIcons: Record<string, LucideIcon> = {
   [COLLECTIONS.users]: Users,
-  [COLLECTIONS.submissions]: MailPlus,
   [COLLECTIONS.contactSubmissions]: MailPlus,
   [COLLECTIONS.newsletterSubmissions]: MailPlus,
   [COLLECTIONS.solarAssessmentSubmissions]: MailPlus,
@@ -61,7 +61,6 @@ const collectionIcons: Record<string, LucideIcon> = {
 };
 
 export const submissionCollectionNames: ReadonlySet<string> = new Set([
-  COLLECTIONS.submissions,
   COLLECTIONS.contactSubmissions,
   COLLECTIONS.newsletterSubmissions,
   COLLECTIONS.solarAssessmentSubmissions,
@@ -177,7 +176,6 @@ export function renderSubmissionDetails(
 }
 
 export function formatCollectionName(collection: string): string {
-  if (collection === COLLECTIONS.submissions) return "Form submissions";
   if (collection === COLLECTIONS.contactSubmissions) return "Contact submissions";
   if (collection === COLLECTIONS.newsletterSubmissions) return "Newsletter submissions";
   if (collection === COLLECTIONS.solarAssessmentSubmissions) return "Solar assessment submissions";

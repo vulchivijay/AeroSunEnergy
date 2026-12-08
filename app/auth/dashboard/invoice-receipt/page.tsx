@@ -5,7 +5,7 @@ import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { Card, CardContent } from '@/app/components/ui/Card'
 import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
-import { submitWebsiteForm } from '@/lib/websiteFormSubmission'
+import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
 import { useLocale } from '@/lib/LocaleContext'
 import { SharedFormField } from '@/app/components/forms/SharedFormField'
 import { createBusinessContactSchema } from '@/app/components/forms/businessContactSchema'
@@ -50,8 +50,8 @@ export default function InvoiceReceiptPage() {
     let referenceCode: string
     try {
       referenceCode = await submitWebsiteForm('invoice_receipt', data)
-    } catch {
-      toast.error(t.formSubmission.error)
+    } catch (error) {
+      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error)
       return
     }
 

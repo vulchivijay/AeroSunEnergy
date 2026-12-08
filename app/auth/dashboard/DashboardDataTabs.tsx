@@ -89,8 +89,8 @@ export default function DashboardDataTabs() {
         setRole(result.role)
         setActiveCollection((current) => {
           if (current && result.collections.includes(current)) return current
-          return result.collections.includes(COLLECTIONS.submissions)
-            ? COLLECTIONS.submissions
+          return result.collections.includes(COLLECTIONS.contactSubmissions)
+            ? COLLECTIONS.contactSubmissions
             : result.collections[0] ?? ''
         })
       } catch (loadError) {
@@ -114,7 +114,7 @@ export default function DashboardDataTabs() {
       collection: activeCollection,
       page: String(page),
     })
-    if (activeCollection === COLLECTIONS.submissions && formType !== 'all') {
+    if (activeCollection === COLLECTIONS.contactSubmissions && formType !== 'all') {
       params.set('formType', formType)
     }
 

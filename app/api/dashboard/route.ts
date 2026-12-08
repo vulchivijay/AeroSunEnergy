@@ -167,11 +167,8 @@ async function readJsonBody(request: Request): Promise<ParsedBody> {
 
 async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof getDatabase>>): Promise<string[]> {
   const collections = await database.listCollections({}, { nameOnly: true }).toArray()
-  return [...new Set([
-    ...Object.values(COLLECTIONS),
-    ...collections.map((collection) => collection.name),
-  ])]
-    .filter(collectionNameIsValid)
+  return [...new Set(collections.map((collection) => collection.name))]
+    .filter((name) => collectionNameIsValid(name) && name !== COLLECTIONS.submissionIdentities)
     .sort((left, right) => left.localeCompare(right))
 }
 
@@ -212,11 +209,11 @@ async function getDashboard(request: Request): Promise<Response> {
     }
 
     const formType = searchParams.get('formType')
-    if (formType && (collectionName !== COLLECTIONS.submissions || !formTypes.some((type) => type === formType))) {
+    if (formType && (collectionName !== COLLECTIONS.contactSubmissions || !formTypes.some((type) => type === formType))) {
       return jsonResponse({ error: 'invalid_form_type' }, 400)
     }
 
-    const filter = collectionName === COLLECTIONS.submissions && formType ? { form_type: formType } : {}
+    const filter = collectionName === COLLECTIONS.contactSubmissions && formType ? { form_type: formType } : {}
     const collection = database.collection<Document>(collectionName)
     const total = await collection.countDocuments(filter)
     const pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE))

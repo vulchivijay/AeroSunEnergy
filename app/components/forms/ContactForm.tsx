@@ -28,7 +28,7 @@ import {
   solarNeedOptions,
 } from "@/lib/contactFormOptions";
 import { trackGoogleAdsConversion } from "@/lib/googleAdsConversion";
-import { submitWebsiteForm } from "@/lib/websiteFormSubmission";
+import { isDuplicateSubmissionError, submitWebsiteForm } from "@/lib/websiteFormSubmission";
 
 type ContactFormContent = Translations["contact"]["form"];
 
@@ -89,8 +89,8 @@ export default function ContactForm({
         `${content.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
       );
       form.reset();
-    } catch {
-      toast.error(t.formSubmission.error);
+    } catch (error) {
+      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error);
     } finally {
       setIsSubmitting(false);
     }

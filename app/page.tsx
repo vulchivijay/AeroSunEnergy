@@ -15,6 +15,7 @@ import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon';
 
 export const metadata: Metadata = pageSeoMetadata.home;
+export const revalidate = 0;
 
 export default async function Home() {
   const t = await getRequestTranslations()

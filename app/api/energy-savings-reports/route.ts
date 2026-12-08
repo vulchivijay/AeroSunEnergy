@@ -10,6 +10,7 @@ import {
 } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { queueFormNotification } from '@/lib/formSubmissionNotification'
+import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
@@ -191,29 +192,34 @@ async function postReport(request: Request): Promise<Response> {
   try {
     const database = await getDatabase()
     const bucket = new GridFSBucket(database, { bucketName: BILL_BUCKET_NAME })
-    try {
-      await pipeline(
-        Readable.from([billBytes]),
-        bucket.openUploadStreamWithId(uploadedBillId, `${referenceCode}.${extension}`, {
-          metadata: { referenceCode, contentType: detectedContentType },
-        }),
-      )
-      await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.energySavingsReportSubmissions).insertOne({
-        _id: new ObjectId(),
-        reference_code: referenceCode,
-        form_type: 'energy_savings_report',
-        payload,
-        status: 'new',
-        created_at: receivedAt,
-        updated_at: receivedAt,
-      })
-    } catch (error) {
+    const saved = await saveSubmissionUnlessDuplicate(database, email, phone, async () => {
       try {
-        await bucket.delete(uploadedBillId)
-      } catch (cleanupError) {
-        console.error('Failed to remove an unlinked energy report bill.', getErrorCode(cleanupError))
+        await pipeline(
+          Readable.from([billBytes]),
+          bucket.openUploadStreamWithId(uploadedBillId, `${referenceCode}.${extension}`, {
+            metadata: { referenceCode, contentType: detectedContentType },
+          }),
+        )
+        await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.energySavingsReportSubmissions).insertOne({
+          _id: new ObjectId(),
+          reference_code: referenceCode,
+          form_type: 'energy_savings_report',
+          payload,
+          status: 'new',
+          created_at: receivedAt,
+          updated_at: receivedAt,
+        })
+      } catch (error) {
+        try {
+          await bucket.delete(uploadedBillId)
+        } catch (cleanupError) {
+          console.error('Failed to remove an unlinked energy report bill.', getErrorCode(cleanupError))
+        }
+        throw error
       }
-      throw error
+    })
+    if (saved.duplicate) {
+      return jsonResponse({ error: 'duplicate_submission' }, 409)
     }
 
     try {
