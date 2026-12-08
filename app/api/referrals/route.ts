@@ -4,7 +4,7 @@ import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { queueFormNotification } from '@/lib/formSubmissionNotification'
+import { sendFormNotification } from '@/lib/formSubmissionNotification'
 import { createIndianMobileSchema } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
@@ -147,8 +147,7 @@ async function postReferral(request: Request) {
     })
 
     try {
-      await queueFormNotification(
-        database,
+      await sendFormNotification(
         'referral',
         referenceCode,
         {
@@ -164,7 +163,7 @@ async function postReferral(request: Request) {
       )
     } catch (error) {
       console.error(
-        'Referral was saved, but its email notification could not be queued.',
+        'Referral was saved, but its email notification could not be sent.',
         getErrorCode(error),
       )
       return jsonResponse(

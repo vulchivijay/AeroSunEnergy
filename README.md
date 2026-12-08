@@ -171,7 +171,18 @@ _MONGODB_URI=FIRESTORE_MONGODB_COMPATIBLE_CONNECTION_STRING
 _MONGODB_DB=aerosunenergy-db
 ```
 
-Use the exact connection string and authentication options shown for the Firestore MongoDB-compatible endpoint. The app and email queue use the `aerosunenergy-db` database. Do not add `NEXT_PUBLIC_` to these server-only variables.
+Use the exact connection string and authentication options shown for the Firestore MongoDB-compatible endpoint. Do not add `NEXT_PUBLIC_` to these server-only variables.
+
+Configure SMTP delivery using server-side environment variables (store `SMTP_PASS` in Secret Manager):
+
+```text
+SMTP_HOST=your-smtp-host
+SMTP_PORT=587
+SMTP_USER=customercare@aerosunenergy.in
+SMTP_PASS=SMTP_PASSWORD
+```
+
+Port `465` uses TLS; other ports use STARTTLS when supported by the SMTP server. Outgoing mail is sent directly through SMTP from `customercare@aerosunenergy.in`; no Trigger Email extension is required. The SMTP account/provider must authorize that sender address.
 
 The collection rename is a one-time migration. Before the first deployment that uses the renamed collections, pause application writes and run the verified, resumable migration:
 
@@ -184,7 +195,7 @@ The migration preserves document IDs and data while moving `auth_users` to `user
 Contact form submissions are stored in `contact_submissions` with their form values in the `payload` document, including the solar need, state, monthly electricity-bill range, and optional financing interest alongside the customer's contact details.
 Forms that collect both an email address and mobile number reject a repeated normalized pair across submission types. An internal `submission_identities` collection stores the pair under a unique index to prevent concurrent duplicates; it is hidden from the dashboard, and existing submissions are checked before a new pair is reserved.
 
-After a successful form or referral save, the server writes an email request to `aerosunenergy-db.mail` through the same server-side Firestore MongoDB-compatible connection. Configure the Trigger Email extension to watch the `mail` collection in the `aerosunenergy-db` database and configure its SMTP settings to allow `customercare@aerosunenergy.in` as the sender. Queued emails use `customercare@aerosunenergy.in` as the from address. Form notifications go to `customercare@aerosunenergy.in` and include submitted details, except banking and signature fields. If the form is stored but its email request cannot be queued, the API reports `email_notification_unavailable` and includes the submission reference.
+After a successful form or referral save, the server sends an email through the configured SMTP server. Form notifications go to `customercare@aerosunenergy.in` and include submitted details, except banking and signature fields. If the form is stored but email delivery fails, the API reports `email_notification_unavailable` and includes the submission reference.
 
 New accounts are created in the `users` collection with `approved: false` and `role: "monitor"`. They cannot sign in until an administrator or operator sets `approved: true` and chooses `role: "monitor"` or `"operator"` in Firestore. Only an admin can assign the `"admin"` role. Set `approved: false` to suspend sign-in. Admins can read and manage visible collections; operators can read visible collections, manage business records, and approve/assign monitor or operator roles; monitors are read-only. The `sessions` collection is intentionally hidden from the dashboard. Credential and token fields are always redacted from dashboard output. Existing accounts without `approved: true` remain unapproved until reviewed.
 

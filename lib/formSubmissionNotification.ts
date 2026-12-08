@@ -1,14 +1,21 @@
-import type { Db } from 'mongodb'
+import nodemailer from 'nodemailer'
 import type { WebsiteFormType } from './websiteFormSubmission'
 import type { WebsiteFormSubmissionValue } from './auth/database'
-import { COLLECTIONS } from './auth/collections'
 
 type NotificationFormType = WebsiteFormType | 'referral' | 'energy_savings_report'
 
 const NOTIFICATION_EMAIL = 'customercare@aerosunenergy.in'
 const MAIL_FROM_ADDRESS = 'customercare@aerosunenergy.in'
-const EMAIL_QUEUE_DATABASE = 'aerosunenergy-db'
-const EMAIL_QUEUE_COLLECTION = COLLECTIONS.mail
+
+class SmtpConfigurationError extends Error {
+  readonly code: string
+
+  constructor(code: string, message: string) {
+    super(message)
+    this.name = 'SmtpConfigurationError'
+    this.code = code
+  }
+}
 
 function formatFieldName(field: string): string {
   return field
@@ -23,32 +30,47 @@ function formatFieldValue(value: WebsiteFormSubmissionValue): string {
   return String(value)
 }
 
-function assertEmailQueueDatabase(database: Db): void {
-  if (database.databaseName !== EMAIL_QUEUE_DATABASE) {
-    const error = new Error(
-      `Email notifications require the ${EMAIL_QUEUE_DATABASE} Firestore database.`,
+function createSmtpTransport() {
+  const host = process.env.SMTP_HOST?.trim()
+  const user = process.env.SMTP_USER?.trim()
+  const password = process.env.SMTP_PASS
+  const port = Number(process.env.SMTP_PORT ?? '587')
+
+  if (!host || !user || !password) {
+    throw new SmtpConfigurationError(
+      'SMTP_CONFIG_MISSING',
+      'SMTP_HOST, SMTP_USER, and SMTP_PASS must be configured.',
     )
-    error.name = 'EmailQueueDatabaseMismatchError'
-    throw error
   }
+  if (!Number.isInteger(port) || port < 1 || port > 65_535) {
+    throw new SmtpConfigurationError(
+      'SMTP_PORT_INVALID',
+      'SMTP_PORT must be an integer between 1 and 65535.',
+    )
+  }
+
+  return nodemailer.createTransport({
+    host,
+    port,
+    secure: port === 465,
+    auth: { user, pass: password },
+  })
 }
 
-export async function queueCustomMail(
-  database: Db,
+export async function sendCustomMail(
   to: string,
   subject: string,
   text: string,
 ): Promise<void> {
-  assertEmailQueueDatabase(database)
-  await database.collection(EMAIL_QUEUE_COLLECTION).insertOne({
-    to,
+  await createSmtpTransport().sendMail({
     from: MAIL_FROM_ADDRESS,
-    message: { subject, text },
+    to,
+    subject,
+    text,
   })
 }
 
-export async function queueFormNotification(
-  database: Db,
+export async function sendFormNotification(
   formType: NotificationFormType,
   referenceCode: string,
   details: Record<string, WebsiteFormSubmissionValue>,
@@ -59,8 +81,7 @@ export async function queueFormNotification(
     .filter(([field]) => !/(bank|account|ifsc|signature|seal)/i.test(field))
     .map(([field, value]) => `${formatFieldName(field)}: ${formatFieldValue(value)}`)
 
-  await queueCustomMail(
-    database,
+  await sendCustomMail(
     NOTIFICATION_EMAIL,
     `New website form submission: ${formLabel} (${referenceCode})`,
     [

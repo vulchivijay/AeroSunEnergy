@@ -4,7 +4,7 @@ import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { queueFormNotification } from '@/lib/formSubmissionNotification'
+import { sendFormNotification } from '@/lib/formSubmissionNotification'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 import { electricityBillOptions, financingOptions, indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
@@ -122,10 +122,10 @@ async function postContact(request: Request): Promise<Response> {
     }
 
     try {
-      await queueFormNotification(database, 'contact', referenceCode, payload, now)
+      await sendFormNotification('contact', referenceCode, payload, now)
     } catch (error) {
       console.error(
-        'Contact form was saved, but its email notification could not be queued.',
+        'Contact form was saved, but its email notification could not be sent.',
         getErrorCode(error),
       )
       return jsonResponse(

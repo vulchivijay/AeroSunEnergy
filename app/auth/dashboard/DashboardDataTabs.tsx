@@ -224,9 +224,9 @@ export default function DashboardDataTabs() {
       if (!response.ok) throw new Error(await getApiError(response))
       setReplyingEmailId(null)
       setReplyMessage('')
-      toast.success('Email queued for delivery.')
+      toast.success('Email sent to the mail server.')
     } catch (sendError) {
-      toast.error(sendError instanceof Error ? sendError.message : 'The email could not be queued.')
+      toast.error(sendError instanceof Error ? sendError.message : 'The email could not be sent.')
     } finally {
       setSendingEmailId(null)
     }

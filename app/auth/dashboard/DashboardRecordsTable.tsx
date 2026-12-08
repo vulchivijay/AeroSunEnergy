@@ -198,7 +198,7 @@ export function DashboardRecordsTable({
                             disabled={!replyMessage.trim() || sendingEmailId === id}
                             className="min-h-10 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 disabled:cursor-not-allowed disabled:opacity-50"
                           >
-                            {sendingEmailId === id ? "Queueing…" : "Send"}
+                            {sendingEmailId === id ? "Sending…" : "Send"}
                           </button>
                         </form>
                       </td>

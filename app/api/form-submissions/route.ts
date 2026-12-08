@@ -4,7 +4,7 @@ import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { queueFormNotification } from '@/lib/formSubmissionNotification'
+import { sendFormNotification } from '@/lib/formSubmissionNotification'
 import {
   getSubmissionIdentityForForm,
   saveSubmissionUnlessDuplicate,
@@ -364,10 +364,10 @@ async function postSubmission(request: Request) {
     }
 
     try {
-      await queueFormNotification(database, formType, referenceCode, data, now)
+      await sendFormNotification(formType, referenceCode, data, now)
     } catch (error) {
       console.error(
-        'Website form was saved, but its email notification could not be queued.',
+        'Website form was saved, but its email notification could not be sent.',
         getErrorCode(error),
       )
       return jsonResponse(

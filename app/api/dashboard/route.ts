@@ -3,7 +3,7 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { getSessionToken, getSessionUser } from '@/lib/auth/session'
-import { queueCustomMail } from '@/lib/formSubmissionNotification'
+import { sendCustomMail } from '@/lib/formSubmissionNotification'
 import { isValidEmailAddress } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
@@ -296,6 +296,7 @@ async function sendContactSubmissionReply(
     return jsonResponse({ error: 'invalid_request_body' }, 400)
   }
 
+  let to: string
   try {
     const database = await getDatabase()
     const submission = await database
@@ -307,23 +308,27 @@ async function sendContactSubmissionReply(
     if (!submission) return jsonResponse({ error: 'record_not_found' }, 404)
 
     const payload = submission.payload
-    const to = isRecord(payload) && typeof payload.email === 'string'
+    to = isRecord(payload) && typeof payload.email === 'string'
       ? payload.email.trim()
       : ''
     if (!isValidEmailAddress(to)) {
       return jsonResponse({ error: 'recipient_email_unavailable' }, 409)
     }
+  } catch (error) {
+    console.error('Contact submission reply recipient lookup failed.', { code: getErrorCode(error) })
+    return jsonResponse({ error: 'service_unavailable' }, 503)
+  }
 
-    await queueCustomMail(
-      database,
+  try {
+    await sendCustomMail(
       to,
       'Response to your AeroSun Energy enquiry',
       message.trim(),
     )
-    return jsonResponse({ queued: true }, 201)
+    return jsonResponse({ sent: true }, 201)
   } catch (error) {
-    console.error('Contact submission reply could not be queued.', { code: getErrorCode(error) })
-    return jsonResponse({ error: 'service_unavailable' }, 503)
+    console.error('Contact submission reply could not be sent.', { code: getErrorCode(error) })
+    return jsonResponse({ error: 'email_delivery_unavailable' }, 503)
   }
 }
 
