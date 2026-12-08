@@ -139,8 +139,8 @@ The production build runs as a Next.js server so authentication and form API rou
 To enable the Google index verification step, set these environment variables before running the build:
 
 ```bash
-GOOGLE_CUSTOM_SEARCH_API_KEY=your_google_api_key
-GOOGLE_CUSTOM_SEARCH_CX=your_programmable_search_engine_id
+_GOOGLE_CUSTOM_SEARCH_API_KEY=your_google_api_key
+_GOOGLE_CUSTOM_SEARCH_CX=your_programmable_search_engine_id
 ```
 
 GTM and Analytics IDs are read during the build for prerendered pages. Set the required IDs in the build environment (or `.env`) before `npm run build`; the prebuild report lists each recognized variable separately. After cookie consent, the app loads GTM with `afterInteractive` when a container ID is configured; direct Google tags are used only as a fallback when GTM is not configured. This avoids loading the same destinations through both methods.

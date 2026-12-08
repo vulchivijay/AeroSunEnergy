@@ -53,14 +53,14 @@ async function submitIndexNow() {
 }
 
 async function checkGoogleIndex() {
-  const apiKey = process.env.GOOGLE_CUSTOM_SEARCH_API_KEY;
-  const searchEngineId = process.env.GOOGLE_CUSTOM_SEARCH_CX;
+  const apiKey = process.env._GOOGLE_CUSTOM_SEARCH_API_KEY;
+  const searchEngineId = process.env._GOOGLE_CUSTOM_SEARCH_CX;
 
   if (!apiKey || !searchEngineId) {
     return {
       status: 'skipped',
       details:
-        'Set GOOGLE_CUSTOM_SEARCH_API_KEY and GOOGLE_CUSTOM_SEARCH_CX to enable Google index verification.',
+        'Set _GOOGLE_CUSTOM_SEARCH_API_KEY and _GOOGLE_CUSTOM_SEARCH_CX to enable Google index verification.',
     };
   }
 

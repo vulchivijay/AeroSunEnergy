@@ -18,17 +18,15 @@ import { HomeSiteSearch } from '@/app/components/pages/home/HomeSiteSearch'
 export const metadata: Metadata = pageSeoMetadata.home;
 export const revalidate = 0;
 
-function getGoogleCustomSearchCx(): string {
-  const cx = process.env._GOOGLE_CUSTOM_SEARCH_CX
-  if (!cx) {
-    throw new Error('Missing required environment variable: _GOOGLE_CUSTOM_SEARCH_CX')
-  }
-  return cx
-}
-
 export default async function Home() {
   const t = await getRequestTranslations()
-  const googleCustomSearchCx = getGoogleCustomSearchCx()
+  const googleCustomSearchCx = process.env.__GOOGLE_CUSTOM_SEARCH_CX?.trim()
+
+  if (!googleCustomSearchCx) {
+    console.error(
+      'Homepage site search is disabled: configure __GOOGLE_CUSTOM_SEARCH_CX in the server environment to enable it.'
+    )
+  }
 
   return (
     <main>
@@ -37,9 +35,11 @@ export default async function Home() {
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <div id="home-hero-section" className="relative">
-        <div className="sticky top-[5.5rem] z-[55] -mb-11 flex h-11 justify-end px-4 lg:top-32">
-          <HomeSiteSearch cx={googleCustomSearchCx} />
-        </div>
+        {googleCustomSearchCx && (
+          <div className="sticky top-[5.5rem] z-[55] -mb-11 flex h-11 justify-end px-4 lg:top-32">
+            <HomeSiteSearch cx={googleCustomSearchCx} />
+          </div>
+        )}
         <HomeHeroSections t={t} />
       </div>
       <HomeSolarStorySections t={t} />
