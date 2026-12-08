@@ -111,8 +111,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/terms-conditions',
-        destination: '/auth/dashboard/terms-conditions',
+        source: '/auth/dashboard/terms-conditions',
+        destination: '/terms-conditions',
         permanent: true,
       },
       {
@@ -121,13 +121,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/customer-agreement',
-        destination: '/auth/dashboard/customer-agreement',
+        source: '/auth/dashboard/customer-agreement',
+        destination: '/customer-agreement',
         permanent: true,
       },
       {
-        source: '/installation-checklist',
-        destination: '/auth/dashboard/installation-checklist',
+        source: '/auth/dashboard/installation-checklist',
+        destination: '/installation-checklist',
         permanent: true,
       },
       {
@@ -141,8 +141,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/warranty-policy',
-        destination: '/auth/dashboard/warranty-policy',
+        source: '/auth/dashboard/warranty-policy',
+        destination: '/warranty-policy',
         permanent: true,
       },
       {
@@ -151,8 +151,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/research-development',
-        destination: '/auth/dashboard/research-development',
+        source: '/auth/dashboard/research-development',
+        destination: '/research-development',
         permanent: true,
       },
       {

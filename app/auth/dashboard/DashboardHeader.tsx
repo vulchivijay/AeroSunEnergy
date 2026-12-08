@@ -39,15 +39,15 @@ const dashboardGroups = [
     label: 'CUSTOMERS',
     links: [
       { key: 'customerEnquiry', href: '/auth/dashboard/customer-enquiry', icon: Users },
-      { key: 'customerAgreement', href: '/auth/dashboard/customer-agreement', icon: Handshake },
+      { key: 'customerAgreement', href: '/customer-agreement', icon: Handshake },
     ],
   },
   {
     label: 'OPERATIONS',
     links: [
-      { key: 'installationChecklist', href: '/auth/dashboard/installation-checklist', icon: ClipboardCheck },
+      { key: 'installationChecklist', href: '/installation-checklist', icon: ClipboardCheck },
       { key: 'tracker', href: '/auth/dashboard/nintydays-tracker', icon: CalendarDays },
-      { key: 'researchDevelopment', href: '/auth/dashboard/research-development', icon: FlaskConical },
+      { key: 'researchDevelopment', href: '/research-development', icon: FlaskConical },
     ],
   },
   {
@@ -55,8 +55,8 @@ const dashboardGroups = [
     links: [
       { key: 'invoiceReceipt', href: '/auth/dashboard/invoice-receipt', icon: Receipt },
       { key: 'purchaseOrder', href: '/auth/dashboard/purchase-order', icon: ShoppingCart },
-      { key: 'warrantyPolicy', href: '/auth/dashboard/warranty-policy', icon: ShieldCheck },
-      { key: 'termsConditions', href: '/auth/dashboard/terms-conditions', icon: FileText },
+      { key: 'warrantyPolicy', href: '/warranty-policy', icon: ShieldCheck },
+      { key: 'termsConditions', href: '/terms-conditions', icon: FileText },
     ],
   },
 ] as const
