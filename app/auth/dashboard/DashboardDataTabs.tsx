@@ -43,6 +43,9 @@ export default function DashboardDataTabs() {
   const [showCreateForm, setShowCreateForm] = useState(false)
   const [createJson, setCreateJson] = useState('{\n  \n}')
   const [editingId, setEditingId] = useState<string | null>(null)
+  const [replyingEmailId, setReplyingEmailId] = useState<string | null>(null)
+  const [replyMessage, setReplyMessage] = useState('')
+  const [sendingEmailId, setSendingEmailId] = useState<string | null>(null)
   const [editJson, setEditJson] = useState('')
   const [savingRecord, setSavingRecord] = useState(false)
 
@@ -51,6 +54,8 @@ export default function DashboardDataTabs() {
     setPage(1)
     setFormType('all')
     setEditingId(null)
+    setReplyingEmailId(null)
+    setReplyMessage('')
   }, [])
 
   useEffect(() => {
@@ -153,6 +158,9 @@ export default function DashboardDataTabs() {
     ((role === 'admin' || role === 'operator') && !isAccountCollection)
   const canCreateRecords = (role === 'admin' || role === 'operator') && !isAccountCollection
   const canDeleteRecords = role === 'admin' || (role === 'operator' && !isAccountCollection)
+  const canSendEmail =
+    activeCollection === COLLECTIONS.contactSubmissions &&
+    (role === 'admin' || role === 'operator')
   const hasUserAccessControls =
     activeCollection === COLLECTIONS.users && (role === 'admin' || role === 'operator')
   const hasActions = canEditRecords || canDeleteRecords || hasUserAccessControls
@@ -186,6 +194,41 @@ export default function DashboardDataTabs() {
       toast.error(saveError instanceof Error ? saveError.message : 'The record could not be saved.')
     } finally {
       setSavingRecord(false)
+    }
+  }
+
+  function toggleEmailReply(row: Record<string, unknown>, id: string) {
+    const payload = isRecord(row.payload) ? row.payload : null
+    if (typeof payload?.email !== 'string' || !payload.email.trim()) {
+      toast.error('This contact submission has no recipient email address.')
+      return
+    }
+
+    setEditingId(null)
+    setReplyingEmailId(replyingEmailId === id ? null : id)
+    setReplyMessage('')
+  }
+
+  async function sendContactReply(event: FormEvent<HTMLFormElement>, id: string) {
+    event.preventDefault()
+    const message = replyMessage.trim()
+    if (!message) return
+
+    setSendingEmailId(id)
+    try {
+      const response = await fetch('/api/dashboard', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'send_contact_reply', id, message }),
+      })
+      if (!response.ok) throw new Error(await getApiError(response))
+      setReplyingEmailId(null)
+      setReplyMessage('')
+      toast.success('Email queued for delivery.')
+    } catch (sendError) {
+      toast.error(sendError instanceof Error ? sendError.message : 'The email could not be queued.')
+    } finally {
+      setSendingEmailId(null)
     }
   }
 
@@ -266,11 +309,15 @@ export default function DashboardDataTabs() {
             columns={columns}
             isFormSubmissions={isFormSubmissions}
             hasActions={hasActions}
+            canSendEmail={canSendEmail}
             canEditRecords={canEditRecords}
             canDeleteRecords={canDeleteRecords}
             hasUserAccessControls={hasUserAccessControls}
             role={role}
             editingId={editingId}
+            replyingEmailId={replyingEmailId}
+            replyMessage={replyMessage}
+            sendingEmailId={sendingEmailId}
             editJson={editJson}
             savingRecord={savingRecord}
             pageCount={pageCount}
@@ -296,8 +343,13 @@ export default function DashboardDataTabs() {
             }
             onToggleEdit={(row, id, isEditing) => {
               setEditingId(isEditing ? null : id)
+              setReplyingEmailId(null)
+              setReplyMessage('')
               setEditJson(editableJson(row))
             }}
+            onToggleEmailReply={toggleEmailReply}
+            onReplyMessageChange={setReplyMessage}
+            onSendEmail={(event, id) => void sendContactReply(event, id)}
             onDeleteRecord={(id) => void deleteRecord(id)}
             onEditJsonChange={setEditJson}
             onSaveRecord={(event, mode, id) => void submitRecord(event, mode, id)}

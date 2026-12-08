@@ -3,6 +3,8 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { getSessionToken, getSessionUser } from '@/lib/auth/session'
+import { queueCustomMail } from '@/lib/formSubmissionNotification'
+import { isValidEmailAddress } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
 
@@ -245,6 +247,10 @@ async function createDashboardRecord(request: Request): Promise<Response> {
 
   const parsed = await readJsonBody(request)
   if ('response' in parsed) return parsed.response
+  if (parsed.value.action === 'send_contact_reply') {
+    return sendContactSubmissionReply(parsed.value, access.role)
+  }
+
   const { collection: collectionName, document } = parsed.value
   if (typeof collectionName !== 'string' || !collectionNameIsValid(collectionName) || !isRecord(document)) {
     return jsonResponse({ error: 'invalid_request_body' }, 400)
@@ -267,6 +273,56 @@ async function createDashboardRecord(request: Request): Promise<Response> {
     return jsonResponse({ id: result.insertedId.toString() }, 201)
   } catch (error) {
     console.error('Dashboard record creation failed.', { collection: collectionName, code: getErrorCode(error) })
+    return jsonResponse({ error: 'service_unavailable' }, 503)
+  }
+}
+
+async function sendContactSubmissionReply(
+  value: Record<string, unknown>,
+  role: DashboardRole,
+): Promise<Response> {
+  if (!collectionIsWritable(role, COLLECTIONS.mail)) {
+    return jsonResponse({ error: 'forbidden' }, 403)
+  }
+
+  const { id, message } = value
+  if (
+    typeof id !== 'string' ||
+    !/^[a-f\d]{24}$/i.test(id) ||
+    typeof message !== 'string' ||
+    !message.trim() ||
+    message.length > 10_000
+  ) {
+    return jsonResponse({ error: 'invalid_request_body' }, 400)
+  }
+
+  try {
+    const database = await getDatabase()
+    const submission = await database
+      .collection<Document>(COLLECTIONS.contactSubmissions)
+      .findOne(
+        { _id: new ObjectId(id) },
+        { projection: { 'payload.email': 1 } },
+      )
+    if (!submission) return jsonResponse({ error: 'record_not_found' }, 404)
+
+    const payload = submission.payload
+    const to = isRecord(payload) && typeof payload.email === 'string'
+      ? payload.email.trim()
+      : ''
+    if (!isValidEmailAddress(to)) {
+      return jsonResponse({ error: 'recipient_email_unavailable' }, 409)
+    }
+
+    await queueCustomMail(
+      database,
+      to,
+      'Response to your AeroSun Energy enquiry',
+      message.trim(),
+    )
+    return jsonResponse({ queued: true }, 201)
+  } catch (error) {
+    console.error('Contact submission reply could not be queued.', { code: getErrorCode(error) })
     return jsonResponse({ error: 'service_unavailable' }, 503)
   }
 }
