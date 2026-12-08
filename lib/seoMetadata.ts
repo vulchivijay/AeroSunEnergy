@@ -147,7 +147,7 @@ function createPublicSeoMetadata({
   }
 }
 
-const HOME_SEO_TITLE = 'Solar Panels and Renewable Energy in Tirupati | Solar Panels and Renewable Energy Services | AeroSun Energy'
+const HOME_SEO_TITLE = 'Solar Panels in Tirupati - Renewable Energy in Tirupati - Solar Panels Services in Tirupati - Renewable Energy Services in Tirupati | AeroSun Energy'
 const HOME_SEO_DESCRIPTION =
   'Rooftop solar, batteries and hybrid systems for homes, farms and businesses in Tirupati. Get PM Surya Ghar guidance and request a quote from AeroSun Energy.'
 const HOME_SEO_KEYWORDS = [
@@ -160,7 +160,7 @@ const HOME_SEO_KEYWORDS = [
   'Residential Solar Systems',
   'Commercial Solar Installation',
   'Industrial Solar Solutions',
-  'Solar EPC Company',
+  'Solar EPC Service',
   'Renewable Energy',
   'Clean Energy Solutions',
   'Solar Wind Hybrid System',
@@ -203,7 +203,7 @@ export const pageSeoMetadata = {
       'Commercial Solar Installation',
       'Commercial Rooftop Solar',
       'Business Solar Solutions',
-      'Solar EPC Company',
+      'Solar EPC Service',
       'Solar Energy Solutions',
       'Solar Power System',
       'Commercial Energy Savings',
@@ -338,15 +338,15 @@ export const pageSeoMetadata = {
   }),
   about: createPublicSeoMetadata({
     canonical: '/about',
-    title: 'About AeroSun Energy | Tirupati Renewable Energy Company',
+    title: 'About AeroSun Energy Private Limited | Tirupati Renewable energy service',
     description:
       'AeroSun Energy in Tirupati supports solar, wind and hybrid projects for homes, farms and businesses. Explore our capabilities and request a consultation.',
     keywords: [
       'about AeroSun Energy',
-      'AeroSun Energy company profile',
+      'AeroSun energy service profile',
       'Solar Panels and Renewable Energy in Tirupati',
       'Solar Panels and Renewable Energy in Tirupati',
-      'renewable energy company in India',
+      'renewable energy service in India',
       'solar and wind energy solutions',
       'hybrid energy systems',
       'residential solar installation',
@@ -354,7 +354,7 @@ export const pageSeoMetadata = {
       'industrial solar solutions',
       'solar EPC services',
       'clean energy projects',
-      'solar installation company',
+      'solar panels',
       'renewable power solutions',
       'AeroSun Energy India',
       'solar consultation Tirupati',
@@ -364,12 +364,12 @@ export const pageSeoMetadata = {
   }),
   aboutCompanyProfile: createPublicSeoMetadata({
     canonical: '/about/company-profile',
-    title: 'AeroSun Energy Company Profile | Solar, Wind & Hybrid',
-    description: 'Review AeroSun Energy company background, registered office, renewable energy focus, and solar, wind and hybrid project development approach.',
+    title: 'AeroSun energy private limited service Profile | Solar, Wind & Hybrid',
+    description: 'Review AeroSun energy service background, registered office, renewable energy focus, and solar, wind and hybrid project development approach.',
     keywords: [
-      'AeroSun Energy company profile',
+      'AeroSun energy service profile',
       'AeroSun Energy Private Limited',
-      'renewable energy company India',
+      'renewable energy service India',
       'solar energy solutions',
       'wind energy solutions',
       'solar wind hybrid energy',
@@ -383,7 +383,7 @@ export const pageSeoMetadata = {
       'PM Surya Ghar rooftop solar',
       'solar battery storage',
     ],
-    openGraphDescription: 'Review AeroSun Energy company background, registered office, renewable energy focus, and solar, wind and hybrid project development approach.',
+    openGraphDescription: 'Review AeroSun energy service background, registered office, renewable energy focus, and solar, wind and hybrid project development approach.',
   }),
   aboutProductCatalogue: createPublicSeoMetadata({
     canonical: '/about/product-catalogue',
@@ -468,7 +468,7 @@ export const pageSeoMetadata = {
       'Request a solar quote or site visit in Tirupati and nearby Andhra Pradesh. Share your location, energy use and project needs with the AeroSun Energy team.',
     keywords: [
       'solar installation quote Tirupati',
-      'solar company Tirupati',
+      'solar panels Tirupati',
       'contact AeroSun Energy',
       'solar energy consultation',
       'renewable energy consultation',
@@ -585,7 +585,7 @@ export const pageSeoMetadata = {
       'customer data protection',
       'cookie usage policy',
       'user information rights',
-      'solar company privacy terms',
+      'solar panels privacy terms',
       'data collection policy',
       'online privacy compliance',
       'AeroSun Energy legal policy',
@@ -679,7 +679,7 @@ export const pageSeoMetadata = {
       'solar energy services India',
       'wind energy services',
       'hybrid energy systems',
-      'solar installation company',
+      'solar panels',
       'solar maintenance services',
       'solar system design',
       'AeroSun Energy services',
@@ -1231,15 +1231,15 @@ export const pageSeoMetadata = {
       'lead tracking spreadsheet',
       'AeroSun Energy execution plan',
       '90-day business strategy',
-      'solar company growth tracker',
+      'solar panels growth tracker',
       'renewable energy KPI tracker',
       'AeroSun Energy business dashboard',
       '90-day operations planner',
       'renewable energy sales pipeline',
       'solar business milestone tracker',
       'AeroSun Energy planning spreadsheet',
-      'solar energy company',
-      'solar power company',
+      'solar energy service',
+      'solar power service',
       'solar for business',
       'solar panels for business',
       'commercial solar',
@@ -1342,7 +1342,7 @@ export const pageSeoMetadata = {
     keywords: [
       'AeroSun Energy terms and conditions',
       'website terms and conditions',
-      'renewable energy company terms',
+      'renewable energy service terms',
       'website legal policy',
       'solar energy service terms',
       'AeroSun Energy legal policy',
@@ -1357,7 +1357,7 @@ export const pageSeoMetadata = {
       'energy solution service agreement',
       'project quotation terms',
       'website usage policy',
-      'renewable energy company legal policy',
+      'renewable energy service legal policy',
       'solar installation terms',
       'wind turbine service policy',
     ],
