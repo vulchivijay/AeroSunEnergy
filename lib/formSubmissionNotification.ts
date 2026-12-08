@@ -31,21 +31,21 @@ function formatFieldValue(value: WebsiteFormSubmissionValue): string {
 }
 
 function createSmtpTransport() {
-  const host = process.env.SMTP_HOST?.trim()
-  const user = process.env.SMTP_USER?.trim()
-  const password = process.env.SMTP_PASS
-  const port = Number(process.env.SMTP_PORT ?? '587')
+  const host = process.env._SMTP_HOST?.trim()
+  const user = process.env._SMTP_USER?.trim()
+  const password = process.env._SMTP_PASS
+  const port = Number(process.env._SMTP_PORT ?? '587')
 
   if (!host || !user || !password) {
     throw new SmtpConfigurationError(
       'SMTP_CONFIG_MISSING',
-      'SMTP_HOST, SMTP_USER, and SMTP_PASS must be configured.',
+      '_SMTP_HOST, _SMTP_USER, and _SMTP_PASS must be configured.',
     )
   }
   if (!Number.isInteger(port) || port < 1 || port > 65_535) {
     throw new SmtpConfigurationError(
-      'SMTP_PORT_INVALID',
-      'SMTP_PORT must be an integer between 1 and 65535.',
+      '_SMTP_PORT_INVALID',
+      '_SMTP_PORT must be an integer between 1 and 65535.',
     )
   }
 

@@ -173,13 +173,13 @@ _MONGODB_DB=aerosunenergy-db
 
 Use the exact connection string and authentication options shown for the Firestore MongoDB-compatible endpoint. Do not add `NEXT_PUBLIC_` to these server-only variables.
 
-Configure SMTP delivery using server-side environment variables (store `SMTP_PASS` in Secret Manager):
+Configure SMTP delivery using server-side environment variables (store `_SMTP_PASS` in Secret Manager):
 
 ```text
-SMTP_HOST=your-smtp-host
-SMTP_PORT=587
-SMTP_USER=customercare@aerosunenergy.in
-SMTP_PASS=SMTP_PASSWORD
+_SMTP_HOST=your-smtp-host
+_SMTP_PORT=587
+_SMTP_USER=customercare@aerosunenergy.in
+_SMTP_PASS=_SMTP_PASSWORD
 ```
 
 Port `465` uses TLS; other ports use STARTTLS when supported by the SMTP server. Outgoing mail is sent directly through SMTP from `customercare@aerosunenergy.in`; no Trigger Email extension is required. The SMTP account/provider must authorize that sender address.
