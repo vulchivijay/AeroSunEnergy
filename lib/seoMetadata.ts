@@ -42,7 +42,8 @@ const secureDashboardMetadata: Metadata = {
   },
   openGraph: {
     title: 'Access your secure AeroSun Energy dashboard | AeroSun Energy Pvt Ltd, Bharath.',
-    description: 'Secure AeroSun Energy workspace for authorized account users.',
+    description:
+      'Secure AeroSun Energy workspace for account records, customer forms, and project documents.',
     url: 'https://aerosunenergy.in/auth/dashboard',
     siteName: 'AeroSun Energy',
     type: 'website',
@@ -120,7 +121,6 @@ type PublicSeoMetadataOptions = {
   description: string
   keywords: string[]
   openGraphTitle?: string
-  openGraphDescription?: string
 }
 
 function createPublicSeoMetadata({
@@ -129,7 +129,6 @@ function createPublicSeoMetadata({
   description,
   keywords,
   openGraphTitle = title,
-  openGraphDescription = description,
 }: PublicSeoMetadataOptions): Metadata {
   return {
     title: { absolute: title },
@@ -138,7 +137,7 @@ function createPublicSeoMetadata({
     alternates: { canonical },
     openGraph: {
       title: openGraphTitle,
-      description: openGraphDescription,
+      description,
       url: new URL(canonical, SITE_URL).toString(),
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -300,8 +299,6 @@ export const pageSeoMetadata = {
       'AeroSun Energy India',
       'solar consultation Tirupati',
     ],
-    openGraphDescription:
-      'AeroSun Energy in Tirupati supports solar, wind and hybrid projects for homes, farms and businesses. Explore our capabilities and request a consultation.',
   }),
   aboutCompanyProfile: createPublicSeoMetadata({
     canonical: '/about/company-profile',
@@ -324,7 +321,6 @@ export const pageSeoMetadata = {
       'PM Surya Ghar rooftop solar',
       'solar battery storage',
     ],
-    openGraphDescription: 'Review AeroSun energy service background, registered office, renewable energy focus, and solar, wind and hybrid project development approach.',
   }),
   aboutProductCatalogue: createPublicSeoMetadata({
     canonical: '/about/product-catalogue',
@@ -348,8 +344,6 @@ export const pageSeoMetadata = {
       'solar panels for homes',
       'solar panels for business',
     ],
-    openGraphDescription:
-      'Explore solar panels, inverters, batteries, off-grid systems, water pumps and wind-hybrid products for homes, farms and businesses. Ask us about your project.',
   }),
   aboutResearch: createPublicSeoMetadata({
     canonical: '/about/research',
@@ -373,11 +367,13 @@ export const pageSeoMetadata = {
       'clean energy technology development',
     ],
     openGraphTitle: 'Renewable Energy Research & Development | AeroSun Energy Pvt Ltd, Bharath',
-    openGraphDescription: 'Learn about AeroSun Energy solar, wind and hybrid engineering priorities, technology development and product validation. Contact our team to discuss a project.',
   }),
   auth: {
     title: 'Manage your AeroSun Energy account',
     description: 'Sign in, create an account, or access your AeroSun Energy dashboard.',
+    openGraph: {
+      description: 'Sign in, create an account, or access your AeroSun Energy dashboard.',
+    },
     keywords: [
       'AeroSun Energy account',
       'AeroSun Energy sign in',
@@ -411,6 +407,10 @@ export const pageSeoMetadata = {
     title: 'Sign in to access your customer dashboard and project information',
     description:
       'Sign in to your AeroSun Energy account to access your customer dashboard and project information.',
+    openGraph: {
+      description:
+        'Sign in to your AeroSun Energy account to access your customer dashboard and project information.',
+    },
     keywords: [
       'AeroSun Energy sign in',
       'AeroSun customer account',
@@ -501,7 +501,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/customer-enquiry' },
     openGraph: {
       title: 'Manage customer enquiries | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure customer enquiry workspace for authorized AeroSun Energy users.',
+      description: 'Contact AeroSun Energy for enquiries about solar panel installation, wind energy systems, hybrid power solutions and renewable energy products. Request a quotation or project consultation.',
       url: 'https://aerosunenergy.in/auth/dashboard/customer-enquiry',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -540,7 +540,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/installation-checklist' },
     openGraph: {
       title: 'Review your installation checklist | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure installation checklist for authorized AeroSun Energy users.',
+      description: 'Follow the AeroSun Energy solar installation checklist covering site assessment, system design, equipment selection, installation requirements, electrical safety and final system inspection.',
       url: 'https://aerosunenergy.in/auth/dashboard/installation-checklist',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -579,7 +579,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/invoice-receipt' },
     openGraph: {
       title: 'View your invoices and payment receipts | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure invoice and receipt workspace for authorized AeroSun Energy users.',
+      description: 'Access AeroSun Energy invoice and payment receipt information for solar panels, wind energy systems, hybrid power solutions and renewable energy products.',
       url: 'https://aerosunenergy.in/auth/dashboard/invoice-receipt',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -618,7 +618,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/nintydays-tracker' },
     openGraph: {
       title: 'Track your 90-day business plan and project progress | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure 90-day tracker for authorized AeroSun Energy users.',
+      description: 'Track your solar project progress with AeroSun Energys 90-day tracker. Monitor installation milestones, project updates, completion status and renewable energy project progress.',
       url: 'https://aerosunenergy.in/auth/dashboard/nintydays-tracker',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -657,7 +657,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/purchase-order' },
     openGraph: {
       title: 'Manage your renewable energy equipment purchase orders | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure purchase order workspace for authorized AeroSun Energy users.',
+      description: 'Manage purchase orders for solar panels, inverters, wind turbines, batteries and hybrid energy systems with AeroSun Energy. Explore renewable energy product ordering and procurement information.',
       url: 'https://aerosunenergy.in/auth/dashboard/purchase-order',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -696,7 +696,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/research-development' },
     openGraph: {
       title: 'Explore renewable energy research and development | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure research and development workspace for authorized AeroSun Energy users.',
+      description: 'Discover AeroSun Energys research and development initiatives in solar power, wind energy and hybrid renewable energy systems, advancing clean energy technologies and sustainable power solutions.',
       url: 'https://aerosunenergy.in/auth/dashboard/research-development',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -735,7 +735,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/terms-conditions' },
     openGraph: {
       title: 'Review your account terms and conditions | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure terms and conditions workspace for authorized AeroSun Energy users.',
+      description: 'Read AeroSun Energys Terms & Conditions covering website usage, product purchases, solar installation services, customer responsibilities, payments and service policies.',
       url: 'https://aerosunenergy.in/auth/dashboard/terms-conditions',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -774,7 +774,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/dashboard/warranty-policy' },
     openGraph: {
       title: 'Review your product warranty coverage and policy | AeroSun Energy Pvt Ltd, Bharath.',
-      description: 'Secure warranty policy workspace for authorized AeroSun Energy users.',
+      description: 'Explore AeroSun Energys warranty policy for solar panels, inverters, batteries, wind turbines and hybrid energy systems. Understand product warranty coverage, terms and claim procedures.',
       url: 'https://aerosunenergy.in/auth/dashboard/warranty-policy',
       siteName: 'AeroSun Energy',
       type: 'website',
@@ -810,7 +810,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/login' },
     openGraph: {
       title: 'Sign in to view your dashboard and project resources | AeroSun Energy Pvt Ltd, Bharath',
-      description: 'Sign in to your AeroSun Energy account to view your dashboard and project resources.',
+      description: 'Sign in to AeroSun Energy account to access customers dashboard, manage enquiries, track solar projects, view purchase orders and access account services.',
       url: 'https://aerosunenergy.in/auth/login',
       siteName: 'AeroSun Energy',
       locale: 'en_IN',
@@ -865,7 +865,7 @@ export const pageSeoMetadata = {
     alternates: { canonical: '/auth/signup' },
     openGraph: {
       title: 'Create an account to access your customer dashboard | AeroSun Energy Pvt Ltd, Bharath',
-      description: 'Create an AeroSun Energy account to access your customer dashboard and project resources.',
+      description: 'Register with AeroSun Energy to create your employee account, review solar enquiries, explore renewable energy products, track project progress and access customer services.',
       url: 'https://aerosunenergy.in/auth/signup',
       siteName: 'AeroSun Energy',
       locale: 'en_IN',
@@ -919,7 +919,6 @@ export const pageSeoMetadata = {
       'solar panel installation',
       'solar panel system',
     ],
-    openGraphDescription: 'Review cancellation steps, refund eligibility, applicable charges and timelines for an AeroSun Energy solar project. Contact our team with your order details.',
   }),
   contact: createPublicSeoMetadata({
     canonical: '/contact',
@@ -943,8 +942,6 @@ export const pageSeoMetadata = {
       'AeroSun Energy contact',
       'solar and hybrid energy solutions',
     ],
-    openGraphDescription:
-      'Request a solar quote or site visit in Tirupati and nearby Andhra Pradesh. Share your location, energy use and project needs with the AeroSun Energy team.',
   }),
   finance: createPublicSeoMetadata({
     canonical: '/finance',
@@ -967,7 +964,6 @@ export const pageSeoMetadata = {
       'solar financing options',
       'government solar scheme',
     ],
-    openGraphDescription: 'Explore PM Surya Ghar loan guidance, solar financing, EMI estimates and application steps. Confirm current eligibility, terms and offers with your bank.',
   }),
   hybridEnergy: createPublicSeoMetadata({
     canonical: '/hybrid-energy',
@@ -991,8 +987,6 @@ export const pageSeoMetadata = {
       'hybrid energy for farms',
       'commercial hybrid energy system',
     ],
-    openGraphDescription:
-      'Explore hybrid solar, wind and battery systems for homes, farms, businesses and microgrids. Discuss on-grid, off-grid and site-specific options with our team.',
   }),
   knowEligibility: createPublicSeoMetadata({
     canonical: '/know-eligibility',
@@ -1015,7 +1009,6 @@ export const pageSeoMetadata = {
       'government solar scheme',
       'solar subsidy eligibility',
     ],
-    openGraphDescription: 'Check PM Surya Ghar rooftop solar eligibility, subsidy requirements and site suitability for residential properties. Get guidance before planning installation.',
   }),
   policies: createPublicSeoMetadata({
     canonical: '/policies',
@@ -1038,7 +1031,6 @@ export const pageSeoMetadata = {
       'website terms of use',
       'AeroSun Energy website policy',
     ],
-    openGraphDescription: 'Read AeroSun Energy privacy, cookie and website policies to understand how information is handled when you browse the site or submit a project enquiry.',
   }),
   projects: createPublicSeoMetadata({
     canonical: '/projects',
@@ -1062,8 +1054,6 @@ export const pageSeoMetadata = {
       'commercial renewable energy project',
       'solar power plant',
     ],
-    openGraphDescription:
-      'Explore rooftop solar, off-grid and solar water-pumping projects for homes, farms and businesses. Contact AeroSun Energy to discuss a site-specific solution.',
   }),
   referralProgramme: createPublicSeoMetadata({
     canonical: '/referral-programme',
@@ -1091,7 +1081,6 @@ export const pageSeoMetadata = {
       'solar power for homes',
       'get solar',
     ],
-    openGraphDescription: 'Refer a friend considering rooftop solar. Learn how to submit their details with permission, receive a reference code and review current referral terms.',
   }),
   saveEarth: createPublicSeoMetadata({
     canonical: '/save-earth',
@@ -1137,8 +1126,6 @@ export const pageSeoMetadata = {
       'solar EPC services',
       'solar monitoring services',
     ],
-    openGraphDescription:
-      'From site assessment and system design to installation and after-sales support, explore AeroSun Energy solar, wind and hybrid services. Request a consultation.',
   }),
   solarCalculator: createPublicSeoMetadata({
     canonical: '/solar-calculator',
@@ -1162,8 +1149,6 @@ export const pageSeoMetadata = {
       'Rooftop Solar Estimate',
       'Home Solar Calculator',
     ],
-    openGraphDescription:
-      'Estimate solar system size, cost, bill savings, payback and EMI for your home or business. Use results as a guide and request a site-specific quote.',
   }),
   solarEnergy: createPublicSeoMetadata({
     canonical: '/solar-energy',
@@ -1186,7 +1171,6 @@ export const pageSeoMetadata = {
       'Solar Panel Installation Cost',
       'Solar Subsidy Andhra Pradesh',
     ],
-    openGraphDescription: 'Compare on-grid, off-grid and rooftop solar systems. Explore panels, inverters, batteries and subsidy guidance for homes, farms and businesses.',
   }),
   commercialSolar: createSeoMetadata({
     canonical: '/solar-energy/commercial-solar',
@@ -1397,8 +1381,6 @@ export const pageSeoMetadata = {
       'wind energy India',
       'off-grid wind power',
     ],
-    openGraphDescription:
-      'Explore small wind systems for farms, businesses and rural sites. Discuss local wind resources, turbine options and project feasibility with AeroSun Energy.',
   }),
 } satisfies Record<string, Metadata>
 
