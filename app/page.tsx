@@ -13,12 +13,22 @@ import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon';
+import { HomeSiteSearch } from '@/app/components/pages/home/HomeSiteSearch'
 
 export const metadata: Metadata = pageSeoMetadata.home;
 export const revalidate = 0;
 
+function getGoogleCustomSearchCx(): string {
+  const cx = process.env._GOOGLE_CUSTOM_SEARCH_CX
+  if (!cx) {
+    throw new Error('Missing required environment variable: _GOOGLE_CUSTOM_SEARCH_CX')
+  }
+  return cx
+}
+
 export default async function Home() {
   const t = await getRequestTranslations()
+  const googleCustomSearchCx = getGoogleCustomSearchCx()
 
   return (
     <main>
@@ -26,7 +36,12 @@ export default async function Home() {
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
-      <HomeHeroSections t={t} />
+      <div id="home-hero-section" className="relative">
+        <div className="sticky top-[5.5rem] z-[55] -mb-11 flex h-11 justify-end px-4 lg:top-32">
+          <HomeSiteSearch cx={googleCustomSearchCx} />
+        </div>
+        <HomeHeroSections t={t} />
+      </div>
       <HomeSolarStorySections t={t} />
       <HomeEvidenceSections t={t} />
       <HomeFinancialCalculators />
