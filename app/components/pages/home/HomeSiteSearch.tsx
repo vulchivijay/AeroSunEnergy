@@ -4,7 +4,7 @@ import { Search, X } from 'lucide-react'
 import { useState } from 'react'
 import { HomeSiteSearchModal } from './HomeSiteSearchModal'
 
-export function HomeSiteSearch({ cx }: { cx: string | undefined }) {
+export function HomeSiteSearch() {
   const [isOpen, setIsOpen] = useState(false)
 
   return (
@@ -25,7 +25,6 @@ export function HomeSiteSearch({ cx }: { cx: string | undefined }) {
         {isOpen ? 'Close search' : 'Search site'}
       </button>
       <HomeSiteSearchModal
-        cx={cx}
         open={isOpen}
         onClose={() => setIsOpen(false)}
       />

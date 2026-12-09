@@ -19,18 +19,11 @@ export const revalidate = 0;
 
 export default async function Home() {
   const t = await getRequestTranslations()
-  const googleCustomSearchCx = process.env._GOOGLE_CUSTOM_SEARCH_CX?.trim()
-
-  if (!googleCustomSearchCx) {
-    console.error(
-      'Homepage site search is disabled: configure _GOOGLE_CUSTOM_SEARCH_CX in the server environment to enable it.'
-    )
-  }
 
   return (
     <main>
       <div id="home-hero-section" className="relative">
-        <SchemeBanner t={t} cx={googleCustomSearchCx} />
+        <SchemeBanner t={t} />
         <HomeHeroSections t={t} />
       </div>
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />

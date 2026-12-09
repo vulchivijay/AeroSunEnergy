@@ -31,13 +31,7 @@ const bannerSparklePositions = [
   [83, 12], [90, 66], [98, 42], [4, 53], [44, 9],
 ] as const
 
-export function SchemeBanner({
-  t,
-  cx,
-}: {
-  t: Translations
-  cx: string | undefined
-}) {
+export function SchemeBanner({ t }: { t: Translations }) {
   const banner = t.home.schemeBanner
   const capacityGuide = banner.capacityGuide
   const digitalFontStyle = t.componentData.companyAge.digitalFontStyle
@@ -46,7 +40,7 @@ export function SchemeBanner({
   return (
     <section className="relative isolate overflow-hidden bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 text-[#172554]">
       <div className="absolute top-0 left-[50%] -translate-x-1/2 z-99 flex h-8">
-        <HomeSiteSearch cx={cx} />
+        <HomeSiteSearch />
       </div>
       <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-[#ede9fe]/55 blur-3xl" />
@@ -211,9 +205,9 @@ export function SchemeBanner({
               height={1536}
               sizes="(min-width: 1024px) 46vw, 100vw"
               preload
-              className="absolute inset-0 z-20 h-full w-full object-contain object-[45%_bottom] max-sm:object-[30%_bottom]"
+              className="absolute inset-0 z-20 h-full w-full object-contain object-[15%_bottom] max-sm:object-[0%_bottom]"
             />
-            <blockquote className="absolute right-3 top-4 z-20 flex w-[43%] max-w-48 gap-1 sm:right-6 sm:top-8">
+            <blockquote className="absolute right-3 top-4 z-20 flex w-[35%] max-w-48 gap-1 sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
               <div className="min-w-0">
                 <p className="text-[10px] font-semibold leading-[1.35] text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>

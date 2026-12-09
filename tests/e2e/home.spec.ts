@@ -71,6 +71,40 @@ test('keeps key homepage calls to action linked to their intended pages', async 
   await expect(homeMain.locator('a[href="/know-eligibility"]').first()).toBeAttached()
 })
 
+test('shows Google search results in the home modal and closes it', async ({ page }) => {
+  await openHome(page)
+  await page.route('**/api/site-search', (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        results: [
+          {
+            title: 'AeroSun solar solutions',
+            link: 'https://aerosunenergy.in/solar-energy',
+            snippet: 'Explore solar energy solutions.',
+          },
+        ],
+      }),
+    }),
+  )
+
+  const searchButton = page.getByRole('button', { name: 'Search site' })
+  await searchButton.click()
+
+  const dialog = page.getByRole('dialog', { name: 'Search AeroSun Energy' })
+  await expect(dialog).toBeVisible()
+  const searchInput = dialog.locator('#home-site-search-query')
+  await expect(searchInput).toBeVisible()
+  await searchInput.fill('solar')
+  await dialog.getByRole('button', { name: 'Search Google' }).click()
+  await expect(dialog.getByRole('link', { name: 'AeroSun solar solutions' })).toBeVisible()
+
+  await dialog.getByRole('button', { name: 'Close site search' }).click()
+  await expect(dialog).not.toBeVisible()
+  await expect(searchButton).toHaveAttribute('aria-expanded', 'false')
+})
+
 test('does not overflow horizontally on a mobile viewport', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await openHome(page)
