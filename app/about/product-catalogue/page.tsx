@@ -11,7 +11,7 @@ export default async function ProductCataloguePage() {
   const t = await getRequestTranslations()
 
   return (
-    <main className="overflow-hidden bg-white text-slate-900">
+    <main className="overflow-hidden bg-[#edf3f7] text-[#12283a]">
       <AboutSubpagesNavigation t={t} currentPage="productCatalogue" />
       <ProductCatalogueHeroSections t={t} />
 

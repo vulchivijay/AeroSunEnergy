@@ -12,7 +12,7 @@ export default async function CompanyProfilePage() {
   const t = await getRequestTranslations();
 
   return (
-    <main className="overflow-hidden bg-white text-slate-900">
+    <main className="overflow-hidden bg-[#f6f5eb] text-[#173c32]">
       <AboutSubpagesNavigation t={t} currentPage="companyProfile" />
       <CompanyProfileHeroSections t={t} />
       <CompanyProfileVisionAndMissionSections t={t} />

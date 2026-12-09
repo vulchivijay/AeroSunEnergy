@@ -16,12 +16,12 @@ function SectionHeading({
   return (
     <div className="mb-8 max-w-3xl">
       <p
-        className={`inline-flex w-fit items-center gap-2 rounded-full border px-4 py-2 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : " border-slate-200 bg-white/75 text-teal-800 "} text-xs font-semibold tracking-wide leading-5`}
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-xs font-semibold tracking-[0.18em] leading-5`}
       >
         {number} / {eyebrow}
       </p>
       <h2
-        className={`mt-4 ${inverse ? "text-white" : "text-[#152b29]"} text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug`}
+        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium !tracking-tight leading-snug`}
       >
         {title}
       </h2>
@@ -44,7 +44,7 @@ export function CompanyProfilePartnershipAndFutureSections({ t }: { t: Translati
   const futurePriorities = cp.futurePriorities;
   return (
     <>
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <section className="bg-[#f6f5eb]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="11"
@@ -54,14 +54,14 @@ export function CompanyProfilePartnershipAndFutureSections({ t }: { t: Translati
           />
           <div className="grid gap-3 sm:grid-cols-2">
             {reasonsToWorkWithUs.map((reason) => (
-              <div key={reason} className="p-2 text-base leading-7 text-slate-700">
+              <div key={reason} className="border-l-2 border-emerald-800 bg-white/75 px-5 py-4 text-base leading-7 text-slate-700">
                 {reason}
               </div>
                   ))}
           </div>
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="border-y border-emerald-900/10 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="12"
@@ -73,9 +73,9 @@ export function CompanyProfilePartnershipAndFutureSections({ t }: { t: Translati
             {futurePriorities.map((priority, index) => (
               <div
                 key={priority}
-                className="flex gap-4 rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
+                className="flex gap-4 border border-emerald-900/15 bg-[#fbfaf5] p-5"
               >
-                <span className="font-mono text-sm font-bold text-teal-700 tracking-normal tabular-nums">
+                <span className="font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
