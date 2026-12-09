@@ -1,8 +1,61 @@
 'use client'
 
-import Script from 'next/script'
 import { X } from 'lucide-react'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
+
+type GoogleCseWindow = Window & {
+  __gcse?: {
+    parsetags?: 'explicit' | 'onload'
+  }
+  google?: {
+    search?: {
+      cse?: {
+        element?: {
+          render?: (options: { div: string; tag: 'search' }) => void
+        }
+      }
+    }
+  }
+}
+
+let googleCseLoadPromise: Promise<void> | null = null
+
+function loadGoogleCse(cx: string) {
+  const cseWindow = window as GoogleCseWindow
+  if (cseWindow.google?.search?.cse?.element?.render) {
+    return Promise.resolve()
+  }
+  if (googleCseLoadPromise) return googleCseLoadPromise
+
+  cseWindow.__gcse = { ...cseWindow.__gcse, parsetags: 'explicit' }
+
+  let script = document.querySelector<HTMLScriptElement>(
+    'script[data-aerosun-google-search]'
+  )
+
+  if (!script) {
+    script = document.createElement('script')
+    script.dataset.aerosunGoogleSearch = 'true'
+    script.src = `https://cse.google.com/cse.js?cx=${cx}`
+    script.async = true
+  }
+
+  googleCseLoadPromise = new Promise<void>((resolve, reject) => {
+    script.addEventListener('load', () => resolve(), { once: true })
+    script.addEventListener(
+      'error',
+      () => {
+        script.remove()
+        googleCseLoadPromise = null
+        reject(new Error('Google Custom Search failed to load.'))
+      },
+      { once: true }
+    )
+    if (!script.isConnected) document.head.appendChild(script)
+  })
+
+  return googleCseLoadPromise
+}
 
 const googleResultsUtilities = [
   '!static',
@@ -28,6 +81,8 @@ export function HomeSiteSearchModal({
   onClose,
 }: HomeSiteSearchModalProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)
+  const searchRenderedRef = useRef(false)
+  const [searchError, setSearchError] = useState(false)
 
   useEffect(() => {
     const dialog = dialogRef.current
@@ -38,43 +93,91 @@ export function HomeSiteSearchModal({
   }, [open])
 
   useEffect(() => {
+    if (!open || !cx) return
+
+    let cancelled = false
+
+    loadGoogleCse(cx)
+      .then(() => {
+        if (cancelled) return
+
+        const elementApi = (window as GoogleCseWindow).google?.search?.cse?.element
+        if (!elementApi?.render) {
+          throw new Error('Google Custom Search did not initialize.')
+        }
+
+        if (!searchRenderedRef.current) {
+          elementApi.render({ div: 'home-google-search', tag: 'search' })
+          searchRenderedRef.current = true
+        }
+        setSearchError(false)
+      })
+      .catch((error: unknown) => {
+        console.error('Unable to initialize homepage search.', error)
+        if (!cancelled) setSearchError(true)
+      })
+
+    return () => {
+      cancelled = true
+    }
+  }, [open, cx])
+
+  useEffect(() => {
+    if (!open || !cx) return
+
     const dialog = dialogRef.current
     if (!dialog) return
 
-    const applySearchStyles = () => {
-      dialog
+    const applySearchStyles = (element: Element) => {
+      if (element.matches('.gsc-results-wrapper-visible')) {
+        element.classList.add(...googleResultsUtilities)
+      }
+      if (element.matches('.gsc-modal-background-image')) {
+        element.classList.add(...googleOverlayUtilities)
+      }
+      element
         .querySelectorAll('.gsc-results-wrapper-visible')
         .forEach((results) => results.classList.add(...googleResultsUtilities))
-      dialog
+      element
         .querySelectorAll('.gsc-modal-background-image')
         .forEach((overlay) => overlay.classList.add(...googleOverlayUtilities))
     }
 
-    const observer = new MutationObserver(applySearchStyles)
+    const observer = new MutationObserver((mutations) => {
+      mutations.forEach((mutation) => {
+        if (mutation.type === 'attributes' && mutation.target instanceof Element) {
+          applySearchStyles(mutation.target)
+        }
+        mutation.addedNodes.forEach((node) => {
+          if (node instanceof Element) applySearchStyles(node)
+        })
+      })
+    })
     observer.observe(dialog, {
       attributes: true,
       attributeFilter: ['class'],
       childList: true,
       subtree: true,
     })
-    applySearchStyles()
+    applySearchStyles(dialog)
 
     return () => observer.disconnect()
-  }, [])
+  }, [open, cx])
+
+  const closeDialog = () => {
+    const dialog = dialogRef.current
+    if (dialog?.open) dialog.close()
+    onClose()
+  }
 
   return (
     <>
-      {cx && (
-        <Script
-          src={`https://cse.google.com/cse.js?cx=${cx}`}
-          strategy="afterInteractive"
-        />
-      )}
       <dialog
         ref={dialogRef}
         id="home-site-search-popup"
         aria-labelledby="home-site-search-heading"
         onClose={onClose}
+        onCancel={onClose}
         onClick={(event) => {
           const dialog = dialogRef.current
           if (!dialog) return
@@ -98,15 +201,26 @@ export function HomeSiteSearchModal({
           </h2>
           <button
             type="button"
-            onClick={() => dialogRef.current?.close()}
+            onClick={closeDialog}
             aria-label="Close site search"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-600 transition hover:bg-slate-100 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+            className="relative z-20 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-600 transition hover:bg-slate-100 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
         {cx ? (
-          <div className="gcse-search" />
+          <>
+            <div
+              id="home-google-search"
+              className="gcse-search"
+              hidden={searchError}
+            />
+            {searchError && (
+              <p role="status" className="text-sm text-slate-600">
+                Site search could not be loaded. Please try again later.
+              </p>
+            )}
+          </>
         ) : (
           <p className="text-sm text-slate-600">
             Site search is temporarily unavailable. Please try again later.

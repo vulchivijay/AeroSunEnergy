@@ -17,6 +17,7 @@ import {
 import Image from 'next/image'
 import Link from 'next/link'
 import CountdownDays from '@/app/components/home/CountdownDays'
+import { HomeSiteSearch } from '@/app/components/pages/home/HomeSiteSearch'
 import type { Translations } from '@/lib/LocaleContext'
 
 const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
@@ -30,7 +31,13 @@ const bannerSparklePositions = [
   [83, 12], [90, 66], [98, 42], [4, 53], [44, 9],
 ] as const
 
-export function SchemeBanner({ t }: { t: Translations }) {
+export function SchemeBanner({
+  t,
+  cx,
+}: {
+  t: Translations
+  cx: string | undefined
+}) {
   const banner = t.home.schemeBanner
   const capacityGuide = banner.capacityGuide
   const digitalFontStyle = t.componentData.companyAge.digitalFontStyle
@@ -38,6 +45,9 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
   return (
     <section className="relative isolate overflow-hidden bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 text-[#172554]">
+      <div className="absolute top-0 left-[50%] -translate-x-1/2 z-99 flex h-8">
+        <HomeSiteSearch cx={cx} />
+      </div>
       <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-[#ede9fe]/55 blur-3xl" />
 
