@@ -3,24 +3,27 @@ import { getDatabase } from '@/lib/auth/database'
 import type { Translations } from '@/lib/LocaleContext'
 import { BadgeCheck, FileText, HardHat, UsersRound, Zap } from 'lucide-react'
 
-async function getQuotationCounts(): Promise<{ requested: number; inProgress: number }> {
+async function getQuotationCounts(): Promise<{ requested: number; inProgress: number; completed: number }> {
   try {
     const database = await getDatabase()
     const quotations = database.collection(COLLECTIONS.contactSubmissions)
-    const [requested, inProgress] = await Promise.all([
+    const [requested, inProgress, completed] = await Promise.all([
       quotations.countDocuments(),
       quotations.countDocuments({
         status: /^in[\s_-]*progress$/i,
       }),
+      quotations.countDocuments({
+        status: /^completed$/i,
+      }),
     ])
 
-    return { requested, inProgress }
+    return { requested, inProgress, completed }
   } catch (error) {
     console.error(
       'Unable to load public quotation counts.',
       error instanceof Error ? `${error.name}: ${error.message}` : 'UNKNOWN',
     )
-    return { requested: 0, inProgress: 0 }
+    return { requested: 0, inProgress: 0, completed: 0 }
   }
 }
 
@@ -42,7 +45,7 @@ export async function HomeStatsRibbon({ t }: { t: Translations }) {
       id: 'happy-customers',
       icon: UsersRound,
       label: content.happyCustomers,
-      value: numberFormat.format(quotationCounts.inProgress),
+      value: numberFormat.format(quotationCounts.completed),
       cardClass: 'from-emerald-200/20 via-[#10342c] to-[#082a2c]',
       iconClass: 'rounded-full border-emerald-200/25 bg-emerald-200/10 text-emerald-200 translate-y-1',
       displayClass: 'border-emerald-200/20 text-emerald-100 drop-shadow-[0_0_10px_rgba(52,211,153,0.35)]',

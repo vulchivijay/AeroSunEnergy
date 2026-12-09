@@ -4,9 +4,12 @@ import { OptimizedImage } from '@/app/components/ui'
 import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection'
 import type { Translations } from '@/lib/LocaleContext'
 import { getRequestTranslations } from '@/lib/serverLocale'
+import { SolarSolutionsNavigation } from '@/app/components/pages/solar-energy/SolarSolutionsNavigation'
 
 type SolarSolutionContent =
   Translations['solarSolutions'][keyof Translations['solarSolutions']]
+type SolarSolutions = Translations['solarSolutions']
+type SolarSolutionKey = keyof SolarSolutions
 type SolarSolutionsUi = Translations['solarSolutionsUi']
 
 export const solarSolutionImages = {
@@ -20,27 +23,33 @@ export const solarSolutionImages = {
 } as const
 
 export async function renderSolarSolutionPage(
-  key: keyof Translations['solarSolutions'],
+  key: SolarSolutionKey,
 ) {
   const t = await getRequestTranslations()
 
   return (
     <SolarSolutionDetail
       content={t.solarSolutions[key]}
+      solutions={t.solarSolutions}
       labels={t.solarSolutionsUi}
       imageSrc={solarSolutionImages[key]}
+      currentSolution={key}
     />
   )
 }
 
 export function SolarSolutionDetail({
   content,
+  solutions,
   labels,
   imageSrc,
+  currentSolution,
 }: {
   content: SolarSolutionContent
+  solutions: SolarSolutions
   labels: SolarSolutionsUi
   imageSrc: string
+  currentSolution: SolarSolutionKey
 }) {
   return (
     <>
@@ -60,13 +69,6 @@ export function SolarSolutionDetail({
           </div>
 
           <div className="mx-auto flex min-h-[520px] max-w-7xl flex-col px-4 py-12 sm:min-h-[580px] sm:px-6 sm:py-16 lg:px-10">
-            <Link
-              href="/solar-energy"
-              className="mb-6 flex w-fit items-center gap-2 text-sm font-semibold text-white/90 transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-            >
-              <ArrowUpRight className="h-4 w-4 rotate-[-135deg]" aria-hidden="true" />
-              {labels.backToOverview}
-            </Link>
             <div className="flex flex-1 items-center">
               <div className="max-w-4xl">
                 <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
@@ -83,6 +85,12 @@ export function SolarSolutionDetail({
             </div>
           </div>
         </header>
+
+        <SolarSolutionsNavigation
+          solutions={solutions}
+          labels={labels}
+          currentSolution={currentSolution}
+        />
 
         <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
           <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14 lg:px-10 lg:py-16">
