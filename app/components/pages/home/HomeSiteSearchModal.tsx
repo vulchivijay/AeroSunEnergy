@@ -17,7 +17,7 @@ const googleResultsUtilities = [
 const googleOverlayUtilities = ['!hidden'] as const
 
 type HomeSiteSearchModalProps = {
-  cx: string
+  cx: string | undefined
   open: boolean
   onClose: () => void
 }
@@ -64,10 +64,12 @@ export function HomeSiteSearchModal({
 
   return (
     <>
-      <Script
-        src={`https://cse.google.com/cse.js?cx=${cx}`}
-        strategy="afterInteractive"
-      />
+      {cx && (
+        <Script
+          src={`https://cse.google.com/cse.js?cx=${cx}`}
+          strategy="afterInteractive"
+        />
+      )}
       <dialog
         ref={dialogRef}
         id="home-site-search-popup"
@@ -85,7 +87,7 @@ export function HomeSiteSearchModal({
             event.clientY > bounds.bottom
           if (clickedOutside) dialog.close()
         }}
-        className="fixed inset-0 m-0 h-dvh w-screen max-h-none max-w-none overflow-y-auto border-0 bg-white p-4 shadow-2xl backdrop:bg-slate-950/55 md:inset-auto md:left-1/2 md:top-1/2 md:h-auto md:max-h-[calc(100dvh-3rem)] md:w-[min(42rem,calc(100vw-2rem))] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-2xl md:border md:border-slate-200 md:p-5"
+        className="fixed inset-0 z-[10001] m-0 h-dvh w-screen max-h-none max-w-none overflow-y-auto border-0 bg-white p-4 shadow-2xl backdrop:bg-slate-950/55 md:inset-auto md:left-1/2 md:top-1/2 md:h-auto md:max-h-[calc(100dvh-3rem)] md:w-[min(42rem,calc(100vw-2rem))] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-2xl md:border md:border-slate-200 md:p-5"
       >
         <div className="mb-4 flex items-center justify-between gap-4">
           <h2
@@ -103,7 +105,13 @@ export function HomeSiteSearchModal({
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
-        <div className="gcse-search" />
+        {cx ? (
+          <div className="gcse-search" />
+        ) : (
+          <p className="text-sm text-slate-600">
+            Site search is temporarily unavailable. Please try again later.
+          </p>
+        )}
       </dialog>
     </>
   )
