@@ -22,16 +22,14 @@ export default async function Home() {
 
   return (
     <main>
-      <div id="home-hero-section" className="relative">
-        <SchemeBanner t={t} />
-        <HomeHeroSections t={t} />
-      </div>
+      <SchemeBanner t={t} />
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <HomeSolarStorySections t={t} />
       <HomeEvidenceSections t={t} />
       <HomeFinancialCalculators />
+      <HomeHeroSections t={t} />
       <HomeWindEnergySections t={t} />
       <HomeHybridEnergySection t={t} />
       <HomeBrandsSection t={t} />
