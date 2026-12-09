@@ -1,7 +1,6 @@
 import { ArrowUpRight, Check } from 'lucide-react'
 import Link from 'next/link'
 import { OptimizedImage } from '@/app/components/ui'
-import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection'
 import type { Translations } from '@/lib/LocaleContext'
 import { getRequestTranslations } from '@/lib/serverLocale'
 import { SolarSolutionsNavigation } from '@/app/components/pages/solar-energy/SolarSolutionsNavigation'
@@ -254,7 +253,6 @@ export function SolarSolutionDetail({
           </div>
         </section>
       </main>
-      <RenewableEnergySection background="first" />
     </>
   )
 }
