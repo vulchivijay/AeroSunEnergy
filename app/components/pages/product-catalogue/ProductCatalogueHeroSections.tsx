@@ -1,6 +1,5 @@
 import { Building2, Download, Sun, Tractor, Zap } from "lucide-react";
 import type { Translations } from '@/lib/LocaleContext';
-import { BackToAboutLink } from '@/app/components/pages/about/BackToAboutLink';
 
 function SectionHeading({
   number,
@@ -17,10 +16,10 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-7 max-w-3xl">
-      <p className={`inline-flex w-fit items-center gap-2 rounded-full border px-4 py-2 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-amber-300/20 bg-white/[0.08] text-amber-200' : ' border-slate-200 bg-white/75 text-teal-800 '} text-xs font-semibold tracking-wide leading-5`}>
+      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-xs font-semibold tracking-[0.18em] leading-5`}>
         {number} / {eyebrow}
       </p>
-      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#152b29]'} text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug`}>
+      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug`}>
         {title}
       </h2>
       {description && (
@@ -51,8 +50,8 @@ function DetailCard({
   children: React.ReactNode
 }) {
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
-      <h3 className="mb-4 text-[#152b29] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{title}</h3>
+    <div className="border border-sky-900/10 border-l-4 border-l-sky-600 bg-white p-5 shadow-sm sm:p-6">
+      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{title}</h3>
       {children}
     </div>
   )
@@ -62,31 +61,30 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
   const c = t.productCataloguePage
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-white to-[#f1f2f6] text-[#152b29]">
+      <section className="relative isolate overflow-hidden bg-[#0b1c2b] text-white">
         <div
-          className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_8%,rgba(99,102,241,0.08),transparent_38%),radial-gradient(ellipse_at_5%_100%,rgba(56,189,248,0.1),transparent_35%)]"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(125,211,252,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(125,211,252,0.06)_1px,transparent_1px),radial-gradient(ellipse_at_80%_10%,rgba(14,165,233,0.22),transparent_40%),radial-gradient(ellipse_at_0%_100%,rgba(20,184,166,0.14),transparent_38%)] bg-[size:42px_42px,42px_42px,auto,auto]"
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <BackToAboutLink label={t.about.backToAbout} />
-          <p className="inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/75 px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
+          <p className="inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-cyan-200/10 px-4 py-2 uppercase text-cyan-200 text-xs font-semibold tracking-[0.18em] leading-5">
             <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {c.hero.badge}
           </p>
-          <h1 className="mt-6 max-w-5xl text-[#137c63] text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+          <h1 className="mt-6 max-w-5xl text-white text-4xl sm:text-5xl lg:text-6xl font-bold !tracking-tight leading-tight">
             {c.hero.title}
-            <span className="mt-2 text-[#152b29]"> {c.hero.titleAccent} </span>
+            <span className="mt-2 text-cyan-300"> {c.hero.titleAccent} </span>
           </h1>
-          <p className="mt-5 uppercase text-slate-600 text-xs font-semibold tracking-wide leading-5">
+          <p className="mt-5 uppercase text-cyan-100/80 text-xs font-semibold tracking-[0.2em] leading-5">
             {c.hero.tagline}
           </p>
-          <p className="mt-6 max-w-3xl text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-6 max-w-3xl text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.hero.description}
           </p>
           <a
             href="/product-catalogue.pdf"
             download="product-catalogue.pdf"
-            className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#087a61] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#075e4b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087a61] tracking-normal"
+            className="mt-6 inline-flex min-h-12 items-center gap-2 bg-cyan-300 px-5 py-3 text-sm font-bold text-[#0b1c2b] transition-colors hover:bg-cyan-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300 tracking-normal"
           >
             <Download className="h-4 w-4" aria-hidden="true" />
             {c.hero.downloadLabel}
@@ -95,17 +93,17 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             {c.hero.audiences.map(({ label, description }, index) => {
                     const Icon = [Sun, Building2, Tractor, Zap][index]
                     return (
-                      <div key={label} className="rounded-xl border border-slate-200 bg-white/85 p-5">
-                        <Icon className="h-5 w-5 text-[#137c63]" aria-hidden="true" />
-                        <p className="mt-4 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{label}</p>
-                        <p className="mt-1 text-[#152b29] text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>
+                      <div key={label} className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/[0.06] p-5 backdrop-blur-sm">
+                        <Icon className="h-5 w-5 text-cyan-300" aria-hidden="true" />
+                        <p className="mt-4 uppercase text-cyan-200 text-xs font-semibold tracking-[0.16em] leading-5">{label}</p>
+                        <p className="mt-1 text-slate-200 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>
                       </div>
                     )
                   })}
           </div>
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="bg-[#edf3f7]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="01"

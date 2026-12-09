@@ -1,4 +1,5 @@
 import { getRequestTranslations } from '@/lib/serverLocale';
+import { AboutSubpagesNavigation } from '@/app/components/pages/about/AboutSubpagesNavigation';
 import { CompanyProfileHeroSections } from '@/app/components/pages/company-profile/CompanyProfileHeroSections';
 import { CompanyProfileVisionAndMissionSections } from '@/app/components/pages/company-profile/CompanyProfileVisionAndMissionSections';
 import { CompanyProfileSolutionsAndProductsSections } from '@/app/components/pages/company-profile/CompanyProfileSolutionsAndProductsSections';
@@ -11,7 +12,8 @@ export default async function CompanyProfilePage() {
   const t = await getRequestTranslations();
 
   return (
-    <main className="overflow-hidden bg-white text-slate-900">
+    <main className="overflow-hidden bg-[#f6f5eb] text-[#173c32]">
+      <AboutSubpagesNavigation t={t} currentPage="companyProfile" />
       <CompanyProfileHeroSections t={t} />
       <CompanyProfileVisionAndMissionSections t={t} />
       <CompanyProfileSolutionsAndProductsSections t={t} />

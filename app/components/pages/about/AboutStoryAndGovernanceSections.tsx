@@ -1,4 +1,4 @@
-import { BadgeCheck, Building2, Calculator, ClipboardCheck, FileCheck2, FileText, Receipt, Rocket, ShieldCheck, Store, UserRound, Users, type LucideIcon } from "lucide-react";
+import { BadgeCheck, Calculator, ClipboardCheck, FileCheck2, FileText, Receipt, Rocket, ShieldCheck, Store, UserRound, Users, type LucideIcon } from "lucide-react";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
 import type { Translations } from '@/lib/LocaleContext';
 
@@ -15,34 +15,15 @@ const governanceIcons: LucideIcon[] = [
   FileText,
 ]
 
-export function AboutStoryAndGovernanceSections({ t }: { t: Translations }) {
+export function AboutStorySection({ t }: { t: Translations }) {
   const a = t.about
   const content = a.pageContent
-  const approvalRowsData = a.governanceRows
   const pageStrings = {
-      badge: a.heroBadge,
-      companyTitleA: a.heroTitleA,
-      companyTitleB: a.heroTitleB,
-      legalLabel: a.legalLabel,
-      pitch: a.heroPitch,
-      promiseLabel: a.promiseLabel,
-      promiseText: a.promiseText,
-      intro: a.heroDescription,
-      explore: a.ctaExplore,
-      leadership: a.ctaLeadership,
-      companyProfile: a.ctaCompanyProfile,
-      productCatalogue: a.ctaProductCatalogue,
-      storyBadge: a.storyBadge,
-      storyHeading: a.storyHeading,
-      governanceBadge: a.governanceBadge,
-      governanceHeading: a.governanceHeading,
-      governanceDescription: a.governanceDescription,
-      leadershipBadge: a.leadershipBadge,
-      leadershipHeading: a.leadershipHeading,
-      leadershipIntro: a.leadershipIntro,
-    }
+    storyBadge: a.storyBadge,
+    storyHeading: a.storyHeading,
+  }
+
   return (
-    <>
       <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="grid gap-5 border-b border-slate-200 pb-7 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:gap-x-8 lg:gap-x-12 lg:pb-9">
@@ -74,6 +55,15 @@ export function AboutStoryAndGovernanceSections({ t }: { t: Translations }) {
           </div>
         </div>
       </section>
+  )
+}
+
+export function AboutGovernanceSection({ t }: { t: Translations }) {
+  const a = t.about
+  const content = a.pageContent
+  const approvalRowsData = a.governanceRows
+
+  return (
       <section id="compliance" aria-labelledby="governance-title" className="border-y border-[#d6e8e3] bg-[#f5faf8]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="overflow-hidden rounded-3xl">
@@ -84,13 +74,13 @@ export function AboutStoryAndGovernanceSections({ t }: { t: Translations }) {
                 <div className="max-w-3xl">
                   <p className="inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-black/10 px-4 py-2 uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">
                     <span className="h-2 w-2 rounded-full bg-amber-300" aria-hidden="true" />
-                    {pageStrings.governanceBadge}
+                    {a.governanceBadge}
                   </p>
                   <h2 id="governance-title" className="mt-4 font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold !tracking-tight leading-tight">
-                    {pageStrings.governanceHeading}
+                    {a.governanceHeading}
                   </h2>
                   <p className="mt-2 text-teal-50/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                    {pageStrings.governanceDescription}
+                    {a.governanceDescription}
                   </p>
                 </div>
                 <div className="flex items-center gap-4 sm:gap-6">
@@ -145,6 +135,5 @@ export function AboutStoryAndGovernanceSections({ t }: { t: Translations }) {
           </div>
         </div>
       </section>
-    </>
   )
 }

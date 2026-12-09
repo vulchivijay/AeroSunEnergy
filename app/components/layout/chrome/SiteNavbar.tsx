@@ -74,6 +74,12 @@ export default function Navbar() {
 
   function isActive(href: string) {
     if (href === '/') return pathname === '/'
+    if (
+      (href === '/about' && pathname.startsWith('/about/')) ||
+      (href === '/solar-energy' && pathname.startsWith('/solar-energy/'))
+    ) {
+      return false
+    }
     return pathname === href || pathname.startsWith(`${href}/`)
   }
 

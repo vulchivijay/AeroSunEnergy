@@ -15,10 +15,10 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-7 max-w-3xl">
-      <p className={`inline-flex w-fit items-center gap-2 rounded-full border px-4 py-2 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-amber-300/20 bg-white/[0.08] text-amber-200' : ' border-slate-200 bg-white/75 text-teal-800 '} text-xs font-semibold tracking-wide leading-5`}>
+      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-xs font-semibold tracking-[0.18em] leading-5`}>
         {number} / {eyebrow}
       </p>
-      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#152b29]'} text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug`}>
+      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug`}>
         {title}
       </h2>
       {description && (
@@ -49,8 +49,8 @@ function DetailCard({
   children: React.ReactNode
 }) {
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
-      <h3 className="mb-4 text-[#152b29] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{title}</h3>
+    <div className="border border-sky-900/10 border-l-4 border-l-sky-600 bg-white p-5 shadow-sm sm:p-6">
+      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{title}</h3>
       {children}
     </div>
   )
@@ -60,7 +60,7 @@ export function ProductCatalogueOffGridSections({ t }: { t: Translations }) {
   const c = t.productCataloguePage
   return (
     <>
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <section className="bg-[#edf3f7]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="04"
@@ -86,7 +86,7 @@ export function ProductCatalogueOffGridSections({ t }: { t: Translations }) {
           </p>
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="border-y border-sky-900/10 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="05"
@@ -109,8 +109,8 @@ export function ProductCatalogueOffGridSections({ t }: { t: Translations }) {
             <DetailCard title={c.battery.selectionLabel}>
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {c.battery.selection.map((item, index) => (
-                  <p key={item} className="flex gap-3 rounded-xl bg-[#f7fbf8] p-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                    <span className="font-mono text-sm font-bold text-teal-700 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
+                  <p key={item} className="flex gap-3 border border-sky-900/10 bg-sky-50 p-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                    <span className="font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
                     {item}
                   </p>
                       ))}

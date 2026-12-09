@@ -2,9 +2,22 @@ import { ArrowUpRight } from 'lucide-react'
 import Link from 'next/link'
 import type { Translations } from '@/lib/LocaleContext'
 
-export function AboutSubpagesNavigation({ t }: { t: Translations }) {
+type AboutSubpageKey = 'companyProfile' | 'productCatalogue' | 'researchDevelopment'
+
+export function AboutSubpagesNavigation({
+  t,
+  currentPage,
+}: {
+  t: Translations
+  currentPage?: AboutSubpageKey
+}) {
   const section = t.about.subpagesNavigation
-  const links = [
+  const links: {
+    key: AboutSubpageKey
+    href: string
+    title: string
+    description: string
+  }[] = [
     {
       key: 'companyProfile',
       href: '/about/company-profile',
@@ -25,35 +38,85 @@ export function AboutSubpagesNavigation({ t }: { t: Translations }) {
     },
   ]
 
+  if (currentPage) {
+    return (
+      <section className="relative isolate overflow-hidden border-b border-emerald-100 bg-[#f2f7f3]">
+        <div className="relative mx-auto grid max-w-7xl gap-4 px-4 py-5 sm:px-6 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-8 lg:px-10">
+          <div>
+            <p className="inline-flex rounded-full border border-emerald-200 bg-white/80 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+              {section.eyebrow}
+            </p>
+            <h2 className="mt-2 text-slate-950 text-lg font-semibold !tracking-tight leading-snug">
+              {section.title}
+            </h2>
+          </div>
+          <nav aria-label={section.title} className="grid gap-2 sm:grid-cols-2">
+            {links.map(({ key, href, title }, index) => {
+              const isActive = key === currentPage
+
+              return (
+              <Link
+                key={key}
+                href={href}
+                aria-current={isActive ? 'page' : undefined}
+                className={`group flex min-h-12 items-center gap-3 border-l-2 px-4 py-3 shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 ${
+                  isActive
+                    ? 'border-emerald-700 bg-emerald-100 text-emerald-950 shadow-inner'
+                    : 'border-emerald-200 bg-white/75 hover:border-emerald-600 hover:bg-white hover:shadow-md'
+                }`}
+              >
+                <span className={`font-mono text-xs font-semibold tracking-[0.2em] tabular-nums ${isActive ? 'text-emerald-900' : 'text-emerald-700'}`}>
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <span className="flex-1 text-sm font-semibold leading-snug">
+                  {title}
+                </span>
+                <ArrowUpRight
+                  className={`h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isActive ? 'text-emerald-900' : 'text-emerald-700'}`}
+                  aria-hidden="true"
+                />
+              </Link>
+              )
+            })}
+          </nav>
+        </div>
+      </section>
+    )
+  }
+
   return (
-    <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-        <div className="mb-8 max-w-3xl">
-          <p className="inline-flex rounded-full border border-emerald-100 bg-emerald-50 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+    <section className="relative isolate overflow-hidden border-b border-emerald-100 bg-[#f2f7f3]">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-emerald-900/10 sm:-right-8">
+        <div className="absolute inset-8 rounded-full border border-emerald-900/10" />
+        <div className="absolute inset-16 rounded-full border border-emerald-900/10" />
+      </div>
+      <div className="relative mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 sm:py-12 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-12 lg:px-10">
+        <div className="max-w-xl">
+          <p className="inline-flex rounded-full border border-emerald-200 bg-white/80 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
             {section.eyebrow}
           </p>
           <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {section.title}
           </h2>
-          <p className="mt-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
             {section.description}
           </p>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <nav aria-label={section.title} className="grid gap-3 sm:grid-cols-3">
           {links.map(({ key, href, title, description }, index) => (
             <Link
               key={key}
               href={href}
-              className="group flex min-h-44 flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:p-6"
+              className="group flex min-h-40 flex-col border-l-2 border-emerald-200 bg-white/75 p-4 shadow-sm transition hover:border-emerald-600 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:p-5"
             >
-              <span className="font-mono text-xs font-semibold text-emerald-800 tabular-nums">
+              <span className="font-mono text-xs font-semibold tracking-[0.2em] text-emerald-700 tabular-nums">
                 {String(index + 1).padStart(2, '0')}
               </span>
-              <span className="mt-3 flex items-start justify-between gap-3 text-slate-950 text-lg font-semibold leading-snug">
+              <span className="mt-5 flex items-start justify-between gap-3 text-slate-950 text-base font-semibold leading-snug sm:text-lg">
                 {title}
                 <ArrowUpRight
-                  className="mt-1 h-4 w-4 shrink-0 text-emerald-700 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden="true"
                 />
               </span>
@@ -62,7 +125,7 @@ export function AboutSubpagesNavigation({ t }: { t: Translations }) {
               </span>
             </Link>
           ))}
-        </div>
+        </nav>
       </div>
     </section>
   )

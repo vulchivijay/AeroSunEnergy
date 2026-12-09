@@ -29,16 +29,23 @@ export function NavbarNavigationLink({
 }) {
   const disabled = Boolean(link.disabled)
   const active = isActive(link.href) && !disabled
+  const hasActiveSubpage = !disabled && (
+    (link.href === '/about' && pathname.startsWith('/about/')) ||
+    (link.href === '/solar-energy' && pathname.startsWith('/solar-energy/'))
+  )
+  const subpageOutline = hasActiveSubpage
+    ? 'bg-[#137c63]/20 outline outline-1 outline-offset-[-2px] outline-[#137c63]'
+    : ''
   const navigationIcon = getNavigationIcon(link.href)
   const classes = mobile
-    ? `flex min-h-12 w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition ${
+    ? `flex min-h-12 w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition ${subpageOutline} ${
         disabled
           ? 'cursor-not-allowed text-white/50'
           : active
             ? 'bg-linear-to-r from-[#137c63] to-[#20A44A] text-white shadow-sm ring-1 ring-inset ring-white/40'
             : 'text-white/90 hover:bg-white/10 hover:text-amber-100 hover:shadow-sm'
       }`
-    : `group relative z-10 flex h-full min-w-0 flex-col items-center gap-1 rounded-xl p-1 text-sm transition-colors xl:text-xs ${
+    : `group relative z-10 flex h-full min-w-0 flex-col items-center gap-1 rounded-xl p-1 text-sm transition-colors xl:text-xs ${subpageOutline} ${
         active
           ? 'bg-linear-to-r from-[#137c63] to-[#20A44A] text-white shadow-sm'
           : disabled

@@ -16,12 +16,12 @@ function SectionHeading({
   return (
     <div className="mb-8 max-w-3xl">
       <p
-        className={`inline-flex w-fit items-center gap-2 rounded-full border px-4 py-2 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : " border-slate-200 bg-white/75 text-teal-800 "} text-xs font-semibold tracking-wide leading-5`}
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-xs font-semibold tracking-[0.18em] leading-5`}
       >
         {number} / {eyebrow}
       </p>
       <h2
-        className={`mt-4 ${inverse ? "text-white" : "text-[#152b29]"} text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug`}
+        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium !tracking-tight leading-snug`}
       >
         {title}
       </h2>
@@ -44,7 +44,7 @@ export function CompanyProfileInnovationSections({ t }: { t: Translations }) {
   const developmentSteps = cp.developmentSteps;
   return (
     <>
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <section className="bg-[#f6f5eb]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="06"
@@ -52,16 +52,16 @@ export function CompanyProfileInnovationSections({ t }: { t: Translations }) {
             title={cp.innovationTitle}
             description={cp.innovationDescription}
           />
-          <p className="rounded-xl border-l-4 border-amber-500 bg-white px-5 py-4 text-slate-600 shadow-sm text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="border-l-4 border-amber-600 bg-white px-5 py-4 text-slate-600 shadow-sm text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.innovationNote}
           </p>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2">
             {innovationFocus.map((item, index) => (
               <li
                 key={item}
-                className="flex gap-4 rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
+                className="flex gap-4 border border-emerald-900/15 bg-white p-5 shadow-[0_12px_40px_-32px_rgba(23,60,50,0.55)]"
               >
-                <span className="font-mono text-sm font-bold text-teal-700 tracking-normal tabular-nums">
+                <span className="font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <span className="text-sm leading-7 text-slate-700">
@@ -72,7 +72,7 @@ export function CompanyProfileInnovationSections({ t }: { t: Translations }) {
           </ol>
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="border-y border-emerald-900/10 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="07"
@@ -84,9 +84,9 @@ export function CompanyProfileInnovationSections({ t }: { t: Translations }) {
             {developmentSteps.map((step, index) => (
               <li
                 key={step}
-                className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
+                className="border border-emerald-900/15 border-l-2 border-l-amber-600 bg-[#fbfaf5] p-5"
               >
-                <span className="font-mono text-sm font-bold text-teal-700 tracking-normal tabular-nums">
+                <span className="font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">

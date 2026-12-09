@@ -13,7 +13,6 @@ import {
 } from 'lucide-react'
 import { OptimizedImage } from '@/app/components/ui'
 import { getRequestTranslations } from '@/lib/serverLocale'
-import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection'
 
 const divisionIcons = [Sun, Wind, Zap, Gauge]
 const capabilityIcons = [Compass, DraftingCompass, Settings2, ArrowRight, Gauge, Lightbulb]
@@ -300,7 +299,6 @@ export default async function ServicesPage() {
           </div>
         </div>
       </section>
-      <RenewableEnergySection background="first" />
     </main>
   )
 }

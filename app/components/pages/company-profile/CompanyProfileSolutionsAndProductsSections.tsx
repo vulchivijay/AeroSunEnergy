@@ -17,12 +17,12 @@ function SectionHeading({
   return (
     <div className="mb-8 max-w-3xl">
       <p
-        className={`inline-flex w-fit items-center gap-2 rounded-full border px-4 py-2 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : " border-slate-200 bg-white/75 text-teal-800 "} text-xs font-semibold tracking-wide leading-5`}
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-xs font-semibold tracking-[0.18em] leading-5`}
       >
         {number} / {eyebrow}
       </p>
       <h2
-        className={`mt-4 ${inverse ? "text-white" : "text-[#152b29]"} text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug`}
+        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium !tracking-tight leading-snug`}
       >
         {title}
       </h2>
@@ -68,7 +68,7 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
   const productsAndServices = cp.productsAndServices;
   return (
     <>
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <section className="bg-[#f6f5eb]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="04"
@@ -76,8 +76,8 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
             title={cp.section4Title}
           />
           <div className="grid gap-5 lg:grid-cols-3">
-            <article className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-50 text-teal-800">
+            <article className="border border-emerald-900/15 border-t-2 border-t-emerald-800 bg-white p-6 sm:p-8">
+              <div className="flex h-11 w-11 items-center justify-center bg-[#e8eee6] text-emerald-900">
                 <Sun className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{cp.solarTitle}</h3>
@@ -85,8 +85,8 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
                 <BulletList items={solarSolutions} />
               </div>
             </article>
-            <article className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-800">
+            <article className="border border-emerald-900/15 border-t-2 border-t-sky-700 bg-white p-6 sm:p-8">
+              <div className="flex h-11 w-11 items-center justify-center bg-sky-50 text-sky-800">
                 <Wind className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{cp.windTitle}</h3>
@@ -97,8 +97,8 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
                 <BulletList items={windDevelopment} />
               </div>
             </article>
-            <article className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-amber-800">
+            <article className="border border-emerald-900/15 border-t-2 border-t-amber-600 bg-white p-6 sm:p-8">
+              <div className="flex h-11 w-11 items-center justify-center bg-amber-50 text-amber-800">
                 <Zap className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{cp.hybridTitle}</h3>
@@ -113,19 +113,19 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
               </p>
             </article>
           </div>
-          <p className="mt-5 rounded-xl border border-amber-200 bg-[#fff8ed] px-5 py-4 text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-l-4 border-amber-600 bg-[#fff8ed] px-5 py-4 text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.waitNote}
           </p>
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="border-y border-emerald-900/10 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <SectionHeading
             number="05"
             eyebrow={cp.productSectionEyebrow}
             title={cp.productSectionTitle}
           />
-          <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+          <div className="overflow-hidden border border-emerald-900/15 bg-white">
             <div className="grid grid-cols-1 gap-2 bg-[linear-gradient(145deg,#713f12_0%,#92400e_55%,#a16207_100%)] px-5 py-4 text-xs uppercase text-white sm:grid-cols-[0.8fr_1.2fr] sm:gap-0 sm:px-7 text-xs font-semibold tracking-wide leading-5">
               <span>{cp.productTableCategory}</span>
               <span>{cp.productTableServices}</span>
