@@ -29,6 +29,20 @@ test('renders the home page with its primary heading and SEO metadata', async ({
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /.+/)
 })
 
+test('requires fresh tracking consent after a full page reload', async ({ page }) => {
+  await openHome(page)
+  await page.evaluate(() => {
+    window.localStorage.setItem('aerosun_cookie_consent', 'accepted')
+  })
+
+  await page.reload({ waitUntil: 'load' })
+
+  await expect.poll(() =>
+    page.evaluate(() => window.localStorage.getItem('aerosun_cookie_consent')),
+  ).toBeNull()
+  await expect(page.locator('script[src*="googletagmanager.com"]')).toHaveCount(0)
+})
+
 test('hero carousel advances and returns with its accessible controls', async ({ page }) => {
   await openHome(page)
 
