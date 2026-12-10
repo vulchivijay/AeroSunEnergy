@@ -33,6 +33,7 @@ test('requires fresh tracking consent after a full page reload', async ({ page }
   await openHome(page)
   await page.evaluate(() => {
     window.localStorage.setItem('aerosun_cookie_consent', 'accepted')
+    window.localStorage.setItem('aerosun_test_preserved_data', 'keep')
   })
 
   await page.reload({ waitUntil: 'load' })
@@ -41,6 +42,10 @@ test('requires fresh tracking consent after a full page reload', async ({ page }
     page.evaluate(() => window.localStorage.getItem('aerosun_cookie_consent')),
   ).toBeNull()
   await expect(page.locator('script[src*="googletagmanager.com"]')).toHaveCount(0)
+  await expect.poll(() =>
+    page.evaluate(() => window.localStorage.getItem('aerosun_test_preserved_data')),
+  ).toBe('keep')
+  await expect(page.getByRole('complementary', { name: 'Cookie preferences' })).toBeVisible()
 })
 
 test('hero carousel advances and returns with its accessible controls', async ({ page }) => {
