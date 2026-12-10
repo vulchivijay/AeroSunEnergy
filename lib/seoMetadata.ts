@@ -1097,7 +1097,7 @@ export const pageSeoMetadata = {
   commercialSolar: createSeoMetadata({
     canonical: '/solar-energy/commercial-solar',
     title: 'Commercial Solar Solutions & Installation',
-    description: 'Discover commercial solar solutions from AeroSun Energy. Get customized rooftop solar installations for offices, factories, warehouses and businesses to reduce electricity costs and support sustainable energy across India.',
+    description: 'Explore commercial rooftop and ground-mounted solar for offices, warehouses, schools, hospitals and retail sites. Learn how operating hours, daytime demand, roof condition, grid approvals and export rules shape a site-specific system.',
     keywords: [
       'Commercial Solar Installation',
       'Commercial Rooftop Solar',
@@ -1120,7 +1120,7 @@ export const pageSeoMetadata = {
   industrialSolar: createSeoMetadata({
     canonical: '/solar-energy/industrial-solar',
     title: 'Industrial Solar Solutions & Installation',
-    description: 'Power your factory and industrial facility with AeroSun Energys industrial solar solutions. Explore high-capacity rooftop solar installations, customized solar power systems and renewable energy solutions across India.',
+    description: 'Explore industrial solar for factories and production facilities. See how shift-based electricity demand, usable roof or land, electrical infrastructure, grid connection, commissioning and maintenance shape project feasibility.',
     keywords: [
       'Industrial Solar Solutions',
       'Factory Solar Installation',

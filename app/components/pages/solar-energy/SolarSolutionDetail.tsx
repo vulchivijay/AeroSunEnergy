@@ -10,6 +10,8 @@ type SolarSolutionContent =
 type SolarSolutions = Translations['solarSolutions']
 type SolarSolutionKey = keyof SolarSolutions
 type SolarSolutionsUi = Translations['solarSolutionsUi']
+type SolarSolutionPlanning = Translations['solarSolutionPlanning']
+type SolarSolutionApplications = Translations['solarSolutionApplications']
 
 type SolarSolutionTheme = {
   heroBase: string
@@ -19,6 +21,12 @@ type SolarSolutionTheme = {
   detailEyebrow: string
   benefitCard: string
   benefitIcon: string
+  planningCard: string
+  planningMarker: string
+  applicationLayout: string
+  applicationCard: string
+  applicationMarker: string
+  applicationText: string
   contactBackground: string
   primaryAction: string
   secondaryAction: string
@@ -33,6 +41,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-amber-200 bg-white text-amber-900',
     benefitCard: 'border-amber-200 bg-white',
     benefitIcon: 'bg-amber-100 text-amber-900',
+    planningCard: 'rounded-2xl border-amber-200 bg-white shadow-sm',
+    planningMarker: 'rounded-full bg-amber-100 text-amber-900',
+    applicationLayout: 'grid gap-4 md:grid-cols-2',
+    applicationCard: 'first:md:col-span-2 rounded-2xl border border-amber-200 bg-white p-5 shadow-sm sm:p-6',
+    applicationMarker: 'rounded-full bg-amber-100 text-amber-900',
+    applicationText: 'text-slate-700',
     contactBackground: 'bg-amber-950',
     primaryAction: 'bg-amber-300 text-amber-950 hover:bg-amber-200 focus-visible:outline-amber-300',
     secondaryAction: 'border-amber-100/50 hover:bg-amber-100/10 focus-visible:outline-amber-100',
@@ -45,6 +59,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-sky-200 bg-white text-sky-900',
     benefitCard: 'border-sky-200 bg-white',
     benefitIcon: 'bg-sky-100 text-sky-900',
+    planningCard: 'border-x-0 border-y-2 border-sky-200 bg-white shadow-sm',
+    planningMarker: 'bg-sky-100 text-sky-900',
+    applicationLayout: 'flex flex-col divide-y divide-sky-200 border-y border-sky-200 bg-white lg:flex-row lg:divide-x lg:divide-y-0',
+    applicationCard: 'flex flex-1 items-start gap-4 p-5 sm:p-6',
+    applicationMarker: 'bg-sky-100 text-sky-900',
+    applicationText: 'text-slate-700',
     contactBackground: 'bg-sky-950',
     primaryAction: 'bg-cyan-300 text-sky-950 hover:bg-cyan-200 focus-visible:outline-cyan-300',
     secondaryAction: 'border-cyan-100/50 hover:bg-cyan-100/10 focus-visible:outline-cyan-100',
@@ -57,6 +77,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-orange-200 bg-white text-orange-900',
     benefitCard: 'border-slate-300 bg-white',
     benefitIcon: 'bg-orange-100 text-orange-900',
+    planningCard: 'border-l-4 border-slate-300 bg-white shadow-sm',
+    planningMarker: 'bg-slate-900 text-orange-200',
+    applicationLayout: 'space-y-3',
+    applicationCard: 'flex items-start gap-5 border border-slate-300 border-l-4 border-l-orange-400 bg-slate-900 p-5 text-white sm:p-6',
+    applicationMarker: 'bg-orange-300 text-slate-950',
+    applicationText: 'text-white/85',
     contactBackground: 'bg-slate-950',
     primaryAction: 'bg-orange-300 text-slate-950 hover:bg-orange-200 focus-visible:outline-orange-300',
     secondaryAction: 'border-slate-100/50 hover:bg-white/10 focus-visible:outline-slate-100',
@@ -69,6 +95,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-violet-200 bg-white text-violet-900',
     benefitCard: 'border-violet-200 bg-white',
     benefitIcon: 'bg-violet-100 text-violet-900',
+    planningCard: 'rounded-xl border-violet-200 bg-gradient-to-br from-white to-violet-100 shadow-sm',
+    planningMarker: 'rounded-lg bg-violet-200 text-violet-950',
+    applicationLayout: 'grid gap-4 md:grid-cols-3',
+    applicationCard: 'rounded-xl border border-violet-200 bg-gradient-to-br from-white to-violet-50 p-5 shadow-sm sm:p-6',
+    applicationMarker: 'rounded-lg bg-violet-200 text-violet-950',
+    applicationText: 'text-slate-700',
     contactBackground: 'bg-violet-950',
     primaryAction: 'bg-violet-300 text-violet-950 hover:bg-violet-200 focus-visible:outline-violet-300',
     secondaryAction: 'border-violet-100/50 hover:bg-violet-100/10 focus-visible:outline-violet-100',
@@ -81,6 +113,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-cyan-200 bg-white text-cyan-900',
     benefitCard: 'border-cyan-200 bg-white',
     benefitIcon: 'bg-cyan-100 text-cyan-900',
+    planningCard: 'rounded-[2rem_0.5rem_2rem_0.5rem] border-cyan-200 bg-white shadow-sm',
+    planningMarker: 'rounded-full border-2 border-cyan-200 bg-cyan-50 text-cyan-950',
+    applicationLayout: 'grid gap-5 md:grid-cols-3',
+    applicationCard: 'rounded-[2rem_0.5rem_2rem_0.5rem] border border-cyan-200 bg-white p-5 shadow-sm sm:p-6',
+    applicationMarker: 'rounded-full border-2 border-cyan-200 bg-cyan-50 text-cyan-950',
+    applicationText: 'text-slate-700',
     contactBackground: 'bg-cyan-950',
     primaryAction: 'bg-cyan-300 text-cyan-950 hover:bg-cyan-200 focus-visible:outline-cyan-300',
     secondaryAction: 'border-cyan-100/50 hover:bg-cyan-100/10 focus-visible:outline-cyan-100',
@@ -93,6 +131,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-emerald-200 bg-white text-emerald-900',
     benefitCard: 'border-emerald-200 bg-white',
     benefitIcon: 'bg-emerald-100 text-emerald-900',
+    planningCard: 'rounded-lg border-t-4 border-emerald-400 bg-white shadow-sm',
+    planningMarker: 'rounded-full bg-emerald-100 text-emerald-950',
+    applicationLayout: 'relative grid gap-4 md:grid-cols-3',
+    applicationCard: 'relative border-t-4 border-emerald-400 bg-white p-5 pt-6 shadow-sm sm:p-6',
+    applicationMarker: 'rounded-full bg-emerald-100 text-emerald-950',
+    applicationText: 'text-slate-700',
     contactBackground: 'bg-emerald-950',
     primaryAction: 'bg-lime-300 text-emerald-950 hover:bg-lime-200 focus-visible:outline-lime-300',
     secondaryAction: 'border-emerald-100/50 hover:bg-emerald-100/10 focus-visible:outline-emerald-100',
@@ -105,6 +149,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     detailEyebrow: 'border-indigo-200 bg-white text-indigo-900',
     benefitCard: 'border-indigo-200 bg-white',
     benefitIcon: 'bg-indigo-100 text-indigo-900',
+    planningCard: 'rounded-xl border border-dashed border-indigo-300 bg-white shadow-[inset_0_0_0_4px_rgb(238_242_255)]',
+    planningMarker: 'rounded-md bg-indigo-950 text-white',
+    applicationLayout: 'grid gap-4 sm:grid-cols-2 xl:grid-cols-3',
+    applicationCard: 'rounded-xl border border-dashed border-indigo-300 bg-white p-5 shadow-[inset_0_0_0_4px_rgb(238_242_255)] sm:p-6',
+    applicationMarker: 'rounded-md bg-indigo-950 text-white',
+    applicationText: 'text-slate-700',
     contactBackground: 'bg-indigo-950',
     primaryAction: 'bg-indigo-300 text-indigo-950 hover:bg-indigo-200 focus-visible:outline-indigo-300',
     secondaryAction: 'border-indigo-100/50 hover:bg-indigo-100/10 focus-visible:outline-indigo-100',
@@ -113,12 +163,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
 
 export const solarSolutionImages = {
   residentialSolar: '/images/slider/slider-1.webp',
-  commercialSolar: '/images/slider/slider-5.webp',
-  industrialSolar: '/images/slider/slider-5.webp',
-  solarBatteryStorage: '/images/slider/slider-3.webp',
-  solarWaterPumps: '/images/slider/slider-6.webp',
-  solarWindHybrid: '/images/slider/slider-3.webp',
-  microgridSolutions: '/images/slider/slider-2.webp',
+  commercialSolar: '/images/slider/slider-8.webp',
+  industrialSolar: '/images/slider/slider-16.webp',
+  solarBatteryStorage: '/images/slider/slider-14.webp',
+  solarWaterPumps: '/images/slider/slider-5.webp',
+  solarWindHybrid: '/images/slider/slider-10.webp',
+  microgridSolutions: '/images/slider/slider-15.webp',
 } as const
 
 export async function renderSolarSolutionPage(
@@ -131,6 +181,8 @@ export async function renderSolarSolutionPage(
       content={t.solarSolutions[key]}
       solutions={t.solarSolutions}
       labels={t.solarSolutionsUi}
+      planning={t.solarSolutionPlanning[key]}
+      applications={t.solarSolutionApplications[key]}
       imageSrc={solarSolutionImages[key]}
       currentSolution={key}
     />
@@ -141,12 +193,16 @@ export function SolarSolutionDetail({
   content,
   solutions,
   labels,
+  planning,
+  applications,
   imageSrc,
   currentSolution,
 }: {
   content: SolarSolutionContent
   solutions: SolarSolutions
   labels: SolarSolutionsUi
+  planning: SolarSolutionPlanning[SolarSolutionKey]
+  applications: SolarSolutionApplications[SolarSolutionKey]
   imageSrc: string
   currentSolution: SolarSolutionKey
 }) {
@@ -222,6 +278,68 @@ export function SolarSolutionDetail({
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        <section className={`${theme.detailBackground} border-y border-slate-900/5`}>
+          <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+            <div className="mb-7 max-w-3xl">
+              <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                {labels.applicationsEyebrow}
+              </p>
+              <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                {labels.applicationsHeading}
+              </h2>
+              <p className="mt-3 text-slate-600 text-sm sm:text-base leading-6 sm:leading-7">
+                {labels.applicationsDescription}
+              </p>
+            </div>
+            <ul className={theme.applicationLayout}>
+              {applications.map((application, index) => (
+                <li
+                  key={application}
+                  className={theme.applicationCard}
+                >
+                  <span aria-hidden="true" className={`flex h-9 w-9 shrink-0 items-center justify-center font-mono text-xs font-bold tabular-nums ${theme.applicationMarker}`}>
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className={`pt-1 text-sm sm:text-base leading-6 sm:leading-7 ${theme.applicationText}`}>
+                    {application}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className={theme.detailBackground}>
+          <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+            <div className="mb-7 max-w-3xl">
+              <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                {labels.planningEyebrow}
+              </p>
+              <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                {labels.planningHeading}
+              </h2>
+              <p className="mt-3 text-slate-600 text-sm sm:text-base leading-6 sm:leading-7">
+                {labels.planningDescription}
+              </p>
+            </div>
+            <ol className="grid gap-4 md:grid-cols-3">
+              {planning.map((point, index) => (
+                <li
+                  key={point}
+                  className={`flex min-h-40 items-start gap-4 p-5 sm:p-6 ${theme.planningCard}`}
+                >
+                  <span className={`flex h-10 w-10 shrink-0 items-center justify-center font-mono text-sm font-bold tabular-nums ${theme.planningMarker}`}>
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="pt-1 text-slate-700 text-sm sm:text-base leading-6 sm:leading-7">
+                    {point}
+                  </span>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 

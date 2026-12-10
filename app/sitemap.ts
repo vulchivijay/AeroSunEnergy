@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-05')
 const HOME_LAST_MODIFIED = new Date('2026-12-08')
-const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-07')
+const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

@@ -6414,7 +6414,87 @@
     "contactHeading": "Planning a solar project?",
     "contactDescription": "Talk with our team about your site, energy use, and the right next steps for a solar assessment.",
     "contactCta": "Request a consultation",
-    "calculatorCta": "Estimate solar savings"
+    "calculatorCta": "Estimate solar savings",
+    "planningEyebrow": "Plan with confidence",
+    "planningHeading": "What to consider for this solution",
+    "planningDescription": "A few practical checks can help shape a system around your site, usage, and operating priorities.",
+    "applicationsEyebrow": "Where it fits",
+    "applicationsHeading": "Applications shaped around real site needs",
+    "applicationsDescription": "These examples illustrate where each solution may be appropriate; final system design depends on a site assessment."
+  },
+  "solarSolutionApplications": {
+    "residentialSolar": [
+      "Homes aligning rooftop generation with daytime appliance use and available roof space.",
+      "Households exploring grid-connected solar while retaining their utility connection.",
+      "Properties considering backup for selected circuits, subject to roof and electrical checks."
+    ],
+    "commercialSolar": [
+      "Offices, schools, and clinics with regular daytime electricity demand.",
+      "Warehouses and retail sites with suitable roof area and onsite energy use.",
+      "Facilities assessing solar alongside utility supply, subject to local export rules."
+    ],
+    "industrialSolar": [
+      "Factories with measurable daytime or shift-based process loads.",
+      "Production sites with suitable roof or ground area and electrical infrastructure.",
+      "Plants coordinating solar integration with operating schedules and safety requirements."
+    ],
+    "solarBatteryStorage": [
+      "Homes needing selected essential loads backed up during an outage.",
+      "Business sites shifting solar energy to later use, based on their load profile.",
+      "Existing solar installations being assessed for a compatible storage upgrade."
+    ],
+    "solarWaterPumps": [
+      "Agricultural irrigation where the water source and delivery requirements are known.",
+      "Farms using storage tanks to hold pumped water for later distribution.",
+      "Remote sites where pumping plans account for seasonal water availability."
+    ],
+    "solarWindHybrid": [
+      "Remote sites with locally measured solar and wind resources.",
+      "Loads where generation at different times may complement one another.",
+      "Off-grid or weak-grid sites requiring site-specific storage and backup planning."
+    ],
+    "microgridSolutions": [
+      "Campuses and facilities coordinating energy across multiple buildings or loads.",
+      "Remote communities or sites combining local generation with limited grid supply.",
+      "Sites that need critical-load priorities and planned transitions between grid-connected and independent operation."
+    ]
+  },
+  "solarSolutionPlanning": {
+    "residentialSolar": [
+      "Review monthly bills and appliance use to understand household daytime and evening demand.",
+      "Check usable roof area, shade, roof condition, and safe access before choosing an array layout.",
+      "Confirm grid connection and approvals, and decide whether essential circuits need battery backup."
+    ],
+    "commercialSolar": [
+      "Compare solar generation hours with the site's operating schedule and daytime load.",
+      "Check roof or ground area, structural suitability, shading, and access for installation and maintenance.",
+      "Coordinate utility approvals, export arrangements, and installation timing with business operations."
+    ],
+    "industrialSolar": [
+      "Use interval and shift-level load data to identify steady demand and high-load processes.",
+      "Review roof or ground capacity, plant electrical infrastructure, safety zones, and grid interconnection.",
+      "Plan commissioning and maintenance around production schedules and critical-load priorities."
+    ],
+    "solarBatteryStorage": [
+      "List essential circuits and the backup duration required during an outage.",
+      "Match usable battery capacity, inverter power, and charging behavior to the solar system and loads.",
+      "Choose a suitable protected location and have isolation, protection, and commissioning checked by qualified installers."
+    ],
+    "solarWaterPumps": [
+      "Record seasonal water availability, source depth, and the distance from source to delivery point.",
+      "Estimate required flow and pumping head against irrigation timing and daily water demand.",
+      "Plan the array, controller, and storage tank so water can be delivered when needed."
+    ],
+    "solarWindHybrid": [
+      "Measure local solar and wind resources across seasons before deciding on system size.",
+      "Compare resource timing with load patterns, storage needs, and available grid or backup supply.",
+      "Plan controls, protection, access, and maintenance for every generation source."
+    ],
+    "microgridSolutions": [
+      "Map critical loads, required operating modes, and the duration of independent operation.",
+      "Inventory generation, storage, distribution, grid connection, and protection requirements.",
+      "Define energy priorities, control responsibilities, and staged commissioning with site operators."
+    ]
   },
   "solarStructuringPage": {
     "hero": {
