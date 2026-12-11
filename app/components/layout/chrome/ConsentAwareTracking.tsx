@@ -23,12 +23,6 @@ export default function ConsentAwareTracking({
   const [hasConsent, setHasConsent] = useState(false)
 
   useEffect(() => {
-    try {
-      window.localStorage.removeItem(TRACKING_COOKIE_KEY)
-    } catch (error) {
-      console.error('Unable to clear tracking consent for this page load.', error)
-    }
-
     const syncConsent = () => {
       setHasConsent(window.localStorage.getItem(TRACKING_COOKIE_KEY) === 'accepted')
     }
@@ -38,6 +32,7 @@ export default function ConsentAwareTracking({
       setHasConsent(choice === 'accepted')
     }
 
+    syncConsent()
     window.addEventListener('aerosun-cookie-consent', handleConsentChange)
     window.addEventListener('storage', syncConsent)
 
