@@ -12370,7 +12370,72 @@
       ],
       "startConversation": "Start a conversation",
       "startConversationDescription": "Share your project needs and our team can help plan the next steps.",
-      "requestConsultation": "Request consultation"
+      "requestConsultation": "Request consultation",
+      "installationDetails": {
+        "demoBadge": "Illustrative demo project",
+        "demoNotice": "All project values below are fictional examples for layout demonstration, not customer records. Confirm actual scheme eligibility, prices, brands, and finance terms before relying on them.",
+        "installationVisualNotice": "Photos found in a project folder are used as uploaded; other gallery visuals are labeled as concept artwork. All accompanying demo dates and figures are fictional.",
+        "visualBadge": "Demo visual",
+        "projectPhotoBadge": "Project photo",
+        "snapshotTitle": "Installation snapshot",
+        "projectStatus": "Project status",
+        "location": "Project location",
+        "capacity": "Installed capacity",
+        "systemType": "System configuration",
+        "estimatedCompletion": "Estimated completion",
+        "actualCompletion": "Completed on",
+        "notYetCompleted": "Not completed yet",
+        "notScheduled": "Not scheduled",
+        "pricingTitle": "Project cost",
+        "marketPrice": "Market price",
+        "finalPrice": "Final project price",
+        "subsidyTitle": "Subsidy",
+        "financeTitle": "Finance & bank EMI",
+        "applied": "Applied",
+        "notApplied": "Not applied",
+        "subsidyAmount": "Illustrative subsidy amount",
+        "registeredDate": "Registration date",
+        "lender": "Financing partner",
+        "loanAmount": "Approved loan amount",
+        "interestRate": "Illustrative interest rate",
+        "loanTenure": "Loan tenure",
+        "monthlyEmi": "Illustrative monthly EMI",
+        "initialCredit": "Initial loan credit",
+        "creditedDate": "Credited date",
+        "creditedAmount": "Amount credited",
+        "materialsTitle": "Materials & brands",
+        "material": "Material",
+        "brandModel": "Illustrative brand / model",
+        "timelineTitle": "Project stages & timeline",
+        "timelineDescription": "Stages are listed in delivery order. Dates and durations are sample values.",
+        "timelineStages": [
+          "Quotation issued",
+          "Subsidy application registered",
+          "Bank visit",
+          "Bank approval",
+          "Bank technical inspection",
+          "Initial loan amount credited to customer account",
+          "Materials delivered to site",
+          "Mounting structure installed",
+          "Solar panels installed",
+          "Electrical wiring and testing",
+          "Net-metering inspection",
+          "Net-meter connection and grid synchronization",
+          "Project handover and commissioning"
+        ],
+        "date": "Date",
+        "stageDuration": "Stage duration",
+        "day": "day",
+        "days": "days",
+        "stageStatus": {
+          "completed": "Completed",
+          "inProgress": "In progress",
+          "upcoming": "Upcoming",
+          "notApplicable": "Not applicable"
+        },
+        "galleryTitle": "Installation gallery",
+        "durationLabel": "days"
+      }
     },
     "statusTabs": [
       "In Queue",
@@ -12386,6 +12451,8 @@
     "projectCategories": [
       {
         "title": "Residential Solar",
+        "slug": "residential-solar",
+        "statusKey": "In Queue",
         "accent": "from-emerald-500 via-green-500 to-lime-500",
         "description": "Custom rooftop solar systems for homes and apartments that reduce electricity bills, improve energy independence, and support long-term sustainability.",
         "outcomes": [
@@ -12393,10 +12460,89 @@
           "Smart monitoring",
           "Net metering support"
         ],
-        "status": "In Queue"
+        "status": "In Queue",
+        "installationDetails": {
+          "projectNumber": 1,
+          "projectName": "Residential rooftop solar - demo",
+          "location": "Illustrative site, Tirupati, Andhra Pradesh",
+          "systemCapacity": "5 kWp (5,000 Wp)",
+          "systemType": "Grid-connected rooftop solar",
+          "marketPrice": "₹4,60,000",
+          "finalPrice": "₹3,82,000",
+          "estimatedCompletionDate": "2026-12-27",
+          "actualCompletionDate": null,
+          "subsidy": {
+            "applied": true,
+            "amount": "₹78,000 (demo figure)",
+            "registeredDate": "2026-11-27"
+          },
+          "finance": {
+            "applied": true,
+            "lender": "Demo Residential Bank",
+            "loanAmount": "₹2,00,000",
+            "interestRate": "10.5% p.a. (demo)",
+            "tenure": "48 months",
+            "monthlyEmi": "₹5,115 (demo)",
+            "initialCreditDate": "2026-12-10",
+            "initialCreditAmount": "₹1,00,000 (demo)"
+          },
+          "materials": [
+            { "material": "Solar modules", "brandModel": "Demo brand: SunCell 550 Wp modules" },
+            { "material": "Solar inverter", "brandModel": "Demo brand: GridWave 5 kW inverter" },
+            { "material": "Mounting structure", "brandModel": "Demo brand: RoofFrame galvanized steel" },
+            { "material": "Electrical protection", "brandModel": "Demo brand: SafeLine AC/DC protection kit" },
+            { "material": "Cables and connectors", "brandModel": "Demo brand: CopperPath solar cable set" }
+          ],
+          "photos": [
+            {
+              "src": "/images/projects/1/1.png",
+              "alt": "Installed solar panel array on a residential rooftop",
+              "caption": "Project 1 rooftop array",
+              "imageType": "projectPhoto"
+            },
+            {
+              "src": "/images/projects/1/2.png",
+              "alt": "Solar panel modules installed for project 1",
+              "caption": "Project 1 panel modules",
+              "imageType": "projectPhoto"
+            }
+          ],
+          "timeline": [
+            { "date": "2026-11-25", "duration": "1", "status": "completed" },
+            { "date": "2026-11-27", "duration": "2", "status": "completed" },
+            { "date": "2026-12-02", "duration": "1", "status": "completed" },
+            { "date": "2026-12-05", "duration": "3", "status": "completed" },
+            { "date": "2026-12-08", "duration": "2", "status": "completed" },
+            { "date": "2026-12-10", "duration": "2", "status": "completed" },
+            { "date": "2026-12-18", "duration": "1", "status": "upcoming" },
+            { "date": "2026-12-19", "duration": "1", "status": "upcoming" },
+            { "date": "2026-12-20", "duration": "1", "status": "upcoming" },
+            { "date": "2026-12-21", "duration": "1", "status": "upcoming" },
+            { "date": "2026-12-24", "duration": "2", "status": "upcoming" },
+            { "date": "2026-12-26", "duration": "1", "status": "upcoming" },
+            { "date": "2026-12-27", "duration": "1", "status": "upcoming" }
+          ]
+        },
+        "seo": {
+          "title": "Residential Solar Project Example | AeroSun Energy",
+          "description": "View an illustrative 5 kWp residential rooftop solar project example with equipment, installation stages, sample pricing, and financing details.",
+          "keywords": [
+            "residential solar project example",
+            "rooftop solar installation",
+            "5 kWp solar system",
+            "solar installation timeline",
+            "AeroSun Energy projects"
+          ],
+          "canonical": "/projects/residential-solar",
+          "openGraphTitle": "Residential Rooftop Solar Project Example | AeroSun Energy",
+          "openGraphImage": "/images/slider/slider-3.webp",
+          "robots": { "index": false, "follow": true }
+        }
       },
       {
         "title": "Commercial & Industrial",
+        "slug": "commercial-industrial",
+        "statusKey": "In Progress",
         "accent": "from-violet-500 via-indigo-500 to-blue-500",
         "description": "Solar and hybrid energy systems for business parks, factories, warehouses, schools, and institutions seeking dependable and efficient power.",
         "outcomes": [
@@ -12404,10 +12550,89 @@
           "Stable energy supply",
           "Sustainability reporting"
         ],
-        "status": "In Progress"
+        "status": "In Progress",
+        "installationDetails": {
+          "projectNumber": null,
+          "projectName": "Commercial rooftop solar - demo",
+          "location": "Illustrative industrial site, Hyderabad, Telangana",
+          "systemCapacity": "48 kWp (48,000 Wp)",
+          "systemType": "Commercial grid-connected rooftop solar",
+          "marketPrice": "₹36,50,000",
+          "finalPrice": "₹32,80,000",
+          "estimatedCompletionDate": "2026-12-22",
+          "actualCompletionDate": null,
+          "subsidy": {
+            "applied": false,
+            "amount": "Not applied in this demo",
+            "registeredDate": null
+          },
+          "finance": {
+            "applied": true,
+            "lender": "Demo Business Bank",
+            "loanAmount": "₹18,00,000",
+            "interestRate": "10.75% p.a. (demo)",
+            "tenure": "60 months",
+            "monthlyEmi": "₹38,900 (demo)",
+            "initialCreditDate": "2026-11-01",
+            "initialCreditAmount": "₹5,00,000 (demo)"
+          },
+          "materials": [
+            { "material": "Solar modules", "brandModel": "Demo brand: SunCell 600 Wp modules" },
+            { "material": "Solar inverters", "brandModel": "Demo brand: GridWave 25 kW string inverters" },
+            { "material": "Mounting structure", "brandModel": "Demo brand: RoofFrame commercial rail system" },
+            { "material": "Electrical protection", "brandModel": "Demo brand: SafeLine commercial AC/DC panels" },
+            { "material": "Cables and connectors", "brandModel": "Demo brand: CopperPath industrial cable set" }
+          ],
+          "photos": [
+            {
+              "src": "/images/slider/slider-8.webp",
+              "alt": "Illustrative artwork of a commercial rooftop solar installation",
+              "caption": "Commercial rooftop concept",
+              "imageType": "illustration"
+            },
+            {
+              "src": "/images/slider/slider-16.webp",
+              "alt": "Illustrative artwork of a solar-powered industrial facility",
+              "caption": "Industrial solar concept",
+              "imageType": "illustration"
+            }
+          ],
+          "timeline": [
+            { "date": "2026-10-20", "duration": "2", "status": "completed" },
+            { "date": null, "duration": "0", "status": "notApplicable" },
+            { "date": "2026-10-23", "duration": "1", "status": "completed" },
+            { "date": "2026-10-27", "duration": "4", "status": "completed" },
+            { "date": "2026-10-29", "duration": "2", "status": "completed" },
+            { "date": "2026-11-01", "duration": "2", "status": "completed" },
+            { "date": "2026-11-04", "duration": "3", "status": "completed" },
+            { "date": "2026-11-08", "duration": "3", "status": "completed" },
+            { "date": "2026-11-12", "duration": "3", "status": "completed" },
+            { "date": "2026-11-15", "duration": "3", "status": "inProgress" },
+            { "date": "2026-12-17", "duration": "2", "status": "upcoming" },
+            { "date": "2026-12-20", "duration": "2", "status": "upcoming" },
+            { "date": "2026-12-22", "duration": "1", "status": "upcoming" }
+          ]
+        },
+        "seo": {
+          "title": "Commercial Solar Project Example | AeroSun Energy",
+          "description": "Explore an illustrative 48 kWp commercial rooftop solar project example, including equipment brands, financing, commissioning milestones, and sample project costs.",
+          "keywords": [
+            "commercial rooftop solar project example",
+            "48 kWp commercial solar",
+            "industrial solar installation",
+            "commercial solar project timeline",
+            "AeroSun Energy projects"
+          ],
+          "canonical": "/projects/commercial-industrial",
+          "openGraphTitle": "Commercial & Industrial Solar Project Example | AeroSun Energy",
+          "openGraphImage": "/images/slider/slider-8.webp",
+          "robots": { "index": false, "follow": true }
+        }
       },
       {
         "title": "Agricultural & Rural",
+        "slug": "agricultural-rural",
+        "statusKey": "Completed",
         "accent": "from-amber-400 via-orange-500 to-rose-500",
         "description": "Energy solutions designed for irrigation, pumping, cold storage, farm operations, and village infrastructure where reliability matters most.",
         "outcomes": [
@@ -12415,10 +12640,89 @@
           "Rural electrification",
           "Efficient water access"
         ],
-        "status": "Completed"
+        "status": "Completed",
+        "installationDetails": {
+          "projectNumber": null,
+          "projectName": "Agricultural solar pump - demo",
+          "location": "Illustrative farm site, Guntur district, Andhra Pradesh",
+          "systemCapacity": "15 kWp (15,000 Wp)",
+          "systemType": "Solar PV array with irrigation pump",
+          "marketPrice": "₹12,40,000",
+          "finalPrice": "₹10,20,000",
+          "estimatedCompletionDate": "2026-11-04",
+          "actualCompletionDate": "2026-11-02",
+          "subsidy": {
+            "applied": true,
+            "amount": "₹2,20,000 (demo figure)",
+            "registeredDate": "2026-10-17"
+          },
+          "finance": {
+            "applied": false,
+            "lender": "Not applied in this demo",
+            "loanAmount": "Not applicable",
+            "interestRate": "Not applicable",
+            "tenure": "Not applicable",
+            "monthlyEmi": "Not applicable",
+            "initialCreditDate": null,
+            "initialCreditAmount": "Not applicable"
+          },
+          "materials": [
+            { "material": "Solar modules", "brandModel": "Demo brand: SunCell 550 Wp modules" },
+            { "material": "Solar pump", "brandModel": "Demo brand: AquaDrive 10 HP pump" },
+            { "material": "Mounting structure", "brandModel": "Demo brand: FieldFrame galvanized steel canopy" },
+            { "material": "Pump controller", "brandModel": "Demo brand: FlowLogic MPPT controller" },
+            { "material": "Electrical protection", "brandModel": "Demo brand: SafeLine outdoor protection kit" }
+          ],
+          "photos": [
+            {
+              "src": "/images/slider/slider-6.webp",
+              "alt": "Illustrative artwork of solar irrigation pumps in a farm field",
+              "caption": "Solar irrigation concept",
+              "imageType": "illustration"
+            },
+            {
+              "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
+              "alt": "Illustrative diagram of an agricultural solar pump structure",
+              "caption": "Pump structure concept",
+              "imageType": "illustration"
+            }
+          ],
+          "timeline": [
+            { "date": "2026-10-15", "duration": "1", "status": "completed" },
+            { "date": "2026-10-17", "duration": "2", "status": "completed" },
+            { "date": null, "duration": "0", "status": "notApplicable" },
+            { "date": null, "duration": "0", "status": "notApplicable" },
+            { "date": null, "duration": "0", "status": "notApplicable" },
+            { "date": null, "duration": "0", "status": "notApplicable" },
+            { "date": "2026-10-22", "duration": "2", "status": "completed" },
+            { "date": "2026-10-25", "duration": "3", "status": "completed" },
+            { "date": "2026-10-27", "duration": "2", "status": "completed" },
+            { "date": "2026-10-29", "duration": "2", "status": "completed" },
+            { "date": "2026-10-31", "duration": "2", "status": "completed" },
+            { "date": "2026-11-01", "duration": "1", "status": "completed" },
+            { "date": "2026-11-02", "duration": "1", "status": "completed" }
+          ]
+        },
+        "seo": {
+          "title": "Agricultural Solar Pump Project Example | AeroSun Energy",
+          "description": "Review an illustrative agricultural solar pump installation example with a 15 kWp system, sample equipment, subsidy status, and completed project stages.",
+          "keywords": [
+            "agricultural solar pump project example",
+            "solar irrigation system",
+            "15 kWp agricultural solar",
+            "solar pump installation stages",
+            "AeroSun Energy projects"
+          ],
+          "canonical": "/projects/agricultural-rural",
+          "openGraphTitle": "Agricultural Solar Pump Project Example | AeroSun Energy",
+          "openGraphImage": "/images/slider/slider-6.webp",
+          "robots": { "index": false, "follow": true }
+        }
       },
       {
         "title": "Wind & Hybrid Systems",
+        "slug": "wind-hybrid-systems",
+        "statusKey": "In Progress",
         "accent": "from-sky-500 via-cyan-500 to-teal-500",
         "description": "Integrated solar-wind-battery systems that improve resilience, balance seasonal generation, and support higher-efficiency energy planning.",
         "outcomes": [
@@ -12426,7 +12730,84 @@
           "Battery integration",
           "Site-specific performance planning"
         ],
-        "status": "In Progress"
+        "status": "In Progress",
+        "installationDetails": {
+          "projectNumber": null,
+          "projectName": "Solar-wind hybrid system - demo",
+          "location": "Illustrative rural site, Anantapur district, Andhra Pradesh",
+          "systemCapacity": "25 kWp solar + 5 kW wind + 20 kWh storage",
+          "systemType": "Hybrid solar, wind, battery, and grid system",
+          "marketPrice": "₹31,50,000",
+          "finalPrice": "₹28,90,000",
+          "estimatedCompletionDate": "2027-01-08",
+          "actualCompletionDate": null,
+          "subsidy": {
+            "applied": false,
+            "amount": "Not applied in this demo",
+            "registeredDate": null
+          },
+          "finance": {
+            "applied": true,
+            "lender": "Demo Renewable Energy Bank",
+            "loanAmount": "₹15,00,000",
+            "interestRate": "11% p.a. (demo)",
+            "tenure": "60 months",
+            "monthlyEmi": "₹32,620 (demo)",
+            "initialCreditDate": "2026-11-26",
+            "initialCreditAmount": "₹3,00,000 (demo)"
+          },
+          "materials": [
+            { "material": "Solar modules", "brandModel": "Demo brand: SunCell 585 Wp bifacial modules" },
+            { "material": "Wind turbine", "brandModel": "Demo brand: AeroSpin 5 kW turbine" },
+            { "material": "Hybrid inverter", "brandModel": "Demo brand: GridWave 30 kW hybrid inverter" },
+            { "material": "Battery storage", "brandModel": "Demo brand: VoltStore 20 kWh LFP battery" },
+            { "material": "Mounting and electrical protection", "brandModel": "Demo brand: FieldFrame + SafeLine system kit" }
+          ],
+          "photos": [
+            {
+              "src": "/images/slider/slider-13.webp",
+              "alt": "Illustrative artwork of solar panels and wind turbines in a hybrid energy site",
+              "caption": "Hybrid generation concept",
+              "imageType": "illustration"
+            },
+            {
+              "src": "/images/slider/slider-10.webp",
+              "alt": "Illustrative artwork of a solar and wind energy installation",
+              "caption": "Solar-wind system concept",
+              "imageType": "illustration"
+            }
+          ],
+          "timeline": [
+            { "date": "2026-11-18", "duration": "2", "status": "completed" },
+            { "date": null, "duration": "0", "status": "notApplicable" },
+            { "date": "2026-11-20", "duration": "1", "status": "completed" },
+            { "date": "2026-11-24", "duration": "4", "status": "completed" },
+            { "date": "2026-11-25", "duration": "1", "status": "completed" },
+            { "date": "2026-11-26", "duration": "1", "status": "completed" },
+            { "date": "2026-12-01", "duration": "4", "status": "completed" },
+            { "date": "2026-12-04", "duration": "3", "status": "completed" },
+            { "date": "2026-12-07", "duration": "3", "status": "completed" },
+            { "date": "2026-12-10", "duration": "3", "status": "inProgress" },
+            { "date": "2026-12-30", "duration": "2", "status": "upcoming" },
+            { "date": "2027-01-04", "duration": "3", "status": "upcoming" },
+            { "date": "2027-01-08", "duration": "2", "status": "upcoming" }
+          ]
+        },
+        "seo": {
+          "title": "Solar Wind Hybrid Project Example | AeroSun Energy",
+          "description": "See an illustrative solar-wind hybrid project example with battery storage, system components, finance details, and a staged installation timeline.",
+          "keywords": [
+            "solar wind hybrid project example",
+            "hybrid renewable energy system",
+            "solar wind battery installation",
+            "hybrid energy project timeline",
+            "AeroSun Energy projects"
+          ],
+          "canonical": "/projects/wind-hybrid-systems",
+          "openGraphTitle": "Solar-Wind Hybrid Project Example | AeroSun Energy",
+          "openGraphImage": "/images/slider/slider-13.webp",
+          "robots": { "index": false, "follow": true }
+        }
       }
     ],
     "statusMeta": {
