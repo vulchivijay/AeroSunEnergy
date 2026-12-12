@@ -1,17 +1,17 @@
 {
   "projectCategories": [
     {
-      "title": "Residential Solar",
+      "title": "വീടുകൾക്കായുള്ള സൗരോർജം",
       "slug": "residential-solar",
       "statusKey": "In Queue",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
-      "description": "Custom rooftop solar systems for homes and apartments that reduce electricity bills, improve energy independence, and support long-term sustainability.",
+      "description": "വീടുകൾക്കും അപ്പാർട്ട്മെന്റുകൾക്കും വേണ്ടിയുള്ള മേൽക്കൂര സൗരോർജ സംവിധാനങ്ങൾ വൈദ്യുതി ബിൽ കുറയ്ക്കുകയും ഊർജ സ്വയംപര്യാപ്തതയും ദീർഘകാല സുസ്ഥിരതയും മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നു.",
       "outcomes": [
-        "Lower monthly power cost",
-        "Smart monitoring",
-        "Net metering support"
+        "കുറഞ്ഞ മാസവൈദ്യുതി ചെലവ്",
+        "സ്മാർട്ട് നിരീക്ഷണം",
+        "നെറ്റ് മീറ്ററിംഗ് പിന്തുണ"
       ],
-      "status": "In Queue",
+      "status": "ക്യൂവിൽ",
       "installationDetails": {
         "projectNumber": 1,
         "projectName": "Residential rooftop solar - demo",
@@ -161,17 +161,17 @@
       }
     },
     {
-      "title": "Commercial & Industrial",
+      "title": "വാണിജ്യവും വ്യവസായവും",
       "slug": "commercial-industrial",
       "statusKey": "In Progress",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
-      "description": "Solar and hybrid energy systems for business parks, factories, warehouses, schools, and institutions seeking dependable and efficient power.",
+      "description": "വിശ്വസനീയവും കാര്യക്ഷമവുമായ വൈദ്യുതി ആഗ്രഹിക്കുന്ന ബിസിനസ് പാർക്കുകൾ, ഫാക്ടറികൾ, ഗോഡൗണുകൾ, സ്കൂളുകൾ, സ്ഥാപനങ്ങൾ എന്നിവയ്ക്കുള്ള സൗര-ഹൈബ്രിഡ് ഊർജ സംവിധാനങ്ങൾ.",
       "outcomes": [
-        "Lower operating cost",
-        "Stable energy supply",
-        "Sustainability reporting"
+        "കുറഞ്ഞ പ്രവർത്തനച്ചെലവ്",
+        "സ്ഥിരമായ ഊർജ വിതരണം",
+        "സുസ്ഥിരതാ റിപ്പോർട്ടിംഗ്"
       ],
-      "status": "In Progress",
+      "status": "പുരോഗമിക്കുന്നു",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Commercial rooftop solar - demo",
@@ -321,17 +321,17 @@
       }
     },
     {
-      "title": "Agricultural & Rural",
+      "title": "കൃഷിയും ഗ്രാമീണ മേഖലയും",
       "slug": "agricultural-rural",
       "statusKey": "Completed",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
-      "description": "Energy solutions designed for irrigation, pumping, cold storage, farm operations, and village infrastructure where reliability matters most.",
+      "description": "വിശ്വാസ്യത നിർണായകമായ ജലസേചനം, പമ്പിംഗ്, ശീതസംഭരണം, കൃഷി പ്രവർത്തനങ്ങൾ, ഗ്രാമീണ അടിസ്ഥാനസൗകര്യങ്ങൾ എന്നിവയ്ക്കായി രൂപകൽപ്പന ചെയ്ത ഊർജ പരിഹാരങ്ങൾ.",
       "outcomes": [
-        "Solar pumping",
-        "Rural electrification",
-        "Efficient water access"
+        "സൗര പമ്പിംഗ്",
+        "ഗ്രാമീണ വൈദ്യുതീകരണം",
+        "കാര്യക്ഷമമായ ജലലഭ്യത"
       ],
-      "status": "Completed",
+      "status": "പൂർത്തിയായി",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Agricultural solar pump - demo",
@@ -481,17 +481,17 @@
       }
     },
     {
-      "title": "Wind & Hybrid Systems",
+      "title": "കാറ്റും ഹൈബ്രിഡ് സംവിധാനങ്ങളും",
       "slug": "wind-hybrid-systems",
       "statusKey": "In Progress",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
-      "description": "Integrated solar-wind-battery systems that improve resilience, balance seasonal generation, and support higher-efficiency energy planning.",
+      "description": "സംയോജിത സൗര-കാറ്റ്-ബാറ്ററി സംവിധാനങ്ങൾ പ്രതിരോധശേഷി വർധിപ്പിക്കുകയും കാലാവസ്ഥാനുസൃത ഉൽപ്പാദനം സന്തുലിതമാക്കുകയും കൂടുതൽ കാര്യക്ഷമമായ ഊർജ ആസൂത്രണത്തെ പിന്തുണയ്ക്കുകയും ചെയ്യുന്നു.",
       "outcomes": [
-        "Hybrid design",
-        "Battery integration",
-        "Site-specific performance planning"
+        "ഹൈബ്രിഡ് രൂപകൽപ്പന",
+        "ബാറ്ററി സംയോജനം",
+        "സ്ഥലാനുസൃത പ്രകടന ആസൂത്രണം"
       ],
-      "status": "In Progress",
+      "status": "പുരോഗമിക്കുന്നു",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Solar-wind hybrid system - demo",

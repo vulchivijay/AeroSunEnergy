@@ -1,17 +1,17 @@
 {
   "projectCategories": [
     {
-      "title": "Residential Solar",
+      "title": "குடியிருப்பு சூரிய மின்சாரம்",
       "slug": "residential-solar",
       "statusKey": "In Queue",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
-      "description": "Custom rooftop solar systems for homes and apartments that reduce electricity bills, improve energy independence, and support long-term sustainability.",
+      "description": "வீடுகள் மற்றும் குடியிருப்புகளுக்கான கூரை சூரிய மின்சார அமைப்புகள் மின்கட்டணத்தைக் குறைத்து, ஆற்றல் தன்னிறைவை மேம்படுத்தி, நீண்டகால நிலைத்தன்மைக்கு ஆதரவளிக்கின்றன.",
       "outcomes": [
-        "Lower monthly power cost",
-        "Smart monitoring",
-        "Net metering support"
+        "குறைந்த மாதாந்திர மின்சாரச் செலவு",
+        "சிறந்த கண்காணிப்பு",
+        "நெட் மீட்டரிங் ஆதரவு"
       ],
-      "status": "In Queue",
+      "status": "வரிசையில்",
       "installationDetails": {
         "projectNumber": 1,
         "projectName": "Residential rooftop solar - demo",
@@ -161,17 +161,17 @@
       }
     },
     {
-      "title": "Commercial & Industrial",
+      "title": "வணிகம் மற்றும் தொழில்துறை",
       "slug": "commercial-industrial",
       "statusKey": "In Progress",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
-      "description": "Solar and hybrid energy systems for business parks, factories, warehouses, schools, and institutions seeking dependable and efficient power.",
+      "description": "நம்பகமான மற்றும் திறமையான மின்சாரத்தை நாடும் வணிகப் பூங்காக்கள், தொழிற்சாலைகள், கிடங்குகள், பள்ளிகள் மற்றும் நிறுவனங்களுக்கான சூரிய மற்றும் கலப்பின ஆற்றல் அமைப்புகள்.",
       "outcomes": [
-        "Lower operating cost",
-        "Stable energy supply",
-        "Sustainability reporting"
+        "குறைந்த செயல்பாட்டுச் செலவு",
+        "நிலையான ஆற்றல் வழங்கல்",
+        "நிலைத்தன்மை அறிக்கையிடல்"
       ],
-      "status": "In Progress",
+      "status": "நடைபெறுகிறது",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Commercial rooftop solar - demo",
@@ -321,17 +321,17 @@
       }
     },
     {
-      "title": "Agricultural & Rural",
+      "title": "விவசாயம் மற்றும் கிராமப்புறம்",
       "slug": "agricultural-rural",
       "statusKey": "Completed",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
-      "description": "Energy solutions designed for irrigation, pumping, cold storage, farm operations, and village infrastructure where reliability matters most.",
+      "description": "நம்பகத்தன்மை முக்கியமான நீர்ப்பாசனம், பம்பிங், குளிர்சேமிப்பு, பண்ணை செயல்பாடுகள் மற்றும் கிராம உள்கட்டமைப்புக்காக வடிவமைக்கப்பட்ட ஆற்றல் தீர்வுகள்.",
       "outcomes": [
-        "Solar pumping",
-        "Rural electrification",
-        "Efficient water access"
+        "சூரிய பம்பிங்",
+        "கிராம மின்மயமாக்கல்",
+        "திறமையான நீர் அணுகல்"
       ],
-      "status": "Completed",
+      "status": "நிறைவு",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Agricultural solar pump - demo",
@@ -481,17 +481,17 @@
       }
     },
     {
-      "title": "Wind & Hybrid Systems",
+      "title": "காற்றாலை மற்றும் கலப்பின அமைப்புகள்",
       "slug": "wind-hybrid-systems",
       "statusKey": "In Progress",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
-      "description": "Integrated solar-wind-battery systems that improve resilience, balance seasonal generation, and support higher-efficiency energy planning.",
+      "description": "ஒருங்கிணைந்த சூரிய-காற்று-மின்கல அமைப்புகள் மீள்திறனை மேம்படுத்தி, பருவகால உற்பத்தியைச் சமநிலைப்படுத்தி, அதிக செயல்திறன் கொண்ட ஆற்றல் திட்டமிடலுக்கு ஆதரவளிக்கின்றன.",
       "outcomes": [
-        "Hybrid design",
-        "Battery integration",
-        "Site-specific performance planning"
+        "கலப்பின வடிவமைப்பு",
+        "மின்கல ஒருங்கிணைப்பு",
+        "தளத்திற்கேற்ற செயல்திறன் திட்டமிடல்"
       ],
-      "status": "In Progress",
+      "status": "நடைபெறுகிறது",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Solar-wind hybrid system - demo",
