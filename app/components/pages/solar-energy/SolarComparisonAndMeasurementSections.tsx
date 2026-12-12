@@ -3,11 +3,8 @@ import type { Translations } from '@/lib/LocaleContext';
 
 export function SolarComparisonAndMeasurementSections({ t }: { t: Translations }) {
   const solarPage = t.solarPage
-
   const comparisonMeta = solarPage.comparison
-
   const solarComparisonRows = solarPage.comparison.rows
-
   const measurement = solarPage.measurement
   return (
     <>
@@ -34,7 +31,7 @@ export function SolarComparisonAndMeasurementSections({ t }: { t: Translations }
                       <>{row.grid}</>
                       <>{row.use}</>
                     </div>
-                        ))}
+                  ))}
                 </div>
               </div>
             </div>
