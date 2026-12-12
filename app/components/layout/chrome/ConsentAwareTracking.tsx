@@ -20,16 +20,21 @@ export default function ConsentAwareTracking({
     ...(googleAdsId ? [googleAdsId] : []),
     ...t.componentData.consentAwareTracking.adsTagIds,
   ]))
-  const [hasConsent, setHasConsent] = useState(false)
+  const [consent, setConsent] = useState<'loading' | 'accepted' | 'declined'>('loading')
 
   useEffect(() => {
     const syncConsent = () => {
-      setHasConsent(window.localStorage.getItem(TRACKING_COOKIE_KEY) === 'accepted')
+      const savedConsent = window.localStorage.getItem(TRACKING_COOKIE_KEY)
+      setConsent(savedConsent === 'accepted'
+        ? 'accepted'
+        : savedConsent === 'declined'
+          ? 'declined'
+          : 'loading')
     }
 
     const handleConsentChange = (event: Event) => {
       const choice = (event as CustomEvent<{ choice?: string }>).detail?.choice
-      setHasConsent(choice === 'accepted')
+      setConsent(choice === 'accepted' ? 'accepted' : choice === 'declined' ? 'declined' : 'loading')
     }
 
     syncConsent()
@@ -42,41 +47,61 @@ export default function ConsentAwareTracking({
     }
   }, [])
 
-  if (!hasConsent) return null
-
   const gtagId = googleAdsId || gaMeasurementId || adsTagIds[0]
+  const consentGranted = consent === 'accepted'
 
   return (
     <>
-      {gtmId && (
+      {consent !== 'loading' && (
+        <Script id="google-consent-mode" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = window.gtag || function gtag(){window.dataLayer.push(arguments);};
+            window.gtag('consent', 'default', {
+              ad_storage: ${consentGranted ? "'granted'" : "'denied'"},
+              analytics_storage: ${consentGranted ? "'granted'" : "'denied'"},
+              ad_user_data: ${consentGranted ? "'granted'" : "'denied'"},
+              ad_personalization: ${consentGranted ? "'granted'" : "'denied'"},
+              wait_for_update: 500
+            });
+          `}
+        </Script>
+      )}
+      {consent !== 'accepted' ? null : (
         <>
-          <Script id="google-tag-manager-init" strategy="afterInteractive">
+          {gtmId && (
+            <>
+              <Script id="google-tag-manager-init" strategy="afterInteractive">
+                {`
+                  window.dataLayer = window.dataLayer || [];
+                  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+                `}
+              </Script>
+              <Script
+                id="google-tag-manager"
+                src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
+                strategy="afterInteractive"
+              />
+            </>
+          )}
+          <Script id="google-gtag-config" strategy="afterInteractive">
             {`
               window.dataLayer = window.dataLayer || [];
-              window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+              window.gtag = window.gtag || function gtag(){window.dataLayer.push(arguments);};
+              window.gtag('js', new Date());
+              ${gaMeasurementId ? `window.gtag('config', ${JSON.stringify(gaMeasurementId)}${gtmId ? ', { send_page_view: false }' : ''});` : ''}
+              ${adsTagIds.map((id) => `window.gtag('config', ${JSON.stringify(id)});`).join('\n')}
             `}
           </Script>
-          <Script
-            id="google-tag-manager"
-            src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
-            strategy="afterInteractive"
-          />
+          {gtagId && (
+            <Script
+              id="google-gtag"
+              src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}
+              strategy="afterInteractive"
+            />
+          )}
         </>
       )}
-      <Script id="google-gtag-config" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){window.dataLayer.push(arguments);}
-          gtag('js', new Date());
-          ${gaMeasurementId ? `gtag('config', ${JSON.stringify(gaMeasurementId)}${gtmId ? ', { send_page_view: false }' : ''});` : ''}
-          ${adsTagIds.map((id) => `gtag('config', ${JSON.stringify(id)});`).join('\n')}
-        `}
-      </Script>
-      <Script
-        id="google-gtag"
-        src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}
-        strategy="afterInteractive"
-      />
     </>
   )
 }

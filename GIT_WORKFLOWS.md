@@ -76,7 +76,7 @@ git push origin developer:main
 git switch main
 git pull --ff-only origin main
 
-git switch developerd
+git switch developer
 git pull --ff-only origin main
 git push origin developer
 ```

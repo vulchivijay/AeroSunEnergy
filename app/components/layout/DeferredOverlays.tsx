@@ -245,7 +245,7 @@ function Lord() {
               width={lord.width}
               height={lord.height}
               priority
-              className="m-auto h-120 w-auto max-w-full object-contain"
+              className="m-auto h-100 w-auto max-w-full object-contain"
             />
           </div>
 

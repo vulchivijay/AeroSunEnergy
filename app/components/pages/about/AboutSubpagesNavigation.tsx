@@ -53,7 +53,6 @@ export function AboutSubpagesNavigation({
           <nav aria-label={section.title} className="grid gap-2 sm:grid-cols-2">
             {links.map(({ key, href, title }, index) => {
               const isActive = key === currentPage
-
               return (
               <Link
                 key={key}
@@ -90,15 +89,15 @@ export function AboutSubpagesNavigation({
         <div className="absolute inset-8 rounded-full border border-emerald-900/10" />
         <div className="absolute inset-16 rounded-full border border-emerald-900/10" />
       </div>
-      <div className="relative mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 sm:py-12 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-12 lg:px-10">
+      <div className="relative mx-auto grid max-w-7xl gap-8 p-4 sm:p-6 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-12">
         <div className="max-w-xl">
-          <p className="inline-flex rounded-full border border-emerald-200 bg-white/80 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+          <p className="rounded-full border border-emerald-200 bg-white/80 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5 hidden">
             {section.eyebrow}
           </p>
           <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {section.title}
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7 hidden">
             {section.description}
           </p>
         </div>
@@ -108,9 +107,9 @@ export function AboutSubpagesNavigation({
             <Link
               key={key}
               href={href}
-              className="group flex min-h-40 flex-col border-l-2 border-emerald-200 bg-white/75 p-4 shadow-sm transition hover:border-emerald-600 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:p-5"
+              className="group flex min-h-20 flex-col border-l-2 border-emerald-200 bg-white/75 px-4 shadow-sm transition hover:border-emerald-600 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:px-5"
             >
-              <span className="font-mono text-xs font-semibold tracking-[0.2em] text-emerald-700 tabular-nums">
+              <span className="font-mono text-xs font-semibold tracking-[0.2em] text-emerald-700 tabular-nums hidden">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <span className="mt-5 flex items-start justify-between gap-3 text-slate-950 text-base font-semibold leading-snug sm:text-lg">
@@ -120,7 +119,7 @@ export function AboutSubpagesNavigation({
                   aria-hidden="true"
                 />
               </span>
-              <span className="mt-2 line-clamp-3 text-slate-600 text-sm leading-6">
+              <span className="mt-2 line-clamp-3 text-slate-600 text-sm leading-6 hidden">
                 {description}
               </span>
             </Link>
