@@ -1,10 +1,12 @@
 import { cookies } from "next/headers";
 import en from "@/public/locales/en/index.json";
 import { mergeLocaleData } from "@/lib/localeData";
+import type { Translations } from "@/lib/LocaleContext";
+import { loadLocaleProjects, mergeLocaleProjects } from "@/lib/localeProjects";
 
 type Locale = "en" | "hi" | "te" | "ta" | "kn" | "ml";
 
-const localeLoaders: Record<Exclude<Locale, "en">, () => Promise<unknown>> = {
+const localeIndexLoaders: Record<Exclude<Locale, "en">, () => Promise<unknown>> = {
   hi: () => import("@/public/locales/hi/index.json").then((module) => module.default),
   te: () => import("@/public/locales/te/index.json").then((module) => module.default),
   ta: () => import("@/public/locales/ta/index.json").then((module) => module.default),
@@ -12,12 +14,28 @@ const localeLoaders: Record<Exclude<Locale, "en">, () => Promise<unknown>> = {
   ml: () => import("@/public/locales/ml/index.json").then((module) => module.default),
 };
 
+async function loadLocaleTranslations(locale: Exclude<Locale, "en">) {
+  const [localized, projects] = await Promise.all([
+    localeIndexLoaders[locale](),
+    loadLocaleProjects(locale),
+  ]);
+  return mergeLocaleProjects(localized, projects);
+}
+
+const localeLoaders: Record<Exclude<Locale, "en">, () => Promise<unknown>> = {
+  hi: () => loadLocaleTranslations("hi"),
+  te: () => loadLocaleTranslations("te"),
+  ta: () => loadLocaleTranslations("ta"),
+  kn: () => loadLocaleTranslations("kn"),
+  ml: () => loadLocaleTranslations("ml"),
+};
+
 function isLocale(value: string | undefined): value is Locale {
   return value === "en" || value === "hi" || value === "te" ||
     value === "ta" || value === "kn" || value === "ml";
 }
 
-export async function getRequestTranslations(): Promise<typeof en> {
+export async function getRequestTranslations(): Promise<Translations> {
   const localeValue = (await cookies()).get("locale")?.value;
   if (!isLocale(localeValue) || localeValue === "en") return en;
 

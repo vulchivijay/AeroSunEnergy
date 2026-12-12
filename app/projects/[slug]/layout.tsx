@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { createSeoMetadata } from "@/lib/seoMetadata";
 import { getRequestTranslations } from "@/lib/serverLocale";
+import projectData from "@/public/locales/en/projects.json";
 
 export async function generateMetadata({
   params,
@@ -9,8 +10,14 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const { projectCategories } = (await getRequestTranslations()).projectsPage;
-  const project = projectCategories.find((category) => category.slug === slug);
+  const translations = await getRequestTranslations();
+  const project =
+    translations.projectsPage.projectCategories?.find(
+      (category) => category.slug === slug,
+    ) ??
+    projectData.projectCategories.find(
+    (category) => category.slug === slug,
+  );
 
   if (!project) notFound();
 

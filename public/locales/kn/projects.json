@@ -1,0 +1,644 @@
+{
+  "projectCategories": [
+    {
+      "title": "ವಸತಿ ಸೌರಶಕ್ತಿ",
+      "slug": "residential-solar",
+      "statusKey": "In Queue",
+      "accent": "from-emerald-500 via-green-500 to-lime-500",
+      "description": "ಮನೆಗಳು ಮತ್ತು ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ಗಳಿಗಾಗಿ ರೂಪಿಸಿದ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವ್ಯವಸ್ಥೆಗಳು ವಿದ್ಯುತ್ ಬಿಲ್‌ಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ಇಂಧನ ಸ್ವಾವಲಂಬನೆಯನ್ನು ಹೆಚ್ಚಿಸಿ, ದೀರ್ಘಕಾಲೀನ ಸುಸ್ಥಿರತೆಯನ್ನು ಬೆಂಬಲಿಸುತ್ತವೆ.",
+      "outcomes": [
+        "ಕಡಿಮೆ ಮಾಸಿಕ ವಿದ್ಯುತ್ ವೆಚ್ಚ",
+        "ಸ್ಮಾರ್ಟ್ ಮೇಲ್ವಿಚಾರಣೆ",
+        "ನೆಟ್ ಮೀಟರಿಂಗ್ ಬೆಂಬಲ"
+      ],
+      "status": "ಸರದಿಯಲ್ಲಿ",
+      "installationDetails": {
+        "projectNumber": 1,
+        "projectName": "ವಸತಿ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ - ಮಾದರಿ",
+        "location": "ಉದಾಹರಣಾತ್ಮಕ ಸ್ಥಳ, Tirupati, Andhra Pradesh",
+        "systemCapacity": "5 kWp (5,000 Wp)",
+        "systemType": "ಗ್ರಿಡ್‌ಗೆ ಸಂಪರ್ಕಿತ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್",
+        "marketPrice": "₹4,60,000",
+        "finalPrice": "₹3,82,000",
+        "estimatedCompletionDate": "2026-12-27",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": true,
+          "amount": "₹78,000 (ಮಾದರಿ ಮೊತ್ತ)",
+          "registeredDate": "2026-11-27"
+        },
+        "finance": {
+          "applied": true,
+          "lender": "ಮಾದರಿ ವಸತಿ ಬ್ಯಾಂಕ್",
+          "loanAmount": "₹2,00,000",
+          "interestRate": "ವರ್ಷಕ್ಕೆ 10.5% (ಮಾದರಿ)",
+          "tenure": "48 ತಿಂಗಳು",
+          "monthlyEmi": "₹5,115 (ಮಾದರಿ)",
+          "initialCreditDate": "2026-12-10",
+          "initialCreditAmount": "₹1,00,000 (ಮಾದರಿ)"
+        },
+        "materials": [
+          {
+            "material": "ಸೌರ ಫಲಕಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SunCell 550 Wp ಸೌರ ಫಲಕಗಳು"
+          },
+          {
+            "material": "ಸೌರ ಇನ್ವರ್ಟರ್",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: GridWave 5 kW ಇನ್ವರ್ಟರ್"
+          },
+          {
+            "material": "ಆರೋಹಣ ರಚನೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: RoofFrame ಗ್ಯಾಲ್ವನೈಸ್ ಮಾಡಿದ ಉಕ್ಕು"
+          },
+          {
+            "material": "ವಿದ್ಯುತ್ ರಕ್ಷಣೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SafeLine AC/DC ರಕ್ಷಣಾ ಕಿಟ್"
+          },
+          {
+            "material": "ಕೇಬಲ್‌ಗಳು ಮತ್ತು ಕನೆಕ್ಟರ್‌ಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: CopperPath ಸೌರ ಕೇಬಲ್ ಸೆಟ್"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/projects/1/1.png",
+            "alt": "ವಸತಿ ಕಟ್ಟಡದ ಮೇಲ್ಛಾವಣಿಯಲ್ಲಿ ಅಳವಡಿಸಿದ ಸೌರ ಫಲಕಗಳ ಸಾಲು",
+            "caption": "ಯೋಜನೆ 1ರ ಮೇಲ್ಛಾವಣಿ ಸೌರ ಫಲಕಗಳ ಸಾಲು",
+            "imageType": "projectPhoto"
+          },
+          {
+            "src": "/images/projects/1/2.png",
+            "alt": "ಯೋಜನೆ 1ಕ್ಕಾಗಿ ಅಳವಡಿಸಿದ ಸೌರ ಫಲಕಗಳು",
+            "caption": "ಯೋಜನೆ 1ರ ಸೌರ ಫಲಕಗಳು",
+            "imageType": "projectPhoto"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-11-25",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-27",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-02",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-05",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-08",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-10",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-18",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-19",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-20",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-21",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-24",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-26",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-27",
+            "duration": "1",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "ವಸತಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "description": "ಉಪಕರಣಗಳು, ಅಳವಡಿಕೆ ಹಂತಗಳು, ಮಾದರಿ ಬೆಲೆ ಮತ್ತು ಹಣಕಾಸಿನ ವಿವರಗಳನ್ನು ಒಳಗೊಂಡ 5 kWp ವಸತಿ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆಯನ್ನು ವೀಕ್ಷಿಸಿ.",
+        "keywords": [
+          "ವಸತಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ",
+          "ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆ",
+          "5 kWp ಸೌರ ವಿದ್ಯುತ್ ವ್ಯವಸ್ಥೆ",
+          "ಸೌರ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆ ವೇಳಾಪಟ್ಟಿ",
+          "AeroSun Energy ಯೋಜನೆಗಳು"
+        ],
+        "canonical": "/projects/residential-solar",
+        "openGraphTitle": "ವಸತಿ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-3.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ",
+      "slug": "commercial-industrial",
+      "statusKey": "In Progress",
+      "accent": "from-violet-500 via-indigo-500 to-blue-500",
+      "description": "ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ ವಿದ್ಯುತ್ ಬಯಸುವ ವ್ಯಾಪಾರ ಉದ್ಯಾನಗಳು, ಕಾರ್ಖಾನೆಗಳು, ಗೋದಾಮುಗಳು, ಶಾಲೆಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳಿಗಾಗಿ ಸೌರ ಮತ್ತು ಹೈಬ್ರಿಡ್ ಇಂಧನ ವ್ಯವಸ್ಥೆಗಳು.",
+      "outcomes": [
+        "ಕಡಿಮೆ ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ",
+        "ಸ್ಥಿರ ಇಂಧನ ಪೂರೈಕೆ",
+        "ಸುಸ್ಥಿರತೆ ವರದಿ"
+      ],
+      "status": "ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ - ಮಾದರಿ",
+        "location": "ಉದಾಹರಣಾತ್ಮಕ ಕೈಗಾರಿಕಾ ಸ್ಥಳ, Hyderabad, Telangana",
+        "systemCapacity": "48 kWp (48,000 Wp)",
+        "systemType": "ಗ್ರಿಡ್‌ಗೆ ಸಂಪರ್ಕಿತ ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್",
+        "marketPrice": "₹36,50,000",
+        "finalPrice": "₹32,80,000",
+        "estimatedCompletionDate": "2026-12-22",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": false,
+          "amount": "ಈ ಮಾದರಿಯಲ್ಲಿ ಅನ್ವಯಿಸಿಲ್ಲ",
+          "registeredDate": null
+        },
+        "finance": {
+          "applied": true,
+          "lender": "ಮಾದರಿ ವ್ಯವಹಾರ ಬ್ಯಾಂಕ್",
+          "loanAmount": "₹18,00,000",
+          "interestRate": "ವರ್ಷಕ್ಕೆ 10.75% (ಮಾದರಿ)",
+          "tenure": "60 ತಿಂಗಳು",
+          "monthlyEmi": "₹38,900 (ಮಾದರಿ)",
+          "initialCreditDate": "2026-11-01",
+          "initialCreditAmount": "₹5,00,000 (ಮಾದರಿ)"
+        },
+        "materials": [
+          {
+            "material": "ಸೌರ ಫಲಕಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SunCell 600 Wp ಸೌರ ಫಲಕಗಳು"
+          },
+          {
+            "material": "ಸೌರ ಇನ್ವರ್ಟರ್‌ಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: GridWave 25 kW ಸ್ಟ್ರಿಂಗ್ ಇನ್ವರ್ಟರ್‌ಗಳು"
+          },
+          {
+            "material": "ಆರೋಹಣ ರಚನೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: RoofFrame ವಾಣಿಜ್ಯ ರೈಲ್ ವ್ಯವಸ್ಥೆ"
+          },
+          {
+            "material": "ವಿದ್ಯುತ್ ರಕ್ಷಣೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SafeLine ವಾಣಿಜ್ಯ AC/DC ಫಲಕಗಳು"
+          },
+          {
+            "material": "ಕೇಬಲ್‌ಗಳು ಮತ್ತು ಕನೆಕ್ಟರ್‌ಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: CopperPath ಕೈಗಾರಿಕಾ ಕೇಬಲ್ ಸೆಟ್"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-8.webp",
+            "alt": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆಯ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
+            "caption": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಪರಿಕಲ್ಪನೆ",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/slider/slider-16.webp",
+            "alt": "ಸೌರ ವಿದ್ಯುತ್ ಬಳಸುವ ಕೈಗಾರಿಕಾ ಘಟಕದ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
+            "caption": "ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್ ಪರಿಕಲ್ಪನೆ",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-10-20",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-10-23",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-27",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-29",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-01",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-04",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-08",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-12",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-15",
+            "duration": "3",
+            "status": "inProgress"
+          },
+          {
+            "date": "2026-12-17",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-20",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-22",
+            "duration": "1",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "ವಾಣಿಜ್ಯ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "description": "ಉಪಕರಣಗಳ ಬ್ರ್ಯಾಂಡ್‌ಗಳು, ಹಣಕಾಸು, ಕಾರ್ಯಾರಂಭದ ಹಂತಗಳು ಮತ್ತು ಮಾದರಿ ವೆಚ್ಚಗಳನ್ನು ಒಳಗೊಂಡ 48 kWp ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆಯನ್ನು ತಿಳಿಯಿರಿ.",
+        "keywords": [
+          "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ",
+          "48 kWp ವಾಣಿಜ್ಯ ಸೌರ ವಿದ್ಯುತ್",
+          "ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆ",
+          "ವಾಣಿಜ್ಯ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ವೇಳಾಪಟ್ಟಿ",
+          "AeroSun Energy ಯೋಜನೆಗಳು"
+        ],
+        "canonical": "/projects/commercial-industrial",
+        "openGraphTitle": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-8.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "ಕೃಷಿ ಮತ್ತು ಗ್ರಾಮೀಣ",
+      "slug": "agricultural-rural",
+      "statusKey": "Completed",
+      "accent": "from-amber-400 via-orange-500 to-rose-500",
+      "description": "ವಿಶ್ವಾಸಾರ್ಹತೆ ಅತ್ಯಂತ ಮುಖ್ಯವಾದ ನೀರಾವರಿ, ಪಂಪಿಂಗ್, ಶೀತ ಸಂಗ್ರಹಣೆ, ಕೃಷಿ ಕಾರ್ಯಾಚರಣೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯಕ್ಕಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಿದ ಇಂಧನ ಪರಿಹಾರಗಳು.",
+      "outcomes": [
+        "ಸೌರ ಪಂಪಿಂಗ್",
+        "ಗ್ರಾಮೀಣ ವಿದ್ಯುದೀಕರಣ",
+        "ಪರಿಣಾಮಕಾರಿ ನೀರಿನ ಲಭ್ಯತೆ"
+      ],
+      "status": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "ಕೃಷಿ ಸೌರ ಪಂಪ್ - ಮಾದರಿ",
+        "location": "ಉದಾಹರಣಾತ್ಮಕ ಕೃಷಿ ಸ್ಥಳ, Guntur ಜಿಲ್ಲೆ, Andhra Pradesh",
+        "systemCapacity": "15 kWp (15,000 Wp)",
+        "systemType": "ನೀರಾವರಿ ಪಂಪ್‌ನೊಂದಿಗೆ ಸೌರ PV ಫಲಕಗಳ ವ್ಯವಸ್ಥೆ",
+        "marketPrice": "₹12,40,000",
+        "finalPrice": "₹10,20,000",
+        "estimatedCompletionDate": "2026-11-04",
+        "actualCompletionDate": "2026-11-02",
+        "subsidy": {
+          "applied": true,
+          "amount": "₹2,20,000 (ಮಾದರಿ ಮೊತ್ತ)",
+          "registeredDate": "2026-10-17"
+        },
+        "finance": {
+          "applied": false,
+          "lender": "ಈ ಮಾದರಿಯಲ್ಲಿ ಅನ್ವಯಿಸಿಲ್ಲ",
+          "loanAmount": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
+          "interestRate": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
+          "tenure": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
+          "monthlyEmi": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
+          "initialCreditDate": null,
+          "initialCreditAmount": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+        },
+        "materials": [
+          {
+            "material": "ಸೌರ ಫಲಕಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SunCell 550 Wp ಸೌರ ಫಲಕಗಳು"
+          },
+          {
+            "material": "ಸೌರ ಪಂಪ್",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: AquaDrive 10 HP ಪಂಪ್"
+          },
+          {
+            "material": "ಆರೋಹಣ ರಚನೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: FieldFrame ಗ್ಯಾಲ್ವನೈಸ್ ಮಾಡಿದ ಉಕ್ಕಿನ ಮೇಲ್ಛಾವಣಿ"
+          },
+          {
+            "material": "ಪಂಪ್ ನಿಯಂತ್ರಕ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: FlowLogic MPPT ನಿಯಂತ್ರಕ"
+          },
+          {
+            "material": "ವಿದ್ಯುತ್ ರಕ್ಷಣೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SafeLine ಹೊರಾಂಗಣ ರಕ್ಷಣಾ ಕಿಟ್"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-6.webp",
+            "alt": "ಕೃಷಿ ಹೊಲದಲ್ಲಿನ ಸೌರ ನೀರಾವರಿ ಪಂಪ್‌ಗಳ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
+            "caption": "ಸೌರ ನೀರಾವರಿ ಪರಿಕಲ್ಪನೆ",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
+            "alt": "ಕೃಷಿ ಸೌರ ಪಂಪ್ ರಚನೆಯ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
+            "caption": "ಪಂಪ್ ರಚನೆಯ ಪರಿಕಲ್ಪನೆ",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-10-15",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-17",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-10-22",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-25",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-27",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-29",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-31",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-01",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-02",
+            "duration": "1",
+            "status": "completed"
+          }
+        ]
+      },
+      "seo": {
+        "title": "ಕೃಷಿ ಸೌರ ಪಂಪ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "description": "15 kWp ವ್ಯವಸ್ಥೆ, ಮಾದರಿ ಉಪಕರಣಗಳು, ಸಬ್ಸಿಡಿ ಸ್ಥಿತಿ ಮತ್ತು ಪೂರ್ಣಗೊಂಡ ಯೋಜನಾ ಹಂತಗಳನ್ನು ಒಳಗೊಂಡ ಕೃಷಿ ಸೌರ ಪಂಪ್ ಅಳವಡಿಕೆಯ ಉದಾಹರಣೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "keywords": [
+          "ಕೃಷಿ ಸೌರ ಪಂಪ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ",
+          "ಸೌರ ನೀರಾವರಿ ವ್ಯವಸ್ಥೆ",
+          "15 kWp ಕೃಷಿ ಸೌರ ವಿದ್ಯುತ್",
+          "ಸೌರ ಪಂಪ್ ಅಳವಡಿಕೆ ಹಂತಗಳು",
+          "AeroSun Energy ಯೋಜನೆಗಳು"
+        ],
+        "canonical": "/projects/agricultural-rural",
+        "openGraphTitle": "ಕೃಷಿ ಸೌರ ಪಂಪ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-6.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "ಪವನ ಮತ್ತು ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳು",
+      "slug": "wind-hybrid-systems",
+      "statusKey": "In Progress",
+      "accent": "from-sky-500 via-cyan-500 to-teal-500",
+      "description": "ಸಂಯೋಜಿತ ಸೌರ-ಪವನ-ಬ್ಯಾಟರಿ ವ್ಯವಸ್ಥೆಗಳು ಸ್ಥೈರ್ಯವನ್ನು ಹೆಚ್ಚಿಸಿ, ಋತುಮಾನ ಉತ್ಪಾದನೆಯನ್ನು ಸಮತೋಲನಗೊಳಿಸಿ, ಹೆಚ್ಚು ಪರಿಣಾಮಕಾರಿ ಇಂಧನ ಯೋಜನೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ.",
+      "outcomes": [
+        "ಹೈಬ್ರಿಡ್ ವಿನ್ಯಾಸ",
+        "ಬ್ಯಾಟರಿ ಏಕೀಕರಣ",
+        "ಸ್ಥಳ-ನಿರ್ದಿಷ್ಟ ಕಾರ್ಯಕ್ಷಮತೆ ಯೋಜನೆ"
+      ],
+      "status": "ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆ - ಮಾದರಿ",
+        "location": "ಉದಾಹರಣಾತ್ಮಕ ಗ್ರಾಮೀಣ ಸ್ಥಳ, Anantapur ಜಿಲ್ಲೆ, Andhra Pradesh",
+        "systemCapacity": "25 kWp ಸೌರ ವಿದ್ಯುತ್ + 5 kW ಗಾಳಿ ವಿದ್ಯುತ್ + 20 kWh ಸಂಗ್ರಹಣೆ",
+        "systemType": "ಸೌರ, ಗಾಳಿ, ಬ್ಯಾಟರಿ ಮತ್ತು ಗ್ರಿಡ್ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆ",
+        "marketPrice": "₹31,50,000",
+        "finalPrice": "₹28,90,000",
+        "estimatedCompletionDate": "2027-01-08",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": false,
+          "amount": "ಈ ಮಾದರಿಯಲ್ಲಿ ಅನ್ವಯಿಸಿಲ್ಲ",
+          "registeredDate": null
+        },
+        "finance": {
+          "applied": true,
+          "lender": "ಮಾದರಿ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಬ್ಯಾಂಕ್",
+          "loanAmount": "₹15,00,000",
+          "interestRate": "ವರ್ಷಕ್ಕೆ 11% (ಮಾದರಿ)",
+          "tenure": "60 ತಿಂಗಳು",
+          "monthlyEmi": "₹32,620 (ಮಾದರಿ)",
+          "initialCreditDate": "2026-11-26",
+          "initialCreditAmount": "₹3,00,000 (ಮಾದರಿ)"
+        },
+        "materials": [
+          {
+            "material": "ಸೌರ ಫಲಕಗಳು",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SunCell 585 Wp ದ್ವಿಮುಖ ಸೌರ ಫಲಕಗಳು"
+          },
+          {
+            "material": "ಗಾಳಿ ಟರ್ಬೈನ್",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: AeroSpin 5 kW ಟರ್ಬೈನ್"
+          },
+          {
+            "material": "ಹೈಬ್ರಿಡ್ ಇನ್ವರ್ಟರ್",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: GridWave 30 kW ಹೈಬ್ರಿಡ್ ಇನ್ವರ್ಟರ್"
+          },
+          {
+            "material": "ಬ್ಯಾಟರಿ ಸಂಗ್ರಹಣೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: VoltStore 20 kWh LFP ಬ್ಯಾಟರಿ"
+          },
+          {
+            "material": "ಆರೋಹಣ ವ್ಯವಸ್ಥೆ ಮತ್ತು ವಿದ್ಯುತ್ ರಕ್ಷಣೆ",
+            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: FieldFrame + SafeLine ವ್ಯವಸ್ಥೆಯ ಕಿಟ್"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-13.webp",
+            "alt": "ಹೈಬ್ರಿಡ್ ಇಂಧನ ಸ್ಥಳದಲ್ಲಿನ ಸೌರ ಫಲಕಗಳು ಮತ್ತು ಗಾಳಿ ಟರ್ಬೈನ್‌ಗಳ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
+            "caption": "ಹೈಬ್ರಿಡ್ ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆಯ ಪರಿಕಲ್ಪನೆ",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/slider/slider-10.webp",
+            "alt": "ಸೌರ ಮತ್ತು ಗಾಳಿ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆಯ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
+            "caption": "ಸೌರ-ಗಾಳಿ ವ್ಯವಸ್ಥೆಯ ಪರಿಕಲ್ಪನೆ",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-11-18",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-11-20",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-24",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-25",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-26",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-01",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-04",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-07",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-10",
+            "duration": "3",
+            "status": "inProgress"
+          },
+          {
+            "date": "2026-12-30",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2027-01-04",
+            "duration": "3",
+            "status": "upcoming"
+          },
+          {
+            "date": "2027-01-08",
+            "duration": "2",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "description": "ಬ್ಯಾಟರಿ ಸಂಗ್ರಹಣೆ, ವ್ಯವಸ್ಥೆಯ ಘಟಕಗಳು, ಹಣಕಾಸಿನ ವಿವರಗಳು ಮತ್ತು ಹಂತವಾರು ಅಳವಡಿಕೆ ವೇಳಾಪಟ್ಟியுடன் ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ಯೋಜನೆಯ ಉದಾಹರಣೆಯನ್ನು ವೀಕ್ಷಿಸಿ.",
+        "keywords": [
+          "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ",
+          "ಹೈಬ್ರಿಡ್ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ವ್ಯವಸ್ಥೆ",
+          "ಸೌர-ಗಾಳಿ-ಬ್ಯಾಟರಿ ಅಳವಡಿಕೆ",
+          "ಹೈಬ್ರಿಡ್ ಇಂಧನ ಯೋಜನೆಯ ವೇಳಾಪಟ್ಟಿ",
+          "AeroSun Energy ಯೋಜನೆಗಳು"
+        ],
+        "canonical": "/projects/wind-hybrid-systems",
+        "openGraphTitle": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-13.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    }
+  ]
+}

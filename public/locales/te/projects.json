@@ -1,0 +1,644 @@
+{
+  "projectCategories": [
+    {
+      "title": "రెసిడెన్షియల్ సోలార్",
+      "slug": "residential-solar",
+      "statusKey": "In Queue",
+      "accent": "నుండి-పచ్చ-500 వయా-గ్రీన్-500 నుండి సున్నం-500",
+      "description": "గృహాలు మరియు అపార్ట్‌మెంట్‌ల కోసం కస్టమ్ రూఫ్‌టాప్ సోలార్ సిస్టమ్‌లు విద్యుత్ బిల్లులను తగ్గిస్తాయి, శక్తి స్వతంత్రతను మెరుగుపరుస్తాయి మరియు దీర్ఘకాలిక స్థిరత్వానికి మద్దతు ఇస్తాయి.",
+      "outcomes": [
+        "తక్కువ నెలవారీ విద్యుత్ ఖర్చు",
+        "స్మార్ట్ పర్యవేక్షణ",
+        "నికర మీటరింగ్ మద్దతు"
+      ],
+      "status": "క్యూలో",
+      "installationDetails": {
+        "projectNumber": 1,
+        "projectName": "గృహాల పైకప్పు సౌర విద్యుత్ - నమూనా",
+        "location": "ఉదాహరణ స్థలం, Tirupati, Andhra Pradesh",
+        "systemCapacity": "5 kWp (5,000 Wp)",
+        "systemType": "గ్రిడ్‌కు అనుసంధానమైన పైకప్పు సౌర విద్యుత్",
+        "marketPrice": "₹4,60,000",
+        "finalPrice": "₹3,82,000",
+        "estimatedCompletionDate": "2026-12-27",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": true,
+          "amount": "₹78,000 (నమూనా మొత్తం)",
+          "registeredDate": "2026-11-27"
+        },
+        "finance": {
+          "applied": true,
+          "lender": "నమూనా గృహ బ్యాంక్",
+          "loanAmount": "₹2,00,000",
+          "interestRate": "సంవత్సరానికి 10.5% (నమూనా)",
+          "tenure": "48 నెలలు",
+          "monthlyEmi": "₹5,115 (నమూనా)",
+          "initialCreditDate": "2026-12-10",
+          "initialCreditAmount": "₹1,00,000 (నమూనా)"
+        },
+        "materials": [
+          {
+            "material": "సౌర ప్యానెల్లు",
+            "brandModel": "నమూనా బ్రాండ్: SunCell 550 Wp సౌర ప్యానెల్లు"
+          },
+          {
+            "material": "సౌర ఇన్వర్టర్",
+            "brandModel": "నమూనా బ్రాండ్: GridWave 5 kW ఇన్వర్టర్"
+          },
+          {
+            "material": "అమరిక నిర్మాణం",
+            "brandModel": "నమూనా బ్రాండ్: RoofFrame గాల్వనైజ్డ్ స్టీల్"
+          },
+          {
+            "material": "విద్యుత్ రక్షణ",
+            "brandModel": "నమూనా బ్రాండ్: SafeLine AC/DC రక్షణ కిట్"
+          },
+          {
+            "material": "కేబుళ్లు మరియు కనెక్టర్లు",
+            "brandModel": "నమూనా బ్రాండ్: CopperPath సౌర కేబుల్ సెట్"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/projects/1/1.png",
+            "alt": "గృహ పైకప్పుపై అమర్చిన సౌర ప్యానెళ్ల వరుస",
+            "caption": "ప్రాజెక్ట్ 1 పైకప్పు సౌర ప్యానెళ్ల వరుస",
+            "imageType": "projectPhoto"
+          },
+          {
+            "src": "/images/projects/1/2.png",
+            "alt": "ప్రాజెక్ట్ 1 కోసం అమర్చిన సౌర ప్యానెల్లు",
+            "caption": "ప్రాజెక్ట్ 1 సౌర ప్యానెల్లు",
+            "imageType": "projectPhoto"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-11-25",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-27",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-02",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-05",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-08",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-10",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-18",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-19",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-20",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-21",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-24",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-26",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-27",
+            "duration": "1",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "గృహ సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "description": "పరికరాలు, అమరిక దశలు, నమూనా ధరలు మరియు ఆర్థిక వివరాలతో కూడిన 5 kWp గృహ పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణను చూడండి.",
+        "keywords": [
+          "గృహ సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ",
+          "పైకప్పు సౌర విద్యుత్ అమరిక",
+          "5 kWp సౌర విద్యుత్ వ్యవస్థ",
+          "సౌర విద్యుత్ అమరిక కాలక్రమం",
+          "AeroSun Energy ప్రాజెక్టులు"
+        ],
+        "canonical": "/projects/residential-solar",
+        "openGraphTitle": "గృహ పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-3.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "వాణిజ్య & పారిశ్రామిక",
+      "slug": "commercial-industrial",
+      "statusKey": "In Progress",
+      "accent": "నుండి-వైలెట్-500 వయా-ఇండిగో-500 నుండి బ్లూ-500 వరకు",
+      "description": "వ్యాపార పార్కులు, కర్మాగారాలు, గిడ్డంగులు, పాఠశాలలు మరియు విశ్వసనీయమైన మరియు సమర్థవంతమైన శక్తిని కోరుకునే సంస్థల కోసం సౌర మరియు హైబ్రిడ్ శక్తి వ్యవస్థలు.",
+      "outcomes": [
+        "తక్కువ నిర్వహణ వ్యయం",
+        "స్థిరమైన శక్తి సరఫరా",
+        "సస్టైనబిలిటీ రిపోర్టింగ్"
+      ],
+      "status": "పురోగతిలో ఉంది",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "వాణిజ్య పైకప్పు సౌర విద్యుత్ - నమూనా",
+        "location": "ఉదాహరణ పారిశ్రామిక స్థలం, Hyderabad, Telangana",
+        "systemCapacity": "48 kWp (48,000 Wp)",
+        "systemType": "గ్రిడ్‌కు అనుసంధానమైన వాణిజ్య పైకప్పు సౌర విద్యుత్",
+        "marketPrice": "₹36,50,000",
+        "finalPrice": "₹32,80,000",
+        "estimatedCompletionDate": "2026-12-22",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": false,
+          "amount": "ఈ నమూనాలో వర్తించలేదు",
+          "registeredDate": null
+        },
+        "finance": {
+          "applied": true,
+          "lender": "నమూనా వ్యాపార బ్యాంక్",
+          "loanAmount": "₹18,00,000",
+          "interestRate": "సంవత్సరానికి 10.75% (నమూనా)",
+          "tenure": "60 నెలలు",
+          "monthlyEmi": "₹38,900 (నమూనా)",
+          "initialCreditDate": "2026-11-01",
+          "initialCreditAmount": "₹5,00,000 (నమూనా)"
+        },
+        "materials": [
+          {
+            "material": "సౌర ప్యానెల్లు",
+            "brandModel": "నమూనా బ్రాండ్: SunCell 600 Wp సౌర ప్యానెల్లు"
+          },
+          {
+            "material": "సౌర ఇన్వర్టర్లు",
+            "brandModel": "నమూనా బ్రాండ్: GridWave 25 kW స్ట్రింగ్ ఇన్వర్టర్లు"
+          },
+          {
+            "material": "అమరిక నిర్మాణం",
+            "brandModel": "నమూనా బ్రాండ్: RoofFrame వాణిజ్య రైలు వ్యవస్థ"
+          },
+          {
+            "material": "విద్యుత్ రక్షణ",
+            "brandModel": "నమూనా బ్రాండ్: SafeLine వాణిజ్య AC/DC ప్యానెల్లు"
+          },
+          {
+            "material": "కేబుళ్లు మరియు కనెక్టర్లు",
+            "brandModel": "నమూనా బ్రాండ్: CopperPath పారిశ్రామిక కేబుల్ సెట్"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-8.webp",
+            "alt": "వాణిజ్య పైకప్పు సౌర విద్యుత్ అమరికకు ఉదాహరణ చిత్రం",
+            "caption": "వాణిజ్య పైకప్పు నమూనా",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/slider/slider-16.webp",
+            "alt": "సౌర విద్యుత్తుతో పనిచేసే పారిశ్రామిక కేంద్రానికి ఉదాహరణ చిత్రం",
+            "caption": "పారిశ్రామిక సౌర విద్యుత్ నమూనా",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-10-20",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-10-23",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-27",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-29",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-01",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-04",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-08",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-12",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-15",
+            "duration": "3",
+            "status": "inProgress"
+          },
+          {
+            "date": "2026-12-17",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-20",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-22",
+            "duration": "1",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "వాణిజ్య సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "description": "పరికరాల బ్రాండ్లు, ఆర్థిక సహాయం, ప్రారంభ దశలు మరియు నమూనా ఖర్చులతో కూడిన 48 kWp వాణిజ్య పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణను పరిశీలించండి.",
+        "keywords": [
+          "వాణిజ్య పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ",
+          "48 kWp వాణిజ్య సౌర విద్యుత్",
+          "పారిశ్రామిక సౌర విద్యుత్ అమరిక",
+          "వాణిజ్య సౌర ప్రాజెక్ట్ కాలక్రమం",
+          "AeroSun Energy ప్రాజెక్టులు"
+        ],
+        "canonical": "/projects/commercial-industrial",
+        "openGraphTitle": "వాణిజ్య మరియు పారిశ్రామిక సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-8.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "వ్యవసాయ & గ్రామీణ",
+      "slug": "agricultural-rural",
+      "statusKey": "Completed",
+      "accent": "నుండి-అంబర్-400 వయా-ఆరెంజ్-500 నుండి గులాబీ-500 వరకు",
+      "description": "నీటిపారుదల, పంపింగ్, కోల్డ్ స్టోరేజీ, వ్యవసాయ కార్యకలాపాలు మరియు గ్రామ మౌలిక సదుపాయాల కోసం రూపొందించిన శక్తి పరిష్కారాలు విశ్వసనీయత చాలా ముఖ్యమైనవి.",
+      "outcomes": [
+        "సోలార్ పంపింగ్",
+        "గ్రామీణ విద్యుదీకరణ",
+        "సమర్థవంతమైన నీటి యాక్సెస్"
+      ],
+      "status": "పూర్తయింది",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "వ్యవసాయ సౌర పంపు - నమూనా",
+        "location": "ఉదాహరణ వ్యవసాయ స్థలం, Guntur జిల్లా, Andhra Pradesh",
+        "systemCapacity": "15 kWp (15,000 Wp)",
+        "systemType": "నీటిపారుదల పంపుతో కూడిన సౌర PV ప్యానెళ్ల వరుస",
+        "marketPrice": "₹12,40,000",
+        "finalPrice": "₹10,20,000",
+        "estimatedCompletionDate": "2026-11-04",
+        "actualCompletionDate": "2026-11-02",
+        "subsidy": {
+          "applied": true,
+          "amount": "₹2,20,000 (నమూనా మొత్తం)",
+          "registeredDate": "2026-10-17"
+        },
+        "finance": {
+          "applied": false,
+          "lender": "ఈ నమూనాలో వర్తించలేదు",
+          "loanAmount": "వర్తించదు",
+          "interestRate": "వర్తించదు",
+          "tenure": "వర్తించదు",
+          "monthlyEmi": "వర్తించదు",
+          "initialCreditDate": null,
+          "initialCreditAmount": "వర్తించదు"
+        },
+        "materials": [
+          {
+            "material": "సౌర ప్యానెల్లు",
+            "brandModel": "నమూనా బ్రాండ్: SunCell 550 Wp సౌర ప్యానెల్లు"
+          },
+          {
+            "material": "సౌర పంపు",
+            "brandModel": "నమూనా బ్రాండ్: AquaDrive 10 HP పంపు"
+          },
+          {
+            "material": "అమరిక నిర్మాణం",
+            "brandModel": "నమూనా బ్రాండ్: FieldFrame గాల్వనైజ్డ్ స్టీల్ కెనపీ"
+          },
+          {
+            "material": "పంపు నియంత్రకం",
+            "brandModel": "నమూనా బ్రాండ్: FlowLogic MPPT నియంత్రకం"
+          },
+          {
+            "material": "విద్యుత్ రక్షణ",
+            "brandModel": "నమూనా బ్రాండ్: SafeLine బాహ్య రక్షణ కిట్"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-6.webp",
+            "alt": "పొలంలో సౌర నీటిపారుదల పంపులకు ఉదాహరణ చిత్రం",
+            "caption": "సౌర నీటిపారుదల నమూనా",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
+            "alt": "వ్యవసాయ సౌర పంపు నిర్మాణానికి ఉదాహరణ రేఖాచిత్రం",
+            "caption": "పంపు నిర్మాణ నమూనా",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-10-15",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-17",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-10-22",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-25",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-27",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-29",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-31",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-01",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-02",
+            "duration": "1",
+            "status": "completed"
+          }
+        ]
+      },
+      "seo": {
+        "title": "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "description": "15 kWp వ్యవస్థ, నమూనా పరికరాలు, సబ్సిడీ స్థితి మరియు పూర్తయిన ప్రాజెక్ట్ దశలతో కూడిన వ్యవసాయ సౌర పంపు అమరిక ఉదాహరణను పరిశీలించండి.",
+        "keywords": [
+          "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ",
+          "సౌర నీటిపారుదల వ్యవస్థ",
+          "15 kWp వ్యవసాయ సౌర విద్యుత్",
+          "సౌర పంపు అమరిక దశలు",
+          "AeroSun Energy ప్రాజెక్టులు"
+        ],
+        "canonical": "/projects/agricultural-rural",
+        "openGraphTitle": "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-6.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "గాలి & హైబ్రిడ్ సిస్టమ్స్",
+      "slug": "wind-hybrid-systems",
+      "statusKey": "In Progress",
+      "accent": "నుండి-స్కై-500 వయా-సియాన్-500 నుండి టీల్-500 వరకు",
+      "description": "సమీకృత సౌర-పవన-బ్యాటరీ వ్యవస్థలు స్థితిస్థాపకతను మెరుగుపరుస్తాయి, కాలానుగుణ ఉత్పత్తిని సమతుల్యం చేస్తాయి మరియు అధిక-సామర్థ్య శక్తి ప్రణాళికకు మద్దతు ఇస్తాయి.",
+      "outcomes": [
+        "హైబ్రిడ్ డిజైన్",
+        "బ్యాటరీ ఏకీకరణ",
+        "సైట్-నిర్దిష్ట పనితీరు ప్రణాళిక"
+      ],
+      "status": "పురోగతిలో ఉంది",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "సౌర-గాలి హైబ్రిడ్ వ్యవస్థ - నమూనా",
+        "location": "ఉదాహరణ గ్రామీణ స్థలం, Anantapur జిల్లా, Andhra Pradesh",
+        "systemCapacity": "25 kWp సౌర విద్యుత్ + 5 kW గాలి విద్యుత్ + 20 kWh నిల్వ",
+        "systemType": "సౌర, గాలి, బ్యాటరీ మరియు గ్రిడ్ హైబ్రిడ్ వ్యవస్థ",
+        "marketPrice": "₹31,50,000",
+        "finalPrice": "₹28,90,000",
+        "estimatedCompletionDate": "2027-01-08",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": false,
+          "amount": "ఈ నమూనాలో వర్తించలేదు",
+          "registeredDate": null
+        },
+        "finance": {
+          "applied": true,
+          "lender": "నమూనా పునరుత్పాదక ఇంధన బ్యాంక్",
+          "loanAmount": "₹15,00,000",
+          "interestRate": "సంవత్సరానికి 11% (నమూనా)",
+          "tenure": "60 నెలలు",
+          "monthlyEmi": "₹32,620 (నమూనా)",
+          "initialCreditDate": "2026-11-26",
+          "initialCreditAmount": "₹3,00,000 (నమూనా)"
+        },
+        "materials": [
+          {
+            "material": "సౌర ప్యానెల్లు",
+            "brandModel": "నమూనా బ్రాండ్: SunCell 585 Wp ద్విముఖ సౌర ప్యానెల్లు"
+          },
+          {
+            "material": "గాలి టర్బైన్",
+            "brandModel": "నమూనా బ్రాండ్: AeroSpin 5 kW టర్బైన్"
+          },
+          {
+            "material": "హైబ్రిడ్ ఇన్వర్టర్",
+            "brandModel": "నమూనా బ్రాండ్: GridWave 30 kW హైబ్రిడ్ ఇన్వర్టర్"
+          },
+          {
+            "material": "బ్యాటరీ నిల్వ",
+            "brandModel": "నమూనా బ్రాండ్: VoltStore 20 kWh LFP బ్యాటరీ"
+          },
+          {
+            "material": "అమరిక నిర్మాణం మరియు విద్యుత్ రక్షణ",
+            "brandModel": "నమూనా బ్రాండ్: FieldFrame + SafeLine వ్యవస్థ కిట్"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-13.webp",
+            "alt": "హైబ్రిడ్ ఇంధన స్థలంలోని సౌర ప్యానెల్లు మరియు గాలి టర్బైన్లకు ఉదాహరణ చిత్రం",
+            "caption": "హైబ్రిడ్ విద్యుత్ ఉత్పత్తి నమూనా",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/slider/slider-10.webp",
+            "alt": "సౌర మరియు గాలి విద్యుత్ అమరికకు ఉదాహరణ చిత్రం",
+            "caption": "సౌర-గాలి వ్యవస్థ నమూనా",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-11-18",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-11-20",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-24",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-25",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-26",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-01",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-04",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-07",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-10",
+            "duration": "3",
+            "status": "inProgress"
+          },
+          {
+            "date": "2026-12-30",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2027-01-04",
+            "duration": "3",
+            "status": "upcoming"
+          },
+          {
+            "date": "2027-01-08",
+            "duration": "2",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "description": "బ్యాటరీ నిల్వ, వ్యవస్థ భాగాలు, ఆర్థిక వివరాలు మరియు దశలవారీ అమరిక కాలక్రమంతో కూడిన సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణను చూడండి.",
+        "keywords": [
+          "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ",
+          "హైబ్రిడ్ పునరుత్పాదక ఇంధన వ్యవస్థ",
+          "సౌర-గాలి-బ్యాటరీ అమరిక",
+          "హైబ్రిడ్ ఇంధన ప్రాజెక్ట్ కాలక్రమం",
+          "AeroSun Energy ప్రాజెక్టులు"
+        ],
+        "canonical": "/projects/wind-hybrid-systems",
+        "openGraphTitle": "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-13.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    }
+  ]
+}

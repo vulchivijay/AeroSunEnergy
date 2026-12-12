@@ -1,0 +1,644 @@
+{
+  "projectCategories": [
+    {
+      "title": "വീടുകൾക്കായുള്ള സൗരോർജം",
+      "slug": "residential-solar",
+      "statusKey": "In Queue",
+      "accent": "from-emerald-500 via-green-500 to-lime-500",
+      "description": "വീടുകൾക്കും അപ്പാർട്ട്മെന്റുകൾക്കും വേണ്ടിയുള്ള മേൽക്കൂര സൗരോർജ സംവിധാനങ്ങൾ വൈദ്യുതി ബിൽ കുറയ്ക്കുകയും ഊർജ സ്വയംപര്യാപ്തതയും ദീർഘകാല സുസ്ഥിരതയും മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നു.",
+      "outcomes": [
+        "കുറഞ്ഞ മാസവൈദ്യുതി ചെലവ്",
+        "സ്മാർട്ട് നിരീക്ഷണം",
+        "നെറ്റ് മീറ്ററിംഗ് പിന്തുണ"
+      ],
+      "status": "ക്യൂവിൽ",
+      "installationDetails": {
+        "projectNumber": 1,
+        "projectName": "വീടിന്റെ മേൽക്കൂരയിലെ സൗരോർജം - മാതൃക",
+        "location": "ഉദാഹരണ സ്ഥലം, Tirupati, Andhra Pradesh",
+        "systemCapacity": "5 kWp (5,000 Wp)",
+        "systemType": "ഗ്രിഡുമായി ബന്ധിപ്പിച്ച മേൽക്കൂര സൗരോർജ സംവിധാനം",
+        "marketPrice": "₹4,60,000",
+        "finalPrice": "₹3,82,000",
+        "estimatedCompletionDate": "2026-12-27",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": true,
+          "amount": "₹78,000 (മാതൃകാ തുക)",
+          "registeredDate": "2026-11-27"
+        },
+        "finance": {
+          "applied": true,
+          "lender": "മാതൃകാ റസിഡൻഷ്യൽ ബാങ്ക്",
+          "loanAmount": "₹2,00,000",
+          "interestRate": "വർഷത്തിൽ 10.5% (മാതൃക)",
+          "tenure": "48 മാസം",
+          "monthlyEmi": "₹5,115 (മാതൃക)",
+          "initialCreditDate": "2026-12-10",
+          "initialCreditAmount": "₹1,00,000 (മാതൃക)"
+        },
+        "materials": [
+          {
+            "material": "സൗര പാനലുകൾ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SunCell 550 Wp സൗര പാനലുകൾ"
+          },
+          {
+            "material": "സോളാർ ഇൻവെർട്ടർ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: GridWave 5 kW ഇൻവെർട്ടർ"
+          },
+          {
+            "material": "സ്ഥാപന ഘടന",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: RoofFrame ഗാൽവനൈസ് ചെയ്ത സ്റ്റീൽ"
+          },
+          {
+            "material": "വൈദ്യുത സംരക്ഷണം",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SafeLine AC/DC സംരക്ഷണ കിറ്റ്"
+          },
+          {
+            "material": "കേബിളുകളും കണക്ടറുകളും",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: CopperPath സൗര കേബിൾ സെറ്റ്"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/projects/1/1.png",
+            "alt": "വീടിന്റെ മേൽക്കൂരയിൽ സ്ഥാപിച്ച സൗര പാനലുകളുടെ നിര",
+            "caption": "പ്രോജക്റ്റ് 1 മേൽക്കൂരയിലെ സൗര പാനൽ നിര",
+            "imageType": "projectPhoto"
+          },
+          {
+            "src": "/images/projects/1/2.png",
+            "alt": "പ്രോജക്റ്റ് 1-ൽ സ്ഥാപിച്ച സൗര പാനലുകൾ",
+            "caption": "പ്രോജക്റ്റ് 1 സൗര പാനലുകൾ",
+            "imageType": "projectPhoto"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-11-25",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-27",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-02",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-05",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-08",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-10",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-18",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-19",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-20",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-21",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-24",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-26",
+            "duration": "1",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-27",
+            "duration": "1",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "വീടുകളിലെ സൗരോർജ പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "description": "ഉപകരണങ്ങൾ, സ്ഥാപിക്കൽ ഘട്ടങ്ങൾ, മാതൃകാ വില, ധനസഹായ വിവരങ്ങൾ എന്നിവയുള്ള 5 kWp വീടിന്റെ മേൽക്കൂര സൗരോർജ പദ്ധതിയുടെ മാതൃക കാണുക.",
+        "keywords": [
+          "വീടുകളിലെ സൗരോർജ പദ്ധതിയുടെ മാതൃക",
+          "മേൽക്കൂര സൗരോർജ സ്ഥാപിക്കൽ",
+          "5 kWp സൗരോർജ സംവിധാനം",
+          "സൗരോർജ സ്ഥാപിക്കൽ സമയക്രമം",
+          "AeroSun Energy പദ്ധതികൾ"
+        ],
+        "canonical": "/projects/residential-solar",
+        "openGraphTitle": "വീടിന്റെ മേൽക്കൂര സൗരോർജ പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-3.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "വാണിജ്യവും വ്യവസായവും",
+      "slug": "commercial-industrial",
+      "statusKey": "In Progress",
+      "accent": "from-violet-500 via-indigo-500 to-blue-500",
+      "description": "വിശ്വസനീയവും കാര്യക്ഷമവുമായ വൈദ്യുതി ആഗ്രഹിക്കുന്ന ബിസിനസ് പാർക്കുകൾ, ഫാക്ടറികൾ, ഗോഡൗണുകൾ, സ്കൂളുകൾ, സ്ഥാപനങ്ങൾ എന്നിവയ്ക്കുള്ള സൗര-ഹൈബ്രിഡ് ഊർജ സംവിധാനങ്ങൾ.",
+      "outcomes": [
+        "കുറഞ്ഞ പ്രവർത്തനച്ചെലവ്",
+        "സ്ഥിരമായ ഊർജ വിതരണം",
+        "സുസ്ഥിരതാ റിപ്പോർട്ടിംഗ്"
+      ],
+      "status": "പുരോഗമിക്കുന്നു",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "വാണിജ്യ മേൽക്കൂര സൗരോർജം - മാതൃക",
+        "location": "ഉദാഹരണ വ്യവസായ സ്ഥലം, Hyderabad, Telangana",
+        "systemCapacity": "48 kWp (48,000 Wp)",
+        "systemType": "ഗ്രിഡുമായി ബന്ധിപ്പിച്ച വാണിജ്യ മേൽക്കൂര സൗരോർജ സംവിധാനം",
+        "marketPrice": "₹36,50,000",
+        "finalPrice": "₹32,80,000",
+        "estimatedCompletionDate": "2026-12-22",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": false,
+          "amount": "ഈ മാതൃകയിൽ അപേക്ഷിച്ചിട്ടില്ല",
+          "registeredDate": null
+        },
+        "finance": {
+          "applied": true,
+          "lender": "മാതൃകാ ബിസിനസ് ബാങ്ക്",
+          "loanAmount": "₹18,00,000",
+          "interestRate": "വർഷത്തിൽ 10.75% (മാതൃക)",
+          "tenure": "60 മാസം",
+          "monthlyEmi": "₹38,900 (മാതൃക)",
+          "initialCreditDate": "2026-11-01",
+          "initialCreditAmount": "₹5,00,000 (മാതൃക)"
+        },
+        "materials": [
+          {
+            "material": "സൗര പാനലുകൾ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SunCell 600 Wp സൗര പാനലുകൾ"
+          },
+          {
+            "material": "സോളാർ ഇൻവെർട്ടറുകൾ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: GridWave 25 kW സ്ട്രിംഗ് ഇൻവെർട്ടറുകൾ"
+          },
+          {
+            "material": "സ്ഥാപന ഘടന",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: RoofFrame വാണിജ്യ റെയിൽ സംവിധാനം"
+          },
+          {
+            "material": "വൈദ്യുത സംരക്ഷണം",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SafeLine വാണിജ്യ AC/DC പാനലുകൾ"
+          },
+          {
+            "material": "കേബിളുകളും കണക്ടറുകളും",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: CopperPath വ്യവസായ കേബിൾ സെറ്റ്"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-8.webp",
+            "alt": "വാണിജ്യ മേൽക്കൂര സൗരോർജ സ്ഥാപിക്കലിന്റെ ഉദാഹരണ ചിത്രം",
+            "caption": "വാണിജ്യ മേൽക്കൂര ആശയം",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/slider/slider-16.webp",
+            "alt": "സൗരോർജത്തിൽ പ്രവർത്തിക്കുന്ന വ്യവസായ കേന്ദ്രത്തിന്റെ ഉദാഹരണ ചിത്രം",
+            "caption": "വ്യവസായ സൗരോർജ ആശയം",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-10-20",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-10-23",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-27",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-29",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-01",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-04",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-08",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-12",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-15",
+            "duration": "3",
+            "status": "inProgress"
+          },
+          {
+            "date": "2026-12-17",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-20",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-22",
+            "duration": "1",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "വാണിജ്യ സൗരോർജ പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "description": "ഉപകരണ ബ്രാൻഡുകൾ, ധനസഹായം, കമ്മീഷനിംഗ് ഘട്ടങ്ങൾ, മാതൃകാ ചെലവുകൾ എന്നിവ ഉൾപ്പെടുന്ന 48 kWp വാണിജ്യ മേൽക്കൂര സൗരോർജ പദ്ധതിയുടെ മാതൃക പരിചയപ്പെടുക.",
+        "keywords": [
+          "വാണിജ്യ മേൽക്കൂര സൗരോർജ പദ്ധതിയുടെ മാതൃക",
+          "48 kWp വാണിജ്യ സൗരോർജം",
+          "വ്യവസായ സൗരോർജ സ്ഥാപിക്കൽ",
+          "വാണിജ്യ സൗരോർജ പദ്ധതിയുടെ സമയക്രമം",
+          "AeroSun Energy പദ്ധതികൾ"
+        ],
+        "canonical": "/projects/commercial-industrial",
+        "openGraphTitle": "വാണിജ്യ-വ്യവസായ സൗരോർജ പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-8.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "കൃഷിയും ഗ്രാമീണ മേഖലയും",
+      "slug": "agricultural-rural",
+      "statusKey": "Completed",
+      "accent": "from-amber-400 via-orange-500 to-rose-500",
+      "description": "വിശ്വാസ്യത നിർണായകമായ ജലസേചനം, പമ്പിംഗ്, ശീതസംഭരണം, കൃഷി പ്രവർത്തനങ്ങൾ, ഗ്രാമീണ അടിസ്ഥാനസൗകര്യങ്ങൾ എന്നിവയ്ക്കായി രൂപകൽപ്പന ചെയ്ത ഊർജ പരിഹാരങ്ങൾ.",
+      "outcomes": [
+        "സൗര പമ്പിംഗ്",
+        "ഗ്രാമീണ വൈദ്യുതീകരണം",
+        "കാര്യക്ഷമമായ ജലലഭ്യത"
+      ],
+      "status": "പൂർത്തിയായി",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "കൃഷിക്കുള്ള സൗര പമ്പ് - മാതൃക",
+        "location": "ഉദാഹരണ കൃഷിയിടം, Guntur ജില്ല, Andhra Pradesh",
+        "systemCapacity": "15 kWp (15,000 Wp)",
+        "systemType": "ജലസേചന പമ്പോടുകൂടിയ സൗര PV പാനൽ നിര",
+        "marketPrice": "₹12,40,000",
+        "finalPrice": "₹10,20,000",
+        "estimatedCompletionDate": "2026-11-04",
+        "actualCompletionDate": "2026-11-02",
+        "subsidy": {
+          "applied": true,
+          "amount": "₹2,20,000 (മാതൃകാ തുക)",
+          "registeredDate": "2026-10-17"
+        },
+        "finance": {
+          "applied": false,
+          "lender": "ഈ മാതൃകയിൽ അപേക്ഷിച്ചിട്ടില്ല",
+          "loanAmount": "ബാധകമല്ല",
+          "interestRate": "ബാധകമല്ല",
+          "tenure": "ബാധകമല്ല",
+          "monthlyEmi": "ബാധകമല്ല",
+          "initialCreditDate": null,
+          "initialCreditAmount": "ബാധകമല്ല"
+        },
+        "materials": [
+          {
+            "material": "സൗര പാനലുകൾ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SunCell 550 Wp സൗര പാനലുകൾ"
+          },
+          {
+            "material": "സൗര പമ്പ്",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: AquaDrive 10 HP പമ്പ്"
+          },
+          {
+            "material": "സ്ഥാപന ഘടന",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: FieldFrame ഗാൽവനൈസ് ചെയ്ത സ്റ്റീൽ മേൽക്കൂര"
+          },
+          {
+            "material": "പമ്പ് കൺട്രോളർ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: FlowLogic MPPT കൺട്രോളർ"
+          },
+          {
+            "material": "വൈദ്യുത സംരക്ഷണം",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SafeLine ഔട്ട്ഡോർ സംരക്ഷണ കിറ്റ്"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-6.webp",
+            "alt": "കൃഷിയിടത്തിലെ സൗര ജലസേചന പമ്പുകളുടെ ഉദാഹരണ ചിത്രം",
+            "caption": "സൗര ജലസേചന ആശയം",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
+            "alt": "കൃഷി സൗര പമ്പ് ഘടനയുടെ ഉദാഹരണ രേഖാചിത്രം",
+            "caption": "പമ്പ് ഘടനയുടെ ആശയം",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-10-15",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-17",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-10-22",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-25",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-27",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-29",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-10-31",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-01",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-02",
+            "duration": "1",
+            "status": "completed"
+          }
+        ]
+      },
+      "seo": {
+        "title": "കൃഷി സൗര പമ്പ് പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "description": "15 kWp സംവിധാനം, മാതൃകാ ഉപകരണങ്ങൾ, സബ്സിഡി നില, പൂർത്തിയായ പദ്ധതി ഘട്ടങ്ങൾ എന്നിവ ഉൾപ്പെടുന്ന കൃഷി സൗര പമ്പ് സ്ഥാപിക്കൽ മാതൃക പരിശോധിക്കുക.",
+        "keywords": [
+          "കൃഷി സൗര പമ്പ് പദ്ധതിയുടെ മാതൃക",
+          "സൗര ജലസേചന സംവിധാനം",
+          "15 kWp കൃഷി സൗരോർജം",
+          "സൗര പമ്പ് സ്ഥാപിക്കൽ ഘട്ടങ്ങൾ",
+          "AeroSun Energy പദ്ധതികൾ"
+        ],
+        "canonical": "/projects/agricultural-rural",
+        "openGraphTitle": "കൃഷി സൗര പമ്പ് പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-6.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    },
+    {
+      "title": "കാറ്റും ഹൈബ്രിഡ് സംവിധാനങ്ങളും",
+      "slug": "wind-hybrid-systems",
+      "statusKey": "In Progress",
+      "accent": "from-sky-500 via-cyan-500 to-teal-500",
+      "description": "സംയോജിത സൗര-കാറ്റ്-ബാറ്ററി സംവിധാനങ്ങൾ പ്രതിരോധശേഷി വർധിപ്പിക്കുകയും കാലാവസ്ഥാനുസൃത ഉൽപ്പാദനം സന്തുലിതമാക്കുകയും കൂടുതൽ കാര്യക്ഷമമായ ഊർജ ആസൂത്രണത്തെ പിന്തുണയ്ക്കുകയും ചെയ്യുന്നു.",
+      "outcomes": [
+        "ഹൈബ്രിഡ് രൂപകൽപ്പന",
+        "ബാറ്ററി സംയോജനം",
+        "സ്ഥലാനുസൃത പ്രകടന ആസൂത്രണം"
+      ],
+      "status": "പുരോഗമിക്കുന്നു",
+      "installationDetails": {
+        "projectNumber": null,
+        "projectName": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് സംവിധാനം - മാതൃക",
+        "location": "ഉദാഹരണ ഗ്രാമപ്രദേശം, Anantapur ജില്ല, Andhra Pradesh",
+        "systemCapacity": "25 kWp സൗരോർജം + 5 kW കാറ്റാടി വൈദ്യുതി + 20 kWh സംഭരണം",
+        "systemType": "സൗരോർജം, കാറ്റാടി, ബാറ്ററി, ഗ്രിഡ് എന്നിവയുടെ ഹൈബ്രിഡ് സംവിധാനം",
+        "marketPrice": "₹31,50,000",
+        "finalPrice": "₹28,90,000",
+        "estimatedCompletionDate": "2027-01-08",
+        "actualCompletionDate": null,
+        "subsidy": {
+          "applied": false,
+          "amount": "ഈ മാതൃകയിൽ അപേക്ഷിച്ചിട്ടില്ല",
+          "registeredDate": null
+        },
+        "finance": {
+          "applied": true,
+          "lender": "മാതൃകാ പുനരുപയോഗ ഊർജ ബാങ്ക്",
+          "loanAmount": "₹15,00,000",
+          "interestRate": "വർഷത്തിൽ 11% (മാതൃക)",
+          "tenure": "60 മാസം",
+          "monthlyEmi": "₹32,620 (മാതൃക)",
+          "initialCreditDate": "2026-11-26",
+          "initialCreditAmount": "₹3,00,000 (മാതൃക)"
+        },
+        "materials": [
+          {
+            "material": "സൗര പാനലുകൾ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: SunCell 585 Wp ഇരുവശവും പ്രവർത്തിക്കുന്ന സൗര പാനലുകൾ"
+          },
+          {
+            "material": "കാറ്റാടി ടർബൈൻ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: AeroSpin 5 kW ടർബൈൻ"
+          },
+          {
+            "material": "ഹൈബ്രിഡ് ഇൻവെർട്ടർ",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: GridWave 30 kW ഹൈബ്രിഡ് ഇൻവെർട്ടർ"
+          },
+          {
+            "material": "ബാറ്ററി സംഭരണം",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: VoltStore 20 kWh LFP ബാറ്ററി"
+          },
+          {
+            "material": "സ്ഥാപന ഘടനയും വൈദ്യുത സംരക്ഷണവും",
+            "brandModel": "മാതൃകാ ബ്രാൻഡ്: FieldFrame + SafeLine സിസ്റ്റം കിറ്റ്"
+          }
+        ],
+        "photos": [
+          {
+            "src": "/images/slider/slider-13.webp",
+            "alt": "ഹൈബ്രിഡ് ഊർജ കേന്ദ്രത്തിലെ സൗര പാനലുകളുടെയും കാറ്റാടി ടർബൈനുകളുടെയും ഉദാഹരണ ചിത്രം",
+            "caption": "ഹൈബ്രിഡ് വൈദ്യുതി ഉൽപ്പാദന ആശയം",
+            "imageType": "illustration"
+          },
+          {
+            "src": "/images/slider/slider-10.webp",
+            "alt": "സൗര-കാറ്റാടി ഊർജ സ്ഥാപിക്കലിന്റെ ഉദാഹരണ ചിത്രം",
+            "caption": "സൗര-കാറ്റാടി സംവിധാന ആശയം",
+            "imageType": "illustration"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026-11-18",
+            "duration": "2",
+            "status": "completed"
+          },
+          {
+            "date": null,
+            "duration": "0",
+            "status": "notApplicable"
+          },
+          {
+            "date": "2026-11-20",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-24",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-25",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-26",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-01",
+            "duration": "4",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-04",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-07",
+            "duration": "3",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-10",
+            "duration": "3",
+            "status": "inProgress"
+          },
+          {
+            "date": "2026-12-30",
+            "duration": "2",
+            "status": "upcoming"
+          },
+          {
+            "date": "2027-01-04",
+            "duration": "3",
+            "status": "upcoming"
+          },
+          {
+            "date": "2027-01-08",
+            "duration": "2",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "seo": {
+        "title": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "description": "ബാറ്ററി സംഭരണം, സിസ്റ്റം ഘടകങ്ങൾ, ധനകാര്യ വിവരങ്ങൾ, ഘട്ടംഘട്ടമായ സ്ഥാപിക്കൽ സമയക്രമം എന്നിവയുള്ള സൗര-കാറ്റാടി ഹൈബ്രിഡ് പദ്ധതിയുടെ മാതൃക കാണുക.",
+        "keywords": [
+          "സൗര-കാറ്റാടി ഹൈബ്രിഡ് പദ്ധതിയുടെ മാതൃക",
+          "ഹൈബ്രിഡ് പുനരുപയോഗ ഊർജ സംവിധാനം",
+          "സൗര-കാറ്റാടി-ബാറ്ററി സ്ഥാപിക്കൽ",
+          "ഹൈബ്രിഡ് ഊർജ പദ്ധതിയുടെ സമയക്രമം",
+          "AeroSun Energy പദ്ധതികൾ"
+        ],
+        "canonical": "/projects/wind-hybrid-systems",
+        "openGraphTitle": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
+        "openGraphImage": "/images/slider/slider-13.webp",
+        "robots": {
+          "index": false,
+          "follow": true
+        }
+      }
+    }
+  ]
+}

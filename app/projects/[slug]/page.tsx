@@ -16,12 +16,12 @@ import { notFound } from "next/navigation";
 import { getRequestTranslations } from "@/lib/serverLocale";
 import type { Translations } from "@/lib/LocaleContext";
 import OptimizedImage from "@/app/components/ui/OptimizedImage";
-import en from "@/public/locales/en/index.json";
+import projectData from "@/public/locales/en/projects.json";
 
 type InstallationLabels =
   Translations["projectsPage"]["labels"]["installationDetails"];
-type ProjectDetails =
-  Translations["projectsPage"]["projectCategories"][number]["installationDetails"];
+type ProjectCategory = typeof projectData.projectCategories[number];
+type ProjectDetails = ProjectCategory["installationDetails"];
 type ProjectPhoto = ProjectDetails["photos"][number];
 
 const dateFormatter = new Intl.DateTimeFormat("en-IN", {
@@ -32,7 +32,7 @@ const dateFormatter = new Intl.DateTimeFormat("en-IN", {
 });
 
 export function generateStaticParams() {
-  return en.projectsPage.projectCategories.map(({ slug }) => ({ slug }));
+  return projectData.projectCategories.map(({ slug }) => ({ slug }));
 }
 
 function formatDate(value: string | null, fallback: string) {
@@ -147,10 +147,17 @@ export default async function ProjectCategoryPage({
 }) {
   const { slug } = await params;
   const translations = await getRequestTranslations();
-  const { projectCategories, statusMeta, labels } = translations.projectsPage;
-  const project = projectCategories.find((category) => category.slug === slug);
+  const { statusMeta, labels, projectCategories: localizedCategories } =
+    translations.projectsPage;
+  const projectRecord = projectData.projectCategories.find(
+    (category) => category.slug === slug,
+  );
 
-  if (!project) notFound();
+  if (!projectRecord) notFound();
+
+  const project =
+    localizedCategories?.find((category) => category.slug === slug) ??
+    projectRecord;
 
   const details = project.installationDetails;
   const detailLabels = labels.installationDetails;

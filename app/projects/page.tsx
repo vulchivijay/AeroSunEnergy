@@ -2,6 +2,7 @@ import { getRequestTranslations } from '@/lib/serverLocale'
 import ProjectStatusFilter from '@/app/components/projects/ProjectStatusFilter'
 import { ArrowUpRight } from 'lucide-react'
 import Link from 'next/link'
+import projectData from '@/public/locales/en/projects.json'
 
 const projectCategoryAccents = [
   'from-blue-500 via-indigo-500 to-amber-400',
@@ -13,7 +14,8 @@ const projectCategoryAccents = [
 export default async function ProjectsPage() {
   const t = await getRequestTranslations()
   const projectsPage = t.projectsPage
-  const projectCategoriesData = projectsPage.projectCategories
+  const projectCategoriesData =
+    projectsPage.projectCategories ?? projectData.projectCategories
   const projectStepsData = projectsPage.projectSteps
   const labels = projectsPage.labels
 
@@ -106,7 +108,7 @@ export default async function ProjectsPage() {
             <div className="h-px bg-linear-to-r from-emerald-100 via-sky-100 to-transparent" />
           </section>
 
-          <ProjectStatusFilter content={projectsPage} />
+          <ProjectStatusFilter content={projectsPage} projects={projectCategoriesData} />
 
           <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
             {labels.contactPrompt}{' '}
