@@ -14,62 +14,62 @@
       "status": "வரிசையில்",
       "installationDetails": {
         "projectNumber": 1,
-        "projectName": "Residential rooftop solar - demo",
-        "location": "Illustrative site, Tirupati, Andhra Pradesh",
+        "projectName": "குடியிருப்பு கூரை சூரிய மின்சாரம் - மாதிரி",
+        "location": "எடுத்துக்காட்டு தளம், Tirupati, Andhra Pradesh",
         "systemCapacity": "5 kWp (5,000 Wp)",
-        "systemType": "Grid-connected rooftop solar",
+        "systemType": "மின்வலையுடன் இணைக்கப்பட்ட கூரை சூரிய மின்சாரம்",
         "marketPrice": "₹4,60,000",
         "finalPrice": "₹3,82,000",
         "estimatedCompletionDate": "2026-12-27",
         "actualCompletionDate": null,
         "subsidy": {
           "applied": true,
-          "amount": "₹78,000 (demo figure)",
+          "amount": "₹78,000 (மாதிரி தொகை)",
           "registeredDate": "2026-11-27"
         },
         "finance": {
           "applied": true,
-          "lender": "Demo Residential Bank",
+          "lender": "மாதிரி குடியிருப்பு வங்கி",
           "loanAmount": "₹2,00,000",
-          "interestRate": "10.5% p.a. (demo)",
-          "tenure": "48 months",
-          "monthlyEmi": "₹5,115 (demo)",
+          "interestRate": "ஆண்டுக்கு 10.5% (மாதிரி)",
+          "tenure": "48 மாதங்கள்",
+          "monthlyEmi": "₹5,115 (மாதிரி)",
           "initialCreditDate": "2026-12-10",
-          "initialCreditAmount": "₹1,00,000 (demo)"
+          "initialCreditAmount": "₹1,00,000 (மாதிரி)"
         },
         "materials": [
           {
-            "material": "Solar modules",
-            "brandModel": "Demo brand: SunCell 550 Wp modules"
+            "material": "சூரிய மின்தகடுகள்",
+            "brandModel": "மாதிரி பிராண்ட்: SunCell 550 Wp மின்தகடுகள்"
           },
           {
-            "material": "Solar inverter",
-            "brandModel": "Demo brand: GridWave 5 kW inverter"
+            "material": "சூரிய மின்மாற்றி",
+            "brandModel": "மாதிரி பிராண்ட்: GridWave 5 kW மின்மாற்றி"
           },
           {
-            "material": "Mounting structure",
-            "brandModel": "Demo brand: RoofFrame galvanized steel"
+            "material": "பொருத்தும் கட்டமைப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: RoofFrame துத்தநாகம் பூசப்பட்ட எஃகு"
           },
           {
-            "material": "Electrical protection",
-            "brandModel": "Demo brand: SafeLine AC/DC protection kit"
+            "material": "மின்சாரப் பாதுகாப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: SafeLine AC/DC பாதுகாப்புத் தொகுப்பு"
           },
           {
-            "material": "Cables and connectors",
-            "brandModel": "Demo brand: CopperPath solar cable set"
+            "material": "கம்பிகள் மற்றும் இணைப்பிகள்",
+            "brandModel": "மாதிரி பிராண்ட்: CopperPath சூரிய மின்கம்பித் தொகுப்பு"
           }
         ],
         "photos": [
           {
             "src": "/images/projects/1/1.png",
-            "alt": "Installed solar panel array on a residential rooftop",
-            "caption": "Project 1 rooftop array",
+            "alt": "குடியிருப்பு கூரையில் நிறுவப்பட்ட சூரிய மின்தகடுகளின் வரிசை",
+            "caption": "திட்டம் 1 கூரை மின்தகடு வரிசை",
             "imageType": "projectPhoto"
           },
           {
             "src": "/images/projects/1/2.png",
-            "alt": "Solar panel modules installed for project 1",
-            "caption": "Project 1 panel modules",
+            "alt": "திட்டம் 1-க்காக நிறுவப்பட்ட சூரிய மின்தகடுகள்",
+            "caption": "திட்டம் 1 மின்தகடுகள்",
             "imageType": "projectPhoto"
           }
         ],
@@ -142,17 +142,17 @@
         ]
       },
       "seo": {
-        "title": "Residential Solar Project Example | AeroSun Energy",
-        "description": "View an illustrative 5 kWp residential rooftop solar project example with equipment, installation stages, sample pricing, and financing details.",
+        "title": "குடியிருப்பு சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
+        "description": "5 kWp குடியிருப்பு கூரை சூரிய மின்சாரத் திட்டத்தின் எடுத்துக்காட்டைப் பாருங்கள். இதில் உபகரணங்கள், நிறுவல் கட்டங்கள், மாதிரி விலை மற்றும் நிதி விவரங்கள் இடம்பெறுகின்றன.",
         "keywords": [
-          "residential solar project example",
-          "rooftop solar installation",
-          "5 kWp solar system",
-          "solar installation timeline",
-          "AeroSun Energy projects"
+          "குடியிருப்பு சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு",
+          "கூரை சூரிய மின்சார நிறுவல்",
+          "5 kWp சூரிய மின்சார அமைப்பு",
+          "சூரிய மின்சார நிறுவல் கால அட்டவணை",
+          "AeroSun Energy திட்டங்கள்"
         ],
         "canonical": "/projects/residential-solar",
-        "openGraphTitle": "Residential Rooftop Solar Project Example | AeroSun Energy",
+        "openGraphTitle": "குடியிருப்பு கூரை சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-3.webp",
         "robots": {
           "index": false,
@@ -174,62 +174,62 @@
       "status": "நடைபெறுகிறது",
       "installationDetails": {
         "projectNumber": null,
-        "projectName": "Commercial rooftop solar - demo",
-        "location": "Illustrative industrial site, Hyderabad, Telangana",
+        "projectName": "வணிகக் கூரை சூரிய மின்சாரம் - மாதிரி",
+        "location": "எடுத்துக்காட்டு தொழில்துறை தளம், Hyderabad, Telangana",
         "systemCapacity": "48 kWp (48,000 Wp)",
-        "systemType": "Commercial grid-connected rooftop solar",
+        "systemType": "வணிக மின்வலையுடன் இணைக்கப்பட்ட கூரை சூரிய மின்சாரம்",
         "marketPrice": "₹36,50,000",
         "finalPrice": "₹32,80,000",
         "estimatedCompletionDate": "2026-12-22",
         "actualCompletionDate": null,
         "subsidy": {
           "applied": false,
-          "amount": "Not applied in this demo",
+          "amount": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
           "registeredDate": null
         },
         "finance": {
           "applied": true,
-          "lender": "Demo Business Bank",
+          "lender": "மாதிரி வணிக வங்கி",
           "loanAmount": "₹18,00,000",
-          "interestRate": "10.75% p.a. (demo)",
-          "tenure": "60 months",
-          "monthlyEmi": "₹38,900 (demo)",
+          "interestRate": "ஆண்டுக்கு 10.75% (மாதிரி)",
+          "tenure": "60 மாதங்கள்",
+          "monthlyEmi": "₹38,900 (மாதிரி)",
           "initialCreditDate": "2026-11-01",
-          "initialCreditAmount": "₹5,00,000 (demo)"
+          "initialCreditAmount": "₹5,00,000 (மாதிரி)"
         },
         "materials": [
           {
-            "material": "Solar modules",
-            "brandModel": "Demo brand: SunCell 600 Wp modules"
+            "material": "சூரிய மின்தகடுகள்",
+            "brandModel": "மாதிரி பிராண்ட்: SunCell 600 Wp மின்தகடுகள்"
           },
           {
-            "material": "Solar inverters",
-            "brandModel": "Demo brand: GridWave 25 kW string inverters"
+            "material": "சூரிய மின்மாற்றிகள்",
+            "brandModel": "மாதிரி பிராண்ட்: GridWave 25 kW சரம் மின்மாற்றிகள்"
           },
           {
-            "material": "Mounting structure",
-            "brandModel": "Demo brand: RoofFrame commercial rail system"
+            "material": "பொருத்தும் கட்டமைப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: RoofFrame வணிக ரெயில் அமைப்பு"
           },
           {
-            "material": "Electrical protection",
-            "brandModel": "Demo brand: SafeLine commercial AC/DC panels"
+            "material": "மின்சாரப் பாதுகாப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: SafeLine வணிக AC/DC மின்பலகைகள்"
           },
           {
-            "material": "Cables and connectors",
-            "brandModel": "Demo brand: CopperPath industrial cable set"
+            "material": "கம்பிகள் மற்றும் இணைப்பிகள்",
+            "brandModel": "மாதிரி பிராண்ட்: CopperPath தொழில்துறை மின்கம்பித் தொகுப்பு"
           }
         ],
         "photos": [
           {
             "src": "/images/slider/slider-8.webp",
-            "alt": "Illustrative artwork of a commercial rooftop solar installation",
-            "caption": "Commercial rooftop concept",
+            "alt": "வணிகக் கூரை சூரிய மின்சார நிறுவலின் எடுத்துக்காட்டு படம்",
+            "caption": "வணிகக் கூரை சூரிய மின்சாரக் கருத்துப் படம்",
             "imageType": "illustration"
           },
           {
             "src": "/images/slider/slider-16.webp",
-            "alt": "Illustrative artwork of a solar-powered industrial facility",
-            "caption": "Industrial solar concept",
+            "alt": "சூரிய மின்சாரத்தால் இயங்கும் தொழில்துறை நிலையத்தின் எடுத்துக்காட்டு படம்",
+            "caption": "தொழில்துறை சூரிய மின்சாரக் கருத்துப் படம்",
             "imageType": "illustration"
           }
         ],
@@ -302,17 +302,17 @@
         ]
       },
       "seo": {
-        "title": "Commercial Solar Project Example | AeroSun Energy",
-        "description": "Explore an illustrative 48 kWp commercial rooftop solar project example, including equipment brands, financing, commissioning milestones, and sample project costs.",
+        "title": "வணிக சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
+        "description": "48 kWp வணிகக் கூரை சூரிய மின்சாரத் திட்டத்தின் எடுத்துக்காட்டை ஆராயுங்கள். இதில் உபகரணப் பிராண்டுகள், நிதி, இயக்கத் தொடக்கக் கட்டங்கள் மற்றும் மாதிரி திட்டச் செலவுகள் அடங்கும்.",
         "keywords": [
-          "commercial rooftop solar project example",
-          "48 kWp commercial solar",
-          "industrial solar installation",
-          "commercial solar project timeline",
-          "AeroSun Energy projects"
+          "வணிகக் கூரை சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு",
+          "48 kWp வணிக சூரிய மின்சாரம்",
+          "தொழில்துறை சூரிய மின்சார நிறுவல்",
+          "வணிக சூரிய மின்சாரத் திட்ட கால அட்டவணை",
+          "AeroSun Energy திட்டங்கள்"
         ],
         "canonical": "/projects/commercial-industrial",
-        "openGraphTitle": "Commercial & Industrial Solar Project Example | AeroSun Energy",
+        "openGraphTitle": "வணிக மற்றும் தொழில்துறை சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-8.webp",
         "robots": {
           "index": false,
@@ -334,62 +334,62 @@
       "status": "நிறைவு",
       "installationDetails": {
         "projectNumber": null,
-        "projectName": "Agricultural solar pump - demo",
-        "location": "Illustrative farm site, Guntur district, Andhra Pradesh",
+        "projectName": "விவசாய சூரிய நீர்ப்பம்பி - மாதிரி",
+        "location": "எடுத்துக்காட்டு பண்ணைத் தளம், Guntur மாவட்டம், Andhra Pradesh",
         "systemCapacity": "15 kWp (15,000 Wp)",
-        "systemType": "Solar PV array with irrigation pump",
+        "systemType": "நீர்ப்பாசனப் பம்புடன் கூடிய சூரிய மின்தகடு அமைப்பு",
         "marketPrice": "₹12,40,000",
         "finalPrice": "₹10,20,000",
         "estimatedCompletionDate": "2026-11-04",
         "actualCompletionDate": "2026-11-02",
         "subsidy": {
           "applied": true,
-          "amount": "₹2,20,000 (demo figure)",
+          "amount": "₹2,20,000 (மாதிரி தொகை)",
           "registeredDate": "2026-10-17"
         },
         "finance": {
           "applied": false,
-          "lender": "Not applied in this demo",
-          "loanAmount": "Not applicable",
-          "interestRate": "Not applicable",
-          "tenure": "Not applicable",
-          "monthlyEmi": "Not applicable",
+          "lender": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
+          "loanAmount": "பொருந்தாது",
+          "interestRate": "பொருந்தாது",
+          "tenure": "பொருந்தாது",
+          "monthlyEmi": "பொருந்தாது",
           "initialCreditDate": null,
-          "initialCreditAmount": "Not applicable"
+          "initialCreditAmount": "பொருந்தாது"
         },
         "materials": [
           {
-            "material": "Solar modules",
-            "brandModel": "Demo brand: SunCell 550 Wp modules"
+            "material": "சூரிய மின்தகடுகள்",
+            "brandModel": "மாதிரி பிராண்ட்: SunCell 550 Wp மின்தகடுகள்"
           },
           {
-            "material": "Solar pump",
-            "brandModel": "Demo brand: AquaDrive 10 HP pump"
+            "material": "சூரிய நீர்ப்பம்பி",
+            "brandModel": "மாதிரி பிராண்ட்: AquaDrive 10 HP பம்பி"
           },
           {
-            "material": "Mounting structure",
-            "brandModel": "Demo brand: FieldFrame galvanized steel canopy"
+            "material": "பொருத்தும் கட்டமைப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: FieldFrame துத்தநாகம் பூசப்பட்ட எஃகு விதானம்"
           },
           {
-            "material": "Pump controller",
-            "brandModel": "Demo brand: FlowLogic MPPT controller"
+            "material": "பம்பி கட்டுப்படுத்தி",
+            "brandModel": "மாதிரி பிராண்ட்: FlowLogic MPPT கட்டுப்படுத்தி"
           },
           {
-            "material": "Electrical protection",
-            "brandModel": "Demo brand: SafeLine outdoor protection kit"
+            "material": "மின்சாரப் பாதுகாப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: SafeLine வெளிப்புறப் பாதுகாப்புத் தொகுப்பு"
           }
         ],
         "photos": [
           {
             "src": "/images/slider/slider-6.webp",
-            "alt": "Illustrative artwork of solar irrigation pumps in a farm field",
-            "caption": "Solar irrigation concept",
+            "alt": "வயல்வெளியில் சூரிய சக்தியால் இயங்கும் நீர்ப்பாசனப் பம்பிகளின் எடுத்துக்காட்டு படம்",
+            "caption": "சூரிய நீர்ப்பாசனக் கருத்துப் படம்",
             "imageType": "illustration"
           },
           {
             "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
-            "alt": "Illustrative diagram of an agricultural solar pump structure",
-            "caption": "Pump structure concept",
+            "alt": "விவசாய சூரிய நீர்ப்பம்பி கட்டமைப்பின் எடுத்துக்காட்டு வரைபடம்",
+            "caption": "நீர்ப்பம்பி கட்டமைப்புக் கருத்துப் படம்",
             "imageType": "illustration"
           }
         ],
@@ -462,17 +462,17 @@
         ]
       },
       "seo": {
-        "title": "Agricultural Solar Pump Project Example | AeroSun Energy",
-        "description": "Review an illustrative agricultural solar pump installation example with a 15 kWp system, sample equipment, subsidy status, and completed project stages.",
+        "title": "விவசாய சூரிய நீர்ப்பம்பித் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
+        "description": "15 kWp அமைப்பு, மாதிரி உபகரணங்கள், மானிய நிலை மற்றும் நிறைவு செய்யப்பட்ட திட்டக் கட்டங்களைக் கொண்ட விவசாய சூரிய நீர்ப்பம்பி நிறுவல் எடுத்துக்காட்டைப் பாருங்கள்.",
         "keywords": [
-          "agricultural solar pump project example",
-          "solar irrigation system",
-          "15 kWp agricultural solar",
-          "solar pump installation stages",
-          "AeroSun Energy projects"
+          "விவசாய சூரிய நீர்ப்பம்பித் திட்ட எடுத்துக்காட்டு",
+          "சூரிய நீர்ப்பாசன அமைப்பு",
+          "15 kWp விவசாய சூரிய மின்சாரம்",
+          "சூரிய நீர்ப்பம்பி நிறுவல் கட்டங்கள்",
+          "AeroSun Energy திட்டங்கள்"
         ],
         "canonical": "/projects/agricultural-rural",
-        "openGraphTitle": "Agricultural Solar Pump Project Example | AeroSun Energy",
+        "openGraphTitle": "விவசாய சூரிய நீர்ப்பம்பித் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-6.webp",
         "robots": {
           "index": false,
@@ -494,62 +494,62 @@
       "status": "நடைபெறுகிறது",
       "installationDetails": {
         "projectNumber": null,
-        "projectName": "Solar-wind hybrid system - demo",
-        "location": "Illustrative rural site, Anantapur district, Andhra Pradesh",
-        "systemCapacity": "25 kWp solar + 5 kW wind + 20 kWh storage",
-        "systemType": "Hybrid solar, wind, battery, and grid system",
+        "projectName": "சூரிய-காற்றாலை கலப்பின அமைப்பு - மாதிரி",
+        "location": "எடுத்துக்காட்டு கிராமப்புறத் தளம், Anantapur மாவட்டம், Andhra Pradesh",
+        "systemCapacity": "25 kWp சூரிய மின்சாரம் + 5 kW காற்றாலை + 20 kWh சேமிப்பு",
+        "systemType": "சூரிய, காற்றாலை, மின்கலம் மற்றும் மின்வலையைக் கொண்ட கலப்பின அமைப்பு",
         "marketPrice": "₹31,50,000",
         "finalPrice": "₹28,90,000",
         "estimatedCompletionDate": "2027-01-08",
         "actualCompletionDate": null,
         "subsidy": {
           "applied": false,
-          "amount": "Not applied in this demo",
+          "amount": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
           "registeredDate": null
         },
         "finance": {
           "applied": true,
-          "lender": "Demo Renewable Energy Bank",
+          "lender": "மாதிரி புதுப்பிக்கத்தக்க ஆற்றல் வங்கி",
           "loanAmount": "₹15,00,000",
-          "interestRate": "11% p.a. (demo)",
-          "tenure": "60 months",
-          "monthlyEmi": "₹32,620 (demo)",
+          "interestRate": "ஆண்டுக்கு 11% (மாதிரி)",
+          "tenure": "60 மாதங்கள்",
+          "monthlyEmi": "₹32,620 (மாதிரி)",
           "initialCreditDate": "2026-11-26",
-          "initialCreditAmount": "₹3,00,000 (demo)"
+          "initialCreditAmount": "₹3,00,000 (மாதிரி)"
         },
         "materials": [
           {
-            "material": "Solar modules",
-            "brandModel": "Demo brand: SunCell 585 Wp bifacial modules"
+            "material": "சூரிய மின்தகடுகள்",
+            "brandModel": "மாதிரி பிராண்ட்: SunCell 585 Wp இருபுற மின்தகடுகள்"
           },
           {
-            "material": "Wind turbine",
-            "brandModel": "Demo brand: AeroSpin 5 kW turbine"
+            "material": "காற்றாலை விசையாழி",
+            "brandModel": "மாதிரி பிராண்ட்: AeroSpin 5 kW விசையாழி"
           },
           {
-            "material": "Hybrid inverter",
-            "brandModel": "Demo brand: GridWave 30 kW hybrid inverter"
+            "material": "கலப்பின மின்மாற்றி",
+            "brandModel": "மாதிரி பிராண்ட்: GridWave 30 kW கலப்பின மின்மாற்றி"
           },
           {
-            "material": "Battery storage",
-            "brandModel": "Demo brand: VoltStore 20 kWh LFP battery"
+            "material": "மின்கல சேமிப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: VoltStore 20 kWh LFP மின்கலம்"
           },
           {
-            "material": "Mounting and electrical protection",
-            "brandModel": "Demo brand: FieldFrame + SafeLine system kit"
+            "material": "பொருத்தும் அமைப்பு மற்றும் மின்சாரப் பாதுகாப்பு",
+            "brandModel": "மாதிரி பிராண்ட்: FieldFrame + SafeLine அமைப்புத் தொகுப்பு"
           }
         ],
         "photos": [
           {
             "src": "/images/slider/slider-13.webp",
-            "alt": "Illustrative artwork of solar panels and wind turbines in a hybrid energy site",
-            "caption": "Hybrid generation concept",
+            "alt": "கலப்பின ஆற்றல் தளத்தில் சூரிய மின்தகடுகளும் காற்றாலைகளும் உள்ள எடுத்துக்காட்டு படம்",
+            "caption": "கலப்பின மின் உற்பத்திக் கருத்துப் படம்",
             "imageType": "illustration"
           },
           {
             "src": "/images/slider/slider-10.webp",
-            "alt": "Illustrative artwork of a solar and wind energy installation",
-            "caption": "Solar-wind system concept",
+            "alt": "சூரிய மற்றும் காற்றாலை ஆற்றல் நிறுவலின் எடுத்துக்காட்டு படம்",
+            "caption": "சூரிய-காற்றாலை அமைப்புக் கருத்துப் படம்",
             "imageType": "illustration"
           }
         ],
@@ -622,17 +622,17 @@
         ]
       },
       "seo": {
-        "title": "Solar Wind Hybrid Project Example | AeroSun Energy",
-        "description": "See an illustrative solar-wind hybrid project example with battery storage, system components, finance details, and a staged installation timeline.",
+        "title": "சூரிய-காற்றாலை கலப்பினத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
+        "description": "மின்கல சேமிப்பு, அமைப்புக் கூறுகள், நிதி விவரங்கள் மற்றும் கட்டங்களாகப் பிரிக்கப்பட்ட நிறுவல் கால அட்டவணையுடன் கூடிய சூரிய-காற்றாலை கலப்பினத் திட்ட எடுத்துக்காட்டைப் பாருங்கள்.",
         "keywords": [
-          "solar wind hybrid project example",
-          "hybrid renewable energy system",
-          "solar wind battery installation",
-          "hybrid energy project timeline",
-          "AeroSun Energy projects"
+          "சூரிய காற்றாலை கலப்பினத் திட்ட எடுத்துக்காட்டு",
+          "கலப்பின புதுப்பிக்கத்தக்க ஆற்றல் அமைப்பு",
+          "சூரிய காற்றாலை மின்கல நிறுவல்",
+          "கலப்பின ஆற்றல் திட்ட கால அட்டவணை",
+          "AeroSun Energy திட்டங்கள்"
         ],
         "canonical": "/projects/wind-hybrid-systems",
-        "openGraphTitle": "Solar-Wind Hybrid Project Example | AeroSun Energy",
+        "openGraphTitle": "சூரிய-காற்றாலை கலப்பினத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-13.webp",
         "robots": {
           "index": false,
