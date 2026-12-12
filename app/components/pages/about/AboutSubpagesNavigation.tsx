@@ -107,12 +107,12 @@ export function AboutSubpagesNavigation({
             <Link
               key={key}
               href={href}
-              className="group flex min-h-20 flex-col border-l-2 border-emerald-200 bg-white/75 px-4 shadow-sm transition hover:border-emerald-600 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:px-5"
+              className="group flex flex-col border-l-2 border-emerald-200 bg-white/75 px-4 shadow-sm transition hover:border-emerald-600 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:px-5"
             >
               <span className="font-mono text-xs font-semibold tracking-[0.2em] text-emerald-700 tabular-nums hidden">
                 {String(index + 1).padStart(2, '0')}
               </span>
-              <span className="mt-5 flex items-start justify-between gap-3 text-slate-950 text-base font-semibold leading-snug sm:text-lg">
+              <span className="my-2 flex items-start justify-between gap-3 text-slate-950 text-base font-semibold leading-snug">
                 {title}
                 <ArrowUpRight
                   className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
