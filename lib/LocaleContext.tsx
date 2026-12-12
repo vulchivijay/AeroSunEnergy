@@ -4,18 +4,39 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, u
 import { useRouter } from 'next/navigation'
 import en from '@/public/locales/en/index.json'
 import { mergeLocaleData } from '@/lib/localeData'
+import {
+  loadLocaleProjects,
+  mergeLocaleProjects,
+  type LocalizedProjectCategory,
+} from '@/lib/localeProjects'
 
 export type Locale = 'en' | 'hi' | 'te' | 'ta' | 'kn' | 'ml'
 
 const LOCALE_STORAGE_KEY = 'locale'
 const LOCALE_CHANGE_EVENT = 'aerosun-locale-change'
 
-const localeLoaders: Record<Exclude<Locale, 'en'>, () => Promise<unknown>> = {
+const localeIndexLoaders: Record<Exclude<Locale, 'en'>, () => Promise<unknown>> = {
   hi: () => import('@/public/locales/hi/index.json').then((module) => module.default),
   te: () => import('@/public/locales/te/index.json').then((module) => module.default),
   ta: () => import('@/public/locales/ta/index.json').then((module) => module.default),
   kn: () => import('@/public/locales/kn/index.json').then((module) => module.default),
   ml: () => import('@/public/locales/ml/index.json').then((module) => module.default),
+}
+
+async function loadLocaleTranslations(locale: Exclude<Locale, 'en'>) {
+  const [localized, projects] = await Promise.all([
+    localeIndexLoaders[locale](),
+    loadLocaleProjects(locale),
+  ])
+  return mergeLocaleProjects(localized, projects)
+}
+
+const localeLoaders: Record<Exclude<Locale, 'en'>, () => Promise<unknown>> = {
+  hi: () => loadLocaleTranslations('hi'),
+  te: () => loadLocaleTranslations('te'),
+  ta: () => loadLocaleTranslations('ta'),
+  kn: () => loadLocaleTranslations('kn'),
+  ml: () => loadLocaleTranslations('ml'),
 }
 
 const conceptLocaleLoaders: Record<Locale, () => Promise<LocaleConceptFile>> = {
@@ -123,7 +144,11 @@ type LocaleConceptFile = {
   electrical_concepts?: ConceptCollection
 }
 
-export type Translations = typeof en
+export type Translations = typeof en & {
+  projectsPage: typeof en.projectsPage & {
+    projectCategories?: LocalizedProjectCategory[]
+  }
+}
 
 export async function getBasicElectricalConceptData(locale: Locale): Promise<ConceptCollection> {
   const localeFile = await conceptLocaleLoaders[locale]()

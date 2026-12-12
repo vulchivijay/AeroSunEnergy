@@ -4,10 +4,14 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import type { Translations } from "@/lib/LocaleContext";
+import projectData from "@/public/locales/en/projects.json";
 
 type ProjectsPageContent = Translations["projectsPage"];
 type ProjectStatus = keyof ProjectsPageContent["statusMeta"];
-type ProjectCategory = ProjectsPageContent["projectCategories"][number];
+type ProjectCategory = Pick<
+  typeof projectData.projectCategories[number],
+  "title" | "slug" | "statusKey" | "description" | "outcomes"
+>;
 
 const statusTones: Record<ProjectStatus, string> = {
   "In Queue": "border-amber-200 bg-amber-50 text-amber-800",
@@ -23,14 +27,15 @@ const statusAccents: Record<ProjectStatus, string> = {
 
 export default function ProjectStatusFilter({
   content,
+  projects,
 }: {
-  content: ProjectsPageContent;
+  content: Pick<ProjectsPageContent, "labels" | "statusMeta">;
+  projects: ProjectCategory[];
 }) {
   const [activeTab, setActiveTab] = useState<ProjectStatus>("In Queue");
   const statusMeta = content.statusMeta;
-  const projectCategories: ProjectCategory[] = content.projectCategories;
   const statusTabs = Object.keys(statusMeta) as ProjectStatus[];
-  const filteredProjects = projectCategories.filter(
+  const filteredProjects = projects.filter(
     (project) => project.statusKey === activeTab,
   );
 
