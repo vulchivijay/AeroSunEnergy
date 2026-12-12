@@ -1,3 +1,5 @@
+import { readdir } from "node:fs/promises";
+import { join } from "node:path";
 import {
   ArrowLeft,
   ArrowRight,
@@ -18,6 +20,9 @@ import en from "@/public/locales/en/index.json";
 
 type InstallationLabels =
   Translations["projectsPage"]["labels"]["installationDetails"];
+type ProjectDetails =
+  Translations["projectsPage"]["projectCategories"][number]["installationDetails"];
+type ProjectPhoto = ProjectDetails["photos"][number];
 
 const dateFormatter = new Intl.DateTimeFormat("en-IN", {
   day: "2-digit",
@@ -75,6 +80,47 @@ function getStagePresentation(status: string, labels: InstallationLabels) {
   }
 }
 
+async function getProjectPhotos(details: ProjectDetails): Promise<ProjectPhoto[]> {
+  if (details.projectNumber === null) return details.photos;
+
+  const projectDirectory = join(
+    process.cwd(),
+    "public",
+    "images",
+    "projects",
+    String(details.projectNumber),
+  );
+  const entries = await readdir(projectDirectory, { withFileTypes: true });
+  const imageFiles = entries
+    .filter(
+      (entry) =>
+        entry.isFile() && /\.(avif|gif|jpe?g|png|webp)$/i.test(entry.name),
+    )
+    .sort((left, right) =>
+      left.name.localeCompare(right.name, undefined, { numeric: true }),
+    );
+
+  if (imageFiles.length === 0) {
+    throw new Error(`No project images found in ${projectDirectory}`);
+  }
+
+  const configuredPhotos = new Map(
+    details.photos.map((photo) => [photo.src, photo]),
+  );
+
+  return imageFiles.map((file, index) => {
+    const src = `/images/projects/${details.projectNumber}/${file.name}`;
+    return (
+      configuredPhotos.get(src) ?? {
+        src,
+        alt: `Installation image ${index + 1} for project ${details.projectNumber}`,
+        caption: `Project ${details.projectNumber} image ${index + 1}`,
+        imageType: "projectPhoto",
+      }
+    );
+  });
+}
+
 function DetailValue({
   label,
   value,
@@ -108,6 +154,7 @@ export default async function ProjectCategoryPage({
 
   const details = project.installationDetails;
   const detailLabels = labels.installationDetails;
+  const galleryPhotos = await getProjectPhotos(details);
   const localizedStatus = Object.entries(statusMeta).find(
     ([statusKey]) => statusKey === project.statusKey,
   );
@@ -407,7 +454,7 @@ export default async function ProjectCategoryPage({
             </div>
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            {details.photos.map((photo) => (
+            {galleryPhotos.map((photo) => (
               <figure key={photo.src} className="overflow-hidden rounded-2xl bg-slate-100">
                 <div className="relative aspect-[16/10]">
                   <OptimizedImage
