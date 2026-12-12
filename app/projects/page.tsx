@@ -1,5 +1,14 @@
 import { getRequestTranslations } from '@/lib/serverLocale'
 import ProjectStatusFilter from '@/app/components/projects/ProjectStatusFilter'
+import { ArrowUpRight } from 'lucide-react'
+import Link from 'next/link'
+
+const projectCategoryAccents = [
+  'from-blue-500 via-indigo-500 to-amber-400',
+  'from-violet-500 via-indigo-500 to-sky-400',
+  'from-amber-400 via-orange-500 to-rose-500',
+  'from-cyan-400 via-blue-500 to-violet-500',
+]
 
 export default async function ProjectsPage() {
   const t = await getRequestTranslations()
@@ -10,37 +19,37 @@ export default async function ProjectsPage() {
 
   return (
     <main className="min-h-screen bg-[#f7f7f2] text-slate-800">
-      <header className="relative isolate overflow-hidden border-b border-slate-700 bg-linear-to-br from-slate-950/75 via-sky-950/65 to-indigo-950/75 text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/10">
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_18%_90%,rgba(16,185,129,0.24),transparent_38%),radial-gradient(ellipse_at_88%_10%,rgba(14,165,233,0.2),transparent_34%)]" />
-        <div className="absolute -right-20 top-[-12rem] -z-10 h-[35rem] w-[35rem] rounded-full border border-emerald-100/10">
-          <div className="absolute inset-10 rounded-full border border-emerald-100/10" />
-          <div className="absolute inset-20 rounded-full border border-emerald-100/10" />
-          <div className="absolute inset-32 rounded-full border border-emerald-100/10" />
+      <header className="relative isolate overflow-hidden border-b border-violet-100/15 bg-linear-to-br from-[#0b102b] via-[#182b5c] to-[#3a2856] text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/10">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(rgba(224,231,255,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(224,231,255,0.045)_1px,transparent_1px),radial-gradient(ellipse_at_78%_14%,rgba(251,191,36,0.3),transparent_24%),radial-gradient(ellipse_at_14%_95%,rgba(59,130,246,0.3),transparent_42%),radial-gradient(ellipse_at_100%_100%,rgba(192,132,252,0.22),transparent_38%)] bg-[size:54px_54px,54px_54px,auto,auto,auto]" />
+        <div className="absolute -right-20 top-[-12rem] -z-10 h-[35rem] w-[35rem] rounded-full border border-amber-100/10">
+          <div className="absolute inset-10 rounded-full border border-amber-100/10" />
+          <div className="absolute inset-20 rounded-full border border-amber-100/10" />
+          <div className="absolute inset-32 rounded-full border border-amber-100/10" />
         </div>
-        <div className="mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-slate-200 bg-white/20 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
+        <div className="mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-white/15 bg-white/15 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-100/20 bg-white/5 px-3 py-1.5 text-xs uppercase text-emerald-100 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-100/25 bg-amber-100/5 px-3 py-1.5 text-xs uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {labels.badge}
             </div>
             <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
               {labels.heroTitle}
-              <span className="mt-1 block text-emerald-300">{labels.heroTitleAccent}</span>
+              <span className="mt-1 block text-amber-300">{labels.heroTitleAccent}</span>
             </h1>
             <p className="mt-5 max-w-2xl text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
               {labels.heroDescription}
             </p>
           </div>
-          <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/[0.06] px-5 py-4 backdrop-blur">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-300/10 text-xl text-emerald-200">↗</span>
+          <div className="flex w-fit items-center gap-4 rounded-xl border border-white/15 bg-white/[0.06] px-5 py-4 backdrop-blur">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300/10 text-xl text-amber-200">↗</span>
             <span className="text-base leading-5 text-slate-300">
               {labels.projectFocus}
               <strong className="block text-base font-bold text-white tracking-normal">{labels.projectFocusSteps}</strong>
             </span>
           </div>
         </div>
-        <div className="border-t border-slate-700">
-          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-xs uppercase text-emerald-100/60 sm:px-8 lg:px-10 text-xs font-semibold tracking-wide leading-5">
+        <div className="border-t border-white/10">
+          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-xs uppercase text-amber-100/70 sm:px-8 lg:px-10 text-xs font-semibold tracking-wide leading-5">
             {labels.projectTypes.map((item) => <span key={item}>{item}</span>)}
           </div>
         </div>
@@ -72,9 +81,16 @@ export default async function ProjectsPage() {
               <div className="min-w-0 flex-1">
                 <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.solutions}</h2>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                  {projectCategoriesData.map((project) => (
-                    <div key={project.title} className="rounded-xl bg-[#f4f8fc] p-4">
-                      <div className={`mb-3 h-1.5 rounded-full bg-linear-to-r ${project.accent}`} aria-hidden="true" />
+                  {projectCategoriesData.map((project, index) => (
+                    <Link
+                      key={project.slug}
+                      href={`/projects/${project.slug}`}
+                      className="group rounded-xl bg-[#f4f8fc] p-4 transition hover:-translate-y-0.5 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    >
+                      <div className="mb-3 flex items-center gap-3">
+                        <div className={`h-1.5 flex-1 rounded-full bg-linear-to-r ${projectCategoryAccents[index] ?? projectCategoryAccents[0]}`} aria-hidden="true" />
+                        <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700" aria-hidden="true" />
+                      </div>
                       <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{project.title}</h3>
                       <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{project.description}</p>
                       <ul className="mt-3 flex flex-wrap gap-2">
@@ -82,7 +98,7 @@ export default async function ProjectsPage() {
                           <li key={outcome} className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 tracking-normal">{outcome}</li>
                         ))}
                       </ul>
-                    </div>
+                    </Link>
                   ))}
                 </div>
               </div>
