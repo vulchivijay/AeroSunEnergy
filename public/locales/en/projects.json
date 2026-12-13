@@ -3,7 +3,7 @@
     {
       "title": "Residential Solar",
       "slug": "residential-solar",
-      "statusKey": "In Queue",
+      "statusKey": "In Progress",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "Custom rooftop solar systems for homes and apartments that reduce electricity bills, improve energy independence, and support long-term sustainability.",
       "outcomes": [
@@ -11,52 +11,52 @@
         "Smart monitoring",
         "Net metering support"
       ],
-      "status": "In Queue",
+      "status": "In Progress",
       "installationDetails": {
         "projectNumber": 1,
-        "projectName": "Residential rooftop solar - demo",
-        "location": "Illustrative site, Tirupati, Andhra Pradesh",
-        "systemCapacity": "5 kWp (5,000 Wp)",
+        "projectName": "Residential rooftop solar",
+        "location": "Gollavanigunta, Tirupati, Andhra Pradesh",
+        "systemCapacity": "3 kWp (3,300 Wp)",
         "systemType": "Grid-connected rooftop solar",
-        "marketPrice": "₹4,60,000",
-        "finalPrice": "₹3,82,000",
-        "estimatedCompletionDate": "2026-12-27",
+        "marketPrice": "₹2,45,000",
+        "finalPrice": "₹1,95,000",
+        "estimatedCompletionDate": "2026-12-01",
         "actualCompletionDate": null,
         "subsidy": {
           "applied": true,
-          "amount": "₹78,000 (demo figure)",
-          "registeredDate": "2026-11-27"
+          "amount": "₹78,000 as per central/state subsidy guidelines",
+          "registeredDate": "2026-11-01"
         },
         "finance": {
           "applied": true,
           "lender": "Demo Residential Bank",
-          "loanAmount": "₹2,00,000",
-          "interestRate": "10.5% p.a. (demo)",
+          "loanAmount": "₹1,75,000",
+          "interestRate": "6% p.a.",
           "tenure": "48 months",
-          "monthlyEmi": "₹5,115 (demo)",
+          "monthlyEmi": "₹4,115",
           "initialCreditDate": "2026-12-10",
-          "initialCreditAmount": "₹1,00,000 (demo)"
+          "initialCreditAmount": "₹1,22,000"
         },
         "materials": [
           {
             "material": "Solar modules",
-            "brandModel": "Demo brand: SunCell 550 Wp modules"
+            "brandModel": "Brand: Adani 545 Wp modules"
           },
           {
             "material": "Solar inverter",
-            "brandModel": "Demo brand: GridWave 5 kW inverter"
+            "brandModel": "Brand: Polycab 3 kW inverter"
           },
           {
             "material": "Mounting structure",
-            "brandModel": "Demo brand: RoofFrame galvanized steel"
+            "brandModel": "Brand: RoofFrame galvanized steel"
           },
           {
             "material": "Electrical protection",
-            "brandModel": "Demo brand: SafeLine AC/DC protection kit"
+            "brandModel": "Brand: Polycab AC/DC protection kit"
           },
           {
             "material": "Cables and connectors",
-            "brandModel": "Demo brand: CopperPath solar cable set"
+            "brandModel": "Brand: Polycab solar cable set"
           }
         ],
         "photos": [
@@ -163,7 +163,7 @@
     {
       "title": "Commercial & Industrial",
       "slug": "commercial-industrial",
-      "statusKey": "In Progress",
+      "statusKey": "In Queue",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "Solar and hybrid energy systems for business parks, factories, warehouses, schools, and institutions seeking dependable and efficient power.",
       "outcomes": [
@@ -171,7 +171,7 @@
         "Stable energy supply",
         "Sustainability reporting"
       ],
-      "status": "In Progress",
+      "status": "In Queue",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Commercial rooftop solar - demo",
@@ -323,7 +323,7 @@
     {
       "title": "Agricultural & Rural",
       "slug": "agricultural-rural",
-      "statusKey": "Completed",
+      "statusKey": "In Queue",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "Energy solutions designed for irrigation, pumping, cold storage, farm operations, and village infrastructure where reliability matters most.",
       "outcomes": [
@@ -331,7 +331,7 @@
         "Rural electrification",
         "Efficient water access"
       ],
-      "status": "Completed",
+      "status": "In Queue",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Agricultural solar pump - demo",
@@ -483,7 +483,7 @@
     {
       "title": "Wind & Hybrid Systems",
       "slug": "wind-hybrid-systems",
-      "statusKey": "In Progress",
+      "statusKey": "In Queue",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "Integrated solar-wind-battery systems that improve resilience, balance seasonal generation, and support higher-efficiency energy planning.",
       "outcomes": [
@@ -491,7 +491,7 @@
         "Battery integration",
         "Site-specific performance planning"
       ],
-      "status": "In Progress",
+      "status": "In Queue",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Solar-wind hybrid system - demo",

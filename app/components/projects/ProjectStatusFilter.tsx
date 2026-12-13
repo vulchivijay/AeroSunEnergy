@@ -119,7 +119,7 @@ export default function ProjectStatusFilter({
                       <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
                         {project.description}
                       </p>
-                      <ul className="mt-4 flex flex-wrap gap-2">
+                      <ul className="mt-4 hidden flex-wrap gap-2">
                         {project.outcomes.map((outcome) => (
                           <li key={outcome} className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-600">
                             {outcome}
