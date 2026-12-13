@@ -3,7 +3,7 @@
     {
       "title": "आवासीय सौर",
       "slug": "residential-solar",
-      "statusKey": "In Queue",
+      "statusKey": "In Progress",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "घरों और अपार्टमेंटों के लिए कस्टम रूफटॉप सोलर सिस्टम जो बिजली के बिल को कम करते हैं, ऊर्जा स्वतंत्रता में सुधार करते हैं और दीर्घकालिक स्थिरता का समर्थन करते हैं।",
       "outcomes": [
@@ -11,7 +11,7 @@
         "स्मार्ट मॉनिटरिंग",
         "नेट मीटरिंग समर्थन"
       ],
-      "status": "कतार में",
+      "status": "?????? ??",
       "installationDetails": {
         "projectNumber": 1,
         "projectName": "Residential rooftop solar - demo",
@@ -163,7 +163,7 @@
     {
       "title": "वाणिज्यिक एवं औद्योगिक",
       "slug": "commercial-industrial",
-      "statusKey": "In Progress",
+      "statusKey": "In Queue",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "व्यावसायिक पार्कों, कारखानों, गोदामों, स्कूलों और भरोसेमंद और कुशल बिजली चाहने वाले संस्थानों के लिए सौर और हाइब्रिड ऊर्जा प्रणालियाँ।",
       "outcomes": [
@@ -171,7 +171,7 @@
         "स्थिर ऊर्जा आपूर्ति",
         "स्थिरता रिपोर्टिंग"
       ],
-      "status": "प्रगति पर",
+      "status": "???? ???",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Commercial rooftop solar - demo",
@@ -323,7 +323,7 @@
     {
       "title": "कृषि एवं ग्रामीण",
       "slug": "agricultural-rural",
-      "statusKey": "Completed",
+      "statusKey": "In Queue",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "सिंचाई, पंपिंग, कोल्ड स्टोरेज, कृषि संचालन और गांव के बुनियादी ढांचे के लिए डिज़ाइन किए गए ऊर्जा समाधान जहां विश्वसनीयता सबसे अधिक मायने रखती है।",
       "outcomes": [
@@ -331,7 +331,7 @@
         "ग्रामीण विद्युतीकरण",
         "कुशल जल पहुंच"
       ],
-      "status": "पूर्ण",
+      "status": "???? ???",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Agricultural solar pump - demo",
@@ -483,7 +483,7 @@
     {
       "title": "पवन एवं हाइब्रिड सिस्टम",
       "slug": "wind-hybrid-systems",
-      "statusKey": "In Progress",
+      "statusKey": "In Queue",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "एकीकृत सौर-पवन-बैटरी प्रणालियाँ जो लचीलेपन में सुधार करती हैं, मौसमी उत्पादन को संतुलित करती हैं, और उच्च दक्षता वाली ऊर्जा योजना का समर्थन करती हैं।",
       "outcomes": [
@@ -491,7 +491,7 @@
         "बैटरी एकीकरण",
         "साइट-विशिष्ट प्रदर्शन योजना"
       ],
-      "status": "प्रगति पर",
+      "status": "???? ???",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Solar-wind hybrid system - demo",

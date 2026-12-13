@@ -198,7 +198,7 @@ export default async function ProjectCategoryPage({
           <div className="mt-9 grid items-end gap-8 lg:grid-cols-[1fr_0.72fr]">
             <div className="max-w-3xl">
               <div className="flex flex-wrap gap-2">
-                <span className="inline-flex items-center rounded-full border border-amber-200/30 bg-amber-200/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-100">
+                <span className="hidden items-center rounded-full border border-amber-200/30 bg-amber-200/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-100">
                   {detailLabels.demoBadge}
                 </span>
                 <span
