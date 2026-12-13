@@ -3,6 +3,14 @@ const path = require('path');
 
 const host = 'aerosunenergy.in';
 const sitemapUrl = `https://${host}/sitemap.xml`;
+const indexNowUrls = [
+  `https://${host}/auth/login`,
+  `https://${host}/auth/signup`,
+  `https://${host}/warranty-policy`,
+  `https://${host}/terms-conditions`,
+  `https://${host}/installation-checklist`,
+  `https://${host}/customer-agreement`,
+];
 
 async function submitIndexNow() {
   const keyPath = path.join(__dirname, '../public/indexnow-key.txt');
@@ -35,7 +43,7 @@ async function submitIndexNow() {
     host,
     key,
     keyLocation: `https://${host}/${key}.txt`,
-    urlList: [sitemapUrl],
+    urlList: [sitemapUrl, ...indexNowUrls],
   };
 
   const response = await fetch('https://api.indexnow.org/indexnow', {

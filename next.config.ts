@@ -192,6 +192,10 @@ const nextConfig: NextConfig = {
         ],
       },
     ]
+    const publicAuthHeaders = ['/auth/login', '/auth/signup'].map((source) => ({
+      source,
+      headers: [{ key: 'X-Robots-Tag', value: 'index, follow' }],
+    }))
     const docsHeaders = [
       {
         source: '/docs',
@@ -215,7 +219,9 @@ const nextConfig: NextConfig = {
       },
     ]
 
-    if (process.env.NODE_ENV !== 'production') return [...docsHeaders, ...authHeaders]
+    if (process.env.NODE_ENV !== 'production') {
+      return [...docsHeaders, ...authHeaders, ...publicAuthHeaders]
+    }
 
     const productionCacheHeaders = [
       { key: 'Cache-Control', value: 'public, max-age=86400, must-revalidate' },
@@ -243,6 +249,7 @@ const nextConfig: NextConfig = {
       { source: '/favicon.ico', headers: productionCacheHeaders },
       { source: '/api/:path*', headers: [{ key: 'Cache-Control', value: 'no-store' }] },
       ...authHeaders,
+      ...publicAuthHeaders,
     ]
   },
 }

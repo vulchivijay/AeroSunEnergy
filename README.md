@@ -134,7 +134,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 npm run build
 ```
 
-The production build runs as a Next.js server so authentication and form API routes can connect to MongoDB. The `prebuild` step loads `.env` and prints a `PRESENT` or `NOT PRESENT` status for each tracked Google, Bing, and MongoDB environment variable without displaying its value. Google tracking scripts still require cookie consent. The `postbuild` step submits the sitemap via IndexNow and prints a Google index verification summary; external SEO check failures are reported but do not fail an otherwise successful build. IndexNow requires the key to be available at `https://aerosunenergy.in/<key>.txt` with the file contents exactly matching the key. Run `npm run google:index-check` to run the SEO checks in strict mode.
+The production build runs as a Next.js server so authentication and form API routes can connect to MongoDB. The `prebuild` step loads `.env` and prints a `PRESENT` or `NOT PRESENT` status for each tracked Google, Bing, and MongoDB environment variable without displaying its value. Google tracking scripts still require cookie consent. The `postbuild` step submits the sitemap and the login, signup, warranty policy, terms and conditions, installation checklist, and customer agreement URLs via IndexNow and prints a Google index verification summary; external SEO check failures are reported but do not fail an otherwise successful build. IndexNow requires the key to be available at `https://aerosunenergy.in/<key>.txt` with the file contents exactly matching the key. Run `npm run google:index-check` to run the SEO checks in strict mode.
 
 To enable the Google index verification step, set these environment variables before running the build:
 

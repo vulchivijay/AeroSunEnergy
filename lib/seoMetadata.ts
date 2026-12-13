@@ -636,11 +636,11 @@ export const pageSeoMetadata = {
       images: ['https://aerosunenergy.in/auth/login/opengraph-image.png'],
     },
     robots: {
-      index: false,
-      follow: false,
+      index: true,
+      follow: true,
       googleBot: {
-        index: false,
-        follow: false,
+        index: true,
+        follow: true,
       },
     },
   },
@@ -691,11 +691,11 @@ export const pageSeoMetadata = {
       images: ['https://aerosunenergy.in/auth/signup/opengraph-image.png'],
     },
     robots: {
-      index: false,
-      follow: false,
+      index: true,
+      follow: true,
       googleBot: {
-        index: false,
-        follow: false,
+        index: true,
+        follow: true,
       },
     },
   },

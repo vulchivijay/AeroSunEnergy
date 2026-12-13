@@ -4,10 +4,13 @@ const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-05')
 const HOME_LAST_MODIFIED = new Date('2026-12-08')
 const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
+const AUTH_PAGES_LAST_MODIFIED = new Date('2026-12-13')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_URL, lastModified: HOME_LAST_MODIFIED, changeFrequency: 'weekly', priority: 1 },
+    { url: `${SITE_URL}/auth/login`, lastModified: AUTH_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${SITE_URL}/auth/signup`, lastModified: AUTH_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${SITE_URL}/about`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/about/research`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/about/company-profile`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
