@@ -4500,6 +4500,8 @@
       "solarNeedPlaceholder": "सौर ऊर्जा किस उपयोग के लिए",
       "state": "राज्य",
       "statePlaceholder": "राज्य चुनें",
+      "townCity": "कस्बा/शहर",
+      "townCityPlaceholder": "कस्बा या शहर दर्ज करें",
       "monthlyAverageElectricityBill": "औसत मासिक बिजली बिल चुनें",
       "monthlyAverageElectricityBillPlaceholder": "औसत मासिक बिजली बिल",
       "interestedInFinancing": "क्या आप वित्तपोषण में रुचि रखते हैं?",

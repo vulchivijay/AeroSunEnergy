@@ -77,6 +77,7 @@ export default function ContactForm({
         phone: String(formData.get("phone") ?? "").trim(),
         solarNeed: String(formData.get("solarNeed") ?? "").trim(),
         state: String(formData.get("state") ?? "").trim(),
+        townCity: String(formData.get("townCity") ?? "").trim(),
         monthlyAverageElectricityBill: String(
           formData.get("monthlyAverageElectricityBill") ?? "",
         ).trim(),
@@ -151,30 +152,50 @@ export default function ContactForm({
         </div>
       </label>
 
+      <label className="block min-w-0 text-xs font-bold leading-5 text-slate-900 sm:text-sm">
+        <span className="flex items-center gap-2">
+          <Sun className="h-5 w-5 shrink-0 text-[#0b4385]" aria-hidden="true" />
+          {content.solarNeed}
+          <span className="text-red-600" aria-hidden="true">*</span>
+        </span>
+        <div className="relative sm:ml-9">
+          <select
+            className={selectClasses}
+            name="solarNeed"
+            required
+            defaultValue=""
+          >
+            <option value="" disabled>
+              {content.solarNeedPlaceholder}
+            </option>
+            {solarNeedOptions.map((option, index) => (
+              <option key={option.value} value={option.value}>
+                {content.solarNeedOptions[index]}
+              </option>
+            ))}
+          </select>
+          <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-700" aria-hidden="true" />
+        </div>
+      </label>
+
       <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
         <label className="block min-w-0 text-xs font-bold leading-5 text-slate-900 sm:text-sm">
           <span className="flex items-center gap-2">
-            <Sun className="h-5 w-5 shrink-0 text-[#0b4385]" aria-hidden="true" />
-            {content.solarNeed}
+            <MapPin className="h-5 w-5 shrink-0 text-[#0b4385]" aria-hidden="true" />
+            {content.townCity}
             <span className="text-red-600" aria-hidden="true">*</span>
           </span>
-          <div className="relative sm:ml-9">
-            <select
-              className={selectClasses}
-              name="solarNeed"
+          <div className="sm:ml-9">
+            <input
+              className={controlClasses}
+              name="townCity"
+              type="text"
+              autoComplete="address-level2"
+              minLength={2}
+              maxLength={100}
               required
-              defaultValue=""
-            >
-              <option value="" disabled>
-                {content.solarNeedPlaceholder}
-              </option>
-              {solarNeedOptions.map((option, index) => (
-                <option key={option.value} value={option.value}>
-                  {content.solarNeedOptions[index]}
-                </option>
-              ))}
-            </select>
-            <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-700" aria-hidden="true" />
+              placeholder={content.townCityPlaceholder}
+            />
           </div>
         </label>
 

@@ -11305,6 +11305,8 @@
       "solarNeedPlaceholder": "ഏത് ആവശ്യത്തിനാണ് സൗരോർജം?",
       "state": "സംസ്ഥാനം",
       "statePlaceholder": "സംസ്ഥാനം തിരഞ്ഞെടുക്കുക",
+      "townCity": "പട്ടണം/നഗരം",
+      "townCityPlaceholder": "പട്ടണം അല്ലെങ്കിൽ നഗരം നൽകുക",
       "monthlyAverageElectricityBill": "ശരാശരി മാസ വൈദ്യുതി ബിൽ തിരഞ്ഞെടുക്കുക",
       "monthlyAverageElectricityBillPlaceholder": "ശരാശരി മാസ വൈദ്യുതി ബിൽ",
       "interestedInFinancing": "ധനസഹായത്തിൽ താൽപ്പര്യമുണ്ടോ?",

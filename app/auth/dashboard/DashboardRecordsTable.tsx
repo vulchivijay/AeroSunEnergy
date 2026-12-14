@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, type FormEvent, type ReactNode } from "react";
+import { Mail, Pencil, Trash2, X } from "lucide-react";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
 import { isRecord } from "./DashboardDataUtils";
 import { UserAccessManager } from "./UserAccessManager";
@@ -117,18 +118,24 @@ export function DashboardRecordsTable({
                             <button
                               type="button"
                               onClick={() => onToggleEdit(row, id, isEditing)}
-                              className="min-h-9 rounded-full border border-slate-300 px-3 text-xs font-bold text-slate-700 hover:bg-slate-50 tracking-normal"
+                              aria-label={isEditing ? "Cancel editing record" : "Edit record"}
+                              title={isEditing ? "Cancel editing record" : "Edit record"}
+                              className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-full border border-slate-300 p-0 text-slate-700 hover:bg-slate-50"
                             >
-                              {isEditing ? "Cancel edit" : "Edit"}
+                              {isEditing
+                                ? <X className="h-4 w-4" aria-hidden="true" />
+                                : <Pencil className="h-4 w-4" aria-hidden="true" />}
                             </button>
                           )}
                           {canDeleteRecords && id && (
                             <button
                               type="button"
                               onClick={() => onDeleteRecord(id)}
-                              className="min-h-9 rounded-full border border-rose-200 px-3 text-xs font-bold text-rose-700 hover:bg-rose-50 tracking-normal"
+                              aria-label="Delete record"
+                              title="Delete record"
+                              className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-full border border-rose-200 p-0 text-rose-700 hover:bg-rose-50"
                             >
-                              Delete
+                              <Trash2 className="h-4 w-4" aria-hidden="true" />
                             </button>
                           )}
                           {canSendEmail && id && (
@@ -136,9 +143,17 @@ export function DashboardRecordsTable({
                               type="button"
                               disabled={!recipientEmail || sendingEmailId === id}
                               onClick={() => onToggleEmailReply(row, id)}
-                              className="min-h-9 rounded-full border border-emerald-200 px-3 text-xs font-bold text-emerald-800 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50 tracking-normal"
+                              aria-label={!recipientEmail
+                                ? "No recipient email available"
+                                : isReplying ? "Close email reply" : "Send email"}
+                              title={!recipientEmail
+                                ? "No recipient email available"
+                                : isReplying ? "Close email reply" : "Send email"}
+                              className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-full border border-emerald-200 p-0 text-emerald-800 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50"
                             >
-                              {isReplying ? "Close email" : "Send email"}
+                              {isReplying
+                                ? <X className="h-4 w-4" aria-hidden="true" />
+                                : <Mail className="h-4 w-4" aria-hidden="true" />}
                             </button>
                           )}
                         </div>

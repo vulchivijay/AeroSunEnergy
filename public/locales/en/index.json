@@ -11691,6 +11691,8 @@
       "solarNeedPlaceholder": "Solar Need For",
       "state": "State",
       "statePlaceholder": "State",
+      "townCity": "Town/City",
+      "townCityPlaceholder": "Enter town or city",
       "monthlyAverageElectricityBill": "Select Monthly Average Electricity Bill",
       "monthlyAverageElectricityBillPlaceholder": "Monthly Average Electricity Bill",
       "interestedInFinancing": "Interested in Financing?",

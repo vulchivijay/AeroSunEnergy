@@ -19,6 +19,7 @@ const contactSchema = z.object({
   phone: z.string().trim().max(13).optional(),
   solarNeed: z.string().trim().optional(),
   state: z.string().trim().optional(),
+  townCity: z.string().trim().min(2).max(100),
   monthlyAverageElectricityBill: z.string().trim().optional(),
   interestedInFinancing: z.string().trim().optional(),
   projectType: z.string().trim().optional(),
@@ -91,13 +92,20 @@ async function postContact(request: Request): Promise<Response> {
   const payload: Record<string, WebsiteFormSubmissionValue> = {
     fullName: data.fullName,
     email: data.email,
+    townCity: data.townCity,
   }
   if (data.phone) {
     const phone = normalizeIndianMobileNumber(data.phone)
     if (phone) payload.phone = phone
   }
   for (const [key, value] of Object.entries(data)) {
-    if (key === 'fullName' || key === 'email' || key === 'phone' || !value) continue
+    if (
+      key === 'fullName' ||
+      key === 'email' ||
+      key === 'phone' ||
+      key === 'townCity' ||
+      !value
+    ) continue
     payload[key] = value
   }
 
