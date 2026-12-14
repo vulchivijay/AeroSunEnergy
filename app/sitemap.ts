@@ -5,6 +5,7 @@ const LAST_MODIFIED = new Date('2026-12-05')
 const HOME_LAST_MODIFIED = new Date('2026-12-08')
 const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
 const AUTH_PAGES_LAST_MODIFIED = new Date('2026-12-13')
+const REVIEW_PAGE_LAST_MODIFIED = new Date('2026-12-14')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -33,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/projects`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/save-earth`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${SITE_URL}/contact`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/review`, lastModified: REVIEW_PAGE_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${SITE_URL}/referral-programme`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/know-eligibility`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/policies`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },

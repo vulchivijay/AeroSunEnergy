@@ -965,6 +965,19 @@ export const pageSeoMetadata = {
       'get solar',
     ],
   }),
+  review: createPublicSeoMetadata({
+    canonical: '/review',
+    title: 'Submit a Solar Review | AeroSun Energy',
+    description:
+      'Share your experience with AeroSun Energy. Your review stays private until an administrator approves it for publication.',
+    keywords: [
+      'AeroSun Energy customer reviews',
+      'solar installation review',
+      'renewable energy customer review',
+      'share solar experience',
+      'solar customer feedback',
+    ],
+  }),
   researchDevelopment: {
     title: 'Research & Development in Renewable Energy',
     description: 'Discover AeroSun Energys research and development initiatives in solar power, wind energy and hybrid renewable energy systems, advancing clean energy technologies and sustainable power solutions.',

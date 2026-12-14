@@ -10,6 +10,7 @@ const indexNowUrls = [
   `https://${host}/terms-conditions`,
   `https://${host}/installation-checklist`,
   `https://${host}/customer-agreement`,
+  `https://${host}/review`,
 ];
 
 async function submitIndexNow() {
