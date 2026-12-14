@@ -24,6 +24,10 @@ const formTypes = [
 ] as const
 const sensitiveField = /password|token|secret|credential|private.?key|api.?key/i
 const accountCollections = new Set<string>([COLLECTIONS.users, COLLECTIONS.sessions])
+const internalCollections = new Set<string>([
+  COLLECTIONS.submissionIdentities,
+  COLLECTIONS.submissionIdentityKeys,
+])
 
 type DashboardRole = 'admin' | 'operator' | 'monitor'
 type DashboardAccess = { role: DashboardRole } | { response: Response }
@@ -170,7 +174,7 @@ async function readJsonBody(request: Request): Promise<ParsedBody> {
 async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof getDatabase>>): Promise<string[]> {
   const collections = await database.listCollections({}, { nameOnly: true }).toArray()
   return [...new Set(collections.map((collection) => collection.name))]
-    .filter((name) => collectionNameIsValid(name) && name !== COLLECTIONS.submissionIdentities)
+    .filter((name) => collectionNameIsValid(name) && !internalCollections.has(name))
     .sort((left, right) => left.localeCompare(right))
 }
 

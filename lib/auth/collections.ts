@@ -2,6 +2,7 @@ export const COLLECTIONS = {
   users: 'users',
   sessions: 'sessions',
   submissionIdentities: 'submission_identities',
+  submissionIdentityKeys: 'submission_identity_keys',
   referrals: 'referrals',
   contactSubmissions: 'contact_submissions',
   newsletterSubmissions: 'newsletter_submissions',

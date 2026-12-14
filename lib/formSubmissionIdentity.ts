@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import type { Db, Document, ObjectId } from 'mongodb'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { normalizeIndianMobileNumber } from '@/lib/validation/contact'
@@ -138,6 +139,18 @@ function getIdentityFilters(identity: NormalizedIdentity): Record<string, string
   return filters
 }
 
+function getIdentityReservationKeys(identity: NormalizedIdentity): string[] {
+  const keys = getIdentityPairs(identity).map(([left, right]) =>
+    JSON.stringify([left, identity[left], right, identity[right]]),
+  )
+  if (identity.newsletterEmailOnly && identity.email) {
+    keys.push(JSON.stringify(['newsletter_email', identity.email]))
+  }
+  return [...new Set(keys)].map((key) =>
+    createHash('sha256').update(key).digest('hex'),
+  )
+}
+
 function hasIdentityToReserve(identity: NormalizedIdentity): boolean {
   return getIdentityPairs(identity).length > 0 ||
     Boolean(identity.newsletterEmailOnly && identity.email)
@@ -250,7 +263,7 @@ export function getSubmissionIdentityForForm(
 async function releaseReservations(database: Db, ids: ObjectId[]): Promise<void> {
   if (ids.length === 0) return
   try {
-    await database.collection(COLLECTIONS.submissionIdentities).deleteMany({ _id: { $in: ids } })
+    await database.collection(COLLECTIONS.submissionIdentityKeys).deleteMany({ _id: { $in: ids } })
   } catch (error) {
     console.error(
       'Unable to release form-submission identity reservations.',
@@ -271,30 +284,41 @@ export async function saveSubmissionUnlessDuplicate<T>(
     return { duplicate: false, result: await save() }
   }
 
-  const identityCollection = database.collection(COLLECTIONS.submissionIdentities)
+  const identityKeyCollection = database.collection(COLLECTIONS.submissionIdentityKeys)
+  const legacyIdentityCollection = database.collection(COLLECTIONS.submissionIdentities)
   const reservedIds: ObjectId[] = []
 
   try {
     for (const identity of normalizedIdentities) {
-      const existingIdentity = await identityCollection.findOne(
-        { $or: getIdentityFilters(identity) },
+      const reservationKeys = getIdentityReservationKeys(identity)
+      const existingReservation = await identityKeyCollection.findOne(
+        { reservation_key_hash: { $in: reservationKeys } },
         { projection: { _id: 1 } },
       )
+      const legacyFilters = getIdentityFilters(identity)
+      const existingLegacyIdentity = legacyFilters.length > 0
+        ? await legacyIdentityCollection.findOne(
+            { $or: legacyFilters },
+            { projection: { _id: 1 } },
+          )
+        : null
 
-      if (existingIdentity || await hasExistingSubmission(database, identity)) {
+      if (
+        existingReservation ||
+        existingLegacyIdentity ||
+        await hasExistingSubmission(database, identity)
+      ) {
         await releaseReservations(database, reservedIds)
         return { duplicate: true }
       }
 
-      const { newsletterEmailOnly, ...identityFields } = identity
-      const result = await identityCollection.insertOne({
-        ...identityFields,
-        ...(newsletterEmailOnly && identity.email
-          ? { newsletter_email: identity.email }
-          : {}),
-        created_at: new Date(),
-      })
-      reservedIds.push(result.insertedId)
+      for (const reservationKey of reservationKeys) {
+        const result = await identityKeyCollection.insertOne({
+          reservation_key_hash: reservationKey,
+          created_at: new Date(),
+        })
+        reservedIds.push(result.insertedId)
+      }
     }
   } catch (error) {
     await releaseReservations(database, reservedIds)
