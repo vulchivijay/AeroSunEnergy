@@ -163,7 +163,7 @@
     {
       "title": "Commercial & Industrial",
       "slug": "commercial-industrial",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "Solar and hybrid energy systems for business parks, factories, warehouses, schools, and institutions seeking dependable and efficient power.",
       "outcomes": [
@@ -171,7 +171,7 @@
         "Stable energy supply",
         "Sustainability reporting"
       ],
-      "status": "In Queue",
+      "status": "Draft",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Commercial rooftop solar - demo",
@@ -323,7 +323,7 @@
     {
       "title": "Agricultural & Rural",
       "slug": "agricultural-rural",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "Energy solutions designed for irrigation, pumping, cold storage, farm operations, and village infrastructure where reliability matters most.",
       "outcomes": [
@@ -331,7 +331,7 @@
         "Rural electrification",
         "Efficient water access"
       ],
-      "status": "In Queue",
+      "status": "Draft",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Agricultural solar pump - demo",
@@ -483,7 +483,7 @@
     {
       "title": "Wind & Hybrid Systems",
       "slug": "wind-hybrid-systems",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "Integrated solar-wind-battery systems that improve resilience, balance seasonal generation, and support higher-efficiency energy planning.",
       "outcomes": [
@@ -491,7 +491,7 @@
         "Battery integration",
         "Site-specific performance planning"
       ],
-      "status": "In Queue",
+      "status": "Draft",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "Solar-wind hybrid system - demo",

@@ -163,7 +163,7 @@
     {
       "title": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ",
       "slug": "commercial-industrial",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ ವಿದ್ಯುತ್ ಬಯಸುವ ವ್ಯಾಪಾರ ಉದ್ಯಾನಗಳು, ಕಾರ್ಖಾನೆಗಳು, ಗೋದಾಮುಗಳು, ಶಾಲೆಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳಿಗಾಗಿ ಸೌರ ಮತ್ತು ಹೈಬ್ರಿಡ್ ಇಂಧನ ವ್ಯವಸ್ಥೆಗಳು.",
       "outcomes": [
@@ -171,7 +171,7 @@
         "ಸ್ಥಿರ ಇಂಧನ ಪೂರೈಕೆ",
         "ಸುಸ್ಥಿರತೆ ವರದಿ"
       ],
-      "status": "?????????",
+      "status": "ಕರಡು",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ - ಮಾದರಿ",
@@ -323,7 +323,7 @@
     {
       "title": "ಕೃಷಿ ಮತ್ತು ಗ್ರಾಮೀಣ",
       "slug": "agricultural-rural",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "ವಿಶ್ವಾಸಾರ್ಹತೆ ಅತ್ಯಂತ ಮುಖ್ಯವಾದ ನೀರಾವರಿ, ಪಂಪಿಂಗ್, ಶೀತ ಸಂಗ್ರಹಣೆ, ಕೃಷಿ ಕಾರ್ಯಾಚರಣೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯಕ್ಕಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಿದ ಇಂಧನ ಪರಿಹಾರಗಳು.",
       "outcomes": [
@@ -331,7 +331,7 @@
         "ಗ್ರಾಮೀಣ ವಿದ್ಯುದೀಕರಣ",
         "ಪರಿಣಾಮಕಾರಿ ನೀರಿನ ಲಭ್ಯತೆ"
       ],
-      "status": "?????????",
+      "status": "ಕರಡು",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "ಕೃಷಿ ಸೌರ ಪಂಪ್ - ಮಾದರಿ",
@@ -483,7 +483,7 @@
     {
       "title": "ಪವನ ಮತ್ತು ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳು",
       "slug": "wind-hybrid-systems",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "ಸಂಯೋಜಿತ ಸೌರ-ಪವನ-ಬ್ಯಾಟರಿ ವ್ಯವಸ್ಥೆಗಳು ಸ್ಥೈರ್ಯವನ್ನು ಹೆಚ್ಚಿಸಿ, ಋತುಮಾನ ಉತ್ಪಾದನೆಯನ್ನು ಸಮತೋಲನಗೊಳಿಸಿ, ಹೆಚ್ಚು ಪರಿಣಾಮಕಾರಿ ಇಂಧನ ಯೋಜನೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ.",
       "outcomes": [
@@ -491,7 +491,7 @@
         "ಬ್ಯಾಟರಿ ಏಕೀಕರಣ",
         "ಸ್ಥಳ-ನಿರ್ದಿಷ್ಟ ಕಾರ್ಯಕ್ಷಮತೆ ಯೋಜನೆ"
       ],
-      "status": "?????????",
+      "status": "ಕರಡು",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆ - ಮಾದರಿ",

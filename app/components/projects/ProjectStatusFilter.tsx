@@ -17,24 +17,32 @@ const statusTones: Record<ProjectStatus, string> = {
   "In Queue": "border-amber-200 bg-amber-50 text-amber-800",
   "In Progress": "border-blue-200 bg-blue-50 text-blue-800",
   Completed: "border-violet-200 bg-violet-50 text-violet-800",
+  Draft: "border-slate-200 bg-slate-50 text-slate-800",
 };
 
 const statusAccents: Record<ProjectStatus, string> = {
   "In Queue": "from-amber-400 via-orange-400 to-rose-400",
   "In Progress": "from-blue-500 via-indigo-500 to-violet-500",
   Completed: "from-violet-500 via-indigo-500 to-amber-400",
+  Draft: "from-slate-400 via-slate-500 to-gray-400",
 };
 
 export default function ProjectStatusFilter({
   content,
   projects,
 }: {
-  content: Pick<ProjectsPageContent, "labels" | "statusMeta">;
+  content: Pick<ProjectsPageContent, "labels" | "statusMeta" | "statusTabs">;
   projects: ProjectCategory[];
 }) {
   const [activeTab, setActiveTab] = useState<ProjectStatus>("In Queue");
   const statusMeta = content.statusMeta;
-  const statusTabs = Object.keys(statusMeta) as ProjectStatus[];
+  const statusTabs = Object.keys(statusMeta).filter(
+    (status) => status !== "Draft",
+  ) as ProjectStatus[];
+  const getStatusTabLabel = (status: ProjectStatus) => {
+    const index = statusTabs.indexOf(status);
+    return content.statusTabs[index] ?? statusMeta[status].label;
+  };
   const filteredProjects = projects.filter(
     (project) => project.statusKey === activeTab,
   );
@@ -75,7 +83,7 @@ export default function ProjectStatusFilter({
                       className={`inline-flex h-2.5 w-2.5 rounded-full ${isActive ? "bg-amber-400" : "bg-slate-400"}`}
                       aria-hidden="true"
                     />
-                    {statusMeta[tab].label}
+                    {getStatusTabLabel(tab)}
                   </button>
                 );
               })}
@@ -86,7 +94,7 @@ export default function ProjectStatusFilter({
                   <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
                     {content.labels.emptyProjectsTitle.replace(
                       "{status}",
-                      statusMeta[activeTab].label,
+                      getStatusTabLabel(activeTab),
                     )}
                   </h3>
                   <p className="mx-auto mt-2 max-w-lg text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">

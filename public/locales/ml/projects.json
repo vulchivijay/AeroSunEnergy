@@ -163,7 +163,7 @@
     {
       "title": "വാണിജ്യവും വ്യവസായവും",
       "slug": "commercial-industrial",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "വിശ്വസനീയവും കാര്യക്ഷമവുമായ വൈദ്യുതി ആഗ്രഹിക്കുന്ന ബിസിനസ് പാർക്കുകൾ, ഫാക്ടറികൾ, ഗോഡൗണുകൾ, സ്കൂളുകൾ, സ്ഥാപനങ്ങൾ എന്നിവയ്ക്കുള്ള സൗര-ഹൈബ്രിഡ് ഊർജ സംവിധാനങ്ങൾ.",
       "outcomes": [
@@ -171,7 +171,7 @@
         "സ്ഥിരമായ ഊർജ വിതരണം",
         "സുസ്ഥിരതാ റിപ്പോർട്ടിംഗ്"
       ],
-      "status": "???????",
+      "status": "കരട്",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "വാണിജ്യ മേൽക്കൂര സൗരോർജം - മാതൃക",
@@ -323,7 +323,7 @@
     {
       "title": "കൃഷിയും ഗ്രാമീണ മേഖലയും",
       "slug": "agricultural-rural",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "വിശ്വാസ്യത നിർണായകമായ ജലസേചനം, പമ്പിംഗ്, ശീതസംഭരണം, കൃഷി പ്രവർത്തനങ്ങൾ, ഗ്രാമീണ അടിസ്ഥാനസൗകര്യങ്ങൾ എന്നിവയ്ക്കായി രൂപകൽപ്പന ചെയ്ത ഊർജ പരിഹാരങ്ങൾ.",
       "outcomes": [
@@ -331,7 +331,7 @@
         "ഗ്രാമീണ വൈദ്യുതീകരണം",
         "കാര്യക്ഷമമായ ജലലഭ്യത"
       ],
-      "status": "???????",
+      "status": "കരട്",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "കൃഷിക്കുള്ള സൗര പമ്പ് - മാതൃക",
@@ -483,7 +483,7 @@
     {
       "title": "കാറ്റും ഹൈബ്രിഡ് സംവിധാനങ്ങളും",
       "slug": "wind-hybrid-systems",
-      "statusKey": "In Queue",
+      "statusKey": "Draft",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "സംയോജിത സൗര-കാറ്റ്-ബാറ്ററി സംവിധാനങ്ങൾ പ്രതിരോധശേഷി വർധിപ്പിക്കുകയും കാലാവസ്ഥാനുസൃത ഉൽപ്പാദനം സന്തുലിതമാക്കുകയും കൂടുതൽ കാര്യക്ഷമമായ ഊർജ ആസൂത്രണത്തെ പിന്തുണയ്ക്കുകയും ചെയ്യുന്നു.",
       "outcomes": [
@@ -491,7 +491,7 @@
         "ബാറ്ററി സംയോജനം",
         "സ്ഥലാനുസൃത പ്രകടന ആസൂത്രണം"
       ],
-      "status": "???????",
+      "status": "കരട്",
       "installationDetails": {
         "projectNumber": null,
         "projectName": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് സംവിധാനം - മാതൃക",

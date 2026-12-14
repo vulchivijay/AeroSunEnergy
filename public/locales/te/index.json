@@ -12015,6 +12015,11 @@
         "label": "పూర్తయింది",
         "tone": "సరిహద్దు-పచ్చ-200 bg-పచ్చ-50 వచనం-పచ్చ-700",
         "accent": "నుండి-పచ్చ-500 వయా-గ్రీన్-500 నుండి సున్నం-500"
+      },
+      "Draft": {
+        "label": "ముసాయిదా",
+        "tone": "border-slate-200 bg-slate-50 text-slate-700",
+        "accent": "from-slate-400 via-slate-500 to-gray-400"
       }
     },
     "statusTabs": [

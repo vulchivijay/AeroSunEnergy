@@ -12015,6 +12015,11 @@
         "label": "पूर्ण",
         "tone": "सीमा-पन्ना-200 बीजी-पन्ना-50 पाठ-पन्ना-700",
         "accent": "from-emerald-500 via-green-500 to-lime-500"
+      },
+      "Draft": {
+        "label": "मसौदा",
+        "tone": "border-slate-200 bg-slate-50 text-slate-700",
+        "accent": "from-slate-400 via-slate-500 to-gray-400"
       }
     },
     "statusTabs": [
