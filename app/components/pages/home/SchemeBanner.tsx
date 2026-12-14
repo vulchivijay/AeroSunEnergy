@@ -17,6 +17,7 @@ import {
 import Image from 'next/image'
 import Link from 'next/link'
 import CountdownDays from '@/app/components/home/CountdownDays'
+import { HomepageSubsidyEligibilityForm } from '@/app/components/forms/HomepageSubsidyEligibilityForm'
 import { HomeSiteSearch } from '@/app/components/pages/home/HomeSiteSearch'
 import type { Translations } from '@/lib/LocaleContext'
 
@@ -117,6 +118,8 @@ export function SchemeBanner({ t }: { t: Translations }) {
             <p className="mt-4 max-w-xl text-sm leading-6 text-blue-50/90 sm:text-base sm:leading-7">
               <DigitalNumber value={banner.description} />
             </p>
+
+            <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
 
             <div className="mt-6 grid grid-cols-2 gap-y-4 md:grid-cols-4 md:divide-x md:divide-white/35 lg:grid-cols-4 lg:divide-x-0 2xl:grid-cols-4 2xl:divide-x 2xl:divide-white/35">
               {banner.metrics.map((metric, index) => {

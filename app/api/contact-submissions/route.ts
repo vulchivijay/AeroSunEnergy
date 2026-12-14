@@ -16,6 +16,7 @@ const contactSchema = z.object({
   fullName: z.string().trim().min(2).max(100),
   email: z.string().trim().max(254).optional(),
   phone: z.string().trim().min(10).max(13),
+  pinCode: z.string().regex(/^[1-9]\d{5}$/).optional(),
   solarNeed: z.string().trim().optional(),
   state: z.string().trim().min(1).max(100),
   townCity: z.string().trim().min(2).max(100),

@@ -2,7 +2,11 @@
 
 import { useId, useState, type FormEvent } from 'react'
 import { Printer } from 'lucide-react'
-import type { Translations } from '@/lib/LocaleContext'
+import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
+import { useToast } from '@/app/components/ui/ToastContext'
+import { useLocale, type Translations } from '@/lib/LocaleContext'
+import { trackGoogleAdsQuoteConversion } from '@/lib/googleAdsConversion'
+import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
 import type { Calculation } from './SolarCalculatorControls'
 
 type ProposalContent = Translations['estimation']['proposalGenerator']
@@ -35,16 +39,47 @@ export function CustomSolarProposalGenerator({
   const nameInputId = useId()
   const phoneInputId = useId()
   const pinCodeInputId = useId()
+  const { t } = useLocale()
+  const toast = useToast()
   const [customerDetails, setCustomerDetails] = useState<CustomerDetails | null>(null)
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    const formData = new FormData(event.currentTarget)
-    setCustomerDetails({
+    const form = event.currentTarget
+    const formData = new FormData(form)
+    const details = {
       name: String(formData.get('name') ?? '').trim(),
       phone: String(formData.get('phone') ?? '').trim(),
       pinCode: String(formData.get('pinCode') ?? '').trim(),
-    })
+    }
+
+    setIsSubmitting(true)
+    try {
+      const referenceCode = await submitWebsiteForm('solar_assessment', {
+        ...details,
+        propertyType,
+        monthlyBill,
+        recommendedKw: calculation.recommendedKw,
+        annualGeneration: calculation.annualGeneration,
+        annualSavings: calculation.annualSavings,
+        roofArea: calculation.roofArea,
+      })
+      trackGoogleAdsQuoteConversion()
+      setCustomerDetails(details)
+      toast.success(`${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
+      form.reset()
+    } catch (error) {
+      if (isDuplicateSubmissionError(error)) {
+        setCustomerDetails(details)
+        toast.info(content.duplicateSaved)
+        form.reset()
+      } else {
+        toast.error(t.formSubmission.error)
+      }
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   function printProposal() {
@@ -63,7 +98,7 @@ export function CustomSolarProposalGenerator({
       aria-labelledby="custom-proposal-generator-title"
     >
       <header className="max-w-3xl">
-        <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+        <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
           {content.eyebrow}
         </p>
         <h2
@@ -89,7 +124,7 @@ export function CustomSolarProposalGenerator({
             maxLength={100}
             pattern=".*\S.*"
             required
-            className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
+            className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-indigo-700 focus:ring-2 focus:ring-indigo-700/15"
           />
         </label>
         <label htmlFor={phoneInputId} className="block text-sm font-semibold text-slate-800">
@@ -103,7 +138,7 @@ export function CustomSolarProposalGenerator({
             pattern="(?:\+?91)?[6-9][0-9]{9}"
             maxLength={13}
             required
-            className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
+            className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-indigo-700 focus:ring-2 focus:ring-indigo-700/15"
           />
         </label>
         <label htmlFor={pinCodeInputId} className="block text-sm font-semibold text-slate-800">
@@ -117,26 +152,30 @@ export function CustomSolarProposalGenerator({
             pattern="[1-9][0-9]{5}"
             maxLength={6}
             required
-            className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
+            className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-indigo-700 focus:ring-2 focus:ring-indigo-700/15"
           />
         </label>
+        <div className="sm:col-span-2 lg:col-span-3">
+          <FormDataNotice />
+        </div>
         <button
           type="submit"
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-emerald-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 sm:col-span-2 lg:col-span-3 lg:w-fit"
+          disabled={isSubmitting}
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-indigo-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:cursor-wait disabled:opacity-70 sm:col-span-2 lg:col-span-3 lg:w-fit"
         >
-          {content.generate}
+          {isSubmitting ? content.saving : content.generate}
         </button>
       </form>
 
       {customerDetails && (
         <section
-          className="proposal-print-area mt-8 rounded-xl border border-emerald-200 bg-white p-5 sm:p-8"
+          className="proposal-print-area mt-8 rounded-xl border border-indigo-200 bg-white p-5 sm:p-8"
           aria-labelledby="generated-proposal-title"
           aria-live="polite"
         >
           <div className="flex flex-col gap-4 border-b border-slate-200 pb-5 sm:flex-row sm:items-start sm:justify-between">
             <div>
-              <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+              <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
                 AeroSun Energy
               </p>
               <h3
@@ -149,7 +188,7 @@ export function CustomSolarProposalGenerator({
             <button
               type="button"
               onClick={printProposal}
-              className="proposal-print-actions inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-emerald-700 px-4 py-2 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+              className="proposal-print-actions inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-indigo-700 px-4 py-2 text-sm font-semibold text-indigo-800 transition hover:bg-indigo-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700"
             >
               <Printer className="h-4 w-4" aria-hidden="true" />
               {content.print}
@@ -177,9 +216,9 @@ export function CustomSolarProposalGenerator({
               <dt className="text-sm text-slate-600">{content.monthlyBill}</dt>
               <dd className="mt-1 font-semibold text-slate-950">{formatCurrency(monthlyBill)}</dd>
             </div>
-            <div className="rounded-lg bg-emerald-50 p-4">
+            <div className="rounded-lg bg-indigo-50 p-4">
               <dt className="text-sm text-slate-600">{content.systemSize}</dt>
-              <dd className="mt-1 font-semibold text-emerald-900">
+              <dd className="mt-1 font-semibold text-indigo-900">
                 {formatSystemCapacity(calculation.recommendedKw, capacityUnit)}
               </dd>
             </div>
@@ -207,13 +246,13 @@ export function CustomSolarProposalGenerator({
                 {formatCurrency(calculation.subsidy)}
               </dd>
             </div>
-            <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-4 sm:col-span-2 lg:col-span-1">
+            <div className="rounded-lg border border-indigo-200 bg-indigo-50 p-4 sm:col-span-2 lg:col-span-1">
               <dt className="text-sm text-slate-700">
                 {calculation.netMeteringWaived
                   ? calculatorText.finalEffectiveCost
                   : calculatorText.finalEffectiveCostBeforeMetering}
               </dt>
-              <dd className="mt-1 text-lg font-bold text-emerald-900">
+              <dd className="mt-1 text-lg font-bold text-indigo-900">
                 {formatCurrency(calculation.finalEffectiveCost)}
               </dd>
             </div>

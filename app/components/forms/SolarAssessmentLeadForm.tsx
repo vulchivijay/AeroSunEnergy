@@ -94,7 +94,7 @@ export function SolarAssessmentLeadForm({
             value={formatCurrency(calculation.finalEffectiveCost)}
           />
         </div>
-        <p className="mt-6 text-emerald-100/80 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{e.whatsAppDisclosure}</p>
+        <p className="mt-6 text-indigo-100/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{e.whatsAppDisclosure}</p>
       </div>
 
       <form onSubmit={onSubmit} className="p-6 sm:p-8">
@@ -169,7 +169,7 @@ export function SolarAssessmentLeadForm({
           <button
             type="submit"
             disabled={leadFormPending}
-            className="inline-flex min-h-12 items-center justify-center rounded-full bg-emerald-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 disabled:cursor-wait disabled:opacity-70 tracking-normal"
+            className="inline-flex min-h-12 items-center justify-center rounded-full bg-indigo-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:cursor-wait disabled:opacity-70 tracking-normal"
           >
             {leadFormPending ? savingLabel : e.whatsAppMyReport}
             <span className="ml-2" aria-hidden="true">↗</span>
@@ -183,7 +183,7 @@ export function SolarAssessmentLeadForm({
           </button>
         </div>
         {whatsAppFallbackUrl && (
-        <p className="mt-4 text-emerald-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7" aria-live="polite">
+        <p className="mt-4 text-indigo-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7" aria-live="polite">
           <a href={whatsAppFallbackUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
             {e.openWhatsAppFallback}
           </a>

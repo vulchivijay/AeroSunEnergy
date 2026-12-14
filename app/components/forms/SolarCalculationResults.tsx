@@ -73,19 +73,19 @@ export function SolarCalculationResults({
           <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">
             {e.annualSavings}
           </p>
-          <p className="mt-3 text-emerald-700 text-lg sm:text-xl font-semibold tracking-normal leading-snug tabular-nums">
+          <p className="mt-3 text-indigo-700 text-lg sm:text-xl font-semibold tracking-normal leading-snug tabular-nums">
             ~<DigitalNumber value={formatCurrency(calculation.annualSavings)} />
           </p>
         </article>
       </div>
 
       <div className="relative mt-5 overflow-hidden rounded-xl border border-slate-700 bg-linear-to-br from-[#0b1536] via-[#13244b] to-[#0d3a3b] p-4 text-white shadow-md sm:p-6">
-        <div className="pointer-events-none absolute -right-16 -top-24 h-56 w-56 rounded-full bg-emerald-300/10 blur-3xl" aria-hidden="true" />
+        <div className="pointer-events-none absolute -right-16 -top-24 h-56 w-56 rounded-full bg-indigo-300/10 blur-3xl" aria-hidden="true" />
         <div className="pointer-events-none absolute -bottom-28 left-1/3 h-48 w-48 rounded-full bg-sky-300/10 blur-3xl" aria-hidden="true" />
         <div className="relative">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-700 pb-4">
             <div className="flex items-center gap-3">
-              <span className="h-8 w-1 rounded-full bg-linear-to-b from-emerald-300 to-sky-300" aria-hidden="true" />
+              <span className="h-8 w-1 rounded-full bg-linear-to-b from-indigo-300 to-sky-300" aria-hidden="true" />
               <h2 className="uppercase text-white text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
                 {calculatorText.pricingBreakdown}
               </h2>
@@ -106,7 +106,7 @@ export function SolarCalculationResults({
               icon={Landmark}
               label={calculatorText.governmentSubsidy}
               value={formatCurrency(calculation.subsidy)}
-              valueClassName="text-emerald-300"
+              valueClassName="text-violet-300"
             />
             <SolarPriceItem
               icon={Calculator}
@@ -123,7 +123,7 @@ export function SolarCalculationResults({
         </div>
       </div>
 
-      <div className="mt-4 rounded-xl border border-slate-200 bg-linear-to-br from-emerald-50 via-green-50 to-emerald-100 p-5 shadow-sm sm:p-6 hidden">
+      <div className="mt-4 hidden rounded-xl border border-slate-200 bg-linear-to-br from-indigo-50 via-violet-50 to-indigo-100 p-5 shadow-sm sm:p-6">
         <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-slate-200 bg-white/70 px-4 py-2 uppercase text-indigo-900 text-xs font-semibold tracking-wide leading-5">
           {calculation.netMeteringWaived
                   ? calculatorText.finalEffectiveCost
@@ -170,7 +170,7 @@ export function SolarCalculationResults({
             type="checkbox"
             checked={assumeNetMeteringWaiver}
             onChange={(event) => setAssumeNetMeteringWaiver(event.target.checked)}
-            className="mt-1 h-4 w-4 shrink-0 accent-emerald-700"
+            className="mt-1 h-4 w-4 shrink-0 accent-indigo-700"
           />
           <span>{calculatorText.netMeteringEligibilityCheck}</span>
         </label>
@@ -182,7 +182,7 @@ export function SolarCalculationResults({
                     ? calculatorText.finalEffectiveCost
                     : calculatorText.finalEffectiveCostBeforeMetering}
           </span>
-          <span className="text-2xl font-bold tracking-tight text-emerald-700 tabular-nums">
+          <span className="text-2xl font-bold tracking-tight text-indigo-700 tabular-nums">
             <DigitalNumber value={formatCurrency(calculation.finalEffectiveCost)} />
           </span>
         </div>
@@ -229,7 +229,7 @@ export function SolarCalculationResults({
                 setShowLeadForm(true)
                 setWhatsAppFallbackUrl(null)
               }}
-        className="mt-5 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full border border-emerald-300/60 bg-linear-to-r from-[#137c63] to-[#20A44A] px-5 py-4 text-base font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:from-[#126b2e] hover:to-[#18833a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400 tracking-normal"
+        className="mt-5 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-linear-to-r from-indigo-700 to-violet-700 px-5 py-4 text-base font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:from-indigo-800 hover:to-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400 tracking-normal"
       >
         {calculatorText.quoteCta}
         <span aria-hidden="true">→</span>

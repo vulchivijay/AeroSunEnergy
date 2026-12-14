@@ -8,6 +8,7 @@ import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/Hom
 import { HomeSolarStorySections } from '@/app/components/pages/home/HomeSolarStorySections';
 import { HomeEvidenceSections } from '@/app/components/pages/home/HomeEvidenceSections';
 import { HomeFinancialCalculators } from '@/app/components/pages/home/HomeFinancialCalculators';
+import { HomeLocalServiceAreas } from '@/app/components/pages/home/HomeLocalServiceAreas';
 import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEnergySections';
 import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection';
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
@@ -37,6 +38,7 @@ export default async function Home() {
     <main>
       <SchemeBanner t={t} />
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
+      <HomeLocalServiceAreas t={t} />
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <HomeSolarStorySections t={t} />

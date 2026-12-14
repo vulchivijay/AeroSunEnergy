@@ -168,6 +168,7 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
       `${calculatorText.gstEstimate}: ${formatCurrency(calculation.gstEstimate)}`,
       `${calculatorText.netMeteringFee}: ${formatCurrency(calculation.netMeteringCharge)}`,
       `${calculation.netMeteringWaived ? calculatorText.finalEffectiveCost : calculatorText.finalEffectiveCostBeforeMetering}: ${formatCurrency(calculation.finalEffectiveCost)}`,
+      `${e.subsidyChecklistLabel}: ${window.location.origin}/know-eligibility`,
     ].join('\n')
     const url = `https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(message)}`
     const whatsAppWindow = window.open('about:blank', '_blank')
