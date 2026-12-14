@@ -1,4 +1,4 @@
-import { MongoClient, ObjectId, type Db, type Document } from 'mongodb'
+import { MongoClient, MongoServerError, ObjectId, type Db, type Document } from 'mongodb'
 import { COLLECTIONS } from './collections'
 
 export interface AuthUserDocument extends Document {
@@ -33,6 +33,56 @@ export interface WebsiteFormSubmissionDocument extends Document {
 
 let databasePromise: Promise<Db> | undefined
 
+const submissionIdentityIndexes = [
+  {
+    name: 'uq_submission_identity_email_phone',
+    key: { email: 1, phone: 1 },
+    partialFilterExpression: { email: { $type: 'string' }, phone: { $type: 'string' } },
+  },
+  {
+    name: 'uq_submission_identity_email_name',
+    key: { email: 1, name: 1 },
+    partialFilterExpression: { email: { $type: 'string' }, name: { $type: 'string' } },
+  },
+  {
+    name: 'uq_submission_identity_phone_name',
+    key: { phone: 1, name: 1 },
+    partialFilterExpression: { phone: { $type: 'string' }, name: { $type: 'string' } },
+  },
+  {
+    name: 'uq_submission_identity_newsletter_email',
+    key: { newsletter_email: 1 },
+    partialFilterExpression: { newsletter_email: { $type: 'string' } },
+  },
+] as const
+
+async function ensureSubmissionIdentityIndexes(database: Db): Promise<void> {
+  const identities = database.collection(COLLECTIONS.submissionIdentities)
+  const collectionExists = Boolean(
+    await database.listCollections({ name: COLLECTIONS.submissionIdentities }, { nameOnly: true }).next(),
+  )
+  const existingIndexes = collectionExists ? await identities.listIndexes().toArray() : []
+  const oldEmailPhoneIndex = existingIndexes.find(
+    (index) => index.name === 'uq_submission_identity_email_phone' && !index.partialFilterExpression,
+  )
+
+  if (oldEmailPhoneIndex?.name) {
+    try {
+      await identities.dropIndex(oldEmailPhoneIndex.name)
+    } catch (error) {
+      if (!(error instanceof MongoServerError) || error.code !== 27) throw error
+    }
+  }
+
+  await Promise.all(submissionIdentityIndexes.map((index) =>
+    identities.createIndex(index.key, {
+      name: index.name,
+      unique: true,
+      partialFilterExpression: index.partialFilterExpression,
+    }),
+  ))
+}
+
 async function connectDatabase(): Promise<Db> {
   const uri = process.env._MONGODB_URI?.trim()
   const databaseName = process.env._MONGODB_DB?.trim()
@@ -48,14 +98,11 @@ async function connectDatabase(): Promise<Db> {
   try {
     await client.connect()
     const database = client.db(databaseName)
+    await ensureSubmissionIdentityIndexes(database)
     await Promise.all([
       database.collection(COLLECTIONS.users).createIndex({ email: 1 }, { unique: true, name: 'uq_auth_users_email' }),
       database.collection(COLLECTIONS.sessions).createIndex({ token_hash: 1 }, { unique: true, name: 'uq_auth_sessions_token_hash' }),
       database.collection(COLLECTIONS.sessions).createIndex({ expires_at: 1 }, { name: 'ix_auth_sessions_expires_at' }),
-      database.collection(COLLECTIONS.submissionIdentities).createIndex(
-        { email: 1, phone: 1 },
-        { unique: true, name: 'uq_submission_identity_email_phone' },
-      ),
       database.collection(COLLECTIONS.referrals).createIndex({ reference_code: 1 }, { unique: true, name: 'uq_solar_referrals_reference_code' }),
       database.collection(COLLECTIONS.referrals).createIndex({ status: 1, created_at: -1 }, { name: 'ix_solar_referrals_status_created_at' }),
       database.collection(COLLECTIONS.contactSubmissions).createIndex({ reference_code: 1 }, { unique: true, name: 'uq_contact_submissions_reference_code' }),

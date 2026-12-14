@@ -348,7 +348,7 @@ async function postSubmission(request: Request) {
     const now = new Date()
     const database = await getDatabase()
     const identity = getSubmissionIdentityForForm(formType, data)
-    const saved = await saveSubmissionUnlessDuplicate(database, identity.email, identity.phone, () =>
+    const saved = await saveSubmissionUnlessDuplicate(database, identity, () =>
       database.collection<WebsiteFormSubmissionDocument>(submissionCollections[formType]).insertOne({
         _id: new ObjectId(),
         reference_code: referenceCode,

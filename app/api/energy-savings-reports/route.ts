@@ -192,7 +192,7 @@ async function postReport(request: Request): Promise<Response> {
   try {
     const database = await getDatabase()
     const bucket = new GridFSBucket(database, { bucketName: BILL_BUCKET_NAME })
-    const saved = await saveSubmissionUnlessDuplicate(database, email, phone, async () => {
+    const saved = await saveSubmissionUnlessDuplicate(database, { email, phone, name }, async () => {
       try {
         await pipeline(
           Readable.from([billBytes]),

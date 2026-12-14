@@ -5,6 +5,7 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { sendFormNotification } from '@/lib/formSubmissionNotification'
+import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { createIndianMobileSchema } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
@@ -131,20 +132,28 @@ async function postReferral(request: Request) {
   try {
     const now = new Date()
     const database = await getDatabase()
-    await database.collection(COLLECTIONS.referrals).insertOne({
-      _id: new ObjectId(),
-      reference_code: referenceCode,
-      referrer_name: referral.referrerName,
-      referrer_phone: referral.referrerPhone,
-      referred_name: referral.referredName,
-      referred_phone: referral.referredPhone,
-      postal_code: referral.postalCode,
-      property_type: referral.propertyType,
-      status: 'new',
-      referrer_permission_confirmed_at: now,
-      created_at: now,
-      updated_at: now,
-    })
+    const saved = await saveSubmissionUnlessDuplicate(database, [
+      { name: referral.referrerName, phone: referral.referrerPhone },
+      { name: referral.referredName, phone: referral.referredPhone },
+    ], () =>
+      database.collection(COLLECTIONS.referrals).insertOne({
+        _id: new ObjectId(),
+        reference_code: referenceCode,
+        referrer_name: referral.referrerName,
+        referrer_phone: referral.referrerPhone,
+        referred_name: referral.referredName,
+        referred_phone: referral.referredPhone,
+        postal_code: referral.postalCode,
+        property_type: referral.propertyType,
+        status: 'new',
+        referrer_permission_confirmed_at: now,
+        created_at: now,
+        updated_at: now,
+      }),
+    )
+    if (saved.duplicate) {
+      return jsonResponse({ error: 'duplicate_submission' }, 409)
+    }
 
     try {
       await sendFormNotification(

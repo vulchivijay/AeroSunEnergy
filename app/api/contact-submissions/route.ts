@@ -106,7 +106,11 @@ async function postContact(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    const saved = await saveSubmissionUnlessDuplicate(database, payload.email, payload.phone, () =>
+    const saved = await saveSubmissionUnlessDuplicate(database, {
+      email: payload.email,
+      phone: payload.phone,
+      name: payload.fullName,
+    }, () =>
       database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.contactSubmissions).insertOne({
         _id: new ObjectId(),
         reference_code: referenceCode,
