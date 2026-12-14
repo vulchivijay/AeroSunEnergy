@@ -148,14 +148,19 @@ export default function DashboardDataTabs() {
 
   const pageCount = data ? Math.max(1, Math.ceil(data.total / data.pageSize)) : 1
   const isAccountCollection = activeCollection === COLLECTIONS.users || activeCollection === COLLECTIONS.sessions
+  const isCustomerReviewCollection = activeCollection === COLLECTIONS.customerReviews
   const canEditRecords =
-    (role === 'admin' && activeCollection === COLLECTIONS.users) ||
-    ((role === 'admin' || role === 'operator') && !isAccountCollection)
-  const canCreateRecords = (role === 'admin' || role === 'operator') && !isAccountCollection
-  const canDeleteRecords = role === 'admin' || (role === 'operator' && !isAccountCollection)
+    !isCustomerReviewCollection &&
+    ((role === 'admin' && activeCollection === COLLECTIONS.users) ||
+      ((role === 'admin' || role === 'operator') && !isAccountCollection))
+  const canCreateRecords = !isCustomerReviewCollection && (role === 'admin' || role === 'operator') && !isAccountCollection
+  const canDeleteRecords = isCustomerReviewCollection
+    ? role === 'admin'
+    : role === 'admin' || (role === 'operator' && !isAccountCollection)
   const hasUserAccessControls =
     activeCollection === COLLECTIONS.users && (role === 'admin' || role === 'operator')
-  const hasActions = canEditRecords || canDeleteRecords || hasUserAccessControls
+  const hasActions = canEditRecords || canDeleteRecords || hasUserAccessControls ||
+    (isCustomerReviewCollection && role === 'admin')
   const isFormSubmissions = submissionCollectionNames.has(activeCollection)
   const columns = isFormSubmissions
     ? ['reference_code', 'form_type', 'payload', 'status', 'created_at', 'updated_at']
@@ -199,6 +204,31 @@ export default function DashboardDataTabs() {
       toast.success('Record deleted.')
     } catch (deleteError) {
       toast.error(deleteError instanceof Error ? deleteError.message : 'The record could not be deleted.')
+    }
+  }
+
+  async function setReviewStatus(id: string, status: 'approved' | 'rejected') {
+    const confirmation = status === 'approved'
+      ? 'Approve this review for publication on the homepage?'
+      : 'Reject this review?'
+    if (!window.confirm(confirmation)) return
+
+    try {
+      const response = await fetch('/api/dashboard', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'moderate_review',
+          collection: COLLECTIONS.customerReviews,
+          id,
+          status,
+        }),
+      })
+      if (!response.ok) throw new Error(await getApiError(response))
+      setRetryCount((current) => current + 1)
+      toast.success(status === 'approved' ? 'Review approved.' : 'Review rejected.')
+    } catch (moderationError) {
+      toast.error(moderationError instanceof Error ? moderationError.message : 'The review could not be updated.')
     }
   }
 
@@ -286,7 +316,7 @@ export default function DashboardDataTabs() {
                       restricted: t.energySavingsReport.billDownloadRestricted,
                     }, role !== 'monitor')
                   : renderNumericValue(row[column])
-                : column === 'created_at' || column === 'updated_at'
+                : column === 'created_at' || column === 'updated_at' || column === 'reviewed_at'
                   ? renderNumericValue(formatSubmissionDate(row[column]))
                   : isFormSubmissions && column === 'form_type'
                     ? row[column] === 'energy_savings_report'
@@ -299,6 +329,7 @@ export default function DashboardDataTabs() {
               setEditJson(editableJson(row))
             }}
             onDeleteRecord={(id) => void deleteRecord(id)}
+            onSetReviewStatus={(id, status) => void setReviewStatus(id, status)}
             onEditJsonChange={setEditJson}
             onSaveRecord={(event, mode, id) => void submitRecord(event, mode, id)}
             onAccessSaved={() => setRetryCount((current) => current + 1)}

@@ -29,7 +29,7 @@ const internalCollections = new Set<string>([
 ])
 
 type DashboardRole = 'admin' | 'operator' | 'monitor'
-type DashboardAccess = { role: DashboardRole } | { response: Response }
+type DashboardAccess = { role: DashboardRole; userId: string } | { response: Response }
 type ParsedBody = { value: Record<string, unknown> } | { response: Response }
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -59,7 +59,7 @@ async function getDashboardAccess(): Promise<DashboardAccess> {
   try {
     const user = await getSessionUser(token)
     if (!user) return { response: jsonResponse({ error: 'unauthorized' }, 401) }
-    return { role: user.role }
+    return { role: user.role, userId: user.id }
   } catch (error) {
     console.error('Dashboard API authentication check failed.', getErrorCode(error))
     return { response: jsonResponse({ error: 'service_unavailable' }, 503) }
@@ -92,6 +92,7 @@ function dashboardRow(document: Document & { _id?: unknown }): Record<string, un
 }
 
 function collectionIsWritable(role: DashboardRole, collection: string): boolean {
+  if (collection === COLLECTIONS.customerReviews) return role === 'admin'
   return role === 'admin' || (role === 'operator' && !accountCollections.has(collection))
 }
 
@@ -189,7 +190,10 @@ async function getDashboard(request: Request): Promise<Response> {
     const collectionNames = await getAvailableCollectionNames(database)
     const searchParams = new URL(request.url).searchParams
     if (searchParams.get('list') === 'collections') {
-      const collections = collectionNames.filter((name) => name !== COLLECTIONS.sessions)
+      const collections = collectionNames.filter((name) =>
+        name !== COLLECTIONS.sessions &&
+        (name !== COLLECTIONS.customerReviews || access.role === 'admin'),
+      )
       const counts = Object.fromEntries(await Promise.all(
         collections.map(async (name) => [
           name,
@@ -206,6 +210,9 @@ async function getDashboard(request: Request): Promise<Response> {
     const collectionName = searchParams.get('collection')
     if (!collectionName || !collectionNameIsValid(collectionName)) {
       return jsonResponse({ error: 'invalid_collection' }, 400)
+    }
+    if (collectionName === COLLECTIONS.customerReviews && access.role !== 'admin') {
+      return jsonResponse({ error: 'forbidden' }, 403)
     }
     if (collectionName === COLLECTIONS.sessions || !collectionNames.includes(collectionName)) {
       return jsonResponse({ error: 'collection_not_found' }, 404)
@@ -260,6 +267,9 @@ async function createDashboardRecord(request: Request): Promise<Response> {
   if (accountCollections.has(collectionName)) {
     return jsonResponse({ error: 'managed_collection' }, 403)
   }
+  if (collectionName === COLLECTIONS.customerReviews) {
+    return jsonResponse({ error: 'managed_collection' }, 403)
+  }
   if (!collectionIsWritable(access.role, collectionName)) {
     return jsonResponse({ error: 'forbidden' }, 403)
   }
@@ -287,6 +297,37 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
   if ('response' in parsed) return parsed.response
   const { action, collection: collectionName, id, role, approved } = parsed.value
   let document = parsed.value.document
+
+  if (action === 'moderate_review') {
+    const status = parsed.value.status
+    if (
+      access.role !== 'admin' ||
+      collectionName !== COLLECTIONS.customerReviews
+    ) {
+      return jsonResponse({ error: 'forbidden' }, 403)
+    }
+    if (
+      typeof id !== 'string' ||
+      !/^[a-f\d]{24}$/i.test(id) ||
+      (status !== 'approved' && status !== 'rejected')
+    ) {
+      return jsonResponse({ error: 'invalid_request_body' }, 400)
+    }
+
+    try {
+      const database = await getDatabase()
+      const now = new Date()
+      const result = await database.collection(COLLECTIONS.customerReviews).updateOne(
+        { _id: new ObjectId(id) },
+        { $set: { status, reviewed_at: now, reviewed_by: access.userId, updated_at: now } },
+      )
+      if (!result.matchedCount) return jsonResponse({ error: 'record_not_found' }, 404)
+      return jsonResponse({ success: true }, 200)
+    } catch (error) {
+      console.error('Customer review moderation failed.', { code: getErrorCode(error) })
+      return jsonResponse({ error: 'service_unavailable' }, 503)
+    }
+  }
 
   if (action === 'manage_user') {
     if (access.role === 'monitor') return jsonResponse({ error: 'forbidden' }, 403)
@@ -330,6 +371,9 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
     (collectionName === COLLECTIONS.users && access.role !== 'admin')
   ) {
     return jsonResponse({ error: 'managed_collection' }, 403)
+  }
+  if (collectionName === COLLECTIONS.customerReviews) {
+    return jsonResponse({ error: 'review_moderation_required' }, 403)
   }
   const preservedUserFields = collectionName === COLLECTIONS.users ? new Set(['role', 'approved']) : new Set<string>()
   if (collectionName === COLLECTIONS.users) {

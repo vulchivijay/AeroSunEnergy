@@ -1,33 +1,19 @@
-"use client";
-
-import { useState } from "react";
+import { ArrowUpRight, MessageSquareQuote } from "lucide-react";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import type { ApprovedCustomerReview } from "@/lib/customerReviews";
 import type { Translations } from "@/lib/LocaleContext";
 
 type EvidenceContent = Translations["home"]["trustSections"]["evidence"];
 
 export default function ProjectEvidenceSection({
   content,
+  review,
+  reviewUnavailable,
 }: {
   content: EvidenceContent;
+  review: ApprovedCustomerReview | null;
+  reviewUnavailable: boolean;
 }) {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const testimonials = content.testimonials.map(
-    (_, index) =>
-      content.testimonials[(activeIndex + index) % content.testimonials.length],
-  );
-
-  const showPrevious = () => {
-    setActiveIndex(
-      (index) =>
-        (index - 1 + content.testimonials.length) % content.testimonials.length,
-    );
-  };
-  const showNext = () => {
-    setActiveIndex((index) => (index + 1) % content.testimonials.length);
-  };
-
   return (
     <section
       className="bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-14 sm:px-6 lg:px-10 lg:py-18"
@@ -36,7 +22,7 @@ export default function ProjectEvidenceSection({
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
           <div>
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 uppercase text-violet-800 text-xs font-semibold tracking-wide leading-5">
               {content.eyebrow}
             </p>
             <h2
@@ -46,79 +32,36 @@ export default function ProjectEvidenceSection({
               {content.title}
             </h2>
           </div>
-          <div className="flex items-end justify-between gap-4 lg:pb-1">
-            <p className="max-w-3xl text-black text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {content.description}
-            </p>
-          </div>
+          <p className="max-w-3xl text-black text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7 lg:pb-1">
+            {content.description}
+          </p>
         </div>
 
-        <div id="testimonials-content">
-          <div className="mt-8 grid grid-cols-[auto_minmax(0,1fr)_auto] items-stretch gap-2 sm:gap-4">
-            <button
-              type="button"
-              onClick={showPrevious}
-              aria-label={content.previousLabel}
-              className="my-auto flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 shadow-sm transition hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-800 sm:h-12 sm:w-12"
-            >
-              <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-            </button>
-
-            <div
-              className="grid min-w-0 grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3"
-              aria-live="polite"
-            >
-              {testimonials.map((testimonial, index) => (
-                <article
-                  key={`${activeIndex}-${index}`}
-                  className={`flex min-h-64 flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 ${index === 1 ? "hidden md:flex" : ""} ${index === 2 ? "hidden lg:flex" : ""}`}
-                >
-                  <div className="blur-md">
-                    <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">
-                      {content.placeholderLabel}
-                    </p>
-                    <blockquote className="mt-5 text-lg font-semibold leading-8 text-slate-950 sm:text-xl tracking-normal">
-                      “{testimonial.quote}”
-                    </blockquote>
-                  </div>
-                  <div className="mt-8 border-t border-slate-200 pt-5 blur-md">
-                    <p className="text-slate-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                      {testimonial.customer}
-                    </p>
-                    <p className="mt-1 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                      {testimonial.location}
-                    </p>
-                    <p className="mt-3 text-emerald-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-                      {testimonial.system}
-                    </p>
-                  </div>
-                </article>
-              ))}
+        {review ? (
+          <article className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-9">
+            <MessageSquareQuote className="h-8 w-8 text-violet-800" aria-hidden="true" />
+            <blockquote className="mt-5 max-w-5xl text-lg font-semibold leading-8 text-slate-950 sm:text-2xl sm:leading-10">
+              “{review.quote}”
+            </blockquote>
+            <div className="mt-7 border-t border-slate-200 pt-5">
+              <p className="text-base font-bold text-slate-950">{review.name}</p>
+              <p className="mt-1 text-sm text-slate-600">{review.location}</p>
             </div>
+          </article>
+        ) : null}
 
-            <button
-              type="button"
-              onClick={showNext}
-              aria-label={content.nextLabel}
-              className="my-auto flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 shadow-sm transition hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-800 sm:h-12 sm:w-12"
-            >
-              <ArrowRight className="h-5 w-5" aria-hidden="true" />
-            </button>
-          </div>
-
-          <div className="mt-5 flex flex-col gap-4 rounded-xl border border-amber-300 bg-[#fff3df] p-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-3xl text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {content.note}
-            </p>
-            <Link
-              href="/contact"
-              prefetch={false}
-              className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-amber-950 underline decoration-amber-500 underline-offset-4 tracking-normal"
-            >
-              {content.cta}
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
+        <div className="mt-5 flex flex-col gap-4 rounded-xl border border-amber-300 bg-amber-50/80 p-5 sm:flex-row sm:items-center sm:justify-between">
+          <p className="max-w-3xl text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            {reviewUnavailable ? content.unavailable : content.note}
+          </p>
+          <Link
+            href="/review"
+            prefetch={false}
+            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#b45309] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#92400e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 tracking-normal"
+          >
+            {content.cta}
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
       </div>
     </section>

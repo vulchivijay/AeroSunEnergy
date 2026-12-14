@@ -6,6 +6,7 @@ import {
   getCollectionIcon,
   type DashboardRole,
 } from "./DashboardDataUtils";
+import { COLLECTIONS } from "@/lib/auth/collections";
 
 export function DashboardCollectionSidebar({
   collections,
@@ -26,6 +27,9 @@ export function DashboardCollectionSidebar({
       <nav className="mt-3 flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible" aria-label="Database collections">
         {collections.map((collection) => {
           const Icon: LucideIcon = getCollectionIcon(collection);
+          const activeClasses = collection === COLLECTIONS.customerReviews
+            ? "border-violet-200 bg-violet-50 text-violet-900"
+            : "border-emerald-200 bg-emerald-50 text-emerald-900";
           return (
             <button
               key={collection}
@@ -34,7 +38,7 @@ export function DashboardCollectionSidebar({
               onClick={() => onChooseCollection(collection)}
               className={`flex min-h-11 min-w-fit items-center rounded-lg border px-3 text-left text-sm font-bold capitalize transition lg:w-full ${
                 activeCollection === collection
-                  ? "border-emerald-200 bg-emerald-50 text-emerald-900"
+                  ? activeClasses
                   : "border-transparent text-slate-600 hover:bg-white hover:text-slate-950"
               } tracking-normal`}
             >

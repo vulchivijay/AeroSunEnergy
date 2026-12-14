@@ -1,5 +1,25 @@
 {
   "subsidyNotice": "Please note: The subsidy is capped at Rs. 78,000 for on-grid rooftop solar systems that are 3 kWp or higher.",
+  "reviewPage": {
+    "eyebrow": "Customer review",
+    "title": "Share your experience",
+    "description": "Tell us about your experience with AeroSun Energy. Your review stays private until an administrator approves it.",
+    "fullName": "Your name (shown with your review)",
+    "email": "Email address",
+    "emailPrivacy": "Your email is private and will not be published.",
+    "dataNotice": "Submitting stores the details you provide in our database so we can review your submission.",
+    "townCity": "Town/City",
+    "state": "State/Union territory",
+    "statePlaceholder": "Select a state",
+    "review": "Your review",
+    "reviewPlaceholder": "Share your genuine experience with AeroSun Energy...",
+    "consent": "I confirm this is my genuine experience and allow AeroSun Energy to publish my review, name and location after administrator approval.",
+    "submit": "Submit review",
+    "submitting": "Submitting…",
+    "success": "Thank you. Your review has been submitted for administrator approval.",
+    "invalidInput": "Please check your details and confirm publication permission before submitting.",
+    "error": "We could not submit your review. Please try again."
+  },
   "renewableEnergySeo": {
     "eyebrow": "Clean energy for every need",
     "title": "Solar, wind and hybrid energy solutions",
@@ -4580,32 +4600,10 @@
       "evidence": {
         "eyebrow": "Customer testimonials",
         "title": "Hear from our customers.",
-        "description": "We’re preparing this space for customer feedback. The cards below are placeholders, not actual testimonials.",
-        "placeholderLabel": "Testimonial placeholder",
-        "previousLabel": "Previous testimonial",
-        "nextLabel": "Next testimonial",
-        "testimonials": [
-          {
-            "quote": "[Add an approved customer quote about installation here.]",
-            "customer": "[Customer name]",
-            "location": "[City, State]",
-            "system": "[System type and capacity]"
-          },
-          {
-            "quote": "[Add an approved customer quote about service and support here.]",
-            "customer": "[Customer name]",
-            "location": "[City, State]",
-            "system": "[System type and capacity]"
-          },
-          {
-            "quote": "[Add an approved customer quote about their system experience here.]",
-            "customer": "[Customer name]",
-            "location": "[City, State]",
-            "system": "[System type and capacity]"
-          }
-        ],
-        "note": "Replace each placeholder only with the customer’s exact feedback and permission to publish it.",
-        "cta": "Share your experience"
+        "description": "Read customer experiences shared with permission.",
+        "note": "Reviews appear here only with customer consent and administrator approval.",
+        "unavailable": "Customer reviews are temporarily unavailable.",
+        "cta": "Write a review"
       },
       "journey": {
         "eyebrow": "A clear path from bill to build",

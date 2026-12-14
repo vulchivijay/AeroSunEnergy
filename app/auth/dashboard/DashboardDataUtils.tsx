@@ -176,6 +176,7 @@ export function renderSubmissionDetails(
 }
 
 export function formatCollectionName(collection: string): string {
+  if (collection === COLLECTIONS.customerReviews) return "Customer reviews";
   if (collection === COLLECTIONS.contactSubmissions) return "Contact submissions";
   if (collection === COLLECTIONS.newsletterSubmissions) return "Newsletter submissions";
   if (collection === COLLECTIONS.solarAssessmentSubmissions) return "Solar assessment submissions";

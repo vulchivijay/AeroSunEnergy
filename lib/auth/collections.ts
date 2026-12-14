@@ -14,6 +14,7 @@ export const COLLECTIONS = {
   customerAgreementSubmissions: 'customer_agreement_submissions',
   installationChecklistSubmissions: 'installation_checklist_submissions',
   energySavingsReportSubmissions: 'energy_savings_report_submissions',
+  customerReviews: 'customer_reviews',
   reportBills: 'report_bills',
   mail: 'mail',
 } as const

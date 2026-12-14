@@ -3,6 +3,7 @@
 import { Fragment, type FormEvent, type ReactNode } from "react";
 import { Pencil, Trash2, X } from "lucide-react";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
+import { COLLECTIONS } from "@/lib/auth/collections";
 import { UserAccessManager } from "./UserAccessManager";
 
 type DashboardRole = "admin" | "operator" | "monitor";
@@ -29,6 +30,7 @@ type DashboardRecordsTableProps = {
   renderCell: (row: DashboardRow, column: string) => ReactNode;
   onToggleEdit: (row: DashboardRow, id: string, isEditing: boolean) => void;
   onDeleteRecord: (id: string) => void;
+  onSetReviewStatus: (id: string, status: "approved" | "rejected") => void;
   onEditJsonChange: (value: string) => void;
   onSaveRecord: (
     event: FormEvent<HTMLFormElement>,
@@ -60,12 +62,18 @@ export function DashboardRecordsTable({
   renderCell,
   onToggleEdit,
   onDeleteRecord,
+  onSetReviewStatus,
   onEditJsonChange,
   onSaveRecord,
   onAccessSaved,
   onPageChange,
 }: DashboardRecordsTableProps) {
   const showActions = hasActions;
+  const isCustomerReviewCollection = collection === COLLECTIONS.customerReviews;
+  const rowTint = isCustomerReviewCollection
+    ? "odd:bg-white even:bg-violet-50/70 hover:bg-violet-100/70"
+    : "odd:bg-white even:bg-emerald-50/70 hover:bg-emerald-100/70";
+  const dividerTint = isCustomerReviewCollection ? "divide-violet-100" : "divide-emerald-100";
 
   return (
     <>
@@ -81,13 +89,13 @@ export function DashboardRecordsTable({
               {showActions && <th className="whitespace-nowrap px-4 py-3 font-bold tracking-normal">Actions</th>}
             </tr>
           </thead>
-          <tbody className="divide-y divide-emerald-100">
+          <tbody className={`divide-y ${dividerTint}`}>
             {rows.map((row, index) => {
               const id = typeof row.id === "string" ? row.id : "";
               const isEditing = id !== "" && editingId === id;
               return (
                 <Fragment key={id || `${collection}-${index}`}>
-                  <tr className="align-top text-slate-700 odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70">
+                  <tr className={`align-top text-slate-700 ${rowTint} transition-colors`}>
                     {columns.map((column) => (
                       <td key={column} className={`${column === "payload" ? "min-w-[20rem] max-w-[34rem]" : "min-w-[8rem] max-w-[28rem]"} whitespace-normal px-4 py-3`}>
                         <div className="break-words">{renderCell(row, column)}</div>
@@ -96,6 +104,28 @@ export function DashboardRecordsTable({
                     {showActions && (
                       <td className="min-w-[12rem] px-4 py-3">
                         <div className="flex flex-wrap gap-2">
+                          {collection === COLLECTIONS.customerReviews && role === "admin" && (
+                            <>
+                              {row.status !== "approved" && (
+                                <button
+                                  type="button"
+                                  onClick={() => onSetReviewStatus(id, "approved")}
+                                  className="min-h-9 rounded-full bg-indigo-800 px-3 text-xs font-bold text-white hover:bg-indigo-900 tracking-normal"
+                                >
+                                  Approve
+                                </button>
+                              )}
+                              {row.status !== "rejected" && (
+                                <button
+                                  type="button"
+                                  onClick={() => onSetReviewStatus(id, "rejected")}
+                                  className="min-h-9 rounded-full border border-rose-200 px-3 text-xs font-bold text-rose-700 hover:bg-rose-50 tracking-normal"
+                                >
+                                  Reject
+                                </button>
+                              )}
+                            </>
+                          )}
                           {canEditRecords && id && (
                             <button
                               type="button"
@@ -133,7 +163,7 @@ export function DashboardRecordsTable({
                     )}
                   </tr>
                   {isEditing && (
-                    <tr className="odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70">
+                    <tr className={`${rowTint} transition-colors`}>
                       <td colSpan={columns.length + Number(showActions)} className="p-4">
                         <form onSubmit={(event) => onSaveRecord(event, "update", id)} className="max-w-4xl">
                           <label className="grid gap-2 text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">

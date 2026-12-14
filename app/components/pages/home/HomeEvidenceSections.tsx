@@ -1,6 +1,7 @@
 import { ArrowUpRight, BadgeCheck, ClipboardCheck, FileCheck2, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import ProjectEvidenceSection from "@/app/components/home/ProjectEvidenceSection";
+import type { ApprovedCustomerReview } from "@/lib/customerReviews";
 import type { Translations } from '@/lib/LocaleContext';
 
 function QuoteTransparencySection({ t }: { t: Translations }) {
@@ -73,12 +74,24 @@ function QuoteTransparencySection({ t }: { t: Translations }) {
   )
 }
 
-export function HomeEvidenceSections({ t }: { t: Translations }) {
+export function HomeEvidenceSections({
+  t,
+  review,
+  reviewUnavailable,
+}: {
+  t: Translations;
+  review: ApprovedCustomerReview | null;
+  reviewUnavailable: boolean;
+}) {
   const home = t.home
   return (
     <>
       <QuoteTransparencySection t={t} />
-      <ProjectEvidenceSection content={home.trustSections.evidence} />
+      <ProjectEvidenceSection
+        content={home.trustSections.evidence}
+        review={review}
+        reviewUnavailable={reviewUnavailable}
+      />
     </>
   )
 }

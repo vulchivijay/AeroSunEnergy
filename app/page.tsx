@@ -13,12 +13,25 @@ import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection';
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon';
+import { getLatestApprovedCustomerReview } from '@/lib/customerReviews';
 
 export const metadata: Metadata = pageSeoMetadata.home;
 export const revalidate = 0;
 
 export default async function Home() {
-  const t = await getRequestTranslations()
+  const reviewResultPromise = getLatestApprovedCustomerReview()
+    .then((review) => ({ review, unavailable: false as const }))
+    .catch((error: unknown) => {
+      console.error(
+        'Homepage customer reviews could not be loaded.',
+        error instanceof Error ? error.name : 'UNKNOWN',
+      )
+      return { review: null, unavailable: true as const }
+    })
+  const [t, reviewResult] = await Promise.all([
+    getRequestTranslations(),
+    reviewResultPromise,
+  ])
 
   return (
     <main>
@@ -27,7 +40,11 @@ export default async function Home() {
       <HomeSolarOfferingsSections t={t} />
       <HomeTrustAndRecognitionSections t={t} />
       <HomeSolarStorySections t={t} />
-      <HomeEvidenceSections t={t} />
+      <HomeEvidenceSections
+        t={t}
+        review={reviewResult.review}
+        reviewUnavailable={reviewResult.unavailable}
+      />
       <HomeFinancialCalculators />
       <HomeHeroSections t={t} />
       <HomeWindEnergySections t={t} />
