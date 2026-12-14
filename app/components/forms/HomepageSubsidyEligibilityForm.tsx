@@ -55,7 +55,7 @@ export function HomepageSubsidyEligibilityForm({
 
   return (
     <section className="mt-5 rounded-2xl border border-white/20 bg-white p-4 text-slate-950 shadow-xl sm:p-5" aria-labelledby="subsidy-eligibility-title">
-      <p className="text-xs font-bold uppercase tracking-wide text-indigo-800">{content.eyebrow}</p>
+      <p className="text-xs font-bold uppercase tracking-wide text-indigo-800 hidden">{content.eyebrow}</p>
       <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-bold leading-snug text-slate-950">
         {content.title}
       </h3>
