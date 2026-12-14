@@ -11239,6 +11239,7 @@
   },
   "contact": {
     "badge": "Start a Project",
+    "callNow": "ನಮ್ಮ ತಂಡಕ್ಕೆ ಕರೆ ಮಾಡಿ",
     "contactUs": "Contact us",
     "contactCardTitle": "Speak with our team",
     "connectionPrompt": "Choose the best way to connect or begin planning your energy project.",
@@ -11279,10 +11280,10 @@
     "emailDirect": "Email directly",
     "openEmailDraft": "Open email draft",
     "form": {
-      "title": "ಸೌರಶಕ್ತಿಗಾಗಿ",
-      "titleAccent": "ನಮ್ಮೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ",
-      "description": "ನಿಮ್ಮ ಸಂಪರ್ಕ ವಿವರಗಳು ಮತ್ತು ಸೌರಶಕ್ತಿಯ ಅಗತ್ಯಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ನಮ್ಮ ತಂಡ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ.",
-      "sustainableFuture": "ಒಟ್ಟಾಗಿ ಸುಸ್ಥಿರ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಮಿಸೋಣ",
+      "title": "ನಮ್ಮ ಸೌರ ತಂಡದೊಂದಿಗೆ ಮಾತನಾಡಿ",
+      "titleAccent": "ನಿಮ್ಮ ಯೋಜನೆಯ ಬಗ್ಗೆ",
+      "description": "ನಿಮ್ಮ ಹೆಸರು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು ಸ್ಥಳವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಯೋಜನೆಗೆ ಹೊಂದುವ ದರಪಟ್ಟಿಯನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಅವು ಸಹಾಯ ಮಾಡುತ್ತವೆ. ಯೋಜನೆಯ ಪ್ರಕಾರ ಮತ್ತು ಇಮೇಲ್ ಐಚ್ಛಿಕ.",
+      "sustainableFuture": "ಪ್ರಾರಂಭಿಸಲು ನಾಲ್ಕು ಸರಳ ವಿವರಗಳು",
       "benefits": [
         "ನಿಮ್ಮ ವಿದ್ಯುತ್ ಬಿಲ್ ಕಡಿಮೆ ಮಾಡಿ",
         "ಹಸಿರಾಗಿ, ಉತ್ತಮವಾಗಿ ಜೀವಿಸಿ",
@@ -11295,12 +11296,12 @@
       ],
       "fullName": "ಪೂರ್ಣ ಹೆಸರು",
       "fullNamePlaceholder": "ಪೂರ್ಣ ಹೆಸರು",
-      "email": "ಇಮೇಲ್ ವಿಳಾಸ",
+      "email": "ಇಮೇಲ್ ವಿಳಾಸ (ಐಚ್ಛಿಕ)",
       "emailPlaceholder": "ಇಮೇಲ್ ವಿಳಾಸ ನಮೂದಿಸಿ",
       "phone": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
       "phonePlaceholder": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ",
-      "solarNeed": "ಸೌರಶಕ್ತಿಯ ಅಗತ್ಯ",
-      "solarNeedPlaceholder": "ಯಾವ ಅಗತ್ಯಕ್ಕೆ ಸೌರಶಕ್ತಿ?",
+      "solarNeed": "ನಿಮ್ಮ ಯೋಜನೆ ಏನು? (ಐಚ್ಛಿಕ)",
+      "solarNeedPlaceholder": "ಯೋಜನೆಯ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
       "state": "ರಾಜ್ಯ",
       "statePlaceholder": "ರಾಜ್ಯ ಆಯ್ಕೆಮಾಡಿ",
       "townCity": "ಪಟ್ಟಣ/ನಗರ",
@@ -11334,13 +11335,7 @@
       "usagePlaceholder": "Monthly units or kW target",
       "message": "Message",
       "messagePlaceholder": "Tell us where the site is, what you want to power, and when you want to start.",
-      "submit": "ಉಚಿತ ದರಪಟ್ಟಿ ಪಡೆಯಿರಿ",
-      "submitVariants": [
-        "ಉಚಿತ ದರಪಟ್ಟಿ ಪಡೆಯಿರಿ",
-        "ದರಪಟ್ಟಿಯನ್ನು ವಿನಂತಿಸಿ",
-        "ಉಚಿತ ಸಮಾಲೋಚನೆಯನ್ನು ವಿನಂತಿಸಿ",
-        "ನಮ್ಮ ತಜ್ಞರೊಂದಿಗೆ ಮಾತನಾಡಿ"
-      ],
+      "submit": "ನಿಮ್ಮ ಯೋಜನೆಗೆ ತಕ್ಕ ದರಪಟ್ಟಿಯನ್ನು ಕೇಳಿ",
       "submitting": "ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ…",
       "success": "Your enquiry has been saved."
     },

@@ -11239,6 +11239,7 @@
   },
   "contact": {
     "badge": "Start a Project",
+    "callNow": "ഞങ്ങളുടെ ടീമിനെ വിളിക്കുക",
     "contactUs": "Contact us",
     "contactCardTitle": "Speak with our team",
     "connectionPrompt": "Choose the best way to connect or begin planning your energy project.",
@@ -11279,10 +11280,10 @@
     "emailDirect": "Email directly",
     "openEmailDraft": "Open email draft",
     "form": {
-      "title": "സൗരോർജത്തിനായി",
-      "titleAccent": "ഞങ്ങളുമായി ബന്ധപ്പെടുക",
-      "description": "നിങ്ങളുടെ ബന്ധപ്പെടാനുള്ള വിവരങ്ങളും സൗരോർജ ആവശ്യങ്ങളും പങ്കിടൂ. ഞങ്ങളുടെ സംഘം നിങ്ങളെ ബന്ധപ്പെടും.",
-      "sustainableFuture": "ഒരുമിച്ച് സുസ്ഥിരമായ ഭാവി കെട്ടിപ്പടുക്കാം",
+      "title": "ഞങ്ങളുടെ സോളാർ ടീമുമായി സംസാരിക്കൂ",
+      "titleAccent": "നിങ്ങളുടെ പദ്ധതിയെക്കുറിച്ച്",
+      "description": "നിങ്ങളുടെ പേര്, ഫോൺ നമ്പർ, സ്ഥലം എന്നിവ പങ്കിടൂ. നിങ്ങളുടെ പദ്ധതിക്ക് അനുയോജ്യമായ ക്വട്ടേഷൻ തയ്യാറാക്കാൻ ഇവ സഹായിക്കും. പദ്ധതി തരവും ഇമെയിലും ഐച്ഛികമാണ്.",
+      "sustainableFuture": "ആരംഭിക്കാൻ നാല് ലളിതമായ വിവരങ്ങൾ",
       "benefits": [
         "നിങ്ങളുടെ വൈദ്യുതി ബിൽ കുറയ്ക്കൂ",
         "ഹരിതമായി ജീവിക്കൂ, മികച്ചതായി ജീവിക്കൂ",
@@ -11295,12 +11296,12 @@
       ],
       "fullName": "പൂർണ്ണ പേര്",
       "fullNamePlaceholder": "പൂർണ്ണ പേര്",
-      "email": "ഇമെയിൽ വിലാസം",
+      "email": "ഇമെയിൽ വിലാസം (ഐച്ഛികം)",
       "emailPlaceholder": "ഇമെയിൽ വിലാസം നൽകുക",
       "phone": "മൊബൈൽ നമ്പർ",
       "phonePlaceholder": "മൊബൈൽ നമ്പർ നൽകുക",
-      "solarNeed": "സൗരോർജ ആവശ്യം",
-      "solarNeedPlaceholder": "ഏത് ആവശ്യത്തിനാണ് സൗരോർജം?",
+      "solarNeed": "നിങ്ങളുടെ പദ്ധതി എന്താണ്? (ഐച്ഛികം)",
+      "solarNeedPlaceholder": "പദ്ധതി തരം തിരഞ്ഞെടുക്കുക",
       "state": "സംസ്ഥാനം",
       "statePlaceholder": "സംസ്ഥാനം തിരഞ്ഞെടുക്കുക",
       "townCity": "പട്ടണം/നഗരം",
@@ -11334,13 +11335,7 @@
       "usagePlaceholder": "Monthly units or kW target",
       "message": "Message",
       "messagePlaceholder": "Tell us where the site is, what you want to power, and when you want to start.",
-      "submit": "സൗജന്യ ക്വട്ടേഷൻ നേടൂ",
-      "submitVariants": [
-        "സൗജന്യ ക്വട്ടേഷൻ നേടൂ",
-        "ക്വട്ടേഷൻ അഭ്യർത്ഥിക്കുക",
-        "സൗജന്യ കൺസൾട്ടേഷൻ അഭ്യർത്ഥിക്കുക",
-        "ഞങ്ങളുടെ വിദഗ്ധരുമായി സംസാരിക്കുക"
-      ],
+      "submit": "നിങ്ങളുടെ പദ്ധതിക്ക് അനുയോജ്യമായ ക്വട്ടേഷൻ ചോദിക്കുക",
       "submitting": "സമർപ്പിക്കുന്നു…",
       "success": "Your enquiry has been saved."
     },

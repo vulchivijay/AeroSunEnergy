@@ -11625,6 +11625,7 @@
   },
   "contact": {
     "badge": "Start a Project",
+    "callNow": "Call our team",
     "contactUs": "Contact us",
     "contactCardTitle": "Speak with our team",
     "connectionPrompt": "Choose the best way to connect or begin planning your energy project.",
@@ -11665,10 +11666,10 @@
     "emailDirect": "Email directly",
     "openEmailDraft": "Open email draft",
     "form": {
-      "title": "Connect With Us",
-      "titleAccent": "To Go Solar",
-      "description": "Share your contact details and solar requirements. Our team will follow up.",
-      "sustainableFuture": "Let's Build a Sustainable Future Together",
+      "title": "Talk with our solar team",
+      "titleAccent": "about your site",
+      "description": "Share your name, phone and location to get a quote tailored to your project. Project type and email are optional.",
+      "sustainableFuture": "Four quick details to get started",
       "benefits": [
         "Reduce Your Electricity Bill",
         "Go Green, Live Better",
@@ -11681,12 +11682,12 @@
       ],
       "fullName": "Full Name",
       "fullNamePlaceholder": "Full Name",
-      "email": "Email Address",
+      "email": "Email Address (optional)",
       "emailPlaceholder": "Enter Email Address",
       "phone": "Mobile Number",
       "phonePlaceholder": "Enter Mobile Number",
-      "solarNeed": "Solar Need For",
-      "solarNeedPlaceholder": "Solar Need For",
+      "solarNeed": "What are you planning? (optional)",
+      "solarNeedPlaceholder": "Choose a project type",
       "state": "State",
       "statePlaceholder": "State",
       "townCity": "Town/City",
@@ -11714,13 +11715,7 @@
         "No",
         "Not sure"
       ],
-      "submit": "Get a Free Quote",
-      "submitVariants": [
-        "Get a Free Quote",
-        "Request a Quote",
-        "Request Free Consultation",
-        "Talk to Our Experts"
-      ],
+      "submit": "Request a tailored quote",
       "submitting": "Submitting…",
       "success": "Your enquiry has been saved."
     },

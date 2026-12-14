@@ -27,7 +27,7 @@ export default function ProjectEvidenceSection({
             </p>
             <h2
               id="testimonials-title"
-              className="mt-3 text-[#102b28] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug"
+              className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug"
             >
               {content.title}
             </h2>

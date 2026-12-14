@@ -11239,6 +11239,7 @@
   },
   "contact": {
     "badge": "Start a Project",
+    "callNow": "எங்கள் குழுவை அழைக்கவும்",
     "contactUs": "Contact us",
     "contactCardTitle": "Speak with our team",
     "connectionPrompt": "Choose the best way to connect or begin planning your energy project.",
@@ -11279,10 +11280,10 @@
     "emailDirect": "Email directly",
     "openEmailDraft": "Open email draft",
     "form": {
-      "title": "சூரிய ஆற்றலுக்காக",
-      "titleAccent": "எங்களுடன் இணையுங்கள்",
-      "description": "உங்கள் தொடர்பு விவரங்களையும் சூரிய ஆற்றல் தேவைகளையும் பகிருங்கள். எங்கள் குழு உங்களைத் தொடர்புகொள்ளும்.",
-      "sustainableFuture": "நிலையான எதிர்காலத்தை ஒன்றாக உருவாக்குவோம்",
+      "title": "எங்கள் சூரிய ஆற்றல் குழுவுடன் பேசுங்கள்",
+      "titleAccent": "உங்கள் திட்டத்தைப் பற்றி",
+      "description": "உங்கள் பெயர், கைபேசி எண், இருப்பிடத்தைப் பகிருங்கள். உங்கள் திட்டத்திற்கேற்ற விலைப்புள்ளியைத் தயாரிக்க இவை உதவும். திட்ட வகையும் மின்னஞ்சலும் விருப்பத்தேர்வுகள்.",
+      "sustainableFuture": "தொடங்க நான்கு எளிய விவரங்கள்",
       "benefits": [
         "மின்சாரக் கட்டணத்தைக் குறையுங்கள்",
         "பசுமையாக வாழ்ந்து சிறப்பாக வாழுங்கள்",
@@ -11295,12 +11296,12 @@
       ],
       "fullName": "முழுப் பெயர்",
       "fullNamePlaceholder": "முழுப் பெயர்",
-      "email": "மின்னஞ்சல் முகவரி",
+      "email": "மின்னஞ்சல் முகவரி (விருப்பத்தேர்வு)",
       "emailPlaceholder": "மின்னஞ்சல் முகவரியை உள்ளிடவும்",
       "phone": "கைபேசி எண்",
       "phonePlaceholder": "கைபேசி எண்ணை உள்ளிடவும்",
-      "solarNeed": "சூரிய ஆற்றல் தேவை",
-      "solarNeedPlaceholder": "எதற்கான சூரிய ஆற்றல்?",
+      "solarNeed": "உங்கள் திட்டம் என்ன? (விருப்பத்தேர்வு)",
+      "solarNeedPlaceholder": "திட்ட வகையைத் தேர்ந்தெடுக்கவும்",
       "state": "மாநிலம்",
       "statePlaceholder": "மாநிலத்தைத் தேர்ந்தெடுக்கவும்",
       "townCity": "ஊர்/நகரம்",
@@ -11334,13 +11335,7 @@
       "usagePlaceholder": "Monthly units or kW target",
       "message": "Message",
       "messagePlaceholder": "Tell us where the site is, what you want to power, and when you want to start.",
-      "submit": "இலவச விலைப்புள்ளி பெறுங்கள்",
-      "submitVariants": [
-        "இலவச விலைப்புள்ளி பெறுங்கள்",
-        "விலைப்புள்ளி கோருங்கள்",
-        "இலவச ஆலோசனையை கோருங்கள்",
-        "எங்கள் நிபுணர்களுடன் பேசுங்கள்"
-      ],
+      "submit": "உங்கள் திட்டத்திற்கான விலைப்புள்ளியைக் கோருங்கள்",
       "submitting": "சமர்ப்பிக்கப்படுகிறது…",
       "success": "Your enquiry has been saved."
     },

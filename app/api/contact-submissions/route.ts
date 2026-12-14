@@ -14,10 +14,10 @@ const MAX_REQUEST_LENGTH = 64 * 1024
 
 const contactSchema = z.object({
   fullName: z.string().trim().min(2).max(100),
-  email: z.string().trim().max(254),
-  phone: z.string().trim().max(13).optional(),
+  email: z.string().trim().max(254).optional(),
+  phone: z.string().trim().min(10).max(13),
   solarNeed: z.string().trim().optional(),
-  state: z.string().trim().optional(),
+  state: z.string().trim().min(1).max(100),
   townCity: z.string().trim().min(2).max(100),
   monthlyAverageElectricityBill: z.string().trim().optional(),
   interestedInFinancing: z.string().trim().optional(),
@@ -63,39 +63,31 @@ async function readBody(request: Request): Promise<unknown | null> {
 async function postContact(request: Request): Promise<Response> {
   const body = await readBody(request)
   const parsed = contactSchema.safeParse(body)
-  if (!parsed.success || !isValidEmailAddress(parsed.data.email)) {
-    return jsonResponse({ error: 'invalid_input' }, 400)
-  }
+  if (!parsed.success) return jsonResponse({ error: 'invalid_input' }, 400)
 
   const data = parsed.data
-  const hasQualificationFields = Boolean(
-    data.solarNeed || data.state || data.monthlyAverageElectricityBill || data.interestedInFinancing,
-  )
-
-  if (hasQualificationFields) {
-    if (
-      !data.phone ||
-      !normalizeIndianMobileNumber(data.phone) ||
-      !solarNeedOptions.some((option) => option.value === data.solarNeed) ||
-      !indianStates.some((state) => state === data.state) ||
-      !electricityBillOptions.some((option) => option.value === data.monthlyAverageElectricityBill) ||
-      (data.interestedInFinancing &&
-        !financingOptions.some((option) => option.value === data.interestedInFinancing))
-    ) {
-      return jsonResponse({ error: 'invalid_input' }, 400)
-    }
-  } else if (!data.projectType && (!data.message || data.message.trim().length < 10)) {
+  const phone = normalizeIndianMobileNumber(data.phone)
+  if (
+    !phone ||
+    (data.email && !isValidEmailAddress(data.email)) ||
+    !indianStates.some((state) => state === data.state) ||
+    (data.solarNeed && !solarNeedOptions.some((option) => option.value === data.solarNeed)) ||
+    (data.monthlyAverageElectricityBill &&
+      !electricityBillOptions.some((option) => option.value === data.monthlyAverageElectricityBill)) ||
+    (data.interestedInFinancing &&
+      !financingOptions.some((option) => option.value === data.interestedInFinancing))
+  ) {
     return jsonResponse({ error: 'invalid_input' }, 400)
   }
 
   const payload: Record<string, WebsiteFormSubmissionValue> = {
     fullName: data.fullName,
-    email: data.email,
+    phone,
     townCity: data.townCity,
+    state: data.state,
   }
-  if (data.phone) {
-    const phone = normalizeIndianMobileNumber(data.phone)
-    if (phone) payload.phone = phone
+  if (data.email) {
+    payload.email = data.email
   }
   for (const [key, value] of Object.entries(data)) {
     if (
@@ -103,6 +95,7 @@ async function postContact(request: Request): Promise<Response> {
       key === 'email' ||
       key === 'phone' ||
       key === 'townCity' ||
+      key === 'state' ||
       !value
     ) continue
     payload[key] = value
@@ -115,7 +108,7 @@ async function postContact(request: Request): Promise<Response> {
     const database = await getDatabase()
     const saved = await saveSubmissionUnlessDuplicate(database, {
       email: payload.email,
-      phone: payload.phone,
+      phone,
       name: payload.fullName,
     }, () =>
       database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.contactSubmissions).insertOne({
