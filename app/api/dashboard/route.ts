@@ -3,7 +3,7 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { getSessionToken, getSessionUser } from '@/lib/auth/session'
-import { sendCustomMail } from '@/lib/formSubmissionNotification'
+import { queueCustomMail } from '@/lib/formSubmissionNotification'
 import { isValidEmailAddress } from '@/lib/validation/contact'
 
 export const runtime = 'nodejs'
@@ -324,15 +324,16 @@ async function sendContactSubmissionReply(
   }
 
   try {
-    await sendCustomMail(
+    await queueCustomMail(
+      await getDatabase(),
       to,
       'Response to your AeroSun Energy enquiry',
       message.trim(),
     )
-    return jsonResponse({ sent: true }, 201)
+    return jsonResponse({ queued: true }, 201)
   } catch (error) {
-    console.error('Contact submission reply could not be sent.', { code: getErrorCode(error) })
-    return jsonResponse({ error: 'email_delivery_unavailable' }, 503)
+    console.error('Contact submission reply could not be queued.', { code: getErrorCode(error) })
+    return jsonResponse({ error: 'service_unavailable' }, 503)
   }
 }
 

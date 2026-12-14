@@ -9,7 +9,7 @@ import {
   type WebsiteFormSubmissionValue,
 } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { sendFormNotification } from '@/lib/formSubmissionNotification'
+import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 
@@ -223,7 +223,8 @@ async function postReport(request: Request): Promise<Response> {
     }
 
     try {
-      await sendFormNotification(
+      await queueFormNotification(
+        database,
         'energy_savings_report',
         referenceCode,
         payload,
@@ -231,7 +232,7 @@ async function postReport(request: Request): Promise<Response> {
       )
     } catch (error) {
       console.error(
-        'Energy savings report was saved, but its email notification could not be sent.',
+        'Energy savings report was saved, but its email notification could not be queued.',
         getErrorCode(error),
       )
       return jsonResponse(
