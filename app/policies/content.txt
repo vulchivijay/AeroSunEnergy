@@ -84,3 +84,10 @@ Employee personal data	Employment administration, payroll, benefits administrati
 Vendor and business partner contact information	Contract management, procurement, business communications, payment processing
 Information required for legal or regulatory obligations	Compliance with legal requirements, audits, investigations, dispute resolution, enforcement of legal rights and obligations
 
+Section 8. International Data Transfers
+Your personal data may be transferred and processed in countries outside your location. To protect your rights, we implement strong safeguards:
+
+Under the Digital Personal Data Protection Act, 2023 (India), transfers abroad occur only if the destination is not, one restricted by the Government and if we enter contractual or equivalent arrangements that uphold equivalent data protection standards.
+Under EU GDPR, transfers occur only when the recipient country has an adequacy decision, or when we rely on Standard Contractual Clauses (SCCs) or equivalent safeguards, plus any additional protections as required.
+You have the right to request details of any transfers abroad including the countries involved and safeguards used.
+To exercise this right or raise concerns about a transfer, contact our Data Protection Officer using the details in the “Contact for Rights Requests & Complaints” section.
