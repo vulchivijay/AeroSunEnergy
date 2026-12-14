@@ -4329,7 +4329,7 @@
         "href": "/know-eligibility"
       },
       {
-        "label": "Finace EMI",
+        "label": "Finance EMI",
         "href": "/finance"
       },
       {
@@ -4836,9 +4836,9 @@
       {
         "badge": "3 kW rooftop solar",
         "title": "Estimate monthly solar generation",
-        "description": "A 3 kW rooftop system may produce around 12?16 units per day in suitable conditions. Actual generation varies with location, roof, weather and system design.",
+        "description": "A 3 kW rooftop system may produce around 12-16 units per day in suitable conditions. Actual generation varies with location, roof, weather and system design.",
         "tags": [
-          "12?16 units/day*",
+          "12-16 units/day*",
           "Site-dependent output"
         ],
         "image": "/images/slider/slider-22.webp",
@@ -5189,7 +5189,7 @@
     "wind": {
       "eyebrow": "Wind Energy",
       "title": "Wind power solutions for a greener grid",
-      "notice": "Images are placeholders, not real-world examples. Portable designs aren’t ready yet; designed for high-altitude use.",
+      "notice": "Concept visuals illustrate possible wind and hybrid system layouts; final equipment selection and site suitability depend on project assessment.",
       "cards": [
         {
           "title": "Horizontal-Axis Wind Turbines",
@@ -5288,7 +5288,7 @@
     "hybrid": {
       "eyebrow": "Hybrid Energy",
       "title": "Solar + Wind hybrid systems for dependable power",
-      "notice": "Images are placeholders, not real-world examples. Portable designs aren’t ready yet; designed for high-altitude use.",
+      "notice": "Concept visuals illustrate possible wind and hybrid system layouts; final equipment selection and site suitability depend on project assessment.",
       "cards": [
         {
           "title": "Residential Solar-Wind Hybrid",
@@ -9299,7 +9299,7 @@
     "contactInformation": "Contact Information",
     "stayPowered": "Stay Powered by Clean Energy",
     "newsletterDescription": "Get renewable energy insights, technology updates and sustainable energy solutions.",
-    "newsletterHint": "Your address will be saved as an update request. Automated newsletter delivery is not enabled yet.",
+    "newsletterHint": "Your address will be saved as an update request.",
     "subscribe": "Subscribe",
     "solarWindHybrid": "Solar · Wind · Hybrid",
     "developmentNotice": "This website is currently under development. Some content and images may be incomplete, and page titles or locations may change as updates are made.",
@@ -9374,7 +9374,7 @@
     "newsletterPlaceholder": "you@example.com",
     "newsletterSubject": "Clean energy newsletter subscription request",
     "newsletterBody": "Please add {email} to the AeroSun Energy clean energy newsletter.",
-    "newsletterStatus": "Your update request has been saved. Automated newsletter delivery is not enabled yet.",
+    "newsletterStatus": "Your update request has been saved.",
     "attributionLinkLabel": "Open ChatGPT in a new tab",
     "attributionLinkText": "ChatGPT.",
     "legalLinks": [

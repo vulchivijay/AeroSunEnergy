@@ -251,7 +251,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             </div>
             <div className="shrink-0 rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-center">
               <span className="block text-3xl font-bold leading-none tabular-nums text-cyan-200" style={digitalFontStyle}>
-                <CountdownDays targetTime={TARGET_DATE.getTime()} initialDays="000" />
+                <CountdownDays targetTime={TARGET_DATE.getTime()} />
               </span>
               <span className="mt-2 block text-[10px] font-semibold uppercase leading-4 tracking-wide text-blue-100 sm:text-xs">
                 {banner.daysLabel}

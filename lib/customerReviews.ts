@@ -30,7 +30,12 @@ export async function getLatestApprovedCustomerReview(): Promise<ApprovedCustome
   const review = await database
     .collection<CustomerReviewDocument>(COLLECTIONS.customerReviews)
     .findOne(
-      { status: 'approved' },
+      {
+        status: 'approved',
+        review: {
+          $not: /^\s*\[\s*(?:add|insert|replace)\b/i,
+        },
+      },
       {
         projection: {
           full_name: 1,

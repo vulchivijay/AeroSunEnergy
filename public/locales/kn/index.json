@@ -5189,7 +5189,7 @@
     "wind": {
       "eyebrow": "ಗಾಳಿ ಶಕ್ತಿ",
       "title": "ಹಸಿರು ವಿದ್ಯುತ್ ಜಾಲಕ್ಕಾಗಿ ಗಾಳಿ ಶಕ್ತಿ ಪರಿಹಾರಗಳು",
-      "notice": "ಚಿತ್ರಗಳು ಪ್ರತಿನಿಧಿ ಮಾದರಿಗಳು, ನಿಜವಾದ ಉದಾಹರಣೆಗಳಲ್ಲ. ಪೋರ್ಟಬಲ್ ವಿನ್ಯಾಸಗಳು ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ; ಇವುಗಳು ಹೆಚ್ಚಿನ ಎತ್ತರದ ಬಳಕೆಗಾಗಿ ವಿನ್ಯಾಸಗೊಂಡಿವೆ.",
+      "notice": "ಕಲ್ಪನಾ ಚಿತ್ರಗಳು ಗಾಳಿ ಮತ್ತು ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳ ಸಾಧ್ಯ ವಿನ್ಯಾಸಗಳನ್ನು ತೋರಿಸುತ್ತವೆ; ಅಂತಿಮ ಉಪಕರಣಗಳ ಆಯ್ಕೆ ಮತ್ತು ಸ್ಥಳದ ಸೂಕ್ತತೆ ಯೋಜನೆಯ ಮೌಲ್ಯಮಾಪನವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.",
       "cards": [
         {
           "title": "ಸಮತಲ ಅಕ್ಷದ ಗಾಳಿ ಟರ್ಬೈನ್‌ಗಳು",
@@ -5288,7 +5288,7 @@
     "hybrid": {
       "eyebrow": "ಹೈಬ್ರಿಡ್ ಇಂಧನ",
       "title": "ವಿಶ್ವಾಸಾರ್ಹ ವಿದ್ಯುತ್‌ಗಾಗಿ ಸೌರ + ಗಾಳಿ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳು",
-      "notice": "ಚಿತ್ರಗಳು ಪ್ರತಿನಿಧಿ ಮಾದರಿಗಳು, ನಿಜವಾದ ಉದಾಹರಣೆಗಳಲ್ಲ. ಪೋರ್ಟಬಲ್ ವಿನ್ಯಾಸಗಳು ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ; ಇವುಗಳು ಹೆಚ್ಚಿನ ಎತ್ತರದ ಬಳಕೆಗಾಗಿ ವಿನ್ಯಾಸಗೊಂಡಿವೆ.",
+      "notice": "ಕಲ್ಪನಾ ಚಿತ್ರಗಳು ಗಾಳಿ ಮತ್ತು ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳ ಸಾಧ್ಯ ವಿನ್ಯಾಸಗಳನ್ನು ತೋರಿಸುತ್ತವೆ; ಅಂತಿಮ ಉಪಕರಣಗಳ ಆಯ್ಕೆ ಮತ್ತು ಸ್ಥಳದ ಸೂಕ್ತತೆ ಯೋಜನೆಯ ಮೌಲ್ಯಮಾಪನವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.",
       "cards": [
         {
           "title": "ವಸತಿ ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆ",
@@ -8913,7 +8913,7 @@
     "contactInformation": "Contact Information",
     "stayPowered": "Stay Powered by Clean Energy",
     "newsletterDescription": "Get renewable energy insights, technology updates and sustainable energy solutions.",
-    "newsletterHint": "Your address will be saved as an update request. Automated newsletter delivery is not enabled yet.",
+    "newsletterHint": "Your address will be saved as an update request.",
     "subscribe": "Subscribe",
     "solarWindHybrid": "Solar · Wind · Hybrid",
     "developmentNotice": "This website is currently under development. Some content and images may be incomplete, and page titles or locations may change as updates are made.",
@@ -8988,7 +8988,7 @@
     "newsletterPlaceholder": "you@example.com",
     "newsletterSubject": "Clean energy newsletter subscription request",
     "newsletterBody": "Please add {email} to the AeroSun Energy clean energy newsletter.",
-    "newsletterStatus": "Your update request has been saved. Automated newsletter delivery is not enabled yet.",
+    "newsletterStatus": "Your update request has been saved.",
     "attributionLinkLabel": "Open ChatGPT in a new tab",
     "attributionLinkText": "ChatGPT.",
     "legalLinks": [

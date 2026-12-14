@@ -5189,7 +5189,7 @@
     "wind": {
       "eyebrow": "காற்றாலை ஆற்றல்",
       "title": "பசுமையான மின் கட்டத்திற்கான காற்றாலை மின்சாரத் தீர்வுகள்",
-      "notice": "படங்கள் உண்மையான உலக எடுத்துக்காட்டுகள் அல்ல, குறிப்புக்காக மட்டும். கையடக்க வடிவமைப்புகள் இன்னும் தயாராகவில்லை; இவை உயரமான இடங்களுக்காக வடிவமைக்கப்பட்டவை.",
+      "notice": "கருத்தாக்கப் படங்கள் காற்றாலை மற்றும் கலப்பின அமைப்புகளின் சாத்தியமான வடிவமைப்புகளைக் காட்டுகின்றன; இறுதி உபகரணத் தேர்வும் தளப் பொருத்தமும் திட்ட மதிப்பீட்டைப் பொறுத்தது.",
       "cards": [
         {
           "title": "கிடைமட்ட அச்சு காற்றாலைகள்",
@@ -5288,7 +5288,7 @@
     "hybrid": {
       "eyebrow": "கலப்பு ஆற்றல்",
       "title": "நம்பகமான மின்சாரத்திற்கான சூரிய + காற்றாலை கலப்பு அமைப்புகள்",
-      "notice": "படங்கள் உண்மையான உலக எடுத்துக்காட்டுகள் அல்ல, குறிப்புக்காக மட்டும். கையடக்க வடிவமைப்புகள் இன்னும் தயாராகவில்லை; இவை உயரமான இடங்களுக்காக வடிவமைக்கப்பட்டவை.",
+      "notice": "கருத்தாக்கப் படங்கள் காற்றாலை மற்றும் கலப்பின அமைப்புகளின் சாத்தியமான வடிவமைப்புகளைக் காட்டுகின்றன; இறுதி உபகரணத் தேர்வும் தளப் பொருத்தமும் திட்ட மதிப்பீட்டைப் பொறுத்தது.",
       "cards": [
         {
           "title": "குடியிருப்புகளுக்கான சூரிய-காற்றாலை கலப்பு அமைப்பு",
@@ -8913,7 +8913,7 @@
     "contactInformation": "Contact Information",
     "stayPowered": "Stay Powered by Clean Energy",
     "newsletterDescription": "Get renewable energy insights, technology updates and sustainable energy solutions.",
-    "newsletterHint": "Your address will be saved as an update request. Automated newsletter delivery is not enabled yet.",
+    "newsletterHint": "Your address will be saved as an update request.",
     "subscribe": "Subscribe",
     "solarWindHybrid": "Solar · Wind · Hybrid",
     "developmentNotice": "This website is currently under development. Some content and images may be incomplete, and page titles or locations may change as updates are made.",
@@ -8988,7 +8988,7 @@
     "newsletterPlaceholder": "you@example.com",
     "newsletterSubject": "Clean energy newsletter subscription request",
     "newsletterBody": "Please add {email} to the AeroSun Energy clean energy newsletter.",
-    "newsletterStatus": "Your update request has been saved. Automated newsletter delivery is not enabled yet.",
+    "newsletterStatus": "Your update request has been saved.",
     "attributionLinkLabel": "Open ChatGPT in a new tab",
     "attributionLinkText": "ChatGPT.",
     "legalLinks": [
