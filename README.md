@@ -173,8 +173,6 @@ _MONGODB_DB=aerosunenergy-db
 
 Use the exact connection string and authentication options shown for the Firestore MongoDB-compatible endpoint. Do not add `NEXT_PUBLIC_` to these server-only variables.
 
-Configure the Firebase Trigger Email extension to watch the `mail` collection in the `aerosunenergy-db` database. Set the SMTP connection and authorize `customercare@aerosunenergy.in` as the sender in the extension configuration. The application queues messages in `mail`; it does not connect to SMTP directly.
-
 The collection rename is a one-time migration. Before the first deployment that uses the renamed collections, pause application writes and run the verified, resumable migration:
 
 ```bash
@@ -186,7 +184,7 @@ The migration preserves document IDs and data while moving `auth_users` to `user
 Contact form submissions are stored in `contact_submissions` with their form values in the `payload` document, including the solar need, state, town/city, monthly electricity-bill range, and optional financing interest alongside the customer's contact details.
 Across form types (including referrals), a submission is rejected when any two of its normalized email, mobile number, and full name match an existing submission. Email matching is case-insensitive, mobile numbers are normalized, and names are compared case-insensitively with repeated whitespace collapsed. Account records are excluded. Newsletter submissions are rejected when their email already exists in the newsletter collection. The internal `submission_identity_keys` collection stores hashed identity-pair reservations under a unique index to prevent concurrent duplicates; existing submissions and legacy reservations are checked before a new key is reserved.
 
-After a successful form or referral save, the server queues an email request in `aerosunenergy-db.mail`. Form notifications go to `customercare@aerosunenergy.in` and include submitted details, except banking and signature fields. If the form is stored but its email request cannot be queued, the API reports `email_notification_unavailable` and includes the submission reference.
+Form submissions and referrals are saved to the database and viewed from the dashboard. Automatic email notifications and dashboard email replies are disabled.
 
 New accounts are created in the `users` collection with `approved: false` and `role: "monitor"`. They cannot sign in until an administrator or operator sets `approved: true` and chooses `role: "monitor"` or `"operator"` in Firestore. Only an admin can assign the `"admin"` role. Set `approved: false` to suspend sign-in. Admins can read and manage visible collections; operators can read visible collections, manage business records, and approve/assign monitor or operator roles; monitors are read-only. The `sessions` collection is intentionally hidden from the dashboard. Credential and token fields are always redacted from dashboard output. Existing accounts without `approved: true` remain unapproved until reviewed.
 

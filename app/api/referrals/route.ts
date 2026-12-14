@@ -4,7 +4,6 @@ import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { createIndianMobileSchema } from '@/lib/validation/contact'
 
@@ -153,33 +152,6 @@ async function postReferral(request: Request) {
     )
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)
-    }
-
-    try {
-      await queueFormNotification(
-        database,
-        'referral',
-        referenceCode,
-        {
-          referrerName: referral.referrerName,
-          referrerPhone: referral.referrerPhone,
-          referredName: referral.referredName,
-          referredPhone: referral.referredPhone,
-          postalCode: referral.postalCode,
-          propertyType: referral.propertyType,
-          consent: referral.consent,
-        },
-        now,
-      )
-    } catch (error) {
-      console.error(
-        'Referral was saved, but its email notification could not be queued.',
-        getErrorCode(error),
-      )
-      return jsonResponse(
-        { error: 'email_notification_unavailable', referenceCode, submissionSaved: true },
-        503,
-      )
     }
 
     return jsonResponse({ referenceCode }, 201)

@@ -4,7 +4,6 @@ import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 import { electricityBillOptions, financingOptions, indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
@@ -131,19 +130,6 @@ async function postContact(request: Request): Promise<Response> {
     )
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)
-    }
-
-    try {
-      await queueFormNotification(database, 'contact', referenceCode, payload, now)
-    } catch (error) {
-      console.error(
-        'Contact form was saved, but its email notification could not be queued.',
-        getErrorCode(error),
-      )
-      return jsonResponse(
-        { error: 'email_notification_unavailable', referenceCode, submissionSaved: true },
-        503,
-      )
     }
 
     return jsonResponse({ referenceCode }, 201)

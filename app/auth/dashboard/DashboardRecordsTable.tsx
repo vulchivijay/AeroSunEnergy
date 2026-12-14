@@ -1,9 +1,8 @@
 "use client";
 
 import { Fragment, type FormEvent, type ReactNode } from "react";
-import { Mail, Pencil, Trash2, X } from "lucide-react";
+import { Pencil, Trash2, X } from "lucide-react";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
-import { isRecord } from "./DashboardDataUtils";
 import { UserAccessManager } from "./UserAccessManager";
 
 type DashboardRole = "admin" | "operator" | "monitor";
@@ -16,15 +15,11 @@ type DashboardRecordsTableProps = {
   columns: string[];
   isFormSubmissions: boolean;
   hasActions: boolean;
-  canSendEmail: boolean;
   canEditRecords: boolean;
   canDeleteRecords: boolean;
   hasUserAccessControls: boolean;
   role: DashboardRole;
   editingId: string | null;
-  replyingEmailId: string | null;
-  replyMessage: string;
-  sendingEmailId: string | null;
   editJson: string;
   savingRecord: boolean;
   pageCount: number;
@@ -33,9 +28,6 @@ type DashboardRecordsTableProps = {
   loading: boolean;
   renderCell: (row: DashboardRow, column: string) => ReactNode;
   onToggleEdit: (row: DashboardRow, id: string, isEditing: boolean) => void;
-  onToggleEmailReply: (row: DashboardRow, id: string) => void;
-  onReplyMessageChange: (value: string) => void;
-  onSendEmail: (event: FormEvent<HTMLFormElement>, id: string) => void;
   onDeleteRecord: (id: string) => void;
   onEditJsonChange: (value: string) => void;
   onSaveRecord: (
@@ -54,15 +46,11 @@ export function DashboardRecordsTable({
   columns,
   isFormSubmissions,
   hasActions,
-  canSendEmail,
   canEditRecords,
   canDeleteRecords,
   hasUserAccessControls,
   role,
   editingId,
-  replyingEmailId,
-  replyMessage,
-  sendingEmailId,
   editJson,
   savingRecord,
   pageCount,
@@ -71,16 +59,13 @@ export function DashboardRecordsTable({
   loading,
   renderCell,
   onToggleEdit,
-  onToggleEmailReply,
-  onReplyMessageChange,
-  onSendEmail,
   onDeleteRecord,
   onEditJsonChange,
   onSaveRecord,
   onAccessSaved,
   onPageChange,
 }: DashboardRecordsTableProps) {
-  const showActions = hasActions || canSendEmail;
+  const showActions = hasActions;
 
   return (
     <>
@@ -100,9 +85,6 @@ export function DashboardRecordsTable({
             {rows.map((row, index) => {
               const id = typeof row.id === "string" ? row.id : "";
               const isEditing = id !== "" && editingId === id;
-              const isReplying = id !== "" && replyingEmailId === id;
-              const payload = isRecord(row.payload) ? row.payload : null;
-              const recipientEmail = typeof payload?.email === "string" ? payload.email : "";
               return (
                 <Fragment key={id || `${collection}-${index}`}>
                   <tr className="align-top text-slate-700 odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70">
@@ -138,24 +120,6 @@ export function DashboardRecordsTable({
                               <Trash2 className="h-4 w-4" aria-hidden="true" />
                             </button>
                           )}
-                          {canSendEmail && id && (
-                            <button
-                              type="button"
-                              disabled={!recipientEmail || sendingEmailId === id}
-                              onClick={() => onToggleEmailReply(row, id)}
-                              aria-label={!recipientEmail
-                                ? "No recipient email available"
-                                : isReplying ? "Close email reply" : "Send email"}
-                              title={!recipientEmail
-                                ? "No recipient email available"
-                                : isReplying ? "Close email reply" : "Send email"}
-                              className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-full border border-emerald-200 p-0 text-emerald-800 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50"
-                            >
-                              {isReplying
-                                ? <X className="h-4 w-4" aria-hidden="true" />
-                                : <Mail className="h-4 w-4" aria-hidden="true" />}
-                            </button>
-                          )}
                         </div>
                         {hasUserAccessControls && (
                           <UserAccessManager
@@ -185,35 +149,6 @@ export function DashboardRecordsTable({
                           </label>
                           <button type="submit" disabled={savingRecord} className="mt-3 min-h-10 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 disabled:opacity-50 tracking-normal">
                             {savingRecord ? "Saving…" : "Save changes"}
-                          </button>
-                        </form>
-                      </td>
-                    </tr>
-                  )}
-                  {isReplying && (
-                    <tr className="odd:bg-white even:bg-emerald-50/70">
-                      <td colSpan={columns.length + Number(showActions)} className="p-4">
-                        <form onSubmit={(event) => onSendEmail(event, id)} className="max-w-3xl space-y-3">
-                          <p className="text-sm text-slate-700">
-                            To: <span className="font-semibold">{recipientEmail}</span>
-                          </p>
-                          <label className="grid gap-2 text-sm font-semibold text-slate-800">
-                            Message
-                            <textarea
-                              required
-                              maxLength={10_000}
-                              rows={5}
-                              value={replyMessage}
-                              onChange={(event) => onReplyMessageChange(event.target.value)}
-                              className="w-full rounded-lg border border-slate-300 bg-white p-3 text-sm font-normal text-slate-800 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
-                            />
-                          </label>
-                          <button
-                            type="submit"
-                            disabled={!replyMessage.trim() || sendingEmailId === id}
-                            className="min-h-10 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 disabled:cursor-not-allowed disabled:opacity-50"
-                          >
-                            {sendingEmailId === id ? "Sending…" : "Send"}
                           </button>
                         </form>
                       </td>

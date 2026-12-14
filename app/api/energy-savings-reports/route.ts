@@ -9,7 +9,6 @@ import {
   type WebsiteFormSubmissionValue,
 } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { queueFormNotification } from '@/lib/formSubmissionNotification'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
 
@@ -220,25 +219,6 @@ async function postReport(request: Request): Promise<Response> {
     })
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)
-    }
-
-    try {
-      await queueFormNotification(
-        database,
-        'energy_savings_report',
-        referenceCode,
-        payload,
-        receivedAt,
-      )
-    } catch (error) {
-      console.error(
-        'Energy savings report was saved, but its email notification could not be queued.',
-        getErrorCode(error),
-      )
-      return jsonResponse(
-        { error: 'email_notification_unavailable', referenceCode, submissionSaved: true },
-        503,
-      )
     }
 
     return jsonResponse({ referenceCode }, 201)

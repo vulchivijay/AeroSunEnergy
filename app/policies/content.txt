@@ -1,0 +1,86 @@
+Section 1. Purpose
+Luminous Power Technologies Pvt. Ltd. (“Luminous”, “we”, “us”, “our”) is the Data Fiduciary in respect of personal data collected via our Sites/Apps and other interactions. This Privacy Policy explains what categories of personal data we collect, why we collect it, how we use, share, transfer and store it, and the rights and choices available to Data Principals under applicable laws (including India’s Digital Personal Data Protection Act, 2023 (“DPDP Act”), Digital Personal Data Protection Rules, 2025 (India) and EU General Data Protection Regulation (“GDPR”) where applicable).  Where consent is required under applicable law, Luminous will seek such consent through an appropriate consent notice or other legally compliant mechanism.
+
+Section 2. Objectives & Applicability
+This Policy is intended to:
+
+describe categories of personal data we collect and the lawful bases for processing;
+explain the purposes of processing, retention, storage, and deletion practices;
+inform Data Principals of their rights (access, correction, erasure, objection, portability, nomination, and grievance redressal) and how to exercise them;
+set out safeguards for sharing and cross-border transfers, and our data security approach.
+Applies to:
+
+Website and mobile app visitors, customers, potential customers, newsletter subscribers, marketplace users;
+Job applicants, vendors, contractors, and business partners;
+Persons who send enquiries or feedback and persons who register products or request service.
+
+Section 3. Definitions
+Personal Data (PD) or Personally Identifiable Information" means any data about an individual who is identifiable by or in relation to such data;. However, the personal information shall not include:
+(i) any information or data collected by Luminous or that is made or caused to be made publicly available by the person/entity or
+
+(ii) any data which is made publicly available by virtue of an obligation under any law for the time being in force in India
+
+“Data Principal or Data Subject” means any individual to whom the personal data relates and where such individual is a child includes the parents or lawful guardian of such a child and where such individual is a person with disability, includes the lawful guardian of such an individual.
+“Processing” means a wholly or partly automated operation or set of operations performed on digital personal data, and includes operations such as collection, recording, organizing, structuring, storage, adaptation, retrieval, use, alignment or combination, indexing, sharing, disclosure by transmission, dissemination or otherwise making available, restriction, erasure or destruction.
+“Data Fiduciary or Data Controller” means any person who alone or in conjunction with other persons determines the purpose and means of processing of personal data
+“Disclosure” means rendering personal information accessible, for example by allowing access to personal information either transferring, distributing, or publishing the personal information.
+“Third party” means a natural or legal person, public authority, agency, or body other than the data principal, data fiduciary and processor and persons who, under the direct authority of the fiduciary or processor, are authorized to process personal information.
+
+Section 4. Personal Information We Collect
+We collect categories of personal data, including:
+
+Identity & contact: name, title, email, phone number, postal/billing address.
+Transaction & financial: order history, billing/shipping, payment transaction metadata (we do not store full card PANs on our servers; payment processing is via PCI-compliant gateways).
+Technical & device: IP address, device identifiers, browser type/version, operating system, time-zone, cookies and analytics identifiers, location metadata when provided.
+Recruitment & HR: CV, education, employment history, checks (where required).
+Identification & verification: Government-issued identification documents, including Aadhaar or other identification information.
+bills, bank account details (only as necessary and with safeguards).
+Usage & support: enquiry content, feedback, warranty claims, chat transcripts, service requests.
+Other: any data you provide (e.g., photos, attachments) during communication with us.
+
+Section 5. How We Collect Your Information?
+We generally collect your personal data directly from you. This may be achieved through your interactions with us including:
+
+Directly from you (forms, account registration, purchases, job applications, emails, phone calls).
+Automatically when you use our Sites/Apps (cookies, analytics, log data).
+From third parties (payment processors, logistics/delivery partners, business partners, public sources) where permitted.
+From social media interactions or campaigns run on third-party platforms.
+
+Section 6. Legal basis for processing
+We rely on one or more lawful bases depending on the processing activity:
+
+Under the Digital Personal Data Protection Act, 2023 (India)
+
+Processing takes place based on:
+
+Consent, or
+Certain Legitimate Uses defined under Section 7 of the Act
+Where consent is relied upon, the Data Principal may withdraw consent in accordance with applicable law. Withdrawal of consent shall not affect processing carried out prior to such withdrawal or processing that Luminous is otherwise permitted or required to undertake under applicable law.
+
+Under the General Data Protection Regulation (European Union)
+
+Where GDPR applies, processing is based on:
+
+Consent
+Performance of a contract
+Compliance with legal obligations
+Legitimate interests (balanced against user rights)
+Vital or public interest grounds (if applicable)
+
+Section 7. Purpose of Processing
+We process personal data for:
+
+Category of Personal Data	Purpose of Processing
+Name, mobile number, email address	Account registration, customer support, responding to enquiries, complaint handling, order management
+Residential/Delivery address	Product delivery, installation, warranty support, service visits
+Product details, serial number, purchase information	Warranty administration, repairs, after-sales services, product recalls
+Payment and transaction information	Processing payments, refunds, accounting, fraud prevention
+Contact details (email, phone number)	Service updates, order status, warranty communications, marketing communications where consent has been provided or another lawful basis exists
+Device information, IP address, browser information	Website security, fraud detection, troubleshooting, system administration
+Website and application usage data	Analytics, website performance monitoring, service improvements, user experience enhancement
+CCTV recordings (where applicable)	Physical security, incident investigation, protection of company assets
+Recruitment and employment application data	Candidate evaluation, recruitment processes, background verification, onboarding
+Employee personal data	Employment administration, payroll, benefits administration, statutory compliance, internal operations
+Vendor and business partner contact information	Contract management, procurement, business communications, payment processing
+Information required for legal or regulatory obligations	Compliance with legal requirements, audits, investigations, dispute resolution, enforcement of legal rights and obligations
+
