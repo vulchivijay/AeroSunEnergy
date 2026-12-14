@@ -186,7 +186,7 @@ export default function CustomerEnquiryPage() {
           <FormDataNotice />
           {isSubmitting && <p className="text-emerald-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{t.formSubmission.saving}</p>}
         </form>
-        <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-5 shadow-sm lg:sticky lg:top-24">
+        <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <h2 className="mb-4 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {page.quotationSectionsTitle}
           </h2>

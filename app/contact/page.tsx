@@ -303,7 +303,7 @@ export default async function Contact() {
         aria-labelledby="contact-faq-title"
       >
         <div className="relative mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
-          <div className="relative isolate overflow-hidden rounded-3xl bg-[#103c3b] p-7 text-white sm:p-10 lg:sticky lg:top-24 lg:self-start">
+          <div className="relative isolate overflow-hidden rounded-3xl bg-[#103c3b] p-7 text-white sm:p-10">
             <div className="pointer-events-none absolute -right-20 -top-20 -z-10 h-64 w-64 rounded-full bg-[#a8d7a2]/20 blur-3xl" aria-hidden="true" />
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 uppercase text-[#d5f0cf] text-xs font-semibold tracking-wide leading-5">
               <span className="h-2 w-2 rounded-full bg-[#a8d7a2]" aria-hidden="true" />

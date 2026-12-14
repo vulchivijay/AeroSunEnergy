@@ -182,7 +182,7 @@ export default async function SaveEarthPage() {
       </header>
 
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-12 lg:px-10 lg:py-16">
-        <aside className="lg:sticky lg:top-28 lg:self-start">
+        <aside>
           <nav
             aria-label={content.contentsAriaLabel}
             className="overflow-hidden rounded-xl border border-slate-200 bg-white"

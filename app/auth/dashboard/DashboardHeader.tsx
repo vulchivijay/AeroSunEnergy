@@ -184,7 +184,7 @@ export default function DashboardHeader({
       <div className="flex min-h-[calc(100vh-4rem)] flex-col md:flex-row">
         <aside
           id="dashboard-sidebar"
-          className={`border-b border-slate-200 bg-white px-3 py-3 md:sticky md:top-16 md:flex md:h-[calc(100vh-4rem)] md:shrink-0 md:flex-col md:overflow-y-auto md:border-b-0 md:border-r md:py-5 ${
+          className={`border-b border-slate-200 bg-white px-3 py-3 md:flex md:shrink-0 md:flex-col md:border-b-0 md:border-r md:py-5 ${
             sidebarCollapsed ? 'md:w-[72px] md:px-2' : 'md:w-80 md:px-3'
           }`}
         >

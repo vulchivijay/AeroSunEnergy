@@ -41,7 +41,7 @@ export default function TermsPage() {
       </header>
 
       <div className="mx-auto grid grid-cols-1 max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:gap-12 lg:px-10 lg:py-16">
-        <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
+        <aside className="space-y-5">
           <nav aria-label={content.navLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
             <div className="border-b border-slate-200 px-5 py-4">
               <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{content.contentsLabel}</p>
