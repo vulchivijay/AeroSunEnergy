@@ -181,61 +181,91 @@ export default async function ProjectCategoryPage({
 
   return (
     <>
-      <header className="relative isolate overflow-hidden bg-linear-to-br from-[#0b102b] via-[#182b5c] to-[#3a2856] text-white">
+      <header className="relative isolate overflow-hidden bg-[#0b1528] text-white">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_82%_10%,rgba(251,191,36,0.28),transparent_28%),radial-gradient(ellipse_at_12%_100%,rgba(59,130,246,0.3),transparent_42%),radial-gradient(ellipse_at_100%_100%,rgba(192,132,252,0.22),transparent_38%)]"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_82%_12%,rgba(251,191,36,0.18),transparent_30%),radial-gradient(ellipse_at_8%_94%,rgba(16,124,99,0.28),transparent_38%)]"
         />
-        <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14 lg:px-10 lg:py-16">
-          <Link
-            href="/projects"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 text-sm font-semibold text-slate-100 transition hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
-          >
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            {labels.projectOverview}
-          </Link>
+        <div className="relative mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-9 lg:px-10 lg:py-10">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <Link
+              href="/projects"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 text-sm font-semibold text-slate-100 transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+            >
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+              {labels.projectOverview}
+            </Link>
+            <span
+              className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-wide ${statusTone}`}
+            >
+              {status.label}
+            </span>
+          </div>
 
-          <div className="mt-9 grid items-end gap-8 lg:grid-cols-[1fr_0.72fr]">
-            <div className="max-w-3xl">
-              <div className="flex flex-wrap gap-2">
-                <span className="hidden items-center rounded-full border border-amber-200/30 bg-amber-200/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-100">
-                  {detailLabels.demoBadge}
-                </span>
-                <span
-                  className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-wide ${statusTone}`}
-                >
-                  {status.label}
-                </span>
+          <div className="mt-6 grid gap-5 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]">
+            <section className="relative flex flex-col justify-center overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.045] p-6 sm:p-9 lg:p-11">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full border border-white/10"
+              >
+                <div className="absolute inset-8 rounded-full border border-white/10" />
+                <div className="absolute inset-16 rounded-full border border-white/10" />
               </div>
-              <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-blue-200">
-                {details.projectName}
-              </p>
-              <h1 className="mt-3 text-4xl font-bold leading-tight !tracking-tight sm:text-5xl lg:text-6xl">
-                {project.title}
-              </h1>
-              <p className="mt-5 max-w-2xl text-base leading-7 text-slate-200 sm:text-lg sm:leading-8">
-                {project.description}
-              </p>
-            </div>
-
-            <div className="rounded-3xl border border-white/15 bg-white/10 p-5 backdrop-blur-md sm:p-6">
-              <div className="flex items-center gap-3 text-amber-200">
-                <Zap className="h-5 w-5" aria-hidden="true" />
-                <p className="text-xs font-bold uppercase tracking-[0.18em]">
-                  {detailLabels.capacity}
+              <div className="relative">
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-300">
+                  {details.projectName}
+                </p>
+                <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.06] !tracking-tight text-white sm:text-5xl lg:text-6xl">
+                  {project.title}
+                </h1>
+                <p className="mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
+                  {project.description}
                 </p>
               </div>
-              <p className="mt-3 text-3xl font-bold leading-tight !tracking-tight sm:text-4xl">
-                {details.systemCapacity}
-              </p>
-              <div className="mt-5 flex items-start gap-3 border-t border-white/15 pt-4 text-sm leading-6 text-slate-200">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blue-200" aria-hidden="true" />
-                <span>{details.location}</span>
+            </section>
+
+            <div className="relative isolate min-h-[22rem] overflow-hidden rounded-[2rem] border border-white/10 bg-[#163a41] shadow-[0_28px_80px_rgba(0,0,0,0.28)] sm:min-h-[26rem]">
+              {details.projectNumber !== null && galleryPhotos[0] ? (
+                <OptimizedImage
+                  src={galleryPhotos[0].src}
+                  alt={galleryPhotos[0].alt}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 55vw, 100vw"
+                  className="absolute inset-0 h-full w-full"
+                />
+              ) : (
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 overflow-hidden bg-[linear-gradient(145deg,#173b42_0%,#102d35_48%,#101735_100%)]"
+                >
+                  <div className="absolute -right-20 -top-16 h-80 w-80 rounded-full border border-emerald-100/20" />
+                  <div className="absolute -right-4 top-0 h-64 w-64 rounded-full border border-emerald-100/15" />
+                  <div className="absolute right-12 top-16 h-40 w-40 rounded-full border border-amber-100/20" />
+                  <div className="absolute bottom-0 left-0 h-1/2 w-full bg-linear-to-t from-[#0b1528]/80 to-transparent" />
+                  <Zap className="absolute right-12 top-1/2 h-20 w-20 -translate-y-1/2 text-amber-200/80 sm:right-20 sm:h-28 sm:w-28" aria-hidden="true" />
+                </div>
+              )}
+              <div className="absolute inset-0 bg-linear-to-t from-[#0b1528]/95 via-[#0b1528]/20 to-[#0b1528]/10" />
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                <div className="flex items-center gap-3 text-amber-200">
+                  <Zap className="h-5 w-5 shrink-0" aria-hidden="true" />
+                  <p className="text-xs font-bold uppercase tracking-[0.18em]">
+                    {detailLabels.capacity}
+                  </p>
+                </div>
+                <p className="mt-2 text-3xl font-bold leading-tight !tracking-tight text-white sm:text-4xl">
+                  {details.systemCapacity}
+                </p>
+                <div className="mt-5 flex items-start gap-3 border-t border-white/20 pt-4 text-sm leading-6 text-slate-200">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-emerald-200" aria-hidden="true" />
+                  <span>{details.location}</span>
+                </div>
               </div>
             </div>
           </div>
 
-          <p className="mt-8 max-w-5xl rounded-2xl border border-amber-200/20 bg-amber-100/10 px-4 py-3 text-sm leading-6 text-amber-50">
+          <p className="mt-5 rounded-2xl border border-amber-200/20 bg-amber-100/[0.06] px-4 py-3 text-sm leading-6 text-amber-50/90">
             {detailLabels.demoNotice}
           </p>
         </div>

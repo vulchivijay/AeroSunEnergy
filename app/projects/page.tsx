@@ -21,38 +21,83 @@ export default async function ProjectsPage() {
 
   return (
     <main className="min-h-screen bg-[#f7f7f2] text-slate-800">
-      <header className="relative isolate overflow-hidden border-b border-violet-100/15 bg-linear-to-br from-[#0b102b] via-[#182b5c] to-[#3a2856] text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/10">
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(rgba(224,231,255,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(224,231,255,0.045)_1px,transparent_1px),radial-gradient(ellipse_at_78%_14%,rgba(251,191,36,0.3),transparent_24%),radial-gradient(ellipse_at_14%_95%,rgba(59,130,246,0.3),transparent_42%),radial-gradient(ellipse_at_100%_100%,rgba(192,132,252,0.22),transparent_38%)] bg-[size:54px_54px,54px_54px,auto,auto,auto]" />
-        <div className="absolute -right-20 top-[-12rem] -z-10 h-[35rem] w-[35rem] rounded-full border border-amber-100/10">
-          <div className="absolute inset-10 rounded-full border border-amber-100/10" />
-          <div className="absolute inset-20 rounded-full border border-amber-100/10" />
-          <div className="absolute inset-32 rounded-full border border-amber-100/10" />
-        </div>
-        <div className="mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-white/15 bg-white/15 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-100/25 bg-amber-100/5 px-3 py-1.5 text-xs uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
-              <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
-              {labels.badge}
-            </div>
-            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
-              {labels.heroTitle}
-              <span className="mt-1 block text-amber-300">{labels.heroTitleAccent}</span>
-            </h1>
-            <p className="mt-5 max-w-2xl text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {labels.heroDescription}
-            </p>
+      <header className="relative isolate overflow-hidden border-b border-emerald-950/10 bg-[#eef4ed] text-slate-950">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-40 -top-52 h-[42rem] w-[42rem] rounded-full border border-emerald-950/10"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-48 -left-36 h-[34rem] w-[34rem] rounded-full bg-[radial-gradient(circle,rgba(16,124,99,0.12),transparent_68%)]"
+        />
+        <div className="relative mx-auto max-w-7xl px-4 py-9 sm:px-6 sm:py-12 lg:px-10 lg:py-14">
+          <div className="grid gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(20rem,0.9fr)]">
+            <section className="flex flex-col justify-center rounded-[2rem] border border-white/80 bg-white/75 p-6 shadow-[0_24px_70px_rgba(15,35,28,0.08)] backdrop-blur sm:p-9 lg:p-11">
+              <div className="inline-flex w-fit items-center gap-2 rounded-full border border-emerald-800/15 bg-emerald-50 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-emerald-900">
+                <span className="h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
+                {labels.badge}
+              </div>
+              <h1 className="mt-7 max-w-4xl text-4xl font-bold leading-[1.06] !tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
+                {labels.heroTitle}
+                <span className="mt-1 block text-emerald-800">{labels.heroTitleAccent}</span>
+              </h1>
+              <p className="mt-5 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                {labels.heroDescription}
+              </p>
+              <Link
+                href="#project-pipeline"
+                className="mt-7 inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#102f2b] px-5 text-sm font-bold text-white transition hover:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+              >
+                {labels.statusOverview}
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </section>
+
+            <aside className="relative isolate min-h-[22rem] overflow-hidden rounded-[2rem] bg-[#103c37] p-6 text-white shadow-[0_24px_70px_rgba(15,35,28,0.18)] sm:p-8 lg:min-h-full">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-emerald-100/15"
+              >
+                <div className="absolute inset-8 rounded-full border border-emerald-100/15" />
+                <div className="absolute inset-16 rounded-full border border-emerald-100/15" />
+                <div className="absolute inset-24 rounded-full border border-emerald-100/15" />
+              </div>
+              <div className="relative flex h-full flex-col justify-between gap-10">
+                <div className="flex items-start justify-between gap-4">
+                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-200">
+                    {labels.projectFocus}
+                  </p>
+                  <ArrowUpRight className="h-5 w-5 text-amber-300" aria-hidden="true" />
+                </div>
+                <div className="flex items-end gap-5">
+                  <span className="font-mono text-7xl font-bold leading-none tracking-tight text-amber-200 sm:text-8xl">
+                    {String(projectStepsData.length).padStart(2, '0')}
+                  </span>
+                  <p className="max-w-xs pb-1 text-xl font-semibold leading-snug text-white sm:text-2xl">
+                    {labels.projectFocusSteps}
+                  </p>
+                </div>
+                <div aria-hidden="true" className="flex items-center gap-2">
+                  {projectStepsData.map((step) => (
+                    <span key={step} className="h-1.5 flex-1 rounded-full bg-emerald-100/40" />
+                  ))}
+                </div>
+              </div>
+            </aside>
           </div>
-          <div className="flex w-fit items-center gap-4 rounded-xl border border-white/15 bg-white/[0.06] px-5 py-4 backdrop-blur">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300/10 text-xl text-amber-200">↗</span>
-            <span className="text-base leading-5 text-slate-300">
-              {labels.projectFocus}
-              <strong className="block text-base font-bold text-white tracking-normal">{labels.projectFocusSteps}</strong>
-            </span>
-          </div>
-        </div>
-        <div className="border-t border-white/10">
-          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-xs uppercase text-amber-100/70 sm:px-8 lg:px-10 text-xs font-semibold tracking-wide leading-5">
-            {labels.projectTypes.map((item) => <span key={item}>{item}</span>)}
+
+          <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-emerald-950/10 pt-5">
+            {labels.projectTypes.map((item, index) => (
+              <span
+                key={item}
+                className="inline-flex min-h-9 items-center gap-2 rounded-full border border-emerald-950/10 bg-white/70 px-3 text-xs font-semibold text-slate-700"
+              >
+                <span className="font-mono text-[10px] text-emerald-800/70" aria-hidden="true">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                {item}
+              </span>
+            ))}
           </div>
         </div>
       </header>
