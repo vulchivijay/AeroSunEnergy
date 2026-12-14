@@ -4940,7 +4940,7 @@
     ],
     "subsidyEligibility": {
       "eyebrow": "Tirupati • Andhra Pradesh",
-      "title": "Check your ₹78,000 Tirupati solar subsidy eligibility in 30 seconds",
+      "title": "Check your ₹78,000 solar subsidy eligibility in 30 seconds",
       "description": "Share your contact and site details. Our Tirupati team will confirm current PM Surya Ghar requirements; subsidy up to ₹78,000 depends on eligibility and official rules.",
       "fullName": "Name",
       "fullNamePlaceholder": "Your full name",
@@ -4957,7 +4957,12 @@
       "eyebrow": "Based in Tirupati • APSPDCL area",
       "title": "Local solar support for Tirupati and nearby Andhra Pradesh",
       "description": "Our Tirupati-based team welcomes residential solar enquiries from:",
-      "cities": ["Tirupati", "Nellore", "Chittoor", "Kadapa"],
+      "cities": [
+        "Tirupati",
+        "Nellore",
+        "Chittoor",
+        "Kadapa"
+      ],
       "areaListLabel": "Service areas",
       "serviceNote": "We’ll confirm site-visit and after-sales maintenance availability for your PIN code and project before making a recommendation.",
       "cta": "Check local service availability"
@@ -11739,6 +11744,12 @@
         "No",
         "Not sure"
       ],
+      "projectType": "Project type",
+      "projectTypePlaceholder": "Rooftop, park, road, commercial",
+      "usage": "Approx. usage",
+      "usagePlaceholder": "Monthly units or kW target",
+      "message": "Message",
+      "messagePlaceholder": "Tell us where the site is, what you want to power, and when you want to start.",
       "submit": "Request a tailored quote",
       "submitting": "Submitting…",
       "success": "Your enquiry has been saved."

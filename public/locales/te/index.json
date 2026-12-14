@@ -1101,7 +1101,7 @@
     "heroSliderAriaLabel": "ప్రధాన పునరుత్పాదక ఇంధన పరిష్కారాలు",
     "subsidyEligibility": {
       "eyebrow": "తిరుపతి • ఆంధ్రప్రదేశ్",
-      "title": "30 సెకన్లలో ₹78,000 తిరుపతి సోలార్ సబ్సిడీ అర్హతను తెలుసుకోండి",
+      "title": "30 సెకన్లలో ₹78,000 సోలార్ సబ్సిడీ అర్హతను తెలుసుకోండి",
       "description": "మీ సంప్రదింపు మరియు సైట్ వివరాలను ఇవ్వండి. మా తిరుపతి బృందం ప్రస్తుత PM Surya Ghar అవసరాలను నిర్ధారిస్తుంది; ₹78,000 వరకు సబ్సిడీ అర్హత, అధికారిక నియమాలపై ఆధారపడి ఉంటుంది.",
       "fullName": "పేరు",
       "fullNamePlaceholder": "మీ పూర్తి పేరు",
@@ -1118,7 +1118,12 @@
       "eyebrow": "తిరుపతిలో స్థాపితం • APSPDCL పరిధి",
       "title": "తిరుపతి మరియు సమీప ఆంధ్రప్రదేశ్ ప్రాంతాల్లో స్థానిక సోలార్ సేవ",
       "description": "తిరుపతిలో ఉన్న మా బృందం ఈ ప్రాంతాల నుంచి గృహ సోలార్ విచారణలను స్వాగతిస్తుంది:",
-      "cities": ["Tirupati", "Nellore", "Chittoor", "Kadapa"],
+      "cities": [
+        "Tirupati",
+        "Nellore",
+        "Chittoor",
+        "Kadapa"
+      ],
       "areaListLabel": "సేవా ప్రాంతాలు",
       "serviceNote": "సిఫార్సు చేయడానికి ముందు మీ పిన్ కోడ్, ప్రాజెక్ట్ కోసం సైట్ సందర్శన మరియు అమ్మకాల తర్వాత నిర్వహణ అందుబాటును నిర్ధారిస్తాము.",
       "cta": "మీ ప్రాంతంలో సేవ అందుబాటును తెలుసుకోండి"
@@ -2315,6 +2320,28 @@
                 "details": [
                   "సాధారణ నివాస అమరిక",
                   "సాధారణంగా భారీ సివిల్ పనులు అవసరం లేదు"
+                ],
+                "rows": [
+                  [
+                    "Base plate",
+                    "150×150×8 mm"
+                  ],
+                  [
+                    "Chemical anchor",
+                    "M10–M12"
+                  ],
+                  [
+                    "Anchors per leg",
+                    "2–4"
+                  ],
+                  [
+                    "Embedment depth",
+                    "100–150 mm"
+                  ],
+                  [
+                    "Concrete grade",
+                    "Existing RCC roof"
+                  ]
                 ]
               },
               {
@@ -2322,6 +2349,20 @@
                 "details": [
                   "వాటర్‌ప్రూఫింగ్‌కు అనుకూలం",
                   "అపార్ట్‌మెంట్ పైకప్పులకు సరైనది"
+                ],
+                "rows": [
+                  [
+                    "RCC block",
+                    "450×450×450 mm"
+                  ],
+                  [
+                    "Block weight",
+                    "80–120 kg"
+                  ],
+                  [
+                    "Structure fixing",
+                    "Embedded GI bracket"
+                  ]
                 ]
               }
             ]
@@ -2333,6 +2374,28 @@
                 "title": "సాధారణ పునాది సూచన",
                 "details": [
                   "పైకప్పు పార్కింగ్ మరియు ప్యానెళ్ల కింద వినియోగ ప్రాంతానికి సాధారణంగా ఉపయోగిస్తారు"
+                ],
+                "rows": [
+                  [
+                    "Pedestal size",
+                    "450×450×450 mm"
+                  ],
+                  [
+                    "Foundation depth",
+                    "450–600 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M12–M16"
+                  ],
+                  [
+                    "Base plate",
+                    "200×200×10 mm"
+                  ],
+                  [
+                    "Possible height",
+                    "6 ft; 8 ft; 10 ft"
+                  ]
                 ]
               }
             ]
@@ -2341,10 +2404,58 @@
             "title": "వాణిజ్య నిర్మాణ పునాది",
             "items": [
               {
-                "title": "RCC పీడెస్టల్ పునాది"
+                "title": "RCC పీడెస్టల్ పునాది",
+                "rows": [
+                  [
+                    "Pedestal",
+                    "600×600×600 mm"
+                  ],
+                  [
+                    "Foundation depth",
+                    "600–900 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M16"
+                  ],
+                  [
+                    "Base plate",
+                    "250×250×12 mm"
+                  ],
+                  [
+                    "Column options",
+                    "80×80×3 mm or 100×100×4 mm"
+                  ]
+                ]
               },
               {
-                "title": "సోలార్ కార్‌పోర్ట్ పునాది"
+                "title": "సోలార్ కార్‌పోర్ట్ పునాది",
+                "rows": [
+                  [
+                    "Footing width",
+                    "900–1,200 mm"
+                  ],
+                  [
+                    "Footing depth",
+                    "1,200–1,500 mm"
+                  ],
+                  [
+                    "PCC layer",
+                    "100 mm"
+                  ],
+                  [
+                    "RCC grade",
+                    "M25"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M20–M24"
+                  ],
+                  [
+                    "Column options",
+                    "100×100×4 mm or 150×150×6 mm"
+                  ]
+                ]
               }
             ]
           },
@@ -2352,15 +2463,69 @@
             "title": "పారిశ్రామిక నిర్మాణ పునాది",
             "items": [
               {
-                "title": "భారీ రూఫ్‌టాప్ పునాది"
+                "title": "భారీ రూఫ్‌టాప్ పునాది",
+                "rows": [
+                  [
+                    "Pedestal",
+                    "600×600×600 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M16–M20"
+                  ],
+                  [
+                    "Base plate",
+                    "300×300×12 mm"
+                  ]
+                ]
               },
               {
-                "title": "గ్రౌండ్-మౌంటెడ్ సోలార్ ప్లాంట్ — చిన్న ప్లాంట్లు (100 kW–1 MW)"
+                "title": "గ్రౌండ్-మౌంటెడ్ సోలార్ ప్లాంట్ — చిన్న ప్లాంట్లు (100 kW–1 MW)",
+                "rows": [
+                  [
+                    "Footing",
+                    "900×900×1,200 mm"
+                  ],
+                  [
+                    "Anchor bolt",
+                    "M20"
+                  ],
+                  [
+                    "Base plate",
+                    "300×300×16 mm"
+                  ],
+                  [
+                    "RCC grade",
+                    "M25"
+                  ]
+                ]
               },
               {
                 "title": "గ్రౌండ్-మౌంటెడ్ సోలార్ ప్లాంట్ — యుటిలిటీ స్కేల్ (1 MW+)",
                 "details": [
                   "ప్రాజెక్ట్‌కు సంబంధించిన మట్టి పరిస్థితుల ఆధారంగా పునాది రకాన్ని ఎంచుకోండి"
+                ],
+                "rows": [
+                  [
+                    "Pile diameter",
+                    "150–250 mm"
+                  ],
+                  [
+                    "Pile depth",
+                    "1.5–3 m"
+                  ],
+                  [
+                    "Hot-dip galvanized pile",
+                    "Yes"
+                  ],
+                  [
+                    "Concrete grade",
+                    "M25–M30"
+                  ],
+                  [
+                    "Foundation type",
+                    "Driven pile, bore pile, or RCC footing"
+                  ]
                 ]
               }
             ]
@@ -2371,6 +2536,32 @@
           "headers": [
             "నిర్మాణ రకం",
             "యాంకర్ పరిమాణం"
+          ],
+          "rows": [
+            [
+              "Residential",
+              "M10–M12"
+            ],
+            [
+              "Elevated residential",
+              "M12–M16"
+            ],
+            [
+              "Commercial",
+              "M16"
+            ],
+            [
+              "Industrial",
+              "M16–M20"
+            ],
+            [
+              "Carport",
+              "M20–M24"
+            ],
+            [
+              "Ground mounted",
+              "M20–M30"
+            ]
           ]
         },
         "basePlateSelection": {
@@ -2378,19 +2569,91 @@
           "headers": [
             "కాలమ్ పరిమాణం",
             "బేస్ ప్లేట్"
+          ],
+          "rows": [
+            [
+              "40×40 mm",
+              "150×150×8 mm"
+            ],
+            [
+              "80×80 mm",
+              "200×200×10 mm"
+            ],
+            [
+              "100×100 mm",
+              "250×250×12 mm"
+            ],
+            [
+              "150×150 mm",
+              "300×300×16 mm"
+            ]
           ]
         },
         "recommendations": {
           "title": "AeroSun సిఫార్సు చేసిన ప్రమాణం",
           "groups": [
             {
-              "title": "ప్రీమియం నివాస నిర్మాణం"
+              "title": "ప్రీమియం నివాస నిర్మాణం",
+              "rows": [
+                [
+                  "Rail",
+                  "41×41×2.5 mm GI"
+                ],
+                [
+                  "Base plate",
+                  "150×150×8 mm"
+                ],
+                [
+                  "Anchor",
+                  "M12 chemical anchor"
+                ],
+                [
+                  "Tilt",
+                  "20°"
+                ]
+              ]
             },
             {
-              "title": "ప్రీమియం వాణిజ్య నిర్మాణం"
+              "title": "ప్రీమియం వాణిజ్య నిర్మాణం",
+              "rows": [
+                [
+                  "Column",
+                  "80×80×3 mm"
+                ],
+                [
+                  "Base plate",
+                  "200×200×10 mm"
+                ],
+                [
+                  "Anchor",
+                  "M16 chemical anchor"
+                ],
+                [
+                  "Pedestal",
+                  "600×600×600 mm"
+                ]
+              ]
             },
             {
-              "title": "ప్రీమియం పారిశ్రామిక నిర్మాణం"
+              "title": "ప్రీమియం పారిశ్రామిక నిర్మాణం",
+              "rows": [
+                [
+                  "Column",
+                  "100×100×4 mm"
+                ],
+                [
+                  "Base plate",
+                  "250×250×12 mm"
+                ],
+                [
+                  "Anchor",
+                  "M20"
+                ],
+                [
+                  "Foundation",
+                  "900×900×1,200 mm"
+                ]
+              ]
             }
           ]
         },
@@ -2400,6 +2663,38 @@
             "ప్రాజెక్ట్ రకం",
             "పునాది",
             "యాంకర్"
+          ],
+          "rows": [
+            [
+              "Home rooftop",
+              "Existing RCC roof",
+              "M10–M12"
+            ],
+            [
+              "Elevated home",
+              "450 mm RCC pedestal",
+              "M12–M16"
+            ],
+            [
+              "Commercial",
+              "600 mm RCC pedestal",
+              "M16"
+            ],
+            [
+              "Industrial",
+              "900 mm RCC footing",
+              "M20"
+            ],
+            [
+              "Carport",
+              "1.2 m deep footing",
+              "M20–M24"
+            ],
+            [
+              "Ground mount",
+              "RCC / pile foundation",
+              "M20–M30"
+            ]
           ]
         }
       }
@@ -9416,6 +9711,102 @@
       "questions": "ఈ నిబంధనల గురించి సందేహాల కోసం, దయచేసి ఉపయోగించండి",
       "contactLink": "సంప్రదింపు పేజీ",
       "questionsEnd": "లేదా వెబ్‌సైట్‌లో ప్రచురించబడిన అధికారిక సంప్రదింపు వివరాలు."
+    },
+    "cancellationRefund": {
+      "badge": "Customer policy · Rooftop solar",
+      "title": "Cancellation and Refund Policy",
+      "description": "Terms governing cancellation and refunds for rooftop solar photovoltaic system supply, installation, and commissioning by AeroSun Energy Private Limited.",
+      "headerTopics": [
+        "Clear process",
+        "Refund eligibility",
+        "Customer support"
+      ],
+      "intro": "These Terms and Conditions govern the supply, installation, and commissioning of rooftop solar photovoltaic systems by AeroSun Energy Private Limited (\"AeroSun\" or the \"Company\") for residential and Micro, Small & Medium Enterprise customers (\"Client\" or \"Customer\"). By signing the Purchase Order, both parties agree to be bound by these terms. Please read carefully and contact us for any clarifications before signing.",
+      "commitmentTitle": "Our commitment",
+      "commitment": "AeroSun is committed to delivering high-quality solar solutions with professional service, transparency, and long-term support to ensure optimal system performance throughout its lifecycle.",
+      "definitionsTitle": "Definitions",
+      "definitions": [
+        {
+          "term": "DPR",
+          "definition": "Detailed Project Report containing system design, component specifications, and installation plan."
+        },
+        {
+          "term": "DISCOM",
+          "definition": "State electricity distribution company."
+        },
+        {
+          "term": "Net Metering",
+          "definition": "Bi-directional metering system allowing export of excess solar generation to the grid."
+        },
+        {
+          "term": "Commissioning",
+          "definition": "System activation and handover after successful installation and testing."
+        },
+        {
+          "term": "ALMM",
+          "definition": "Approved List of Models and Manufacturers (for subsidized projects)."
+        },
+        {
+          "term": "Business Days",
+          "definition": "Monday to Saturday, excluding public holidays."
+        }
+      ],
+      "policyTitle": "Cancellation and refund policy",
+      "clientCancellationTitle": "Cancellation by Client",
+      "clientCancellation": "The token amount of ₹15,000 for residential clients, along with any transportation charges incurred (if applicable), shall be strictly non-refundable under all circumstances, whether prior to or after the supply of materials.",
+      "automaticRefundTitle": "Automatic refund eligibility (100% refund)",
+      "automaticRefundIntro": "Full refund within 30 days in the following cases:",
+      "automaticRefundCases": [
+        "DISCOM feasibility/approval denied (provided no fault of Client).",
+        "Site found technically unsuitable by AeroSun's assessment (structural issues, shading, access).",
+        "Loan rejected by an approved lender (application submitted before order placement).",
+        "Force majeure preventing project execution (beyond 90 days)."
+      ],
+      "companyCancellationTitle": "Cancellation by AeroSun",
+      "companyCancellationCases": [
+        {
+          "heading": "1. Non-payment",
+          "description": "If Client fails to make payment beyond 60 days of the due date.",
+          "refund": "Pro-rata basis minus costs incurred."
+        },
+        {
+          "heading": "2. Site access denial",
+          "description": "If Client repeatedly denies site access without valid reason.",
+          "refund": "Minus costs incurred and Rs. 10,000 administrative charges."
+        },
+        {
+          "heading": "3. Force majeure",
+          "description": "If the project becomes impossible to execute.",
+          "refund": "Full refund minus actual verifiable costs incurred."
+        },
+        {
+          "heading": "4. Regulatory changes",
+          "description": "If government policies make the project unviable.",
+          "refund": "Full refund minus costs incurred."
+        }
+      ],
+      "refundLabel": "Refund",
+      "companyRefundTimeline": "All AeroSun-initiated cancellations (except non-payment) will result in a refund within 15 days.",
+      "refundProcessTitle": "Refund process",
+      "refundProcess": [
+        "Client must submit a cancellation request in writing (email is acceptable).",
+        "AeroSun will assess and communicate refund eligibility within 7 business days.",
+        "Refund will be processed to the original payment source/bank account.",
+        "Refund timeline will be as specified in the respective clauses above.",
+        "Any deductions will be itemized and communicated to Client."
+      ],
+      "contactTitle": "Contact information",
+      "contactIntro": "For any queries, support, or complaints:",
+      "emailLabel": "Email",
+      "email": "customercare@aerosunenergy.in",
+      "phoneLabel": "Phone",
+      "phone": "+91-8099181075",
+      "websiteLabel": "Website",
+      "website": "aerosunenergy.in",
+      "addressLabel": "Office address",
+      "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",
+      "moreQuestions": "For further assistance, please visit our",
+      "contactLink": "contact page"
     }
   },
   "quotationTemplate": {
@@ -12012,7 +12403,72 @@
       ],
       "startConversation": "సంభాషణను ప్రారంభించండి",
       "startConversationDescription": "మీ ప్రాజెక్ట్ అవసరాలను పంచుకోండి మరియు మా బృందం తదుపరి దశలను ప్లాన్ చేయడంలో సహాయపడుతుంది.",
-      "requestConsultation": "సంప్రదింపులను అభ్యర్థించండి"
+      "requestConsultation": "సంప్రదింపులను అభ్యర్థించండి",
+      "installationDetails": {
+        "demoBadge": "Illustrative demo project",
+        "demoNotice": "All project values below are fictional examples for layout demonstration, not customer records. Confirm actual scheme eligibility, prices, brands, and finance terms before relying on them.",
+        "installationVisualNotice": "Photos found in a project folder are used as uploaded; other gallery visuals are labeled as concept artwork. All accompanying demo dates and figures are fictional.",
+        "visualBadge": "Demo visual",
+        "projectPhotoBadge": "Project photo",
+        "snapshotTitle": "Installation snapshot",
+        "projectStatus": "Project status",
+        "location": "Project location",
+        "capacity": "Installed capacity",
+        "systemType": "System configuration",
+        "estimatedCompletion": "Estimated completion",
+        "actualCompletion": "Completed on",
+        "notYetCompleted": "Not completed yet",
+        "notScheduled": "Not scheduled",
+        "pricingTitle": "Project cost",
+        "marketPrice": "Market price",
+        "finalPrice": "Final project price",
+        "subsidyTitle": "Subsidy",
+        "financeTitle": "Finance & bank EMI",
+        "applied": "Applied",
+        "notApplied": "Not applied",
+        "subsidyAmount": "Illustrative subsidy amount",
+        "registeredDate": "Registration date",
+        "lender": "Financing partner",
+        "loanAmount": "Approved loan amount",
+        "interestRate": "Illustrative interest rate",
+        "loanTenure": "Loan tenure",
+        "monthlyEmi": "Illustrative monthly EMI",
+        "initialCredit": "Initial loan credit",
+        "creditedDate": "Credited date",
+        "creditedAmount": "Amount credited",
+        "materialsTitle": "Materials & brands",
+        "material": "Material",
+        "brandModel": "Illustrative brand / model",
+        "timelineTitle": "Project stages & timeline",
+        "timelineDescription": "Stages are listed in delivery order. Dates and durations are sample values.",
+        "timelineStages": [
+          "Quotation issued",
+          "Subsidy application registered",
+          "Bank visit",
+          "Bank approval",
+          "Bank technical inspection",
+          "Initial loan amount credited to customer account",
+          "Materials delivered to site",
+          "Mounting structure installed",
+          "Solar panels installed",
+          "Electrical wiring and testing",
+          "Net-metering inspection",
+          "Net-meter connection and grid synchronization",
+          "Project handover and commissioning"
+        ],
+        "date": "Date",
+        "stageDuration": "Stage duration",
+        "day": "day",
+        "days": "days",
+        "stageStatus": {
+          "completed": "Completed",
+          "inProgress": "In progress",
+          "upcoming": "Upcoming",
+          "notApplicable": "Not applicable"
+        },
+        "galleryTitle": "Installation gallery",
+        "durationLabel": "days"
+      }
     },
     "projectSteps": [
       "శక్తి ఆడిట్ మరియు సైట్ సాధ్యత",
