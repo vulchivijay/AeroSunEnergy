@@ -139,7 +139,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               })}
             </div>
 
-            <div className="mt-5 flex flex-wrap gap-3">
+            <div className="mt-5 hidden flex-wrap gap-3">
               <Link
                 href="/contact"
                 prefetch={false}

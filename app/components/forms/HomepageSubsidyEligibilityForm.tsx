@@ -56,10 +56,10 @@ export function HomepageSubsidyEligibilityForm({
   return (
     <section className="mt-5 rounded-2xl border border-white/20 bg-white p-4 text-slate-950 shadow-xl sm:p-5" aria-labelledby="subsidy-eligibility-title">
       <p className="text-xs font-bold uppercase tracking-wide text-indigo-800">{content.eyebrow}</p>
-      <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-extrabold leading-snug text-slate-950 sm:text-xl">
+      <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-bold leading-snug text-slate-950">
         {content.title}
       </h3>
-      <p className="mt-1 text-xs leading-5 text-slate-600 sm:text-sm">{content.description}</p>
+      <p className="mt-1 text-xs leading-5 text-slate-600 hidden">{content.description}</p>
 
       <form onSubmit={handleSubmit} className="mt-4 grid gap-3 sm:grid-cols-2">
         <label htmlFor={nameInputId} className="block text-xs font-semibold text-slate-800">
