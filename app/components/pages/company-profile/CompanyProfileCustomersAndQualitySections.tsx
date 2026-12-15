@@ -27,7 +27,7 @@ function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-4 ${inverse ? "text-indigo-100/90" : " text-slate-600 "} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}
+          className={`mt-4 ${inverse ? "text-indigo-100/90" : " text-slate-600 "} text-base font-normal tracking-normal leading-6 sm:leading-7`}
         >
           {description}
         </p>
@@ -83,7 +83,7 @@ export function CompanyProfileCustomersAndQualitySections({ t }: { t: Translatio
             description={cp.manufacturingDescription}
           />
           <BulletList items={manufacturingModel} />
-          <p className="mt-5 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.manufacturingNote}
           </p>
         </div>
@@ -110,7 +110,7 @@ export function CompanyProfileCustomersAndQualitySections({ t }: { t: Translatio
               </div>
                   ))}
           </div>
-          <p className="mt-5 border-t border-slate-200 pt-5 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-t border-slate-200 pt-5 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.qualityNote}
           </p>
         </div>

@@ -163,7 +163,7 @@ export function MarkdownBlockView({ block }: { block: ContentBlock }) {
 
   if (block.type === "paragraph") {
     return (
-      <p className="my-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+      <p className="my-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
         {block.lines.map((line, index) => (
           <span key={index}>
             {index > 0 ? " " : ""}

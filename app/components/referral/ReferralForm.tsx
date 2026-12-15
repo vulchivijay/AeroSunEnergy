@@ -83,7 +83,7 @@ export default function ReferralForm({
           <h3 className="mt-3 text-[#122b2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
             {content.conversationTitle}
           </h3>
-          <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.description}
           </p>
         </div>
@@ -191,7 +191,7 @@ export default function ReferralForm({
           <span>{content.consent}</span>
         </label>
 
-        <p className="text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p className="text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {content.privacyPrefix}
         </p>
 

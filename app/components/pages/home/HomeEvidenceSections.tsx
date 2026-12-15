@@ -19,7 +19,7 @@ function QuoteTransparencySection({ t }: { t: Translations }) {
           <h2 id="quote-transparency-title" className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {content.title}
           </h2>
-          <p className="mt-4 max-w-xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{content.description}</p>
+          <p className="mt-4 max-w-xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.description}</p>
         </header>
 
         <div className="space-y-4">

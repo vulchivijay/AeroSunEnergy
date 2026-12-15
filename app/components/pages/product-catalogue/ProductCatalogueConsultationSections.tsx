@@ -22,7 +22,7 @@ function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
+        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
       )}
     </div>
   )
@@ -58,7 +58,7 @@ export function ProductCatalogueConsultationSections({ t }: { t: Translations })
           <DetailCard title={c.consultation.servicesLabel}>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
               {c.consultation.services.map((service, index) => (
-                <p key={service} className="flex gap-3 border border-sky-900/10 bg-sky-50 p-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p key={service} className="flex gap-3 border border-sky-900/10 bg-sky-50 p-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   <span className="font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
                   {service}
                 </p>
@@ -71,7 +71,7 @@ export function ProductCatalogueConsultationSections({ t }: { t: Translations })
               <li key={title} className="border border-sky-900/10 border-t-2 border-t-cyan-600 bg-white p-5 shadow-sm">
                 <span className="font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
                 <h4 className="mt-3 text-[#12283a] text-lg font-semibold tracking-normal leading-snug">{title}</h4>
-                <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{detail}</p>
+                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{detail}</p>
               </li>
                   ))}
           </ol>
@@ -84,12 +84,12 @@ export function ProductCatalogueConsultationSections({ t }: { t: Translations })
             eyebrow={c.whyChoose.eyebrow}
             title={c.whyChoose.title}
           />
-          <p className="text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.whyChoose.description}
           </p>
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             {c.whyChoose.reasons.map((reason) => (
-              <p key={reason} className="flex gap-3 border-l-2 border-sky-600 bg-[#edf3f7] p-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p key={reason} className="flex gap-3 border-l-2 border-sky-600 bg-[#edf3f7] p-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-sky-700" aria-hidden="true" />
                 {reason}
               </p>

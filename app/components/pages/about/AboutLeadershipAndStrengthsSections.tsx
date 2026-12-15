@@ -61,7 +61,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
               {pageStrings.leadershipHeading}
             </h2>
             <div aria-hidden="true" className="mt-2 h-1 w-20 rounded-full bg-emerald-600" />
-            <p className="mt-4 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-4 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {pageStrings.leadershipIntro}
             </p>
           </div>
@@ -117,7 +117,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
                   <h3 className="mt-6 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
                     {value.title}
                   </h3>
-                  <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {value.description}
                   </p>
                 </article>
@@ -148,7 +148,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
               {content.whyHeading}
             </h2>
           </div>
-          <p className="text-emerald-50/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="text-emerald-50/75 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.whyDescription}
           </p>
         </header>

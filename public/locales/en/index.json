@@ -8057,8 +8057,8 @@
     "storyBadge": "The person behind the vision",
     "storyHeading": "Technology roots. A cleaner-energy future.",
     "governanceBadge": "Governance & compliance",
-    "governanceHeading": "Registrations and approval milestones",
-    "governanceDescription": "Company records and key compliance milestones.",
+    "governanceHeading": "Registrations & Compliance Milestones",
+    "governanceDescription": "Our company records and key compliance milestones.",
     "leadershipBadge": "People & principles",
     "leadershipHeading": "Leadership behind the mission",
     "leadershipIntro": "Our work is guided by a commitment to sustainability, integrity, quality, innovation, safety, and continuous improvement.",
@@ -8099,43 +8099,53 @@
     "governanceRows": [
       {
         "label": "Certificate of Incorporation and CIN",
-        "status": "Approved by MCA"
+        "status": "Approved by MCA",
+        "statusType": "approved"
       },
       {
         "label": "EPFO",
-        "status": "Approved by EPFO"
+        "status": "Approved by EPFO",
+        "statusType": "approved"
       },
       {
         "label": "GST",
-        "status": "Approved by GSTN"
+        "status": "Approved by GSTN",
+        "statusType": "approved"
       },
       {
         "label": "Professional Tax",
-        "status": "Submitted"
+        "status": "Submitted",
+        "statusType": "inProcess"
       },
       {
         "label": "Accountant",
-        "status": "Appointed"
+        "status": "Appointed",
+        "statusType": "appointment"
       },
       {
         "label": "Compliance Advisor",
-        "status": "Appointed"
+        "status": "Appointed",
+        "statusType": "appointment"
       },
       {
         "label": "Professional Tax advisor",
-        "status": "Appointed"
+        "status": "Appointed",
+        "statusType": "appointment"
       },
       {
         "label": "Udyam/MSME",
-        "status": "Approved by Udyam"
+        "status": "Approved by Udyam",
+        "statusType": "approved"
       },
       {
         "label": "DPIIT Startup Recognition",
-        "status": "Approved By DPIIT"
+        "status": "Approved By DPIIT",
+        "statusType": "approved"
       },
       {
         "label": "Trademark",
-        "status": "Submitted"
+        "status": "Submitted",
+        "statusType": "inProcess"
       }
     ],
     "pageContent": {
@@ -8156,6 +8166,10 @@
       ],
       "founderBioParagraph3": "Combining his professional exposure to software technologies with an entrepreneurial vision, he seeks to encourage the use of intelligent energy monitoring, efficient power management, and innovative renewable energy solutions. Under his leadership, AeroSun Energy aspires to make clean energy solutions more accessible, promote environmental responsibility, and contribute to India's transition towards sustainable energy.",
       "companyRecordsLabel": "Company records",
+      "approvedRecordsLabel": "Approved Records",
+      "underProcessLabel": "Under Process",
+      "professionalAppointmentsLabel": "Professional Appointments",
+      "governanceCommitment": "Committed to transparent operations, statutory compliance and responsible corporate governance.",
       "leadershipValues": [
         {
           "title": "Sustainability",

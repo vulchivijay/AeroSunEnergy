@@ -70,7 +70,7 @@ export function AboutServicesAndCommitmentsSections({ t }: { t: Translations }) 
                 {content.qualityPoints.map((point, index) => (
                   <div key={point} className="flex gap-4 py-3 first:pt-0 last:pb-0">
                     <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-emerald-50 font-mono text-xs font-bold text-emerald-700 tabular-nums">0{index + 1}</span>
-                    <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{point}</p>
+                    <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{point}</p>
                   </div>
                       ))}
               </div>
@@ -81,7 +81,7 @@ export function AboutServicesAndCommitmentsSections({ t }: { t: Translations }) 
                 {content.ethicsPoints.map((point, index) => (
                   <div key={point} className="flex gap-4 py-3 first:pt-0 last:pb-0">
                     <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-amber-100 font-mono text-xs font-bold text-amber-800 tabular-nums">0{index + 1}</span>
-                    <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{point}</p>
+                    <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{point}</p>
                   </div>
                       ))}
               </div>

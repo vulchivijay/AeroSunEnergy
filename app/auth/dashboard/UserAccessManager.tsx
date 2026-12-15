@@ -98,7 +98,7 @@ export function UserAccessManager({ row, actorRole, onSaved }: UserAccessManager
           {saving ? "Saving…" : "Save access"}
         </button>
       </div>
-      {disabled && <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">Only an admin can change an admin account.</p>}
+      {disabled && <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">Only an admin can change an admin account.</p>}
     </div>
   );
 }

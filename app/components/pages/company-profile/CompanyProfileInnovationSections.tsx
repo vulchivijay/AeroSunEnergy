@@ -27,7 +27,7 @@ function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-4 ${inverse ? "text-indigo-100/90" : " text-slate-600 "} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}
+          className={`mt-4 ${inverse ? "text-indigo-100/90" : " text-slate-600 "} text-base font-normal tracking-normal leading-6 sm:leading-7`}
         >
           {description}
         </p>
@@ -52,7 +52,7 @@ export function CompanyProfileInnovationSections({ t }: { t: Translations }) {
             title={cp.innovationTitle}
             description={cp.innovationDescription}
           />
-          <p className="border-l-4 border-amber-600 bg-white px-5 py-4 text-slate-600 shadow-sm text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="border-l-4 border-amber-600 bg-white px-5 py-4 text-slate-600 shadow-sm text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.innovationNote}
           </p>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -89,7 +89,7 @@ export function CompanyProfileInnovationSections({ t }: { t: Translations }) {
                 <span className="font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {step}
                 </p>
               </li>

@@ -28,7 +28,7 @@ function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-4 ${inverse ? "text-emerald-100/90" : "text-slate-600"} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}
+          className={`mt-4 ${inverse ? "text-emerald-100/90" : "text-slate-600"} text-base font-normal tracking-normal leading-6 sm:leading-7`}
         >
           {description}
         </p>
@@ -61,7 +61,7 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
           <p className="mt-5 uppercase text-amber-800 text-xs font-semibold tracking-[0.2em] leading-5">
             {cp.motto}
           </p>
-          <p className="mt-6 max-w-3xl border-l-2 border-amber-600 pl-5 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-6 max-w-3xl border-l-2 border-amber-600 pl-5 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.intro}
           </p>
           <a
@@ -78,7 +78,7 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
               <p className="uppercase text-emerald-900 text-xs font-semibold tracking-[0.16em] leading-5">
                 {cp.officeLabel}
               </p>
-              <p className="mt-3 text-[#283f37] text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-3 text-[#283f37] text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {cp.officeText}
               </p>
             </div>

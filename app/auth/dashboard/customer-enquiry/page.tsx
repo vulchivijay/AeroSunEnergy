@@ -69,7 +69,7 @@ export default function CustomerEnquiryPage() {
         <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
           {page.title}
         </h1>
-        <p className="mt-3 max-w-3xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{page.description}</p>
+        <p className="mt-3 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.description}</p>
       </header>
       <div className="mx-auto grid grid-cols-1 max-w-7xl items-start gap-8">
         <form
@@ -97,7 +97,7 @@ export default function CustomerEnquiryPage() {
             <h1 className="mt-2 uppercase text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
               {page.title}
             </h1>
-            <p className="mt-2 text-emerald-100 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-2 text-emerald-100 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.companyTagline}
             </p>
             <p className="mt-3 uppercase text-emerald-50/80 text-xs font-semibold tracking-wide leading-5">
@@ -148,15 +148,15 @@ export default function CustomerEnquiryPage() {
             <h2 className="uppercase text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
               {page.thankYou}
             </h2>
-            <p className="mt-2 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{page.companyName}</p>
-            <p className="mt-1 text-emerald-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-2 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.companyName}</p>
+            <p className="mt-1 text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.companyTagline}
             </p>
-            <p className="mt-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.company.websiteValue} · {page.contactEmail} ·{" "}
               {page.phoneValue}
             </p>
-            <p className="mt-2 font-mono text-emerald-800 tabular-nums text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-2 font-mono text-emerald-800 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.documentReference}
             </p>
           </section>
@@ -180,11 +180,11 @@ export default function CustomerEnquiryPage() {
               {isSubmitting ? t.formSubmission.saving : page.submit}
             </button>
           </div>
-          <p className="text-right text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="text-right text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {page.requiredFieldsNote}
           </p>
           <FormDataNotice />
-          {isSubmitting && <p className="text-emerald-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{t.formSubmission.saving}</p>}
+          {isSubmitting && <p className="text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{t.formSubmission.saving}</p>}
         </form>
         <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <h2 className="mb-4 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">

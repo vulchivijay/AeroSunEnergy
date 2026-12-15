@@ -26,7 +26,7 @@ export function CompanyProfileContactSections({ t }: { t: Translations }) {
               <h3 className="text-[#112c2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
                 {cp.contactCompany}
               </h3>
-              <p className="flex gap-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="flex gap-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 <MapPin
                   className="mt-1 h-4 w-4 shrink-0 text-emerald-800"
                   aria-hidden="true"

@@ -145,7 +145,7 @@ export default function WarrantyPolicyPage() {
                   <option value="">{labels.fields.productLine.placeholder}</option>
                   {labels.productOptions.map((option) => <option key={option} value={option}>{option}</option>)}
                 </select>
-                {errors.productLine && <p id="productLine-error" className="mt-2 text-rose-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.productLine.message}</p>}
+                {errors.productLine && <p id="productLine-error" className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.productLine.message}</p>}
               </div>
 
               <Field
@@ -171,7 +171,7 @@ export default function WarrantyPolicyPage() {
                   <option value="">{labels.fields.servicePlan.placeholder}</option>
                   {labels.serviceOptions.map((option) => <option key={option} value={option}>{option}</option>)}
                 </select>
-                {errors.servicePlan && <p id="servicePlan-error" className="mt-2 text-rose-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.servicePlan.message}</p>}
+                {errors.servicePlan && <p id="servicePlan-error" className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.servicePlan.message}</p>}
               </div>
             </div>
 
@@ -186,7 +186,7 @@ export default function WarrantyPolicyPage() {
                   {labels.fields.acceptTerms}
                 </span>
               </label>
-              {errors.acceptTerms && <p className="mt-2 text-rose-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.acceptTerms.message}</p>}
+              {errors.acceptTerms && <p className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.acceptTerms.message}</p>}
             </div>
 
             <FormDataNotice />
@@ -235,7 +235,7 @@ function Field({ label, name, placeholder, type = 'text', register, error, accen
       register={register}
       error={error}
       labelClassName="mb-2 block text-xs sm:text-sm font-semibold uppercase tracking-wide leading-5 text-slate-700"
-      inputClassName={`h-12 w-full rounded-lg border px-4 text-sm sm:text-base font-normal tracking-normal leading-6 text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-600 focus:ring-4 ${accentClasses[accent]}`}
+      inputClassName={`h-12 w-full rounded-lg border px-4 text-base font-normal tracking-normal leading-6 text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-600 focus:ring-4 ${accentClasses[accent]}`}
       errorClassName="mt-2 text-xs sm:text-sm font-normal tracking-normal leading-5 text-rose-600"
     />
   )

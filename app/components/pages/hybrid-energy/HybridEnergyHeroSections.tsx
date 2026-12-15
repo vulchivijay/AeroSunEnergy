@@ -40,7 +40,7 @@ export function HybridEnergyHeroSections({ t }: { t: Translations }) {
                 {hybridPage.hero.title}
                 <span className="block text-amber-200">{hybridPage.hero.titleAccent}</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-white/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-6 max-w-2xl text-white/75 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {hybridPage.hero.subtitle}
               </p>
             </div>
@@ -80,8 +80,8 @@ export function HybridEnergyHeroSections({ t }: { t: Translations }) {
             {hybridPage.labels.deploymentModes.map(({ label, detail }, index) => (
               <div key={label} className="flex flex-col justify-center px-2 py-2 sm:px-5 sm:first:pl-0">
                 <span className="font-mono text-sm text-amber-200 tabular-nums">0{index + 1}</span>
-                <p className="mt-1 text-white text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{label}</p>
-                <p className="mt-1 text-white/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{detail}</p>
+                <p className="mt-1 text-white text-base font-normal tracking-normal leading-6 sm:leading-7">{label}</p>
+                <p className="mt-1 text-white/75 text-base font-normal tracking-normal leading-6 sm:leading-7">{detail}</p>
               </div>
                   ))}
           </div>

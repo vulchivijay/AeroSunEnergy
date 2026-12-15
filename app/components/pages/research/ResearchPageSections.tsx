@@ -22,7 +22,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
           <h2 className="mt-4 max-w-3xl text-violet-200 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
             {research.technologyDevelopmentTitle}
           </h2>
-          <p className="mt-5 max-w-3xl text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 max-w-3xl text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {research.technologyDevelopmentDescription}
           </p>
         </div>
@@ -37,7 +37,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
           <h2 className="mt-4 text-[#22213b] text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug">
             {research.innovationTitle}
           </h2>
-          <p className="mt-4 max-w-3xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-4 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {research.innovationDescription}
           </p>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -53,7 +53,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
               </li>
             ))}
           </ol>
-          <p className="mt-6 border-l-4 border-teal-500 bg-white px-5 py-4 text-slate-600 shadow-sm text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-6 border-l-4 border-teal-500 bg-white px-5 py-4 text-slate-600 shadow-sm text-base font-normal tracking-normal leading-6 sm:leading-7">
             {research.innovationNote}
           </p>
         </div>
@@ -68,7 +68,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
           <h2 className="mt-4 text-[#22213b] text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug">
             {research.technologyDevelopmentTitle}
           </h2>
-          <p className="mt-4 max-w-3xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-4 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {research.technologyDevelopmentDescription}
           </p>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -80,13 +80,13 @@ export function ResearchPageSections({ t }: { t: Translations }) {
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-violet-700 font-mono text-xs font-bold text-white tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {step}
                 </p>
               </li>
             ))}
           </ol>
-          <p className="mt-6 border-l-4 border-amber-500 bg-amber-50 p-5 text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-6 border-l-4 border-amber-500 bg-amber-50 p-5 text-amber-950 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {research.waitNote}
           </p>
           <div className="mt-8">

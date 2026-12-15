@@ -34,7 +34,7 @@ export function AboutRoadmapSections({ t }: { t: Translations }) {
                     <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/10 font-mono text-xs font-bold text-amber-200 tabular-nums">
                       <DigitalNumber value={String(index + 1).padStart(2, '0')} />
                     </span>
-                    <span className="text-sm leading-6 text-white/80">{goal}</span>
+                    <span className="text-base leading-6 text-white/80">{goal}</span>
                   </li>
                 ))}
               </ol>
@@ -72,7 +72,7 @@ export function AboutRoadmapSections({ t }: { t: Translations }) {
             {content.serviceGroups.map((group, index) => (
               <article key={group.title} className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-[#9fcbb5] hover:shadow-md sm:p-6">
                 <div className={`absolute inset-x-0 top-0 h-1 bg-gradient-to-r ${a.serviceAccents[index]}`} />
-                <p className="font-mono text-[#137c63] tabular-nums text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">0{index + 1} / {content.solutionsLabel.toUpperCase()}</p>
+                <p className="font-mono text-[#137c63] tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">0{index + 1} / {content.solutionsLabel.toUpperCase()}</p>
                 <h3 className="mt-4 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{group.title}</h3>
                 <ul className="mt-5 space-y-3">
                   {group.items.map((item) => (

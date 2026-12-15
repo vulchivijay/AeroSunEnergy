@@ -33,7 +33,7 @@ export default async function FinancePage() {
             {page.eyebrow}
           </div>
           <h1 className="mt-5 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">{page.title}</h1>
-          <p className="mt-4 max-w-4xl text-sky-100 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{page.description}</p>
+          <p className="mt-4 max-w-4xl text-sky-100 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.description}</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#loan-comparison" className="rounded-full bg-white px-5 py-3 text-sm font-bold text-sky-900 transition hover:bg-sky-50 tracking-normal">
               {page.comparisonLink}
@@ -62,7 +62,7 @@ export default async function FinancePage() {
             <BadgeIndianRupee className="mt-1 h-6 w-6 shrink-0 text-sky-700" aria-hidden="true" />
             <div>
               <h2 id="loan-comparison-title" className="text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{page.productTitle}</h2>
-              <p className="mt-2 max-w-4xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{page.tableDescription}</p>
+              <p className="mt-2 max-w-4xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.tableDescription}</p>
             </div>
           </div>
 
@@ -101,11 +101,11 @@ export default async function FinancePage() {
         <section id="loan-application" className="mt-6 grid gap-5 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="rounded-xl border border-amber-200 bg-amber-50 p-5 sm:p-6">
             <h2 className="text-amber-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{page.disclaimerTitle}</h2>
-            <p className="mt-2 text-amber-950/85 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{page.disclaimer}</p>
+            <p className="mt-2 text-amber-950/85 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.disclaimer}</p>
           </div>
           <div className="rounded-xl bg-slate-950 p-5 text-white sm:p-6">
             <h2 className="text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{page.applicationTitle}</h2>
-            <p className="mt-2 text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{page.applicationDescription}</p>
+            <p className="mt-2 text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.applicationDescription}</p>
             <Link
               href="https://pmsuryaghar.gov.in/"
               target="_blank"
@@ -207,7 +207,7 @@ async function ConsumerApplicationJourney() {
               </span>
               <Icon className="absolute right-4 top-4 h-6 w-6 text-sky-800" aria-hidden="true" />
               <h3 className="pr-8 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{step.title}</h3>
-              <p className="mt-1 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
+              <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
             </li>
           )
         })}

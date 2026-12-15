@@ -36,7 +36,7 @@ export function HeroSlideContent({
         </Heading>
       </div>
       <div>
-        <p className={`slider-reveal-description mt-4 max-w-xl break-words ${isLight ? 'text-black' : isPremium ? 'text-slate-700' : 'text-slate-100'} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}>
+        <p className={`slider-reveal-description mt-4 max-w-xl break-words ${isLight ? 'text-black' : isPremium ? 'text-slate-700' : 'text-slate-100'} text-base font-normal tracking-normal leading-6 sm:leading-7`}>
           {slide.description}
         </p>
         <div className={`slider-reveal-tags ${isPremium ? 'mt-4' : 'mt-6'} flex flex-wrap gap-2`}>

@@ -29,8 +29,8 @@ type ErrorExperienceProps = {
 
 function Action({ action, primary }: { action: ErrorAction; primary: boolean }) {
   const className = primary
-    ? 'group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#d6e8b9] px-6 py-3 text-sm sm:text-base font-bold text-[#10251f] transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d6e8b9]'
-    : 'group inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-slate-700 bg-white/[0.04] px-6 py-3 text-sm sm:text-base font-semibold text-white transition hover:border-white/40 hover:bg-white/[0.08] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white'
+    ? 'group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#d6e8b9] px-6 py-3 text-base font-bold text-[#10251f] transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d6e8b9]'
+    : 'group inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-slate-700 bg-white/[0.04] px-6 py-3 text-base font-semibold text-white transition hover:border-white/40 hover:bg-white/[0.08] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white'
   const icon = primary
     ? <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
     : <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -140,7 +140,7 @@ export function ErrorExperience({
           <h1 className="mt-4 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
             {title}
           </h1>
-          <p className="mt-5 max-w-lg text-white/70 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 max-w-lg text-white/70 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {description}
           </p>
 

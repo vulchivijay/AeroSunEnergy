@@ -89,7 +89,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
             <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
               <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{aboutSection.solutionsEyebrow}</p>
               <h3 className="mt-3 text-[#152b29] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{aboutSection.solutionsTitle}</h3>
-              <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.solutionsDescription}</p>
+              <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.solutionsDescription}</p>
             </article>
 
             <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
@@ -109,7 +109,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
             <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
               <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">{aboutSection.technologyEyebrow}</p>
               <h3 className="mt-3 text-[#112c2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{aboutSection.technologyTitle}</h3>
-              <p className="mt-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.technologyDescription}</p>
+              <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.technologyDescription}</p>
             </article>
 
             <div className="grid gap-3 sm:grid-cols-3">
@@ -119,7 +119,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
                     <Icon className="h-20 w-20" strokeWidth={1} />
                   </span>
                   <p className="relative uppercase text-teal-800 text-xs font-semibold tracking-wide leading-5">{label}</p>
-                  <p className="relative mt-8 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{value}</p>
+                  <p className="relative mt-8 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{value}</p>
                   <span className="absolute bottom-4 right-4 font-mono text-sm font-semibold text-slate-500 tracking-normal tabular-nums">0{index + 1}</span>
                 </article>
                     ))}
@@ -129,9 +129,9 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
           <div className="mt-5 flex flex-col gap-5 rounded-xl border border-slate-700 bg-[linear-gradient(145deg,#172554_0%,#1e3a8a_55%,#312e81_100%)] p-6 text-white shadow-sm sm:p-8 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
               <p className="uppercase text-amber-300 text-xs font-semibold tracking-wide leading-5">{aboutSection.futureHeading}</p>
-              <p className="mt-3 text-teal-50/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.futureDescription}</p>
+              <p className="mt-3 text-teal-50/90 text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.futureDescription}</p>
             </div>
-            <p className="max-w-sm border-l-2 border-amber-400 pl-4 text-white lg:text-right text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="max-w-sm border-l-2 border-amber-400 pl-4 text-white lg:text-right text-base font-normal tracking-normal leading-6 sm:leading-7">
               {aboutSection.slogan}
             </p>
           </div>

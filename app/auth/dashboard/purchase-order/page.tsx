@@ -72,7 +72,7 @@ export default function PurchaseOrderPage() {
           <h1 className="mt-5 text-slate-900 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
             {labels.title}
           </h1>
-          <p className="mx-auto mt-4 max-w-3xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mx-auto mt-4 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {labels.description}
           </p>
         </div>
@@ -82,7 +82,7 @@ export default function PurchaseOrderPage() {
             <CardContent className="p-5 sm:p-7 lg:p-8">
               <div className="space-y-6">
                 <DashboardCollapsibleSection title={labels.sections.summary.title} className="bg-gradient-to-br from-white to-[#f1f2f6]">
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.summary.text}
                   </p>
                 </DashboardCollapsibleSection>
@@ -94,19 +94,19 @@ export default function PurchaseOrderPage() {
                 </DashboardCollapsibleSection>
 
                 <DashboardCollapsibleSection title={labels.sections.delivery.title} className="bg-gradient-to-br from-white to-[#f1f2f6]">
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.delivery.text}
                   </p>
                 </DashboardCollapsibleSection>
 
                 <DashboardCollapsibleSection title={labels.sections.warranty.title} className="bg-gradient-to-br from-[#f1f2f6] to-white">
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.warranty.text}
                   </p>
                 </DashboardCollapsibleSection>
 
                 <DashboardCollapsibleSection title={labels.sections.riskCompliance.title} className="bg-gradient-to-br from-white to-[#f1f2f6]">
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.riskCompliance.text}
                   </p>
                 </DashboardCollapsibleSection>
@@ -196,7 +196,7 @@ export default function PurchaseOrderPage() {
                     <option value="" className="text-slate-900">{labels.fields.productLine.placeholder}</option>
                     {labels.productOptions.map((option) => <option key={option} value={option} className="text-slate-900">{option}</option>)}
                   </select>
-                  {errors.productLine && <p id="productLine-error" className="mt-2 text-rose-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.productLine.message}</p>}
+                  {errors.productLine && <p id="productLine-error" className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.productLine.message}</p>}
                 </div>
 
                 <Field
@@ -249,7 +249,7 @@ export default function PurchaseOrderPage() {
                     {labels.fields.termsAccepted}
                   </span>
                 </label>
-                {errors.termsAccepted && <p className="text-rose-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.termsAccepted.message}</p>}
+                {errors.termsAccepted && <p className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.termsAccepted.message}</p>}
 
                 <FormDataNotice className="text-slate-300" />
                 <button
@@ -288,7 +288,7 @@ function Field({ label, name, placeholder, type = 'text', register, error }: Fie
       register={register}
       error={error}
       labelClassName="mb-2 block text-xs sm:text-sm font-semibold leading-5 text-slate-100"
-      inputClassName="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-sm sm:text-base font-normal tracking-normal leading-6 text-white outline-none transition-all duration-200 placeholder:text-slate-400 focus:border-emerald-400 focus:ring-4 focus:ring-emerald-600/30"
+      inputClassName="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-base font-normal tracking-normal leading-6 text-white outline-none transition-all duration-200 placeholder:text-slate-400 focus:border-emerald-400 focus:ring-4 focus:ring-emerald-600/30"
       errorClassName="mt-2 text-xs sm:text-sm font-normal tracking-normal leading-5 text-rose-300"
     />
   )

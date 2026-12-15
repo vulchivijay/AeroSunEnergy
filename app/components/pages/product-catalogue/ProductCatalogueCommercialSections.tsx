@@ -22,7 +22,7 @@ function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
+        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
       )}
     </div>
   )
@@ -83,7 +83,7 @@ export function ProductCatalogueCommercialSections({ t }: { t: Translations }) {
               </ol>
             </DetailCard>
           </div>
-          <p className="mt-5 border-l-2 border-amber-500 pl-4 italic text-teal-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-l-2 border-amber-500 pl-4 italic text-teal-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.commercial.tagline}
           </p>
         </div>
@@ -107,15 +107,15 @@ export function ProductCatalogueCommercialSections({ t }: { t: Translations }) {
             </DetailCard>
             <DetailCard title={c.agricultural.benefitsLabel}><BulletList items={c.agricultural.benefits} /></DetailCard>
             <DetailCard title={c.agricultural.considerationsLabel}>
-              <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {c.agricultural.considerations}
               </p>
-              <p className="mt-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {c.agricultural.subsidyNote}
               </p>
             </DetailCard>
           </div>
-          <p className="mt-5 border-l-4 border-cyan-600 pl-4 italic text-sky-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-l-4 border-cyan-600 pl-4 italic text-sky-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.agricultural.tagline}
           </p>
         </div>

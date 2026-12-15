@@ -41,7 +41,7 @@ function renderBlocks(blocks: DocumentaryBlock[]) {
 
     if (block.type === 'paragraph') {
       return (
-        <p key={`paragraph-${index}`} className="mt-4 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p key={`paragraph-${index}`} className="mt-4 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {block.text}
         </p>
       )
@@ -126,7 +126,7 @@ export default async function SaveEarthPage() {
             <p className="mt-4 max-w-2xl text-amber-100 text-lg font-semibold tracking-normal leading-snug">
               {content.subtitle}
             </p>
-            <p className="mt-6 max-w-xl text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-6 max-w-xl text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {content.tagline}
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
@@ -191,7 +191,7 @@ export default async function SaveEarthPage() {
               <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
                 {content.navigateGuide}
               </p>
-              <p className="mt-1 text-slate-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contentsTitle}</p>
+              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contentsTitle}</p>
             </div>
             <ol className="max-h-[calc(100vh-12rem)] space-y-1 overflow-y-auto p-3">
               {content.documentarySections.map((section, index) => (
@@ -209,7 +209,7 @@ export default async function SaveEarthPage() {
               ))}
             </ol>
           </nav>
-          <p className="mt-4 hidden px-2 text-slate-500 lg:block text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-4 hidden px-2 text-slate-500 lg:block text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.guideDescription}
           </p>
         </aside>

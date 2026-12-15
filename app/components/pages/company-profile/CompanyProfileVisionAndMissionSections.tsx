@@ -27,7 +27,7 @@ function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-4 ${inverse ? "text-emerald-100/90" : "text-slate-600"} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}
+          className={`mt-4 ${inverse ? "text-emerald-100/90" : "text-slate-600"} text-base font-normal tracking-normal leading-6 sm:leading-7`}
         >
           {description}
         </p>
@@ -68,7 +68,7 @@ export function CompanyProfileVisionAndMissionSections({ t }: { t: Translations 
             eyebrow={cp.section2Eyebrow}
             title={cp.section2Title}
           />
-          <p className="max-w-4xl border-l-4 border-amber-600 bg-white p-6 text-slate-700 shadow-[0_12px_40px_-32px_rgba(23,60,50,0.55)] sm:p-8 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="max-w-4xl border-l-4 border-amber-600 bg-white p-6 text-slate-700 shadow-[0_12px_40px_-32px_rgba(23,60,50,0.55)] sm:p-8 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {cp.section2Text}
           </p>
         </div>

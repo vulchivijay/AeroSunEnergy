@@ -42,7 +42,7 @@ export function SolarHeroSections({ t }: { t: Translations }) {
                 {solarPage.hero.title}
                 <span className="block text-amber-200">{solarPage.hero.titleAccent}</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-white/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-6 max-w-2xl text-white/75 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {solarPage.hero.subtitle}
               </p>
             </div>
@@ -57,8 +57,8 @@ export function SolarHeroSections({ t }: { t: Translations }) {
             {solarPage.hero.options.map(({ name, detail }, index) => (
               <div key={name} className="flex flex-col justify-center px-2 py-2 sm:px-5 sm:first:pl-0">
                 <span className="font-mono text-sm text-amber-200 tabular-nums">0{index + 1}</span>
-                <p className="mt-1 text-white text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{name}</p>
-                <p className="mt-1 text-white/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{detail}</p>
+                <p className="mt-1 text-white text-base font-normal tracking-normal leading-6 sm:leading-7">{name}</p>
+                <p className="mt-1 text-white/75 text-base font-normal tracking-normal leading-6 sm:leading-7">{detail}</p>
               </div>
                   ))}
           </div>

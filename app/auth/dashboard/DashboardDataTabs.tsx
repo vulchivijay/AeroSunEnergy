@@ -285,8 +285,8 @@ export default function DashboardDataTabs() {
           </div>
         ) : !activeCollection ? (
           <div className="mt-6 rounded-xl border border-dashed border-slate-300 bg-slate-50 px-5 py-12 text-center">
-            <p className="text-slate-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">No collections found</p>
-            <p className="mt-1 text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">Database collections will appear here when available.</p>
+            <p className="text-slate-800 text-base font-normal tracking-normal leading-6 sm:leading-7">No collections found</p>
+            <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">Database collections will appear here when available.</p>
           </div>
         ) : data?.rows.length ? (
           <DashboardRecordsTable
@@ -337,8 +337,8 @@ export default function DashboardDataTabs() {
           />
         ) : (
           <div className="mt-6 rounded-xl border border-dashed border-slate-300 bg-slate-50 px-5 py-12 text-center">
-            <p className="text-slate-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">No records found</p>
-            <p className="mt-1 text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">Records in this collection will appear here.</p>
+            <p className="text-slate-800 text-base font-normal tracking-normal leading-6 sm:leading-7">No records found</p>
+            <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">Records in this collection will appear here.</p>
           </div>
         )}
       </div>

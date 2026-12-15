@@ -41,7 +41,7 @@ export default async function ProjectsPage() {
                 {labels.heroTitle}
                 <span className="mt-1 block text-emerald-800">{labels.heroTitleAccent}</span>
               </h1>
-              <p className="mt-5 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-5 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {labels.heroDescription}
               </p>
               <Link
@@ -109,7 +109,7 @@ export default async function ProjectsPage() {
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
               <div>
                 <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.approach}</p>
-                <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.approachDescription}</p>
+                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.approachDescription}</p>
               </div>
             </div>
             <div className="mt-6 grid gap-3 border-t border-slate-200 pt-5 sm:grid-cols-2">
@@ -139,7 +139,7 @@ export default async function ProjectsPage() {
                         <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700" aria-hidden="true" />
                       </div>
                       <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{project.title}</h3>
-                      <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{project.description}</p>
+                      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{project.description}</p>
                       <ul className="mt-3 flex flex-wrap gap-2">
                         {project.outcomes.map((outcome) => (
                           <li key={outcome} className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 tracking-normal">{outcome}</li>
@@ -155,7 +155,7 @@ export default async function ProjectsPage() {
 
           <ProjectStatusFilter content={projectsPage} projects={projectCategoriesData} />
 
-          <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {labels.contactPrompt}{' '}
             <a href="/contact#contact-form-title" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactEnquiryLink}</a>
             {' '}{labels.or}{' '}<a href="/services" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactServicesLink}</a>.
@@ -166,7 +166,7 @@ export default async function ProjectsPage() {
           <nav aria-label={labels.sectionsLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
             <div className="border-b border-slate-200 px-5 py-4">
               <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.findTopic}</p>
-              <p className="mt-1 text-slate-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.projectOverview}</p>
+              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.projectOverview}</p>
             </div>
             <ol className="space-y-1 p-3">
               {[
@@ -191,7 +191,7 @@ export default async function ProjectsPage() {
           </section>
           <section className="rounded-xl border border-emerald-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
             <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/75 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.startConversation}</p>
-            <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.startConversationDescription}</p>
+            <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.startConversationDescription}</p>
             <a href="/contact#contact-form-title" className="mt-4 inline-flex rounded-full bg-[#101c32] px-4 py-2.5 text-base font-bold text-white transition hover:bg-emerald-900 tracking-normal">{labels.requestConsultation}</a>
           </section>
         </aside>

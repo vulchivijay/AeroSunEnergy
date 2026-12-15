@@ -55,7 +55,7 @@ export default function NinetyDayTrackerPage() {
               {trackerPage.hero.planTitle}
             </p>
 
-            <p className="mt-8 max-w-2xl text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-8 max-w-2xl text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {trackerPage.hero.description}
             </p>
 
@@ -219,14 +219,14 @@ export default function NinetyDayTrackerPage() {
           <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">
             {trackerPage.recommendation.eyebrow}
           </p>
-          <p className="mt-5 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {trackerPage.recommendation.description}
           </p>
           <div className="mt-6 rounded-xl border border-[#ed7357]/40 bg-[#ed7357]/10 p-5">
             <p className="uppercase text-rose-800 text-xs font-semibold tracking-wide leading-5">
               {trackerPage.recommendation.personalEyebrow}
             </p>
-            <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {trackerPage.recommendation.personalDescription}
             </p>
           </div>

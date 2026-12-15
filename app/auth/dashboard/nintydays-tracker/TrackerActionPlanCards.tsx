@@ -81,10 +81,10 @@ export function TrackerPhaseCards({
             </ul>
             {"target" in phase && (
               <div className="mt-5 rounded-xl border border-[#e5b997] bg-[#f7e3d3] p-4">
-                <p className="text-[#723f3d] text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="text-[#723f3d] text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {phase.target}
                 </p>
-                <p className="mt-1 text-[#784f4a] text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-1 text-[#784f4a] text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {phase.note}
                 </p>
               </div>
@@ -94,7 +94,7 @@ export function TrackerPhaseCards({
                 <p className="uppercase text-[#356c68] text-xs font-semibold tracking-wide leading-5">
                   {expectedResultLabel}
                 </p>
-                <p className="mt-1 text-[#293e4b] text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-1 text-[#293e4b] text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {phase.outcome}
                 </p>
               </div>

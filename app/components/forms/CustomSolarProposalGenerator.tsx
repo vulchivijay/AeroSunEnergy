@@ -107,7 +107,7 @@ export function CustomSolarProposalGenerator({
         >
           {content.title}
         </h2>
-        <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {content.description}
         </p>
       </header>

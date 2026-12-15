@@ -16,7 +16,7 @@ function SubsidyCard({
     <div className="border-t border-emerald-200 py-5">
       <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{label}</p>
       <div className="mt-3 text-3xl font-bold tracking-tight text-slate-900">{value}</div>
-      <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{note}</p>
+      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{note}</p>
     </div>
   )
 }
@@ -61,8 +61,8 @@ export function SolarSubsidySections({ t }: { t: Translations }) {
           <div className="mb-8 max-w-3xl">
             <SectionEyebrow>{solarPage.subsidy.eyebrow}</SectionEyebrow>
             <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{solarPage.subsidy.title}</h2>
-            <p className="mt-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{solarPage.subsidy.description}</p>
-            <p className="mt-4 rounded-xl border border-slate-200 bg-[#eaf2e9] px-4 py-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{t.subsidyNotice}</p>
+            <p className="mt-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{solarPage.subsidy.description}</p>
+            <p className="mt-4 rounded-xl border border-slate-200 bg-[#eaf2e9] px-4 py-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{t.subsidyNotice}</p>
           </div>
 
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">

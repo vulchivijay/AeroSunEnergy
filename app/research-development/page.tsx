@@ -51,7 +51,7 @@ export default function ResearchDevelopmentPage() {
             <h1 className="mt-4 max-w-3xl text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
               {sourceSubtitle?.text ?? copy.text[2]}
             </h1>
-            <p className="mt-7 max-w-2xl text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-7 max-w-2xl text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {copy.text[3]}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -81,7 +81,7 @@ export default function ResearchDevelopmentPage() {
               <p className="mt-4 text-white text-lg font-semibold tracking-normal leading-snug">
                 {copy.text[7]}
               </p>
-              <p className="mt-4 text-emerald-50/80 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-4 text-emerald-50/80 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {copy.text[8]}
               </p>
               <div className="mt-7 grid grid-cols-3 gap-2 border-t border-slate-700 pt-5">
@@ -93,7 +93,7 @@ export default function ResearchDevelopmentPage() {
                     <span className="font-mono text-xs text-lime-200/70 tabular-nums">
                       0{index + 1}
                     </span>
-                    <p className="mt-1 text-white text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item}</p>
+                    <p className="mt-1 text-white text-base font-normal tracking-normal leading-6 sm:leading-7">{item}</p>
                   </div>
                 ))}
               </div>

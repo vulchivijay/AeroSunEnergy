@@ -53,8 +53,8 @@ export function DashboardCollectionSidebar({
       </nav>
       <div className="mt-5 rounded-xl border border-slate-200 bg-white/70 p-3">
         <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">Access level</p>
-        <p className="mt-1 capitalize text-slate-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{role}</p>
-        <p className="mt-1 text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p className="mt-1 capitalize text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{role}</p>
+        <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {role === "admin" ? "Full record management" : role === "operator" ? "Business record management" : "Read-only access"}
         </p>
       </div>

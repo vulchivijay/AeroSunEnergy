@@ -88,7 +88,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
           <h2 className="mt-4 max-w-[540px] border-l-[5px] border-amber-400 pl-4 font-serif text-[#fffaf1] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {t.home.recognitionHeader.title}
           </h2>
-          <p className="mt-3 max-w-[480px] pl-5 text-blue-50/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-3 max-w-[480px] pl-5 text-blue-50/90 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {t.home.recognitionHeader.description}
           </p>
         </div>
@@ -135,7 +135,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
                 {item.title}
               </h3>
               <span className="mt-2 h-[3px] w-12 bg-amber-400" aria-hidden="true" />
-              <p className="mt-2 max-w-lg text-blue-50/95 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-2 max-w-lg text-blue-50/95 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {item.text}
               </p>
             </article>
@@ -212,7 +212,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
               <span className="h-24 w-px shrink-0 bg-slate-200" aria-hidden="true" />
               <span className="min-w-0">
                 <span className="block uppercase text-slate-600 text-xs font-bold tracking-wide leading-5">{content.officeLabel}</span>
-                <span className="mt-1 block text-sm sm:text-base leading-6 text-slate-800">{footer.address}</span>
+                <span className="mt-1 block text-base leading-6 text-slate-800">{footer.address}</span>
                 <span className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-violet-700 tracking-normal">
                   {content.mapCta}<ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </span>
@@ -240,14 +240,14 @@ function CompanyTrustSection({ t }: { t: Translations }) {
                 <span className="h-12 w-px shrink-0 bg-slate-200" aria-hidden="true" />
                 <span className="min-w-0">
                   <span className="block uppercase text-slate-600 text-xs font-bold tracking-wide leading-5">{content.emailLabel}</span>
-                  <span className="mt-1 block break-all text-sm sm:text-base font-bold text-slate-900">{footer.email}</span>
+                  <span className="mt-1 block break-all text-base font-bold text-slate-900">{footer.email}</span>
                 </span>
               </div>
             </div>
           </div>
 
           <div className="rounded-[1.5rem] border border-white/80 bg-white/75 p-5 text-slate-800 shadow-[0_18px_38px_-24px_rgba(30,41,59,0.42)] backdrop-blur-md sm:p-6">
-            <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {content.residentialServiceDescription}
             </p>
             <div className="mt-5 grid grid-cols-2 gap-3 min-[1100px]:grid-cols-4">

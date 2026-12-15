@@ -51,7 +51,7 @@ export function WindEnergyOverviewSections({ t }: { t: Translations }) {
                   <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-lg font-bold text-emerald-300 tracking-normal">
                     {index + 1}
                   </div>
-                  <p className="text-slate-100 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item}</p>
+                  <p className="text-slate-100 text-base font-normal tracking-normal leading-6 sm:leading-7">{item}</p>
                 </div>
               ))}
             </div>

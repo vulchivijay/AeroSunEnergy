@@ -26,7 +26,7 @@ async function ConsumerRegistrationProcess() {
         <h3 id="consumer-registration-title" className="mt-2 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
           <span className="text-sky-700">{process.titleAccent}</span>{' '}{process.title}
         </h3>
-        <p className="mx-auto mt-2 max-w-3xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{process.description}</p>
+        <p className="mx-auto mt-2 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{process.description}</p>
       </header>
 
       <ol className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
@@ -48,7 +48,7 @@ async function ConsumerRegistrationProcess() {
                 </span>
               </div>
               <h4 className="mt-4 text-slate-950 text-lg font-semibold tracking-normal leading-snug">{step.title}</h4>
-              <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
+              <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
               {step.url && (
                 <a
                   className="mt-3 inline-flex font-semibold text-sky-800 underline decoration-sky-300 underline-offset-4 hover:text-sky-950 tracking-normal"
@@ -74,9 +74,9 @@ async function ConsumerRegistrationProcess() {
             <div className="mt-4 grid gap-3 sm:grid-cols-3">
               {eligibility.subsidyBreakdown.slice(0, 3).map((item) => (
                 <article key={item.title} className="text-center">
-                  <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.title}</p>
+                  <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.title}</p>
                   <p className="mt-1 text-lg sm:text-xl text-sky-700 font-semibold tracking-normal leading-snug tabular-nums"><DigitalNumber value={item.value} /></p>
-                  <p className="mt-1 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.note}</p>
+                  <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.note}</p>
                 </article>
               ))}
             </div>
@@ -85,18 +85,18 @@ async function ConsumerRegistrationProcess() {
             <h4 className="text-slate-950 text-lg font-semibold tracking-normal leading-snug">
               {benefits.communityTitle} <span className="text-sky-700">{benefits.communityAccent}</span>
             </h4>
-            <p className="text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{benefits.communitySubtitle}</p>
+            <p className="text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{benefits.communitySubtitle}</p>
             {eligibility.subsidyBreakdown.slice(3, 4).map((item) => (
               <article key={item.title} className="mt-4">
-                <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.title}</p>
+                <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.title}</p>
                 <p className="mt-1 text-lg sm:text-xl text-sky-700 font-semibold tracking-normal leading-snug tabular-nums"><DigitalNumber value={item.value} /></p>
-                <p className="mx-auto mt-2 max-w-xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{benefits.communityDetails}</p>
+                <p className="mx-auto mt-2 max-w-xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{benefits.communityDetails}</p>
               </article>
             ))}
           </div>
         </div>
 
-        <p className="mt-6 text-center text-slate-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p className="mt-6 text-center text-slate-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {benefits.specialStatesNote}
         </p>
         <div className="mt-5">
@@ -138,7 +138,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
               <>
                 <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.glanceTitle}</p>
-                <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {labels.glanceDescription}
                 </p>
               </>
@@ -162,7 +162,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                     <span className="font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums"><DigitalNumber value={String(index + 1).padStart(2, '0')} /></span>
                     <>
                       <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{item.title}</h3>
-                      <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
+                      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
                     </>
                   </div>
                 </div>
@@ -176,14 +176,14 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="01" /></span>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.subsidyTitle}</h2>
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.subsidyDescription}</p>
-                  <p className="mt-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-emerald-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{t.subsidyNotice}</p>
+                  <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.subsidyDescription}</p>
+                  <p className="mt-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-emerald-950 text-base font-normal tracking-normal leading-6 sm:leading-7">{t.subsidyNotice}</p>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {page.subsidyBreakdown.map((item) => (
                       <div key={item.title} className="rounded-xl bg-[#f4f8fc] p-4">
                         <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{item.title}</p>
                         <p className="mt-2 text-lg sm:text-xl text-slate-950 font-semibold tracking-normal leading-snug tabular-nums"><DigitalNumber value={item.value} /></p>
-                        <p className="mt-1 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.note}</p>
+                        <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.note}</p>
                       </div>
                           ))}
                   </div>
@@ -201,7 +201,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                     {page.schemeOverviewCards.map((card) => (
                       <div key={card.title} className="rounded-xl bg-[#f4f8fc] p-4">
                         <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{card.title}</h3>
-                        <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{card.detail}</p>
+                        <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{card.detail}</p>
                       </div>
                           ))}
                   </div>
@@ -211,7 +211,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                       <div key={item.title} className="rounded-xl border border-slate-200 bg-sky-50/70 p-4">
                         <span className="font-mono text-xs font-bold text-sky-800 tracking-normal tabular-nums"><DigitalNumber value={`0${index + 1}`} /></span>
                         <h4 className="mt-2 text-slate-900 text-lg font-semibold tracking-normal leading-snug">{item.title}</h4>
-                        <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
+                        <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
                       </div>
                           ))}
                   </div>
@@ -267,7 +267,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
             </section>
           </div>
 
-          <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {labels.contactPrompt}{' '}
             <Link href="/contact" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactLink}</Link>
             {' '}{labels.or}{' '}<Link href="/solar-energy" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.solutionsLink}</Link>.
@@ -278,7 +278,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
           <nav aria-label={labels.sectionsLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
             <div className="border-b border-slate-200 px-5 py-4">
               <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.findTopic}</p>
-              <p className="mt-1 text-slate-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.guideTitle}</p>
+              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.guideTitle}</p>
             </div>
             <ol className="space-y-1 p-3">
               {[
@@ -300,7 +300,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
 
           <section className="rounded-xl bg-gradient-to-br from-[#f1f2f6] to-white p-5">
             <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.important}</p>
-            <p className="mt-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.importantDescription}</p>
+            <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.importantDescription}</p>
             <a href="https://pmsuryaghar.gov.in/" target="_blank" rel="noreferrer" className="mt-4 inline-flex text-base font-bold text-emerald-800 underline decoration-emerald-300/50 underline-offset-4 hover:text-emerald-950 tracking-normal">{labels.portalLink}</a>
           </section>
         </aside>

@@ -50,7 +50,7 @@ export function SolarComparisonAndMeasurementSections({ t }: { t: Translations }
               <div className="mt-5 rounded-xl border border-amber-400/20 bg-amber-500/10 p-4">
                 <p className="uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">{comparisonMeta.recommendedFocus}</p>
                 <h3 className="mt-2 text-white text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{comparisonMeta.focusTitle}</h3>
-                <p className="mt-2 text-slate-200 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-2 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {comparisonMeta.recommendationDescription}
                 </p>
               </div>
@@ -67,32 +67,32 @@ export function SolarComparisonAndMeasurementSections({ t }: { t: Translations }
 
           <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
             <div className="rounded-xl border border-slate-200 bg-white p-6">
-              <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {measurement.introductionBefore} <span className="font-bold text-slate-900 tracking-normal">{measurement.unitLabel}</span>{measurement.introductionAfter}
               </p>
 
               <div className="mt-6 space-y-5">
                 <div className="rounded-xl border border-slate-200 bg-[#eaf2e9] p-4">
                   <p className="uppercase text-[#14785e] text-xs font-semibold tracking-wide leading-5">{measurement.consumptionTitle}</p>
-                  <p className="mt-2 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {measurement.consumptionDescription}
                   </p>
                 </div>
 
                 <div className="rounded-xl border border-sky-200 bg-sky-50 p-4">
                   <p className="uppercase text-sky-700 text-xs font-semibold tracking-wide leading-5">{measurement.generationTitle}</p>
-                  <p className="mt-2 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {measurement.generationDescription}<br />
                     <span className="font-bold text-slate-900 tracking-normal">{measurement.generationFormula}</span>
                   </p>
-                  <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {measurement.generationExample}
                   </p>
                 </div>
 
                 <div className="rounded-xl border border-slate-200 bg-[#f7fbf8] p-4">
                   <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{measurement.gridTitle}</p>
-                  <p className="mt-2 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {measurement.gridDescription}
                   </p>
                 </div>
@@ -114,7 +114,7 @@ export function SolarComparisonAndMeasurementSections({ t }: { t: Translations }
 
               <div className="rounded-xl border border-amber-200 bg-amber-50 p-5">
                 <p className="uppercase text-amber-700 text-xs font-semibold tracking-wide leading-5">{measurement.keyPointLabel}</p>
-                <p className="mt-2 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {measurement.keyPoint}
                 </p>
               </div>

@@ -56,7 +56,7 @@ export default async function ServicesPage() {
               <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
                 {labels.title}
               </h1>
-              <p className="mt-6 max-w-2xl text-white/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="mt-6 max-w-2xl text-white/75 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {labels.description}
               </p>
             </div>
@@ -91,7 +91,7 @@ export default async function ServicesPage() {
               <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.serviceStructure}</p>
               <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.serviceStructureTitle}</h2>
             </div>
-            <p className="max-w-sm text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.completeSolutionsDescription}</p>
+            <p className="max-w-sm text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.completeSolutionsDescription}</p>
           </div>
 
           <div className="grid gap-4 lg:grid-cols-2">
@@ -109,7 +109,7 @@ export default async function ServicesPage() {
                       <Icon className="h-5 w-5" strokeWidth={1.8} aria-hidden="true" />
                     </span>
                   </div>
-                  <p className="mt-4 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{service.description}</p>
+                  <p className="mt-4 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{service.description}</p>
                   <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
                     {service.points.map((point) => (
                       <li key={point} className="flex items-start gap-2.5 rounded-xl bg-slate-50 px-3 py-2.5 text-sm leading-5 text-slate-700">
@@ -143,7 +143,7 @@ export default async function ServicesPage() {
                     </span>
                     <div>
                       <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{item.title}</h3>
-                      <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{item.text}</p>
+                      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.text}</p>
                     </div>
                   </article>
                 )
@@ -170,7 +170,7 @@ export default async function ServicesPage() {
                   <p className="mt-2 uppercase text-sky-100/80 text-xs font-semibold tracking-wide leading-5">{pkg.customers}</p>
                   <ul className="mt-5 grid gap-2 sm:grid-cols-2">
                     {pkg.services.map((service) => (
-                      <li key={service} className="flex items-start gap-2 text-sm leading-6 text-white/80">
+                      <li key={service} className="flex items-start gap-2 text-base leading-6 text-white/80">
                         <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-300" aria-hidden="true" />
                         {service}
                       </li>
@@ -197,7 +197,7 @@ export default async function ServicesPage() {
                     </span>
                     <div>
                       <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{phase.label}</p>
-                      <p className="mt-1 text-slate-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{phase.description}</p>
+                      <p className="mt-1 text-slate-800 text-base font-normal tracking-normal leading-6 sm:leading-7">{phase.description}</p>
                     </div>
                   </div>
                 ))}
@@ -236,7 +236,7 @@ export default async function ServicesPage() {
             <div className="max-w-3xl">
               <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.completeSolutions}</p>
               <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.completeSolutionsTitle}</h2>
-              <p className="mt-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.completeSolutionsDescription}</p>
+              <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.completeSolutionsDescription}</p>
             </div>
             <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 w-fit rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
               {labels.endToEndSupport}
@@ -250,7 +250,7 @@ export default async function ServicesPage() {
                 <div className="p-5 sm:p-6">
                   <p className="font-mono text-[#137c63] tabular-nums text-xs font-semibold tracking-wide leading-5">0{index + 1} / {labels.ourServices}</p>
                   <h3 className="mt-3 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{service.title}</h3>
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{service.description}</p>
+                  <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{service.description}</p>
                   <ul className="mt-5 space-y-2">
                     {service.bullets.map((bullet) => (
                       <li key={bullet} className="flex items-start gap-2 text-sm leading-5 text-slate-700">
@@ -271,7 +271,7 @@ export default async function ServicesPage() {
           <div className="mb-8 max-w-3xl">
             <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-sky-50 px-4 py-2 uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{labels.systemTypes}</p>
             <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.systemTypesTitle}</h2>
-            <p className="mt-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.systemTypesDescription}</p>
+            <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.systemTypesDescription}</p>
           </div>
 
           <div className="grid gap-4 xl:grid-cols-3">
@@ -282,7 +282,7 @@ export default async function ServicesPage() {
                   <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full bg-white/80 px-3 py-1 uppercase text-slate-700 text-xs font-semibold tracking-wide leading-5">{system.badge}</span>
                 </div>
                 <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{system.type}</h3>
-                <p className="mt-3 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{system.description}</p>
+                <p className="mt-3 text-base font-normal tracking-normal leading-6 sm:leading-7">{system.description}</p>
                 <ul className="mt-5 space-y-2.5">
                   {system.benefits.map((benefit) => (
                     <li key={benefit} className="flex items-start gap-2 text-sm leading-5">
@@ -291,7 +291,7 @@ export default async function ServicesPage() {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-6 rounded-xl bg-white/75 px-4 py-3 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-6 rounded-xl bg-white/75 px-4 py-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   <span className="font-bold tracking-normal">{labels.bestFor}</span> {system.bestFor}
                 </p>
               </article>

@@ -60,7 +60,7 @@ export default function ProjectStatusFilter({
           <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {content.labels.statusOverview}
           </h2>
-          <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.labels.statusDescription}
           </p>
           <div className="mt-5 rounded-xl border border-slate-200 bg-white p-3">
@@ -97,7 +97,7 @@ export default function ProjectStatusFilter({
                       getStatusTabLabel(activeTab),
                     )}
                   </h3>
-                  <p className="mx-auto mt-2 max-w-lg text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mx-auto mt-2 max-w-lg text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {content.labels.emptyProjectsDescription}
                   </p>
                 </div>
@@ -124,7 +124,7 @@ export default function ProjectStatusFilter({
                         </h3>
                         <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700" aria-hidden="true" />
                       </div>
-                      <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                         {project.description}
                       </p>
                       <ul className="mt-4 hidden flex-wrap gap-2">

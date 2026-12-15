@@ -38,13 +38,13 @@ function ReferralProgramSection({
               {landing.titlePrefix}
               <span className="block text-[#087a61]">{landing.titleHighlight}</span>
             </h1>
-            <p className="mt-4 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-4 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {landing.description}
             </p>
           </div>
 
           <aside className="rounded-xl border border-slate-200 bg-white/75 p-5 shadow-sm sm:p-6">
-            <p className="rounded-xl border-l-2 border-amber-500 bg-[#fff3df] px-4 py-3 text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="rounded-xl border-l-2 border-amber-500 bg-[#fff3df] px-4 py-3 text-amber-950 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {landing.earningsNote}
             </p>
             <ul className="mt-4 grid gap-2 sm:grid-cols-3 lg:grid-cols-1">
@@ -81,7 +81,7 @@ function ReferralProgramSection({
             <h2 id="referral-program-title" className="mt-5 max-w-2xl text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
               {content.title}
             </h2>
-            <p className="mt-5 max-w-2xl text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-5 max-w-2xl text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {content.description}
             </p>
 
@@ -101,7 +101,7 @@ function ReferralProgramSection({
 
             <div className="mt-4 flex gap-3 rounded-xl bg-white/70 p-4">
               <Gift className="mt-0.5 h-5 w-5 shrink-0 text-amber-800" aria-hidden="true" />
-              <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 <span className="font-bold text-slate-950 tracking-normal">{content.rewardNoteTitle} </span>
                 {content.rewardNote}
               </p>
@@ -129,7 +129,7 @@ function ReferralProgramSection({
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <h3 className="mt-4 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{step.title}</h3>
-                <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
+                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
               </li>
           ))}
           </ol>
@@ -148,7 +148,7 @@ function ReferralProgramSection({
                 {landing.earningsTitle}
               </h2>
             </header>
-            <p className="max-w-3xl text-slate-600 lg:pb-1 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.earningsDescription}</p>
+            <p className="max-w-3xl text-slate-600 lg:pb-1 text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.earningsDescription}</p>
           </div>
 
           <div className="mt-8 grid gap-4 lg:grid-cols-2">
@@ -157,7 +157,7 @@ function ReferralProgramSection({
               <p className="mt-2 text-[#087a61] text-lg font-semibold tracking-normal leading-snug">
                 {landing.basicRate}<span className="ml-1 text-sm font-bold text-slate-500 tracking-normal">{landing.perKilowatt}</span>
               </p>
-              <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.basicDescription}</p>
+              <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.basicDescription}</p>
               <div className="mt-4 space-y-2">
                 {landing.rewardTiers.map((tier) => (
                   <div key={tier.systemSize} className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white/80 px-3 py-2.5 text-sm">
@@ -180,7 +180,7 @@ function ReferralProgramSection({
                   {landing.topRateBadge}
                 </span>
               </div>
-              <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.guidedDescription}</p>
+              <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.guidedDescription}</p>
               <ul className="mt-4 space-y-2 text-xs leading-5 text-slate-700 sm:text-sm">
                 {landing.guidanceTasks.map((task) => (
                   <li key={task} className="flex gap-2 rounded-xl bg-white/70 p-3">
@@ -189,7 +189,7 @@ function ReferralProgramSection({
                   </li>
               ))}
               </ul>
-              <p className="mt-3 text-emerald-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.guidedBonus}</p>
+              <p className="mt-3 text-emerald-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.guidedBonus}</p>
               <div className="mt-4 space-y-2">
                 {landing.rewardTiers.map((tier) => (
                   <div key={tier.systemSize} className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white/80 px-3 py-2.5 text-sm">
@@ -202,12 +202,12 @@ function ReferralProgramSection({
           </div>
 
           <aside className="mt-5 flex flex-col gap-3 rounded-xl border border-amber-300 bg-[#fff3df] p-5 text-amber-950 sm:flex-row sm:items-center">
-            <p className="text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="text-base font-normal tracking-normal leading-6 sm:leading-7">
               <strong className="tracking-normal">{landing.guidanceNoteTitle} </strong>
               {landing.guidanceNote}
             </p>
           </aside>
-          <p className="mt-4 border-l-2 border-amber-500 pl-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.termsNotice}</p>
+          <p className="mt-4 border-l-2 border-amber-500 pl-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.termsNotice}</p>
         </div>
       </section>
 
@@ -227,7 +227,7 @@ function ReferralProgramSection({
               </div>
           ))}
           </dl>
-          <p className="mt-8 text-center text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.trustNote}</p>
+          <p className="mt-8 text-center text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">{landing.trustNote}</p>
         </div>
       </section>
     </>

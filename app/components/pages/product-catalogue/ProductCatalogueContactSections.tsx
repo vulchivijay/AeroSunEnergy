@@ -14,14 +14,14 @@ export function ProductCatalogueContactSections({ t }: { t: Translations }) {
                 <div aria-hidden="true" className="absolute -bottom-16 -right-10 h-48 w-48 rounded-full border border-cyan-300/25" />
                 <p className="relative inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-white/[0.06] px-3 py-1.5 uppercase text-cyan-200 text-xs font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">10 / {c.contact.eyebrow}</p>
                 <h2 className="relative mt-5 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{c.contact.title}</h2>
-                <p className="relative mt-4 text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="relative mt-4 text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {c.contact.description}
                 </p>
                 <p className="relative mt-5 italic text-cyan-100 text-lg font-semibold tracking-normal leading-snug">{c.contact.tagline}</p>
               </div>
               <div className="space-y-5 p-7 sm:p-10">
                 <h3 className="text-[#112c2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{c.contact.company}</h3>
-                <p className="flex gap-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="flex gap-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   <MapPin className="mt-1 h-4 w-4 shrink-0 text-sky-700" aria-hidden="true" />
                   {c.contact.address}
                 </p>
@@ -46,7 +46,7 @@ export function ProductCatalogueContactSections({ t }: { t: Translations }) {
                 </Link>
               </div>
             </div>
-            <p className="border-t border-sky-900/10 bg-[#f7fafc] px-5 py-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="border-t border-sky-900/10 bg-[#f7fafc] px-5 py-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {c.disclaimer}
             </p>
           </div>

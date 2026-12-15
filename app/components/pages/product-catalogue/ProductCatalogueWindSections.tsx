@@ -23,7 +23,7 @@ function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
+        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
       )}
     </div>
   )
@@ -87,21 +87,21 @@ export function ProductCatalogueWindSections({ t }: { t: Translations }) {
           <div className="mt-5 bg-[#12283a] p-6 text-white sm:p-8">
             <p className="inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-white/[0.08] px-3 py-1.5 uppercase text-cyan-200 text-xs font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">{c.wind.projectLabel}</p>
             <h3 className="mt-3 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{c.wind.productName}</h3>
-            <p className="mt-2 text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{c.wind.configurationLabel}</p>
+            <p className="mt-2 text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{c.wind.configurationLabel}</p>
             <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {c.wind.configuration.map((item) => (
-                <p key={item} className="flex gap-3 text-slate-200 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p key={item} className="flex gap-3 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-cyan-300" aria-hidden="true" />
                   {item}
                 </p>
                     ))}
             </div>
-            <p className="mt-6 border-t border-white/15 pt-5 text-slate-200 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-6 border-t border-white/15 pt-5 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">
               <strong className="text-white">{c.wind.statusLabel}</strong>{' '}
               {c.wind.statusTemplate.replace('{status}', c.wind.status)}
             </p>
           </div>
-          <p className="mt-6 border-l-4 border-cyan-600 pl-4 italic text-sky-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-6 border-l-4 border-cyan-600 pl-4 italic text-sky-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.wind.tagline}
           </p>
         </div>
@@ -119,10 +119,10 @@ export function ProductCatalogueWindSections({ t }: { t: Translations }) {
             <DetailCard title={c.hybrid.applicationsLabel}><BulletList items={c.hybrid.applications} /></DetailCard>
             <DetailCard title={c.hybrid.benefitsLabel}><BulletList items={c.hybrid.benefits} /></DetailCard>
           </div>
-          <p className="mt-5 border-l-4 border-cyan-600 bg-sky-50 px-5 py-4 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-l-4 border-cyan-600 bg-sky-50 px-5 py-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.hybrid.caveat}
           </p>
-          <p className="mt-5 border-l-4 border-cyan-600 pl-4 italic text-sky-900 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-l-4 border-cyan-600 pl-4 italic text-sky-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.hybrid.tagline}
           </p>
         </div>

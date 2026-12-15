@@ -55,7 +55,7 @@ export function SolarCalculationResults({
           <p className="mt-3 text-sky-700 text-lg font-semibold tracking-normal leading-snug tabular-nums">
             <DigitalNumber value={formatSystemCapacity(calculation.recommendedKw, e.capacityUnit)} />
           </p>
-          <p className="mt-2 text-slate-500 tabular-nums text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-2 text-slate-500 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
             <DigitalNumber value={calculation.dailyGeneration} /> {calculatorText.averageDailyGeneration}
           </p>
         </article>
@@ -90,7 +90,7 @@ export function SolarCalculationResults({
                 {calculatorText.pricingBreakdown}
               </h2>
             </div>
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-700 bg-white/[0.06] px-3 py-1.5 text-slate-200 tabular-nums text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-700 bg-white/[0.06] px-3 py-1.5 text-slate-200 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
               <DigitalNumber value={formatSystemCapacity(calculation.recommendedKw, e.capacityUnit)} /> · {currentPropertyType}
             </p>
           </div>
@@ -117,7 +117,7 @@ export function SolarCalculationResults({
             />
           </div>
 
-          <p className="mt-4 border-t border-slate-700 pt-3 text-right text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-4 border-t border-slate-700 pt-3 text-right text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {calculatorText.taxesExtra}
           </p>
         </div>
@@ -187,11 +187,11 @@ export function SolarCalculationResults({
           </span>
         </div>
 
-        <p className="mt-3 text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p className="mt-3 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {calculatorText.epcGstAssumption}
         </p>
         {calculation.netMeteringWaived ? (
-          <p className="mt-2 text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-2 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {calculatorText.netMeteringWaiverNote}{' '}
             <a
               href="https://aperc.gov.in/admin/upload/ProceedingsonwaiverofApplicationfeeandMeterCosttoSRTSupto10kW.pdf"
@@ -203,7 +203,7 @@ export function SolarCalculationResults({
             </a>
           </p>
               ) : (
-                <p className="mt-2 text-amber-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-2 text-amber-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {calculation.netMeteringWaiverAvailable
                     ? calculatorText.netMeteringPotentialWaiverNote
                     : calculatorText.netMeteringVariesNote}{' '}
@@ -234,7 +234,7 @@ export function SolarCalculationResults({
         {calculatorText.quoteCta}
         <span aria-hidden="true">→</span>
       </button>
-      <p className="mt-4 text-center text-slate-500 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+      <p className="mt-4 text-center text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
         {calculatorText.assumptions}
       </p>
     </div>

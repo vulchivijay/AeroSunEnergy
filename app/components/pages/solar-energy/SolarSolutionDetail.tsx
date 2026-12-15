@@ -253,7 +253,7 @@ export function SolarSolutionDetail({
                 <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
                   {content.title}
                 </h1>
-                <p className="mt-6 max-w-3xl text-white/80 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="mt-6 max-w-3xl text-white/80 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {content.subtitle}
                 </p>
               </div>
@@ -394,7 +394,7 @@ export function SolarSolutionDetail({
                   <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
                     {content.sectionTitle}
                   </h2>
-                  <p className="mt-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {content.description}
                   </p>
                 </div>
@@ -408,7 +408,7 @@ export function SolarSolutionDetail({
                       <span className={`flex h-9 w-9 shrink-0 items-center justify-center ${theme.benefitIcon}`}>
                         <Check className="h-5 w-5" strokeWidth={2.2} aria-hidden="true" />
                       </span>
-                      <span className="text-slate-700 text-sm sm:text-base leading-6 sm:leading-7">
+                      <span className="text-slate-700 text-base leading-6 sm:leading-7">
                         {benefit}
                       </span>
                     </li>
@@ -426,7 +426,7 @@ export function SolarSolutionDetail({
                   <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
                     {labels.applicationsHeading}
                   </h2>
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-600 text-base leading-6 sm:leading-7">
                     {labels.applicationsDescription}
                   </p>
                 </div>
@@ -436,7 +436,7 @@ export function SolarSolutionDetail({
                       <span aria-hidden="true" className={`flex h-9 w-9 shrink-0 items-center justify-center font-mono text-xs font-bold tabular-nums ${theme.applicationMarker}`}>
                         {String(index + 1).padStart(2, '0')}
                       </span>
-                      <span className={`pt-1 text-sm sm:text-base leading-6 sm:leading-7 ${theme.applicationText}`}>
+                      <span className={`pt-1 text-base leading-6 sm:leading-7 ${theme.applicationText}`}>
                         {application}
                       </span>
                     </li>
@@ -454,7 +454,7 @@ export function SolarSolutionDetail({
                   <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
                     {labels.planningHeading}
                   </h2>
-                  <p className="mt-3 text-slate-600 text-sm sm:text-base leading-6 sm:leading-7">
+                  <p className="mt-3 text-slate-600 text-base leading-6 sm:leading-7">
                     {labels.planningDescription}
                   </p>
                 </div>
@@ -464,7 +464,7 @@ export function SolarSolutionDetail({
                       <span className={`flex h-10 w-10 shrink-0 items-center justify-center font-mono text-sm font-bold tabular-nums ${theme.planningMarker}`}>
                         {String(index + 1).padStart(2, '0')}
                       </span>
-                      <span className="pt-1 text-slate-700 text-sm sm:text-base leading-6 sm:leading-7">
+                      <span className="pt-1 text-slate-700 text-base leading-6 sm:leading-7">
                         {point}
                       </span>
                     </li>

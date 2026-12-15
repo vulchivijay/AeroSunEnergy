@@ -21,7 +21,7 @@ export function ContentInfoPanel({
         </div>
         <h3 className={` ${titleClassName} text-xl sm:text-2xl font-semibold !tracking-tight leading-snug`}>{title}</h3>
       </div>
-      <ul className="mt-4 space-y-3 text-sm sm:text-base leading-6 sm:leading-7 text-slate-600">
+      <ul className="mt-4 space-y-3 text-base leading-6 sm:leading-7 text-slate-600">
         {content.map((item) => (
           <li key={item} className="flex items-start gap-3">
             <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-current" />

@@ -27,7 +27,7 @@ function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-4 ${inverse ? "text-indigo-100/90" : " text-slate-600 "} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}
+          className={`mt-4 ${inverse ? "text-indigo-100/90" : " text-slate-600 "} text-base font-normal tracking-normal leading-6 sm:leading-7`}
         >
           {description}
         </p>
@@ -78,7 +78,7 @@ export function CompanyProfilePartnershipAndFutureSections({ t }: { t: Translati
                 <span className="font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {priority}
                 </p>
               </div>

@@ -23,7 +23,7 @@ function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
+        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
       )}
     </div>
   )
@@ -78,7 +78,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
           <p className="mt-5 uppercase text-cyan-100/80 text-xs font-semibold tracking-[0.2em] leading-5">
             {c.hero.tagline}
           </p>
-          <p className="mt-6 max-w-3xl text-slate-300 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-6 max-w-3xl text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.hero.description}
           </p>
           <a
@@ -96,7 +96,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
                       <div key={label} className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/[0.06] p-5 backdrop-blur-sm">
                         <Icon className="h-5 w-5 text-cyan-300" aria-hidden="true" />
                         <p className="mt-4 uppercase text-cyan-200 text-xs font-semibold tracking-[0.16em] leading-5">{label}</p>
-                        <p className="mt-1 text-slate-200 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>
+                        <p className="mt-1 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>
                       </div>
                     )
                   })}
@@ -122,12 +122,12 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             </DetailCard>
             <DetailCard title={c.residential.benefitsLabel}><BulletList items={c.residential.benefits} /></DetailCard>
             <DetailCard title={c.residential.customisationLabel}>
-              <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+              <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {c.residential.customisation}
               </p>
             </DetailCard>
           </div>
-          <p className="mt-5 border-l-2 border-amber-500 pl-4 italic text-teal-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="mt-5 border-l-2 border-amber-500 pl-4 italic text-teal-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.residential.tagline}
           </p>
         </div>

@@ -63,7 +63,7 @@ export function SolarCalculatorControls({
       <h2 className="max-w-sm text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
         {e.savingsTitle} <span className="text-emerald-400">{e.savingsTitleAccent}</span>
       </h2>
-      <p className="mt-3 max-w-sm text-emerald-100/80 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+      <p className="mt-3 max-w-sm text-emerald-100/80 text-base font-normal tracking-normal leading-6 sm:leading-7">
         {e.savingsDescription}
       </p>
 
@@ -174,7 +174,7 @@ export function SolarCalculatorControls({
                 </div>
               )}
 
-        <p className="mt-4 text-emerald-100/75 tabular-nums text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p className="mt-4 text-emerald-100/75 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
           {e.estimatedMonthlyUsage}: <DigitalNumber value={calculation.monthlyUnits.toLocaleString('en-IN')} /> {e.unitsSuffix}
         </p>
 
@@ -188,7 +188,7 @@ export function SolarCalculatorControls({
           <p
             className={` ${
                     selectedPropertyIndex === 0 ? 'text-emerald-80' : ' text-emerald-100/90 '
-                  } text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}
+                  } text-base font-normal tracking-normal leading-6 sm:leading-7`}
           >
             {selectedPropertyIndex === 0
                     ? calculatorText.residentialSubsidyNote

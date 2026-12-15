@@ -32,7 +32,7 @@ export default function ProjectEvidenceSection({
               {content.title}
             </h2>
           </div>
-          <p className="max-w-3xl text-black text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7 lg:pb-1">
+          <p className="max-w-3xl text-black text-base font-normal tracking-normal leading-6 sm:leading-7 lg:pb-1">
             {content.description}
           </p>
         </div>
@@ -51,7 +51,7 @@ export default function ProjectEvidenceSection({
         ) : null}
 
         <div className="mt-5 flex flex-col gap-4 rounded-xl border border-amber-300 bg-amber-50/80 p-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-3xl text-amber-950 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="max-w-3xl text-amber-950 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {reviewUnavailable ? content.unavailable : content.note}
           </p>
           <Link

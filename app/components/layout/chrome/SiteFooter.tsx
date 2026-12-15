@@ -119,7 +119,7 @@ export default function Footer() {
             <h2 className="mt-5 text-slate-200 text-3xl sm:text-4xl font-semibold leading-snug">
               {footer.heroTitle}
             </h2>
-            <p className="mt-5 max-w-2xl text-slate-100 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-5 max-w-2xl text-slate-100 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {footer.heroDescription}
             </p>
             <Link
@@ -157,8 +157,8 @@ export default function Footer() {
             <Logo />
           </div>
           <h2 id="footer-brand" className="mt-6 hidden text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{t.navbar.brandName}</h2>
-          <p className="mt-1 text-[#F5C76A] hidden text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">&ldquo;{t.navbar.brandTagline}&rdquo;</p>
-          <p className="mt-4 max-w-sm text-white/75 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{footer.brandDesc}</p>
+          <p className="mt-1 text-[#F5C76A] hidden text-base font-normal tracking-normal leading-6 sm:leading-7">&ldquo;{t.navbar.brandTagline}&rdquo;</p>
+          <p className="mt-4 max-w-sm text-white/75 text-base font-normal tracking-normal leading-6 sm:leading-7">{footer.brandDesc}</p>
           <div className="mt-6 flex flex-wrap gap-3" role="group" aria-label={footer.followUs}>
             {socialLinks.map(({ href, platform, dataSocial, icon }) => (
               <Link

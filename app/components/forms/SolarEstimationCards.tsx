@@ -35,7 +35,7 @@ export function SolarPriceItem({
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className={` ${featured ? 'text-amber-950/70' : ' text-slate-300 '} text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7`}>
+          <p className={` ${featured ? 'text-amber-950/70' : ' text-slate-300 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>
             {label}
           </p>
           <p className={`mt-3 whitespace-nowrap text-lg sm:text-xl ${valueClassName} font-semibold tracking-normal leading-snug tabular-nums`}>

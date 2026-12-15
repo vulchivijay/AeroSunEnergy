@@ -108,7 +108,7 @@ export function BankEmiCalculatorControls({
           <p className="uppercase text-[#10234f] text-xs font-bold tracking-widest leading-5">
             {labels.loanDetails}
           </p>
-          <p className="mt-1 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.loanDetailsSub}</p>
+          <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.loanDetailsSub}</p>
         </div>
 
         <div>
@@ -229,14 +229,14 @@ export function BankEmiCalculatorControls({
                         <option key={point} value={point} />
                     ))}
                     </datalist>
-                    <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.repoRateNote}</p>
-                    <p className="mt-2 text-emerald-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                    <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.repoRateNote}</p>
+                    <p className="mt-2 text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
                       {labels.calculatedInterestRate}: {(repoRate + 0.5).toFixed(2)}% {labels.perAnnum}
                     </p>
                   </div>
               ) : (
                 <div>
-                  <p className="text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.customerType}</p>
+                  <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.customerType}</p>
                   <BankEmiLoanBandSelector
                     labels={labels}
                     isHomeLoanCustomer={isHomeLoanCustomer}
@@ -275,13 +275,13 @@ export function BankEmiCalculatorControls({
                       <span>{maxHomeLoanRate.toFixed(2)}%</span>
                     </div>
                   </div>
-                  <p className="mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.homeLoanRateNote}</p>
+                  <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.homeLoanRateNote}</p>
                   {calculation ? (
-                    <p className="mt-2 text-emerald-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                    <p className="mt-2 text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
                       {labels.calculatedInterestRate}: {calculation.interestRate.toFixed(2)}% {labels.perAnnum}
                     </p>
                   ) : (
-                    <p className="mt-2 text-amber-800 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">
+                    <p className="mt-2 text-amber-800 text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">
                       {labels.enterHomeLoanRate}
                     </p>
                   )}

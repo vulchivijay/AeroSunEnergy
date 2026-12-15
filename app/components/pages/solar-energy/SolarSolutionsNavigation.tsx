@@ -106,7 +106,7 @@ export function SolarSolutionsNavigation({
           <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
             {labels.overviewTitle}
           </h2>
-          <p className="mt-3 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7 hidden">
+          <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 hidden">
             {labels.overviewDescription}
           </p>
         </div>

@@ -98,9 +98,9 @@ export function ContentFeatureCard({
         <h3 className={`${hasImage ? 'mt-2 ' : ''}${titleClassName} ${hasImage ? 'text-lg font-semibold leading-snug' : 'text-xl sm:text-2xl font-semibold !tracking-tight leading-snug'}`}>
           {title}
         </h3>
-        <p className={`mt-2 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7 ${descriptionClassName}`}>{description}</p>
+        <p className={`mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 ${descriptionClassName}`}>{description}</p>
         {points.length > 0 && (
-          <ul className={`${hasImage ? 'mt-4 ' : 'mt-5 '}${hasImage ? 'text-xs sm:text-sm leading-5' : 'text-sm sm:text-base leading-6 sm:leading-7'} divide-y divide-slate-200 font-normal text-slate-700`}>
+          <ul className={`${hasImage ? 'mt-4 ' : 'mt-5 '}${hasImage ? 'text-xs sm:text-sm leading-5' : 'text-base leading-6 sm:leading-7'} divide-y divide-slate-200 font-normal text-slate-700`}>
             {points.map((point) => (
               <li key={point} className={`flex items-start gap-2.5 ${hasImage ? 'py-2.5' : 'py-3'} first:pt-0 last:pb-0`}>
                 <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-sm font-bold ${pointIconClassName} tracking-normal`}>✓</span>

@@ -49,7 +49,7 @@ export function AboutHeroSections({ t }: { t: Translations }) {
             <p className="mt-5 uppercase text-slate-600 text-xs font-semibold tracking-wide leading-5">
               {pageStrings.legalLabel}
             </p>
-            <p className="mt-6 max-w-xl text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-6 max-w-xl text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {pageStrings.pitch.split(' • ').map((part, index) => (
                 <span key={part}>
                   {index > 0 && <span className="text-[#137c63]"> &middot; </span>}
@@ -61,7 +61,7 @@ export function AboutHeroSections({ t }: { t: Translations }) {
               <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{pageStrings.promiseLabel}</p>
               <p className="mt-2 italic text-[#112c2a] text-lg font-semibold tracking-normal leading-snug">&ldquo;{pageStrings.promiseText}&rdquo;</p>
             </div>
-            <p className="mt-8 max-w-2xl text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="mt-8 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {pageStrings.intro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -89,7 +89,7 @@ export function AboutHeroSections({ t }: { t: Translations }) {
                 <div className="absolute inset-x-0 bg-black/24 bottom-0 px-6 py-4">
                   <p className="uppercase text-amber-300 text-xs font-semibold tracking-wide leading-5">{content.founderRole}</p>
                   <h2 className="mt-2 text-white text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.founderName}</h2>
-                  <p className="mt-2 max-w-sm text-white/85 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  <p className="mt-2 max-w-sm text-white/85 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {content.founderImageBio}
                   </p>
                 </div>

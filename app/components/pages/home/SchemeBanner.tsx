@@ -262,7 +262,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
         <div className="mt-5 sm:mt-8 lg:mt-10 grid items-stretch gap-5 xl:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] xl:gap-6">
           <div className="flex flex-col items-start justify-center rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-            <p className="text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               <DigitalNumber value={capacityGuide.description} />
             </p>
             <a
@@ -304,7 +304,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 </tbody>
               </table>
             </div>
-            <p className="bg-[#fff4e5] px-5 py-4 text-slate-600 sm:px-6 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="bg-[#fff4e5] px-5 py-4 text-slate-600 sm:px-6 text-base font-normal tracking-normal leading-6 sm:leading-7">
               <DigitalNumber value={capacityGuide.notice} />
             </p>
           </div>

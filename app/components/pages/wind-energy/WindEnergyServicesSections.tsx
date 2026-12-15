@@ -18,8 +18,8 @@ export function WindEnergyServicesSections({ t }: { t: Translations }) {
             {serviceSectionsLocalized.map((section) => (
               <div key={section.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
                 <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{section.title}</h3>
-                <p className="mt-2 text-slate-700 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{section.heading}</p>
-                <p className="mt-4 text-slate-600 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">{section.overview}</p>
+                <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.heading}</p>
+                <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.overview}</p>
 
                 <div className="mt-6 grid gap-4 sm:grid-cols-2">
                   <div>
