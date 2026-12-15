@@ -28,3 +28,24 @@ test('does not render homepage notifications or scheme notices on the residentia
   await expect(page.locator('#site-notification-content')).toHaveCount(0)
   await expect(page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })).toHaveCount(0)
 })
+
+test('uses solar-focused hero images across solar-energy solution pages', async ({ page }) => {
+  const solarPages = [
+    { route: 'residential-solar', image: '/images/slider/slider-1.webp' },
+    { route: 'commercial-solar', image: '/images/slider/slider-3.webp' },
+    { route: 'industrial-solar', image: '/images/slider/slider-5.webp' },
+    { route: 'solar-battery-storage', image: '/images/slider/slider-3.webp' },
+    { route: 'solar-water-pumps', image: '/images/slider/slider-4.webp' },
+    { route: 'solar-wind-hybrid', image: '/images/slider/slider-2.webp' },
+    { route: 'microgrid-solutions', image: '/images/slider/slider-20.webp' },
+  ]
+
+  for (const { route, image } of solarPages) {
+    const response = await page.goto(`/solar-energy/${route}`)
+    expect(response?.status()).toBe(200)
+    await expect(page.locator('main header img').first()).toHaveAttribute(
+      'src',
+      new RegExp(encodeURIComponent(image)),
+    )
+  }
+})

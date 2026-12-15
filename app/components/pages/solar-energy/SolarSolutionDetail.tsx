@@ -180,12 +180,12 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
 
 export const solarSolutionImages = {
   residentialSolar: '/images/slider/slider-1.webp',
-  commercialSolar: '/images/slider/slider-8.webp',
-  industrialSolar: '/images/slider/slider-16.webp',
-  solarBatteryStorage: '/images/slider/slider-14.webp',
-  solarWaterPumps: '/images/slider/slider-5.webp',
-  solarWindHybrid: '/images/slider/slider-10.webp',
-  microgridSolutions: '/images/slider/slider-15.webp',
+  commercialSolar: '/images/slider/slider-5.webp',
+  industrialSolar: '/images/slider/slider-5.webp',
+  solarBatteryStorage: '/images/slider/slider-3.webp',
+  solarWaterPumps: '/images/slider/slider-4.webp',
+  solarWindHybrid: '/images/slider/slider-7.webp',
+  microgridSolutions: '/images/slider/slider-20.webp',
 } as const
 
 export async function renderSolarSolutionPage(

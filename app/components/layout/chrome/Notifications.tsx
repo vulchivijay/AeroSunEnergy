@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
-import { Notice, NoticeGroup } from '@/app/components/ui'
 import { ChevronDown, ChevronUp, Megaphone } from 'lucide-react'
+import SolarSchemeNotices from '@/app/components/layout/chrome/SolarSchemeNotices'
 
 const NOTIFICATION_AUTO_COLLAPSE_DELAY_MS = 30 * 1000
 
@@ -67,26 +67,7 @@ export default function Notifications() {
           </button>
         </div>
       </div>
-      <NoticeGroup
-        heading={t.notifications.badge}
-        toggleOpen={t.home.schemeNotices.toggleOpen}
-        toggleClose={t.home.schemeNotices.toggleClose}
-      >
-        <Notice variant="warning">
-          <p>
-            {t.home.schemeNotices.allocation.before}
-            <strong>{t.home.schemeNotices.allocation.emphasis}</strong>
-            {t.home.schemeNotices.allocation.after}
-          </p>
-        </Notice>
-        <Notice variant="danger">
-          <p>
-            {t.home.schemeNotices.installation.before}
-            <strong>{t.home.schemeNotices.installation.emphasis}</strong>
-            {t.home.schemeNotices.installation.after}
-          </p>
-        </Notice>
-      </NoticeGroup>
+      <SolarSchemeNotices />
     </>
   )
 }
