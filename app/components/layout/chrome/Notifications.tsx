@@ -1,15 +1,27 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
 import { Notice } from '@/app/components/ui/Notice'
 import { NoticeGroup } from '@/app/components/ui/NoticeGroup'
 import { ChevronDown, ChevronUp, Megaphone } from 'lucide-react'
 
+const NOTIFICATION_AUTO_COLLAPSE_DELAY_MS = 60 * 1000
+
 export default function Notifications() {
   const { t } = useLocale()
   const { text: notificationText, highlight: notificationBoldText, tail: notificationEndText } = t.notifications
-  const [isExpanded, setIsExpanded] = useState(false)
+  const [isExpanded, setIsExpanded] = useState(true)
+
+  useEffect(() => {
+    if (!isExpanded) return
+
+    const timeoutId = window.setTimeout(
+      () => setIsExpanded(false),
+      NOTIFICATION_AUTO_COLLAPSE_DELAY_MS,
+    )
+    return () => window.clearTimeout(timeoutId)
+  }, [isExpanded])
 
   return (
     <>

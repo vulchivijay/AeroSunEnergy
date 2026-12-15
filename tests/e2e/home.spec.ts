@@ -35,6 +35,8 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   const noticeRegion = page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
   const notices = noticeRegion.getByRole('note')
   await expect(noticeRegion.getByText('Updates')).toBeVisible()
+  await expect(notices.nth(0).locator('p')).toBeVisible()
+  await expect(notices.nth(1).locator('p')).toBeVisible()
   await expect(notices).toHaveCount(2)
   await expect(notices.nth(0)).toContainText(
     'Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of 1 Crore applications for the financial year 2026–2027. As per the current information, this application limit has already been reached.',
@@ -65,21 +67,32 @@ test('automatically collapses scheme notices one minute after notifications init
   await page.clock.install()
   await openHome(page)
 
-  await expect(page.getByRole('button', { name: 'Show notification' })).toBeVisible()
+  const notificationToggle = page.getByRole('button', { name: 'Hide notification' })
+  await expect(notificationToggle).toHaveAttribute('aria-expanded', 'true')
+  await expect(page.locator('#site-notification-content')).toBeVisible()
   const noticeRegion = page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
   const collapseButton = noticeRegion.getByRole('button', { name: 'Collapse notice' })
   const expandButton = noticeRegion.getByRole('button', { name: 'Expand notice' })
   await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
+
+  await notificationToggle.click()
+  const showNotificationToggle = page.getByRole('button', { name: 'Show notification' })
+  await expect(showNotificationToggle).toHaveAttribute('aria-expanded', 'false')
+  await showNotificationToggle.click()
+  await expect(notificationToggle).toHaveAttribute('aria-expanded', 'true')
 
   await collapseButton.click()
   await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
   await expandButton.click()
   await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
   await page.clock.fastForward(59_000)
+  await expect(notificationToggle).toHaveAttribute('aria-expanded', 'true')
   await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
 
   await page.clock.fastForward(1_000)
 
+  await expect(showNotificationToggle).toHaveAttribute('aria-expanded', 'false')
+  await expect(page.locator('#site-notification-content')).not.toBeVisible()
   await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
 })
 
