@@ -65,7 +65,7 @@ export function AboutHeroSections({ t }: { t: Translations }) {
               {pageStrings.intro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#capabilities" className="rounded-full bg-[#087a61] px-5 py-3 text-sm text-white transition-colors hover:bg-[#075e4b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087a61] tracking-normal">
+              <a href="#capabilities" className="rounded-full bg-amber-700 px-5 py-3 text-sm text-white transition-colors hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700 tracking-normal">
                 {pageStrings.explore}
               </a>
               <a href="#leadership" className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal">

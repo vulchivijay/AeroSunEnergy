@@ -13,7 +13,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
   const systems = aboutSection.systemCards.map((item, index) => ({
       ...item,
       tone: [
-        'border-slate-200 bg-[#eaf2e9] shadow-sm',
+        'border-slate-200 bg-[#eaf1fa] shadow-sm',
         'border-slate-200 bg-[#fff8ed] shadow-sm',
         'border-slate-200 bg-slate-50 shadow-sm',
       ][index] ?? 'border-slate-200 bg-slate-100 shadow-sm',

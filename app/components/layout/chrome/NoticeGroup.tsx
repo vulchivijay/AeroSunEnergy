@@ -30,7 +30,7 @@ export function NoticeGroup({ children, heading, toggleOpen, toggleClose }: Noti
   return (
     <section
       aria-label="PM Solar Subsidy Scheme notices"
-      className="bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] p-2 text-slate-800 shadow-sm border-b border-slate-600"
+      className="bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] px-2 py-1 text-slate-800 shadow-sm border-b border-slate-600"
     >
       <div className="relative mx-auto flex w-full items-center gap-2 overflow-hidden bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] text-white shadow-sm">
         <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-amber-300 via-sky-400 to-violet-500" aria-hidden="true" />

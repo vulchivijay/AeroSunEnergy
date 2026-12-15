@@ -1,6 +1,4 @@
 import { BadgeCheck, Calculator, ChevronRight, ClipboardCheck, FileCheck2, FileText, Handshake, Hourglass, Receipt, Rocket, ShieldCheck, Store, UserRound, Users, type LucideIcon } from "lucide-react";
-import { OptimizedImage } from "@/app/components/ui";
-import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
 import type { Translations } from '@/lib/LocaleContext';
 
 const governanceIcons: LucideIcon[] = [
@@ -95,9 +93,9 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
       value: counts.approved,
       label: content.approvedRecordsLabel,
       icon: BadgeCheck,
-      style: 'border-emerald-200 bg-emerald-50 text-emerald-950',
-      iconStyle: 'bg-emerald-500 text-white',
-      dividerStyle: 'bg-emerald-500',
+      style: 'border-sky-200 bg-sky-50 text-sky-950',
+      iconStyle: 'bg-sky-700 text-white',
+      dividerStyle: 'bg-sky-600',
     },
     {
       value: counts.inProcess,
@@ -111,39 +109,31 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
       value: counts.appointments,
       label: content.professionalAppointmentsLabel,
       icon: Users,
-      style: 'border-blue-200 bg-blue-50 text-blue-950',
-      iconStyle: 'bg-blue-100 text-blue-900',
-      dividerStyle: 'bg-blue-500',
+      style: 'border-violet-200 bg-violet-50 text-violet-950',
+      iconStyle: 'bg-violet-100 text-violet-900',
+      dividerStyle: 'bg-violet-500',
     },
   ]
 
   return (
-      <section id="compliance" aria-labelledby="governance-title" className="border-y border-[#d6e8e3] bg-[#f5faf8]">
-        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-10 lg:py-12">
-          <div className="overflow-hidden rounded-3xl border border-emerald-100 bg-white p-3 shadow-[0_18px_50px_rgba(7,94,88,0.08)] sm:p-4">
-            <header className="relative isolate overflow-hidden rounded-2xl bg-[#063c3b] px-5 py-7 text-white shadow-sm sm:px-8 sm:py-8 lg:px-10">
+      <section id="compliance" aria-labelledby="governance-title" className="border-y border-slate-200 bg-[#f6f7fb]">
+        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-4 lg:py-12">
+          <div className="overflow-hidden rounded-3xl shadow-[0_18px_50px_rgba(30,41,59,0.09)]">
+              <header className="relative isolate min-h-[188px] overflow-hidden rounded-3xl bg-[#0b1838] px-4 py-4 text-white shadow-sm sm:px-6 sm:py-5 lg:px-8">
               <div className="absolute inset-0 -z-10" aria-hidden="true">
-                <OptimizedImage
-                  src="/images/slider/slider-5.webp"
-                  alt=""
-                  fill
-                  sizes="100vw"
-                  className="object-cover object-center opacity-60"
-                />
-                <div className="absolute inset-0 bg-[linear-gradient(100deg,#063c3b_0%,rgba(6,60,59,0.96)_38%,rgba(6,60,59,0.35)_100%)]" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#063c3b]/45 via-transparent to-transparent" />
-                <div className="absolute -right-24 -top-36 h-80 w-80 rounded-full border-[18px] border-lime-300/40" />
+                  <div className="absolute inset-0 bg-[url('/images/projects/1/1.png')] bg-cover bg-center" />
+                <div className="absolute inset-0 bg-[linear-gradient(100deg,#0b1838_0%,rgba(11,24,56,0.96)_40%,rgba(11,24,56,0.08)_100%)]" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0b1838]/45 via-transparent to-transparent" />
+                <div className="absolute -right-24 -top-36 h-80 w-80 rounded-full border-[18px] border-sky-300/40" />
               </div>
-              <div className="pointer-events-none absolute -right-14 -top-28 -z-10 h-80 w-80 rounded-full border border-teal-100/20" aria-hidden="true" />
-              <div className="pointer-events-none absolute -right-2 -top-20 -z-10 h-64 w-64 rounded-full border border-teal-100/15" aria-hidden="true" />
               <div className="relative grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
-                <div className="max-w-3xl">
+                <div className="max-w-[32rem]">
                   <p className="inline-flex items-center gap-3 uppercase text-emerald-50 text-xs font-semibold tracking-wide leading-5">
-                    <span className="h-1 w-7 rounded-full bg-lime-400" aria-hidden="true" />
+                    <span className="h-1 w-7 rounded-full bg-amber-400" aria-hidden="true" />
                     {a.governanceBadge}
-                    <span className="hidden h-px w-20 bg-emerald-300/50 sm:inline-block" aria-hidden="true" />
+                    <span className="hidden h-px w-20 bg-sky-300/50 sm:inline-block" aria-hidden="true" />
                   </p>
-                  <h2 id="governance-title" className="mt-3 max-w-3xl text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+                  <h2 id="governance-title" className="mt-2 max-w-[32rem] text-white text-3xl sm:text-4xl lg:text-[2.75rem] font-bold !tracking-tight leading-[1.03]">
                     {a.governanceHeading}
                   </h2>
                   <p className="mt-2 max-w-2xl text-emerald-50/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -151,21 +141,14 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                   </p>
                 </div>
                 <div className="flex items-center gap-4 sm:gap-6">
-                  <div className="relative hidden h-24 w-28 items-center justify-center sm:flex" aria-hidden="true">
-                    <div className="absolute h-20 w-16 rotate-6 rounded-xl border-2 border-teal-100/50 bg-teal-50/10" />
-                    <div className="relative flex h-20 w-16 -rotate-6 items-center justify-center rounded-xl border-2 border-teal-100 bg-white text-[#087a61] shadow-sm">
-                      <FileCheck2 className="h-11 w-11" strokeWidth={1.6} />
-                    </div>
-                    <BadgeCheck className="absolute bottom-0 right-1 h-9 w-9 rounded-full bg-amber-300 text-[#075e4b]" strokeWidth={2} />
+                  <div className="relative hidden h-24 w-24 shrink-0 items-center justify-center rounded-full border-8 border-sky-100/30 bg-sky-300/15 text-sky-50 sm:flex" aria-hidden="true">
+                    <ShieldCheck className="h-16 w-16" strokeWidth={1.7} />
                   </div>
-                  <div className="flex w-fit items-center gap-3 rounded-2xl border-2 border-lime-300/80 bg-emerald-950/60 px-4 py-3 shadow-lg backdrop-blur-sm">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/20 bg-white/10 text-lime-200" aria-hidden="true">
-                      <ShieldCheck className="h-7 w-7" strokeWidth={1.8} />
+                  <div className="flex w-fit items-center gap-3 rounded-2xl border-2 border-amber-300/80 bg-slate-950/70 px-4 py-3 shadow-lg backdrop-blur-sm">
+                    <span className="text-3xl font-bold leading-none text-amber-300 tracking-normal tabular-nums">
+                      {String(approvalRowsData.length).padStart(2, '0')}
                     </span>
-                    <span className="text-3xl font-bold leading-none text-lime-300 tracking-normal tabular-nums">
-                      <DigitalNumber value={String(approvalRowsData.length).padStart(2, '0')} />
-                    </span>
-                    <span className="max-w-24 border-l border-lime-300/60 pl-3 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+                    <span className="max-w-24 border-l border-amber-300/60 pl-3 uppercase text-white text-xs font-semibold tracking-wide leading-5">
                       {content.companyRecordsLabel}
                     </span>
                   </div>
@@ -176,16 +159,18 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
               {summaryCards.map((card) => {
                 const Icon = card.icon
                 return (
-                  <div key={card.label} className={`flex min-h-20 items-center gap-3 rounded-2xl border px-4 py-3 shadow-sm sm:gap-4 sm:px-5 ${card.style}`}>
+                  <div key={card.label} className={`flex min-h-20 items-center gap-2 rounded-2xl border px-3 py-3 shadow-sm sm:gap-3 sm:px-4 ${card.style}`}>
                     <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ${card.iconStyle}`} aria-hidden="true">
                       <Icon className="h-6 w-6" strokeWidth={2} />
                     </span>
                     <span className={`h-12 w-px shrink-0 ${card.dividerStyle}`} aria-hidden="true" />
-                    <span className="text-3xl font-bold leading-none tracking-normal tabular-nums">
-                      <DigitalNumber value={String(card.value).padStart(2, '0')} />
-                    </span>
-                    <span className="text-sm font-medium leading-5 sm:text-base">
-                      {card.label}
+                    <span className="min-w-0">
+                      <span className="block text-3xl font-bold leading-none tracking-normal tabular-nums">
+                        {String(card.value).padStart(2, '0')}
+                      </span>
+                      <span className="mt-1 block whitespace-nowrap text-xs font-medium leading-5 sm:text-sm">
+                        {card.label}
+                      </span>
                     </span>
                   </div>
                 )
@@ -198,35 +183,35 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 return (
                   <article
                     key={row.label}
-                    className="flex min-h-20 items-center gap-2 overflow-hidden rounded-2xl border border-[#d8e7e5] bg-[linear-gradient(120deg,#ffffff_0%,#f8fcfb_100%)] p-2.5 shadow-[0_5px_16px_rgba(7,94,88,0.08)] transition-shadow hover:shadow-[0_9px_22px_rgba(7,94,88,0.12)] sm:gap-3 sm:p-3"
+                    className="flex min-h-[68px] items-center gap-2 overflow-hidden rounded-2xl border border-slate-200 bg-[linear-gradient(120deg,#ffffff_0%,#f8f9fc_100%)] p-2 shadow-[0_5px_16px_rgba(30,41,59,0.08)] transition-shadow hover:shadow-[0_9px_22px_rgba(30,41,59,0.12)] sm:gap-2.5 sm:p-2.5"
                   >
-                    <div className="flex h-14 w-10 shrink-0 items-center justify-center bg-gradient-to-b from-emerald-600 to-emerald-800 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:w-11">
-                      <span className="pr-1 font-mono text-sm font-bold tracking-normal tabular-nums">
-                        <DigitalNumber value={String(index + 1).padStart(2, '0')} />
+                    <div className="flex h-12 w-9 shrink-0 items-center justify-center bg-gradient-to-b from-slate-700 to-indigo-950 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:h-14 sm:w-10">
+                      <span className="pr-1 font-mono text-xs font-bold tracking-normal tabular-nums sm:text-sm">
+                        {String(index + 1).padStart(2, '0')}
                       </span>
                     </div>
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#e1f3ee] text-[#075e58] sm:h-12 sm:w-12" aria-hidden="true">
-                      <Icon className="h-6 w-6 sm:h-7 sm:w-7" strokeWidth={1.8} />
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sky-100 text-indigo-900 sm:h-11 sm:w-11" aria-hidden="true">
+                      <Icon className="h-6 w-6" strokeWidth={1.8} />
                     </span>
-                    <span className="h-10 w-px shrink-0 bg-lime-500" aria-hidden="true" />
-                    <div className="min-w-0 flex-1 py-1">
-                      <h3 className="text-sm font-semibold leading-5 text-[#102b33] sm:text-base">
+                    <span className="h-10 w-px shrink-0 bg-amber-400" aria-hidden="true" />
+                    <div className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                      <h3 className="min-w-0 flex-1 text-xs font-semibold leading-4 text-[#102b33] sm:text-sm sm:leading-5">
                         {row.label}
                       </h3>
-                      <span className={`mt-1.5 inline-flex max-w-full items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold leading-4 sm:text-xs ${statusStyle.badge}`}>
+                      <span className={`inline-flex max-w-full shrink-0 items-center gap-1 rounded-full border px-2 py-1 text-[10px] font-semibold leading-4 sm:gap-1.5 sm:px-2.5 sm:text-xs ${statusStyle.badge}`}>
                         <span className={`h-2 w-2 shrink-0 rounded-full ${statusStyle.dot}`} aria-hidden="true" />
                         <span className="truncate">{row.status}</span>
                       </span>
                     </div>
-                    <ChevronRight className="h-5 w-5 shrink-0 text-emerald-700" aria-hidden="true" />
+                    <ChevronRight className="h-4 w-4 shrink-0 text-indigo-700" aria-hidden="true" />
                   </article>
                 )
               })}
             </div>
-            <div className="relative mt-4 flex items-center gap-3 overflow-hidden rounded-2xl border border-emerald-200 bg-gradient-to-r from-[#e7f7f0] via-[#f2faf6] to-[#e0f3e8] px-4 py-4 sm:gap-4 sm:px-6">
-              <div aria-hidden="true" className="pointer-events-none absolute -bottom-16 right-0 h-32 w-64 rotate-[-12deg] rounded-full border-[18px] border-emerald-300/30" />
-              <Handshake className="relative h-8 w-8 shrink-0 text-emerald-800" strokeWidth={2} aria-hidden="true" />
-              <span className="relative h-9 w-px shrink-0 bg-emerald-600" aria-hidden="true" />
+            <div className="relative mt-4 flex items-center gap-3 overflow-hidden rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-slate-50 to-indigo-50 px-4 py-4 sm:gap-4 sm:px-6">
+              <div aria-hidden="true" className="pointer-events-none absolute -bottom-16 right-0 h-32 w-64 rotate-[-12deg] rounded-full border-[18px] border-indigo-300/30" />
+              <Handshake className="relative h-8 w-8 shrink-0 text-indigo-900" strokeWidth={2} aria-hidden="true" />
+              <span className="relative h-9 w-px shrink-0 bg-amber-500" aria-hidden="true" />
               <p className="relative text-sm font-medium leading-6 text-slate-800 sm:text-base sm:leading-7">
                 {content.governanceCommitment}
               </p>

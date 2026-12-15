@@ -13,10 +13,10 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
   const profileAccents = [
     {
       icon: Leaf,
-      card: 'border-t-emerald-500 bg-white text-[#152b29]',
-      initial: 'bg-emerald-100 text-emerald-700',
-      role: 'text-emerald-700',
-      iconBox: 'bg-emerald-100 text-emerald-700',
+      card: 'border-t-sky-500 bg-white text-[#152b29]',
+      initial: 'bg-sky-100 text-sky-800',
+      role: 'text-sky-700',
+      iconBox: 'bg-sky-100 text-sky-700',
       description: 'text-slate-600',
       divider: 'border-slate-200',
     },
@@ -47,20 +47,20 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
   }
   return (
       <section id="leadership" className="relative isolate overflow-hidden bg-gradient-to-br from-white via-[#f8faf9] to-[#f1f2f6]">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-28 -top-32 h-96 w-96 rounded-full border border-emerald-900/[0.07]">
-          <div className="absolute inset-10 rounded-full border border-emerald-900/[0.06]" />
-          <div className="absolute inset-20 rounded-full border border-emerald-900/[0.05]" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-28 -top-32 h-96 w-96 rounded-full border border-indigo-900/[0.07]">
+          <div className="absolute inset-10 rounded-full border border-indigo-900/[0.06]" />
+          <div className="absolute inset-20 rounded-full border border-indigo-900/[0.05]" />
         </div>
         <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="max-w-3xl">
-            <p className="inline-flex w-fit items-center gap-2 rounded-full border border-emerald-200 bg-emerald-100/80 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+            <p className="inline-flex w-fit items-center gap-2 rounded-full border border-indigo-200 bg-indigo-100/80 px-4 py-2 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
               <UsersRound aria-hidden="true" className="h-4 w-4" />
               {pageStrings.leadershipBadge}
             </p>
             <h2 className="mt-4 text-[#102a36] text-3xl sm:text-4xl font-bold !tracking-tight leading-tight">
               {pageStrings.leadershipHeading}
             </h2>
-            <div aria-hidden="true" className="mt-2 h-1 w-20 rounded-full bg-emerald-600" />
+            <div aria-hidden="true" className="mt-2 h-1 w-20 rounded-full bg-indigo-600" />
             <p className="mt-4 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {pageStrings.leadershipIntro}
             </p>
@@ -109,9 +109,9 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
               {coreValuesData.map((value, index) => (
                 <article
                   key={value.title}
-                  className="min-h-56 border-l-2 border-emerald-500 bg-white p-5 shadow-sm sm:p-6"
+                  className="min-h-56 border-l-2 border-indigo-500 bg-white p-5 shadow-sm sm:p-6"
                 >
-                  <span className="font-mono text-sm font-bold tracking-[0.2em] text-emerald-700 tabular-nums">
+                  <span className="font-mono text-sm font-bold tracking-[0.2em] text-indigo-700 tabular-nums">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h3 className="mt-6 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
@@ -133,10 +133,10 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
   const content = t.about.pageContent
 
   return (
-    <section className="relative isolate overflow-hidden bg-[#082f2b] text-white">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-96 w-96 rounded-full border border-emerald-100/10">
-        <div className="absolute inset-10 rounded-full border border-emerald-100/[0.08]" />
-        <div className="absolute inset-20 rounded-full border border-emerald-100/[0.06]" />
+    <section className="relative isolate overflow-hidden bg-[#312e81] text-white">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-96 w-96 rounded-full border border-indigo-100/10">
+        <div className="absolute inset-10 rounded-full border border-indigo-100/[0.08]" />
+        <div className="absolute inset-20 rounded-full border border-indigo-100/[0.06]" />
       </div>
       <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
         <header className="grid gap-5 border-b border-white/15 pb-7 sm:grid-cols-[minmax(0,1fr)_minmax(16rem,0.7fr)] sm:items-end">
@@ -148,7 +148,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
               {content.whyHeading}
             </h2>
           </div>
-          <p className="text-emerald-50/75 text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <p className="text-indigo-50/75 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.whyDescription}
           </p>
         </header>
@@ -165,12 +165,12 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
         </div>
 
         <div className="mt-5 grid gap-4 lg:grid-cols-2">
-          <article className="rounded-2xl bg-[#eff8f3] p-5 text-[#102a36] sm:p-6">
+          <article className="rounded-2xl bg-[#f1f2fb] p-5 text-[#102a36] sm:p-6">
             <h3 className="text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{content.strengthsHeading}</h3>
             <ul className="mt-4 space-y-3">
               {content.companyStrengths.map((item) => (
                 <li key={item} className="flex gap-3 text-sm leading-7 text-slate-700">
-                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-emerald-600" aria-hidden="true" />
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-indigo-600" aria-hidden="true" />
                   {item}
                 </li>
               ))}
