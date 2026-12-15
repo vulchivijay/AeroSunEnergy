@@ -25,14 +25,14 @@ export function EnergyDevelopmentNotice({
 
   if (variant === "inline") {
     return (
-      <div role="note" className="mt-4">
+      <div role="note" className="mt-4 hidden">
         {content}
       </div>
     );
   }
 
   return (
-    <div role="note" className="border-b border-indigo-200 bg-indigo-50 px-4 py-3 text-slate-800 sm:px-6 lg:px-10">
+    <div role="note" className="hidden border-b border-indigo-200 bg-indigo-50 px-4 py-3 text-slate-800 sm:px-6 lg:px-10">
       {content}
     </div>
   );
