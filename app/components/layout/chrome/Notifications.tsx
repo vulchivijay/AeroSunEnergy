@@ -33,12 +33,11 @@ export default function Notifications() {
 
           <div id="site-notification-content" hidden={!isExpanded} className="min-w-0 flex-1 py-1">
             <div className="mb-1 flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-white shadow-sm" aria-hidden="true" />
-              <span className="uppercase text-white text-xs tracking-wide leading-5">
+              <span className="uppercase text-white text-[12px] tracking-wide leading-5">
                 {t.notifications.badge}
               </span>
             </div>
-            <p className="text-white text-xs leading-5">
+            <p className="text-white text-[12px] leading-5">
               {notificationText}
               <span className="underline underline-offset-4 text-[#ffb321]">{notificationBoldText}</span>
               {notificationEndText}
@@ -46,7 +45,7 @@ export default function Notifications() {
           </div>
 
           {!isExpanded && (
-            <span className="min-w-0 flex-1 truncate uppercase text-[#F59E0B] text-xs font-semibold tracking-wide leading-5">
+            <span className="min-w-0 flex-1 truncate uppercase text-[#F59E0B] text-[12px] font-semibold tracking-wide leading-5">
               {t.notifications.badge}
             </span>
           )}
@@ -57,7 +56,7 @@ export default function Notifications() {
             aria-label={isExpanded ? t.notifications.toggleClose : t.notifications.toggleOpen}
             aria-expanded={isExpanded}
             aria-controls="site-notification-content"
-            className="mr-2 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-700 text-white transition hover:border-amber-300/60 hover:bg-white/10 hover:text-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+            className="mr-2 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-700 text-white transition hover:border-amber-300/60 hover:bg-white/10 hover:text-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
           >
             {isExpanded ? (
               <ChevronUp className="h-4 w-4" aria-hidden="true" />

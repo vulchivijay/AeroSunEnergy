@@ -41,7 +41,7 @@ export function Notice({ variant, children }: NoticeProps) {
       <span className={`relative z-10 grid h-8 w-8 shrink-0 place-items-center ${iconFrame} ml-0.5`}>
         <Icon className={icon} aria-hidden="true" />
       </span>
-      <div className="relative z-10 min-w-0 text-xs pr-16 leading-6 sm:leading-7">
+      <div className="relative z-10 min-w-0 text-[12px] pr-16 leading-5">
         {children}
       </div>
     </div>

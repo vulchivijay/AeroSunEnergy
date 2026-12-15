@@ -37,7 +37,7 @@ export function NoticeGroup({ children, heading, toggleOpen, toggleClose }: Noti
         <span className="ml-2 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-950/80 text-white shadow-sm">
           <Landmark className="h-4 w-4" aria-hidden="true" />
         </span>
-        <span className="min-w-0 flex-1 truncate uppercase text-[#F59E0B] text-xs font-semibold tracking-wide leading-5">
+        <span className="min-w-0 flex-1 truncate uppercase text-[#F59E0B] text-[12px] font-semibold tracking-wide leading-5">
           {heading}
         </span>
 
@@ -47,7 +47,7 @@ export function NoticeGroup({ children, heading, toggleOpen, toggleClose }: Noti
           aria-label={isExpanded ? toggleClose : toggleOpen}
           aria-expanded={isExpanded}
           aria-controls={contentId}
-          className="mr-2 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-700 text-white transition hover:border-amber-300/60 hover:bg-white/10 hover:text-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+          className="mr-2 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-700 text-white transition hover:border-amber-300/60 hover:bg-white/10 hover:text-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
         >
           {isExpanded ? (
             <ChevronUp className="h-4 w-4" aria-hidden="true" />
