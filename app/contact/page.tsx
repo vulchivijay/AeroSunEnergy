@@ -3,7 +3,6 @@ import { getLatestApprovedCustomerReview } from '@/lib/customerReviews'
 import { getRequestTranslations } from '@/lib/serverLocale'
 import ProjectEvidenceSection from '@/app/components/home/ProjectEvidenceSection'
 import ContactForm from '@/app/components/forms/ContactForm'
-import SolarSchemeNotices from '@/app/components/layout/chrome/SolarSchemeNotices'
 
 export default async function Contact() {
   const reviewResultPromise = getLatestApprovedCustomerReview()
@@ -42,10 +41,6 @@ export default async function Contact() {
             <span className="hidden text-xs font-semibold uppercase leading-5 tracking-wide text-slate-500 sm:block">
               {c.location}
             </span>
-          </div>
-
-          <div className="mb-5 overflow-hidden rounded-2xl">
-            <SolarSchemeNotices />
           </div>
 
           <div className="grid overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-[0_24px_70px_-30px_rgba(15,23,42,0.28)] lg:grid-cols-[0.85fr_1.15fr]">
