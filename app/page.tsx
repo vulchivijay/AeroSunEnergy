@@ -15,6 +15,7 @@ import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridE
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections';
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon';
 import { getLatestApprovedCustomerReview } from '@/lib/customerReviews';
+import Notifications from '@/app/components/layout/chrome/Notifications'
 
 export const metadata: Metadata = pageSeoMetadata.home;
 export const revalidate = 0;
@@ -36,6 +37,7 @@ export default async function Home() {
 
   return (
     <main>
+      <Notifications />
       <SchemeBanner t={t} />
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeLocalServiceAreas t={t} />
