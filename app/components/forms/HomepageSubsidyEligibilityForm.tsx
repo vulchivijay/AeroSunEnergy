@@ -27,14 +27,28 @@ export function HomepageSubsidyEligibilityForm({
     event.preventDefault()
     const form = event.currentTarget
     const formData = new FormData(form)
+    const fullName = String(formData.get('fullName') ?? '').trim()
+    const phone = String(formData.get('phone') ?? '').trim()
+    const pinCode = String(formData.get('pinCode') ?? '').trim()
+    const townCity = String(formData.get('townCity') ?? '').trim()
+    const whatsappNumber = t.footer.phoneHref.replace(/\D/g, '')
+    const whatsappMessage = [
+      content.title,
+      `${content.fullName}: ${fullName}`,
+      `${content.whatsAppNumber}: ${phone}`,
+      `${content.city}: ${townCity}`,
+      `${content.pinCode}: ${pinCode}`,
+    ].join('\n')
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
+    const whatsappWindow = window.open('about:blank', '_blank')
     setIsSubmitting(true)
 
     try {
       const referenceCode = await submitWebsiteForm('contact', {
-        fullName: String(formData.get('fullName') ?? '').trim(),
-        phone: String(formData.get('phone') ?? '').trim(),
-        pinCode: String(formData.get('pinCode') ?? '').trim(),
-        townCity: String(formData.get('townCity') ?? '').trim(),
+        fullName,
+        phone,
+        pinCode,
+        townCity,
         state: 'Andhra Pradesh',
         projectType: 'PM Surya Ghar subsidy eligibility',
         message: 'Homepage request to confirm current PM Surya Ghar subsidy eligibility and local service availability.',
@@ -42,7 +56,14 @@ export function HomepageSubsidyEligibilityForm({
       trackGoogleAdsConversion()
       toast.success(`${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
       form.reset()
+      if (whatsappWindow) {
+        whatsappWindow.opener = null
+        whatsappWindow.location.href = whatsappUrl
+      } else {
+        window.location.assign(whatsappUrl)
+      }
     } catch (error) {
+      whatsappWindow?.close()
       toast.error(
         isDuplicateSubmissionError(error)
           ? t.formSubmission.duplicate

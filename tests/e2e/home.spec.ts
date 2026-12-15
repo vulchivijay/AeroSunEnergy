@@ -63,6 +63,46 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await expect(notices.nth(1).locator('p')).toBeVisible()
 })
 
+test('submits homepage eligibility details and opens WhatsApp with a prefilled message', async ({ page, context }) => {
+  await openHome(page)
+  await page.route('**/api/contact-submissions', (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ referenceCode: 'TEST-123' }),
+    }),
+  )
+  await context.route('https://wa.me/**', (route) =>
+    route.fulfill({ status: 200, contentType: 'text/html', body: 'WhatsApp message draft' }),
+  )
+
+  await page.getByLabel('Name').fill('Test Applicant')
+  await page.getByLabel('WhatsApp number').fill('9876543210')
+  await page.getByLabel('City').fill('Tirupati')
+  await page.getByLabel('PIN code').fill('517501')
+
+  const submissionPromise = page.waitForRequest((request) =>
+    request.url().endsWith('/api/contact-submissions') && request.method() === 'POST',
+  )
+  const popupPromise = page.waitForEvent('popup')
+  await page.getByRole('button', { name: 'Request eligibility check' }).click()
+  const submission = await submissionPromise
+  expect(submission.postDataJSON()).toMatchObject({
+    fullName: 'Test Applicant',
+    phone: '9876543210',
+    townCity: 'Tirupati',
+    pinCode: '517501',
+  })
+  const popup = await popupPromise
+  await expect(popup).toHaveURL(/^https:\/\/wa\.me\/\d+\?text=/)
+
+  const message = new URL(popup.url()).searchParams.get('text') ?? ''
+  expect(message).toContain('Test Applicant')
+  expect(message).toContain('9876543210')
+  expect(message).toContain('Tirupati')
+  expect(message).toContain('517501')
+})
+
 test('automatically collapses scheme notices one minute after notifications initialize', async ({ page }) => {
   await page.clock.install()
   await openHome(page)
