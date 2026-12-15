@@ -4498,6 +4498,20 @@
     }
   },
   "home": {
+    "schemeNotices": {
+      "allocation": {
+        "before": "Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of ",
+        "emphasis": "1 Crore applications",
+        "after": ". As per the current information, this application limit has already been reached."
+      },
+      "installation": {
+        "before": "Furthermore, applications for which solar installations are not completed within ",
+        "emphasis": "45 days",
+        "after": " may be cancelled, and the allocated opportunity may be reassigned to other eligible applicants, subject to the applicable scheme guidelines."
+      },
+      "toggleOpen": "Expand notice",
+      "toggleClose": "Collapse notice"
+    },
     "recognitionHeader": {
       "badge": "Credentials",
       "title": "Government-backed credentials.",

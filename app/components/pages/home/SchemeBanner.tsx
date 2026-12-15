@@ -1,4 +1,6 @@
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import { Notice } from '@/app/components/ui/Notice'
+import { NoticeGroup } from '@/app/components/ui/NoticeGroup'
 import {
   ArrowDown,
   ArrowRight,
@@ -37,6 +39,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
   const capacityGuide = banner.capacityGuide
   const digitalFontStyle = t.componentData.companyAge.digitalFontStyle
   const capacityRows = t.solarPage.capacityTable.rows
+  const schemeNotices = t.home.schemeNotices
 
   return (
     <section className="relative isolate overflow-hidden bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 text-[#172554]">
@@ -45,7 +48,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
       </div>
       <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-[#ede9fe]/55 blur-3xl" />
-
       <div className="relative isolate overflow-hidden text-white shadow-xl" style={{
           background:
             'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
@@ -96,6 +98,27 @@ export function SchemeBanner({ t }: { t: Translations }) {
             <ArrowDown className="h-6 w-5 text-slate-200 motion-safe:animate-bounce" aria-hidden="true" />
           </span>
           {banner.learnMore}
+        </div>
+        <div className="relative overflow-hidden bg-black/50">
+          <NoticeGroup
+            toggleOpen={schemeNotices.toggleOpen}
+            toggleClose={schemeNotices.toggleClose}
+          >
+            <Notice variant="warning">
+              <p>
+                {schemeNotices.allocation.before}
+                <strong>{schemeNotices.allocation.emphasis}</strong>
+                {schemeNotices.allocation.after}
+              </p>
+            </Notice>
+            <Notice variant="danger">
+              <p>
+                {schemeNotices.installation.before}
+                <strong>{schemeNotices.installation.emphasis}</strong>
+                {schemeNotices.installation.after}
+              </p>
+            </Notice>
+          </NoticeGroup>
         </div>
         <div className="relative overflow-hidden grid bg-black/50 lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
           <div className="relative z-20 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
@@ -234,9 +257,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             </div>
           </div>
         </div>
-
       </div>
-
       <div id="scheme-banner-details" className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="grid items-stretch gap-4 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex items-center gap-5 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
