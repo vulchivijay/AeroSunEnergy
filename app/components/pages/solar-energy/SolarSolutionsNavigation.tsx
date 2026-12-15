@@ -25,11 +25,13 @@ export function SolarSolutionsNavigation({
   currentSolution?: SolarSolutionKey
 }) {
   if (currentSolution) {
+    const isResidentialSolar = currentSolution === 'residentialSolar'
+
     return (
-      <section className="relative isolate overflow-hidden border-b border-emerald-100 bg-[#f2f7f3]">
+      <section className={`relative isolate overflow-hidden border-b ${isResidentialSolar ? 'border-amber-200 bg-[#fff8ed]' : 'border-emerald-100 bg-[#f2f7f3]'}`}>
         <div className="relative mx-auto grid max-w-7xl gap-4 px-4 py-5 sm:px-6 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-8 lg:px-10">
           <div>
-            <p className="inline-flex rounded-full border border-emerald-200 bg-white/80 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+            <p className={`inline-flex rounded-full border bg-white/80 px-3 py-1 uppercase text-xs font-semibold tracking-wide leading-5 ${isResidentialSolar ? 'border-amber-200 text-amber-900' : 'border-emerald-200 text-emerald-800'}`}>
               {labels.overviewEyebrow}
             </p>
             <h2 className="mt-2 text-slate-950 text-lg font-semibold !tracking-tight leading-snug">
@@ -45,20 +47,40 @@ export function SolarSolutionsNavigation({
                 key={key}
                 href={href}
                 aria-current={isActive ? 'page' : undefined}
-                className={`group flex min-h-12 items-center gap-3 border-l-2 px-4 py-3 shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 ${
-                  isActive
-                    ? 'border-emerald-700 bg-emerald-100 text-emerald-950 shadow-inner'
-                    : 'border-emerald-200 bg-white/75 hover:border-emerald-600 hover:bg-white hover:shadow-md'
+                className={`group flex min-h-12 items-center gap-3 border-l-2 px-4 py-3 shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                  isResidentialSolar
+                    ? isActive
+                      ? 'border-amber-700 bg-amber-100 text-amber-950 shadow-inner focus-visible:outline-amber-700'
+                      : 'border-amber-200 bg-white/75 hover:border-amber-600 hover:bg-white hover:shadow-md focus-visible:outline-amber-700'
+                    : isActive
+                      ? 'border-emerald-700 bg-emerald-100 text-emerald-950 shadow-inner focus-visible:outline-emerald-700'
+                      : 'border-emerald-200 bg-white/75 hover:border-emerald-600 hover:bg-white hover:shadow-md focus-visible:outline-emerald-700'
                 }`}
               >
-                <span className={`font-mono text-xs font-semibold tracking-[0.2em] tabular-nums ${isActive ? 'text-emerald-900' : 'text-emerald-700'}`}>
+                <span className={`font-mono text-xs font-semibold tracking-[0.2em] tabular-nums ${
+                  isResidentialSolar
+                    ? isActive
+                      ? 'text-amber-900'
+                      : 'text-amber-700'
+                    : isActive
+                      ? 'text-emerald-900'
+                      : 'text-emerald-700'
+                }`}>
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <span className="flex-1 text-sm font-semibold leading-snug">
                   {solutions[key].title}
                 </span>
                 <ArrowUpRight
-                  className={`h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isActive ? 'text-emerald-900' : 'text-emerald-700'}`}
+                  className={`h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${
+                    isResidentialSolar
+                      ? isActive
+                        ? 'text-amber-900'
+                        : 'text-amber-700'
+                      : isActive
+                        ? 'text-emerald-900'
+                        : 'text-emerald-700'
+                  }`}
                   aria-hidden="true"
                 />
               </Link>
