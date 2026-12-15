@@ -3,7 +3,7 @@ import { CircleAlert, TriangleAlert } from 'lucide-react'
 
 const noticeStyles = {
   warning: {
-    container: 'border-amber-400 bg-amber-100 text-amber-950',
+    container: 'border-amber-400 bg-amber-100 text-amber-950 shadow-sm',
     accent: 'bg-amber-500',
     decoration: 'border-amber-300/50 bg-amber-200/30',
     iconFrame: 'rounded-2xl border border-amber-200 bg-white/85 text-amber-700 shadow-sm',
@@ -11,7 +11,7 @@ const noticeStyles = {
     Icon: TriangleAlert,
   },
   danger: {
-    container: 'border-rose-400 bg-rose-100 text-rose-950',
+    container: 'border-rose-400 bg-rose-100 text-rose-950 shadow-sm',
     accent: 'bg-rose-600',
     decoration: 'border-rose-300/50 bg-rose-200/30',
     iconFrame: 'rounded-full bg-rose-700 text-white shadow-md shadow-rose-200',

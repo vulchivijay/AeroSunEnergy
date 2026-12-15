@@ -32,14 +32,14 @@ test('renders the home page with its primary heading and SEO metadata', async ({
 test('shows scheme allocation and installation deadline notices', async ({ page }) => {
   await openHome(page)
 
-  const schemeBanner = page.locator('main > section').first()
-  const noticeRegion = schemeBanner.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
+  const noticeRegion = page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
   const notices = noticeRegion.getByRole('note')
+  await expect(noticeRegion.getByText('Updates')).toBeVisible()
   await expect(notices).toHaveCount(2)
   await expect(notices.nth(0)).toContainText(
-    'Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of 1 Crore applications. As per the current information, this application limit has already been reached.',
+    'Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of 1 Crore applications for the financial year 2026–2027. As per the current information, this application limit has already been reached.',
   )
-  await expect(notices.nth(0).locator('strong')).toHaveText('1 Crore applications')
+  await expect(notices.nth(0).locator('strong')).toHaveText('1 Crore applications for the financial year 2026–2027')
   await expect(notices.nth(1)).toContainText(
     'Furthermore, applications for which solar installations are not completed within 45 days may be cancelled, and the allocated opportunity may be reassigned to other eligible applicants, subject to the applicable scheme guidelines.',
   )
@@ -61,14 +61,12 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await expect(notices.nth(1).locator('p')).toBeVisible()
 })
 
-test('automatically collapses scheme notices after two minutes', async ({ page }) => {
+test('automatically collapses scheme notices one minute after notifications initialize', async ({ page }) => {
   await page.clock.install()
   await openHome(page)
 
-  const noticeRegion = page
-    .locator('main > section')
-    .first()
-    .getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
+  await expect(page.getByRole('button', { name: 'Show notification' })).toBeVisible()
+  const noticeRegion = page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
   const collapseButton = noticeRegion.getByRole('button', { name: 'Collapse notice' })
   const expandButton = noticeRegion.getByRole('button', { name: 'Expand notice' })
   await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
@@ -77,7 +75,10 @@ test('automatically collapses scheme notices after two minutes', async ({ page }
   await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
   await expandButton.click()
   await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
-  await page.clock.fastForward(120_000)
+  await page.clock.fastForward(59_000)
+  await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
+
+  await page.clock.fastForward(1_000)
 
   await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
 })
