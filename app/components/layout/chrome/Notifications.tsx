@@ -2,11 +2,10 @@
 
 import { useEffect, useState } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
-import { Notice } from '@/app/components/ui/Notice'
-import { NoticeGroup } from '@/app/components/ui/NoticeGroup'
+import { Notice, NoticeGroup } from '@/app/components/ui'
 import { ChevronDown, ChevronUp, Megaphone } from 'lucide-react'
 
-const NOTIFICATION_AUTO_COLLAPSE_DELAY_MS = 60 * 1000
+const NOTIFICATION_AUTO_COLLAPSE_DELAY_MS = 30 * 1000
 
 export default function Notifications() {
   const { t } = useLocale()

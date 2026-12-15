@@ -37,3 +37,5 @@ export {
   HybridInfoPanel,
   HybridTable,
 } from './HybridContentBlocks'
+export { Notice } from '../layout/chrome/Notice'
+export { NoticeGroup } from '../layout/chrome/NoticeGroup'
