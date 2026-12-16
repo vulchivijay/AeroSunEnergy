@@ -93,7 +93,7 @@ export function SolarSolutionsNavigation({
   }
 
   return (
-    <section className="relative isolate overflow-hidden border-b border-emerald-100 bg-[#f2f7f3]">
+    <section className="relative isolate overflow-hidden border-b border-emerald-100 bg-[#f2f7f3] mt-10">
       <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-emerald-900/10 sm:-right-8">
         <div className="absolute inset-8 rounded-full border border-emerald-900/10" />
         <div className="absolute inset-16 rounded-full border border-emerald-900/10" />

@@ -40,7 +40,7 @@ export function AboutSubpagesNavigation({
 
   if (currentPage) {
     return (
-      <section className="relative isolate overflow-hidden border-b border-indigo-100 bg-[#f2f5fb]">
+      <section className="relative isolate overflow-hidden border-b border-indigo-100 bg-[#f5f5f5]">
         <div className="relative mx-auto grid max-w-7xl gap-4 px-4 py-5 sm:px-6 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-8 lg:px-10">
           <div>
             <p className="inline-flex rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
@@ -84,7 +84,7 @@ export function AboutSubpagesNavigation({
   }
 
   return (
-    <section className="relative isolate overflow-hidden border-b border-indigo-100 bg-[#f2f5fb]">
+    <section className="relative isolate overflow-hidden border-b border-indigo-100 bg-[#f5f5f5]">
       <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-indigo-900/10 sm:-right-8">
         <div className="absolute inset-8 rounded-full border border-indigo-900/10" />
         <div className="absolute inset-16 rounded-full border border-indigo-900/10" />
