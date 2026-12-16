@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ChevronRight, CircleAlert, TriangleAlert } from 'lucide-react'
+import { CircleAlert, TriangleAlert } from 'lucide-react'
 
 const noticeStyles = {
   warning: {
@@ -48,9 +48,6 @@ export function Notice({ variant, children }: NoticeProps) {
       <div className="relative z-10 min-w-0 flex-1 text-sm leading-6 sm:text-base sm:leading-7">
         {children}
       </div>
-      <span className={`relative z-10 grid h-10 w-10 shrink-0 place-items-center rounded-full ${variant === 'warning' ? 'bg-amber-300/50 text-[#10245f]' : 'bg-pink-300/50 text-[#10245f]'}`} aria-hidden="true">
-        <ChevronRight className="h-6 w-6" strokeWidth={2.5} />
-      </span>
     </div>
   )
 }

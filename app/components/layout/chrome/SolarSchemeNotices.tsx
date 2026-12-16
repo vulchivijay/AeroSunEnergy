@@ -9,8 +9,6 @@ export default function SolarSchemeNotices() {
   return (
     <NoticeGroup
       heading={t.notifications.badge}
-      toggleOpen={t.home.schemeNotices.toggleOpen}
-      toggleClose={t.home.schemeNotices.toggleClose}
     >
       <Notice variant="warning">
         <p>

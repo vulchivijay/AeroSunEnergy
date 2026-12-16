@@ -109,10 +109,10 @@ export default function Navbar() {
         aria-haspopup="dialog"
         aria-expanded={notificationsOpen}
         aria-controls="site-notification-dialog"
-        className="relative inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-0 bg-[#1d4ed8] text-white shadow-[0_3px_12px_rgba(7,27,80,0.55)] transition hover:bg-[#2563a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200"
+        className="relative inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-0 bg-[#20a44a] text-[#f2f2f2] shadow-[0_3px_12px_rgba(7,27,80,0.55)] transition hover:bg-[#137c63] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200"
       >
         <Bell className="h-5 w-5 animate-notification-bell" strokeWidth={2.2} aria-hidden="true" />
-        <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 animate-slow-ping rounded-full bg-[#ef233c] ring-2 ring-[#071b50]" aria-hidden="true" />
+        <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 animate-slow-ping rounded-full bg-[#f5f5f5] ring-2 ring-[#f2f2f2]" aria-hidden="true" />
       </button>
     )
   }
