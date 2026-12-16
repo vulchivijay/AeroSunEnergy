@@ -1,18 +1,18 @@
 import { MessageCircle, PhoneCall } from 'lucide-react'
-import { getLatestApprovedCustomerReview } from '@/lib/customerReviews'
+import { getLatestApprovedCustomerReviews } from '@/lib/customerReviews'
 import { getRequestTranslations } from '@/lib/serverLocale'
 import ProjectEvidenceSection from '@/app/components/home/ProjectEvidenceSection'
 import ContactForm from '@/app/components/forms/ContactForm'
 
 export default async function Contact() {
-  const reviewResultPromise = getLatestApprovedCustomerReview()
-    .then((review) => ({ review, unavailable: false as const }))
+  const reviewResultPromise = getLatestApprovedCustomerReviews(12)
+    .then((reviews) => ({ reviews, unavailable: false as const }))
     .catch((error: unknown) => {
       console.error(
         'Contact-page customer reviews could not be loaded.',
         error instanceof Error ? error.name : 'UNKNOWN',
       )
-      return { review: null, unavailable: true as const }
+      return { reviews: [] as const, unavailable: true as const }
     })
   const [t, reviewResult] = await Promise.all([
     getRequestTranslations(),
@@ -100,7 +100,7 @@ export default async function Contact() {
 
       <ProjectEvidenceSection
         content={t.home.trustSections.evidence}
-        review={reviewResult.review}
+        reviews={[...reviewResult.reviews]}
         reviewUnavailable={reviewResult.unavailable}
       />
 

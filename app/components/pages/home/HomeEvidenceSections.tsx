@@ -76,11 +76,11 @@ function QuoteTransparencySection({ t }: { t: Translations }) {
 
 export function HomeEvidenceSections({
   t,
-  review,
+  reviews,
   reviewUnavailable,
 }: {
   t: Translations;
-  review: ApprovedCustomerReview | null;
+  reviews: ApprovedCustomerReview[];
   reviewUnavailable: boolean;
 }) {
   const home = t.home
@@ -89,7 +89,7 @@ export function HomeEvidenceSections({
       <QuoteTransparencySection t={t} />
       <ProjectEvidenceSection
         content={home.trustSections.evidence}
-        review={review}
+        reviews={reviews}
         reviewUnavailable={reviewUnavailable}
       />
     </>

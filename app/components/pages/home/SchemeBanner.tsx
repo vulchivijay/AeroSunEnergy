@@ -209,7 +209,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               preload
               className="absolute inset-0 z-20 h-full w-full object-contain object-[15%_bottom] max-sm:object-[0%_bottom]"
             />
-            <blockquote className="absolute right-3 top-4 z-20 flex w-[35%] max-w-48 gap-1 sm:right-6 sm:top-8">
+            <blockquote className="absolute right-3 top-4 z-20 flex w-[45%] max-w-58 gap-1 sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
               <div className="min-w-0">
                 <p className="text-[10px] font-semibold leading-[1.35] text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>

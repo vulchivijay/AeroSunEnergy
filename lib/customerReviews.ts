@@ -25,11 +25,11 @@ export type ApprovedCustomerReview = {
   location: string
 }
 
-export async function getLatestApprovedCustomerReview(): Promise<ApprovedCustomerReview | null> {
+export async function getLatestApprovedCustomerReviews(limit = 3): Promise<ApprovedCustomerReview[]> {
   const database = await getDatabase()
-  const review = await database
+  const reviews = await database
     .collection<CustomerReviewDocument>(COLLECTIONS.customerReviews)
-    .findOne(
+    .find(
       {
         status: 'approved',
         review: {
@@ -46,12 +46,17 @@ export async function getLatestApprovedCustomerReview(): Promise<ApprovedCustome
         sort: { reviewed_at: -1, created_at: -1 },
       },
     )
+    .limit(Math.max(1, limit))
+    .toArray()
 
-  if (!review) return null
-
-  return {
+  return reviews.map((review) => ({
     name: review.full_name,
     quote: review.review,
     location: `${review.town_city}, ${review.state}`,
-  }
+  }))
+}
+
+export async function getLatestApprovedCustomerReview(): Promise<ApprovedCustomerReview | null> {
+  const [review = null] = await getLatestApprovedCustomerReviews(1)
+  return review
 }
