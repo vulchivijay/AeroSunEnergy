@@ -7,8 +7,8 @@ export default async function ResearchPage() {
 
   return (
     <main className="overflow-hidden bg-[#f2effa] text-[#22213b]">
-      <AboutSubpagesNavigation t={t} currentPage="researchDevelopment" />
       <ResearchPageSections t={t} />
+      <AboutSubpagesNavigation t={t} currentPage="researchDevelopment" />
     </main>
   )
 }

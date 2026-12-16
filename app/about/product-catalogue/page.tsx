@@ -12,7 +12,6 @@ export default async function ProductCataloguePage() {
 
   return (
     <main className="overflow-hidden bg-[#edf3f7] text-[#12283a]">
-      <AboutSubpagesNavigation t={t} currentPage="productCatalogue" />
       <ProductCatalogueHeroSections t={t} />
 
       <ProductCatalogueCommercialSections t={t} />
@@ -24,6 +23,7 @@ export default async function ProductCataloguePage() {
       <ProductCatalogueConsultationSections t={t} />
 
       <ProductCatalogueContactSections t={t} />
+      <AboutSubpagesNavigation t={t} currentPage="productCatalogue" />
     </main>
   )
 }

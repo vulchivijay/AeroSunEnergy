@@ -13,7 +13,6 @@ export default async function CompanyProfilePage() {
 
   return (
     <main className="overflow-hidden bg-[#f6f5eb] text-[#173c32]">
-      <AboutSubpagesNavigation t={t} currentPage="companyProfile" />
       <CompanyProfileHeroSections t={t} />
       <CompanyProfileVisionAndMissionSections t={t} />
       <CompanyProfileSolutionsAndProductsSections t={t} />
@@ -21,6 +20,7 @@ export default async function CompanyProfilePage() {
       <CompanyProfileCustomersAndQualitySections t={t} />
       <CompanyProfilePartnershipAndFutureSections t={t} />
       <CompanyProfileContactSections t={t} />
+      <AboutSubpagesNavigation t={t} currentPage="companyProfile" />
     </main>
   );
 }
