@@ -10,7 +10,6 @@ import ProductionProtector from './chrome/ProductionProtector'
 import ConsentAwareTracking from './chrome/ConsentAwareTracking'
 import ToastProvider from './chrome/ToastProvider'
 import NetworkStatus from './chrome/NetworkStatus'
-import Notifications from './chrome/Notifications'
 import Navbar from './chrome/SiteNavbar'
 import Footer from './chrome/SiteFooter'
 import BackToTop from './chrome/BackToTop'
@@ -66,7 +65,6 @@ export default function SiteChrome({
         <ToastProvider>
           <NetworkStatus />
           <DeferredOverlayLoader />
-          {!isDashboardRoute && <Notifications />}
           {!isDashboardRoute && <Navbar />}
           <div id="main-content" tabIndex={-1} className="scroll-mt-32 outline-none">
             {children}

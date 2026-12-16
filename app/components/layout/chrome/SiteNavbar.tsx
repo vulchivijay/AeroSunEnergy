@@ -5,9 +5,10 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import Logo from '@/app/components/brand/Logo'
 import { isLocale, useLocale, type Locale } from '@/lib/LocaleContext'
-import { ArrowDownToLine, ArrowRight, Banknote, Building2, Check, ChevronDown, Globe2, House, Info, Mail, Menu, PanelsTopLeft, PackageOpen, Phone, Sun, Wind, X, Zap, type LucideIcon } from 'lucide-react'
+import { ArrowDownToLine, ArrowRight, Banknote, Bell, Building2, Check, ChevronDown, Globe2, House, Info, Mail, Megaphone, Menu, PanelsTopLeft, PackageOpen, Phone, Sun, Wind, X, Zap, type LucideIcon } from 'lucide-react'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import { NavbarNavigationLink } from './NavbarNavigationLink'
+import SolarSchemeNotices from './SolarSchemeNotices'
 
 const navigationIconComponents: Record<string, LucideIcon> = {
   house: House,
@@ -27,7 +28,9 @@ export default function Navbar() {
   const pathname = usePathname() || '/'
   const [menuOpen, setMenuOpen] = useState(false)
   const [langOpen, setLangOpen] = useState(false)
+  const [notificationsOpen, setNotificationsOpen] = useState(false)
   const headerRef = useRef<HTMLElement>(null)
+  const notificationDialogRef = useRef<HTMLDialogElement>(null)
   const languageOptions = t.navbar.languages as {
     code: Locale
     label: string
@@ -38,6 +41,14 @@ export default function Navbar() {
 
   const getNavigationIcon = (href: string) =>
     navigationIconComponents[navigationIconIds[href]] ?? PanelsTopLeft
+
+  useEffect(() => {
+    const dialog = notificationDialogRef.current
+    if (!dialog) return
+
+    if (notificationsOpen && !dialog.open) dialog.showModal()
+    if (!notificationsOpen && dialog.open) dialog.close()
+  }, [notificationsOpen])
 
   useEffect(() => {
     const handlePointerDown = (event: PointerEvent) => {
@@ -51,6 +62,7 @@ export default function Navbar() {
       if (event.key === 'Escape') {
         setMenuOpen(false)
         setLangOpen(false)
+        setNotificationsOpen(false)
       }
     }
 
@@ -88,7 +100,22 @@ export default function Navbar() {
     setLangOpen(false)
   }
 
-  
+  function renderNotificationTrigger() {
+    return (
+      <button
+        type="button"
+        onClick={() => setNotificationsOpen((open) => !open)}
+        aria-label={t.notifications.badge}
+        aria-haspopup="dialog"
+        aria-expanded={notificationsOpen}
+        aria-controls="site-notification-dialog"
+        className="relative inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-0 bg-[#1d4ed8] text-white shadow-[0_3px_12px_rgba(7,27,80,0.55)] transition hover:bg-[#2563a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200"
+      >
+        <Bell className="h-5 w-5 animate-notification-bell" strokeWidth={2.2} aria-hidden="true" />
+        <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 animate-slow-ping rounded-full bg-[#ef233c] ring-2 ring-[#071b50]" aria-hidden="true" />
+      </button>
+    )
+  }
 
   function renderLanguageOptions(id: string, open: boolean, inline = false) {
     return (
@@ -160,6 +187,7 @@ export default function Navbar() {
             {t.navbar.patrioticLine}
           </span>
           <span className="flex items-center gap-2 whitespace-nowrap uppercase text-white/80 lg:ml-3 text-xs font-semibold tracking-wide leading-5 tabular-nums">
+            {renderNotificationTrigger()}
             <Phone className="h-3 w-3 text-amber-500" strokeWidth={1.8} aria-hidden="true" />
             <DigitalNumber value={t.navbar.companyMobile} />
           </span>
@@ -221,6 +249,7 @@ export default function Navbar() {
         </div>
 
         <div className="flex shrink-0 items-center gap-2 xl:hidden">
+          {renderNotificationTrigger()}
           <button
             type="button"
             onClick={() => {
@@ -296,6 +325,55 @@ export default function Navbar() {
           </div>
         </nav>
       </div>
+      <dialog
+        ref={notificationDialogRef}
+        id="site-notification-dialog"
+        aria-labelledby="site-notification-dialog-title"
+        onCancel={(event) => {
+          event.preventDefault()
+          setNotificationsOpen(false)
+          event.currentTarget.close()
+        }}
+        onKeyDown={(event) => {
+          if (event.key === 'Escape') {
+            event.preventDefault()
+            setNotificationsOpen(false)
+            event.currentTarget.close()
+          }
+        }}
+        onClose={() => setNotificationsOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) setNotificationsOpen(false)
+        }}
+        className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none overflow-y-auto bg-transparent p-4 text-slate-950 backdrop:bg-[#061331]/75 sm:p-8"
+      >
+        <div className="mx-auto my-auto w-full max-w-5xl overflow-hidden rounded-[1.75rem] border-2 border-[#101d5a] bg-[#f7f9ff] shadow-[0_24px_70px_rgba(3,10,35,0.42)]">
+          <div className="relative flex min-h-16 items-center gap-3 overflow-hidden bg-[linear-gradient(110deg,#081a4a_0%,#122d72_52%,#075985_100%)] px-4 py-3 text-white sm:px-6">
+            <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,transparent_54%,rgba(56,189,248,0.18)_54.2%,transparent_54.6%),linear-gradient(155deg,transparent_65%,rgba(147,197,253,0.16)_65.2%,transparent_65.6%)]" aria-hidden="true" />
+            <Megaphone className="relative h-7 w-7 shrink-0" aria-hidden="true" />
+            <span className="relative h-8 w-px bg-white/70" aria-hidden="true" />
+            <h2 id="site-notification-dialog-title" className="relative min-w-0 flex-1 truncate text-base font-bold uppercase tracking-wide text-[#ffbd00]">
+              {t.notifications.badge}
+            </h2>
+            <button
+              type="button"
+              onClick={() => setNotificationsOpen(false)}
+              aria-label={t.notifications.toggleClose}
+              className="relative inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-sky-300/70 bg-[#071b50]/70 text-white transition hover:border-amber-300 hover:bg-white/15 hover:text-amber-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+            >
+              <X className="h-5 w-5" aria-hidden="true" />
+            </button>
+          </div>
+          <div className="max-h-[calc(100dvh-8rem)] overflow-y-auto p-2 sm:p-4">
+            <p className="mb-3 rounded-2xl border border-sky-200 bg-white px-4 py-3 text-sm leading-6 text-slate-800 shadow-sm sm:px-5 sm:text-base">
+              {t.notifications.text}
+              <span className="font-semibold text-[#9a6500]">{t.notifications.highlight}</span>
+              {t.notifications.tail}
+            </p>
+            <SolarSchemeNotices />
+          </div>
+        </div>
+      </dialog>
     </header>
   )
 }

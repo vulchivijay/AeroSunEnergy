@@ -30,14 +30,16 @@ export function NoticeGroup({ children, heading, toggleOpen, toggleClose }: Noti
   return (
     <section
       aria-label="PM Solar Subsidy Scheme notices"
-      className="bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] px-2 py-1 text-slate-800 shadow-sm border-b border-slate-600"
+      className="mx-auto my-2 w-[calc(100%-1rem)] max-w-[88rem] rounded-[1.65rem] border-2 border-[#101d5a] bg-[#f7f9ff] p-1 text-slate-800 shadow-[0_12px_28px_rgba(15,23,42,0.18)] sm:w-[calc(100%-2rem)]"
     >
-      <div className="relative mx-auto flex w-full items-center gap-2 overflow-hidden bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(49,46,129,0.92),rgba(15,23,42,0.98))] text-white shadow-sm">
-        <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-amber-300 via-sky-400 to-violet-500" aria-hidden="true" />
-        <span className="ml-2 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-950/80 text-white shadow-sm">
-          <Landmark className="h-4 w-4" aria-hidden="true" />
+      <div className="relative flex min-h-16 items-center gap-3 overflow-hidden rounded-[1.35rem] border border-white/10 bg-[linear-gradient(110deg,#06143d_0%,#173b83_54%,#075985_100%)] px-4 py-2 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]">
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,transparent_54%,rgba(56,189,248,0.2)_54.2%,transparent_54.6%),linear-gradient(155deg,transparent_65%,rgba(147,197,253,0.18)_65.2%,transparent_65.6%)]" aria-hidden="true" />
+        <div className="absolute inset-y-0 left-0 w-1.5 bg-[#ffb900]" aria-hidden="true" />
+        <span className="relative ml-1 grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-amber-200/80 bg-[linear-gradient(145deg,#ffe68a,#fbbf24)] text-[#071b50] shadow-[0_3px_10px_rgba(0,0,0,0.22)]">
+          <Landmark className="h-6 w-6" strokeWidth={2.2} aria-hidden="true" />
         </span>
-        <span className="min-w-0 flex-1 truncate uppercase text-[#F59E0B] text-[12px] font-semibold tracking-wide leading-5">
+        <span className="relative h-9 w-px bg-white/55" aria-hidden="true" />
+        <span className="relative min-w-0 flex-1 truncate uppercase text-[#ffd24d] text-sm font-bold tracking-wide">
           {heading}
         </span>
 
@@ -47,19 +49,19 @@ export function NoticeGroup({ children, heading, toggleOpen, toggleClose }: Noti
           aria-label={isExpanded ? toggleClose : toggleOpen}
           aria-expanded={isExpanded}
           aria-controls={contentId}
-          className="mr-2 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-700 text-white transition hover:border-amber-300/60 hover:bg-white/10 hover:text-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+          className="relative inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-sky-300/70 bg-[#071b50]/70 text-white shadow-sm transition hover:border-amber-300 hover:bg-white/15 hover:text-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
         >
           {isExpanded ? (
-            <ChevronUp className="h-4 w-4" aria-hidden="true" />
+            <ChevronUp className="h-5 w-5" aria-hidden="true" />
           ) : (
-            <ChevronDown className="h-4 w-4" aria-hidden="true" />
+            <ChevronDown className="h-5 w-5" aria-hidden="true" />
           )}
         </button>
       </div>
       <div
         id={contentId}
         hidden={!isExpanded}
-        className={`${isExpanded ? 'grid' : 'hidden'} w-full grid-cols-1 gap-4 p-4 lg:grid-cols-2`}
+        className={`${isExpanded ? 'grid' : 'hidden'} w-full grid-cols-1 gap-3 rounded-b-[1.15rem] bg-[linear-gradient(135deg,#fff_0%,#f2f7ff_100%)] p-2 sm:gap-4 sm:p-3 lg:grid-cols-2`}
       >
         {children}
       </div>

@@ -32,7 +32,11 @@ test('renders the home page with its primary heading and SEO metadata', async ({
 test('shows scheme allocation and installation deadline notices', async ({ page }) => {
   await openHome(page)
 
-  const noticeRegion = page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
+  const updatesButton = page.getByRole('button', { name: 'Updates' }).first()
+  await expect(page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })).toHaveCount(0)
+  await updatesButton.click()
+  const dialog = page.getByRole('dialog', { name: 'Updates' })
+  const noticeRegion = dialog.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
   const notices = noticeRegion.getByRole('note')
   await expect(noticeRegion.getByText('Updates')).toBeVisible()
   await expect(notices.nth(0).locator('p')).toBeVisible()
@@ -61,6 +65,7 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await expandButton.click()
   await expect(notices.nth(0).locator('p')).toBeVisible()
   await expect(notices.nth(1).locator('p')).toBeVisible()
+  await dialog.getByRole('button', { name: 'Hide notification' }).click()
 })
 
 test('submits homepage eligibility details and opens WhatsApp with a prefilled message', async ({ page, context }) => {
@@ -103,37 +108,25 @@ test('submits homepage eligibility details and opens WhatsApp with a prefilled m
   expect(message).toContain('517501')
 })
 
-test('automatically collapses scheme notices one minute after notifications initialize', async ({ page }) => {
-  await page.clock.install()
+test('opens and closes the updates dialog from the desktop and mobile navbar', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 })
   await openHome(page)
 
-  const notificationToggle = page.getByRole('button', { name: 'Hide notification' })
-  await expect(notificationToggle).toHaveAttribute('aria-expanded', 'true')
-  await expect(page.locator('#site-notification-content')).toBeVisible()
-  const noticeRegion = page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
-  const collapseButton = noticeRegion.getByRole('button', { name: 'Collapse notice' })
-  const expandButton = noticeRegion.getByRole('button', { name: 'Expand notice' })
-  await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
+  const updatesButton = page.getByRole('button', { name: 'Updates' }).first()
+  await updatesButton.click()
+  const dialog = page.getByRole('dialog', { name: 'Updates' })
+  await expect(dialog).toBeVisible()
+  await expect(dialog.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })).toBeVisible()
+  await dialog.getByRole('button', { name: 'Hide notification' }).click()
+  await expect(dialog).not.toBeVisible()
+  await expect(updatesButton).toHaveAttribute('aria-expanded', 'false')
 
-  await notificationToggle.click()
-  const showNotificationToggle = page.getByRole('button', { name: 'Show notification' })
-  await expect(showNotificationToggle).toHaveAttribute('aria-expanded', 'false')
-  await showNotificationToggle.click()
-  await expect(notificationToggle).toHaveAttribute('aria-expanded', 'true')
-
-  await collapseButton.click()
-  await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
-  await expandButton.click()
-  await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
-  await page.clock.fastForward(59_000)
-  await expect(notificationToggle).toHaveAttribute('aria-expanded', 'true')
-  await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
-
-  await page.clock.fastForward(1_000)
-
-  await expect(showNotificationToggle).toHaveAttribute('aria-expanded', 'false')
-  await expect(page.locator('#site-notification-content')).not.toBeVisible()
-  await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
+  await page.setViewportSize({ width: 390, height: 844 })
+  const mobileUpdatesButton = page.getByRole('button', { name: 'Updates' })
+  await mobileUpdatesButton.click()
+  await expect(dialog).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(dialog).not.toBeVisible()
 })
 
 test('hero carousel advances and returns with its accessible controls', async ({ page }) => {
