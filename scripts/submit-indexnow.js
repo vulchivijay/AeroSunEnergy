@@ -4,8 +4,10 @@ const path = require('path');
 const host = 'aerosunenergy.in';
 const sitemapUrl = `https://${host}/sitemap.xml`;
 const indexNowUrls = [
-  `https://${host}/auth/login`,
-  `https://${host}/auth/signup`,
+  `https://${host}/projects/residential-solar`,
+  `https://${host}/projects/commercial-industrial`,
+  `https://${host}/projects/agricultural-rural`,
+  `https://${host}/projects/wind-hybrid-systems`,
   `https://${host}/warranty-policy`,
   `https://${host}/terms-conditions`,
   `https://${host}/installation-checklist`,

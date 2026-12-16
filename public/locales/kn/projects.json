@@ -155,7 +155,7 @@
         "openGraphTitle": "ವಸತಿ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-3.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -315,7 +315,7 @@
         "openGraphTitle": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-8.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -475,7 +475,7 @@
         "openGraphTitle": "ಕೃಷಿ ಸೌರ ಪಂಪ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-6.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -635,7 +635,7 @@
         "openGraphTitle": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ಯೋಜನೆಯ ಉದಾಹರಣೆ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-13.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }

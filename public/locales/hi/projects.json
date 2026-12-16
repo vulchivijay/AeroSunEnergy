@@ -155,7 +155,7 @@
         "openGraphTitle": "Residential Rooftop Solar Project Example | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-3.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -315,7 +315,7 @@
         "openGraphTitle": "Commercial & Industrial Solar Project Example | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-8.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -475,7 +475,7 @@
         "openGraphTitle": "Agricultural Solar Pump Project Example | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-6.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -635,7 +635,7 @@
         "openGraphTitle": "Solar-Wind Hybrid Project Example | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-13.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }

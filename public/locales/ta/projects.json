@@ -155,7 +155,7 @@
         "openGraphTitle": "குடியிருப்பு கூரை சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-3.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -315,7 +315,7 @@
         "openGraphTitle": "வணிக மற்றும் தொழில்துறை சூரிய மின்சாரத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-8.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -475,7 +475,7 @@
         "openGraphTitle": "விவசாய சூரிய நீர்ப்பம்பித் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-6.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -635,7 +635,7 @@
         "openGraphTitle": "சூரிய-காற்றாலை கலப்பினத் திட்ட எடுத்துக்காட்டு | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-13.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }

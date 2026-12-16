@@ -155,7 +155,7 @@
         "openGraphTitle": "గృహ పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-3.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -315,7 +315,7 @@
         "openGraphTitle": "వాణిజ్య మరియు పారిశ్రామిక సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-8.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -475,7 +475,7 @@
         "openGraphTitle": "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-6.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -635,7 +635,7 @@
         "openGraphTitle": "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-13.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }

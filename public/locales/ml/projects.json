@@ -155,7 +155,7 @@
         "openGraphTitle": "വീടിന്റെ മേൽക്കൂര സൗരോർജ പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-3.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -315,7 +315,7 @@
         "openGraphTitle": "വാണിജ്യ-വ്യവസായ സൗരോർജ പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-8.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -475,7 +475,7 @@
         "openGraphTitle": "കൃഷി സൗര പമ്പ് പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-6.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
@@ -635,7 +635,7 @@
         "openGraphTitle": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് പദ്ധതിയുടെ മാതൃക | AeroSun Energy",
         "openGraphImage": "/images/slider/slider-13.webp",
         "robots": {
-          "index": false,
+          "index": true,
           "follow": true
         }
       }
