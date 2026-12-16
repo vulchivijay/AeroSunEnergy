@@ -82,9 +82,7 @@ export function AboutStorySection({ t }: { t: Translations }) {
 export function AboutGovernanceSection({ t }: { t: Translations }) {
   const a = t.about
   const content = a.pageContent
-  const approvalRowsData = a.governanceRows.filter(
-    (row) => !row.label.toLowerCase().includes('certificate'),
-  )
+  const approvalRowsData = a.governanceRows
   const counts = {
     approved: approvalRowsData.filter((row) => row.statusType === 'approved').length,
     inProcess: approvalRowsData.filter((row) => row.statusType === 'inProcess').length,
@@ -121,7 +119,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
       <section id="compliance" aria-labelledby="governance-title" className="border-y border-slate-200 bg-[#f6f7fb]">
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-4 lg:py-12">
           <div className="overflow-hidden rounded-3xl shadow-[0_18px_50px_rgba(30,41,59,0.09)]">
-              <header className="relative isolate min-h-[188px] overflow-hidden rounded-3xl bg-[#0b1838] px-4 py-4 text-white shadow-sm sm:px-6 sm:py-5 lg:px-8">
+            <header className="relative isolate min-h-[188px] overflow-hidden rounded-3xl bg-[#0b1838] px-4 py-4 text-white shadow-sm sm:px-6 sm:py-5 lg:px-8">
               <div className="absolute inset-0 -z-10" aria-hidden="true">
                   <div className="absolute inset-0 bg-[url('/images/projects/1/1.png')] bg-cover bg-center" />
                 <div className="absolute inset-0 bg-[linear-gradient(100deg,#0b1838_0%,rgba(11,24,56,0.96)_40%,rgba(11,24,56,0.08)_100%)]" />
@@ -143,7 +141,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                   </p>
                 </div>
                 <div className="flex items-center gap-4 sm:gap-6">
-                  <div className="relative hidden h-24 w-24 shrink-0 items-center justify-center rounded-full border-8 border-sky-100/30 bg-sky-300/15 text-sky-50 sm:flex" aria-hidden="true">
+                  <div className="relative h-24 w-24 shrink-0 items-center justify-center rounded-full border-8 border-sky-100/30 bg-sky-300/15 text-sky-50 sm:flex" aria-hidden="true">
                     <ShieldCheck className="h-16 w-16" strokeWidth={1.7} />
                   </div>
                   <div className="flex w-fit items-center gap-3 rounded-2xl border-2 border-amber-300/80 bg-slate-950/70 px-4 py-3 shadow-lg backdrop-blur-sm">
@@ -157,7 +155,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 </div>
               </div>
             </header>
-            <div className="grid gap-3 py-4 sm:grid-cols-3 sm:gap-4 sm:py-5">
+            <div className="hidden gap-3 py-4 sm:grid-cols-3 sm:gap-4 sm:py-5">
               {summaryCards.map((card) => {
                 const Icon = card.icon
                 return (
@@ -178,7 +176,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 )
               })}
             </div>
-            <div className="grid gap-3 lg:grid-cols-2">
+            <div className="hidden gap-3 lg:grid-cols-2">
               {approvalRowsData.map((row, index) => {
                 const Icon = governanceIcons[index] ?? FileCheck2
                 const statusStyle = getGovernanceStatusStyle(row.statusType)
@@ -210,7 +208,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 )
               })}
             </div>
-            <div className="relative mt-4 flex items-center gap-3 overflow-hidden rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-slate-50 to-indigo-50 px-4 py-4 sm:gap-4 sm:px-6">
+            <div className="relative mt-4 hidden items-center gap-3 overflow-hidden rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-slate-50 to-indigo-50 px-4 py-4 sm:gap-4 sm:px-6">
               <div aria-hidden="true" className="pointer-events-none absolute -bottom-16 right-0 h-32 w-64 rotate-[-12deg] rounded-full border-[18px] border-indigo-300/30" />
               <Handshake className="relative h-8 w-8 shrink-0 text-indigo-900" strokeWidth={2} aria-hidden="true" />
               <span className="relative h-9 w-px shrink-0 bg-amber-500" aria-hidden="true" />
