@@ -102,84 +102,113 @@ export default function ResearchDevelopmentPage() {
         </div>
       </section>
 
-      {navigationSections.length > 0 && (
-        <nav
-          aria-label={copy.text[9]}
-          className="border-b border-slate-200 bg-white"
-        >
-          <div className="mx-auto max-w-7xl px-5 py-8 sm:px-8 lg:px-10">
-            <details>
-              <summary className="cursor-pointer list-none uppercase text-emerald-800 marker:hidden text-sm font-semibold tracking-wide leading-5">
-                {copy.text[10]}
-                <span className="ml-2 font-medium normal-case tracking-normal text-slate-500">
-                  {copy.text[11]}
-                  {navigationSections.length} {copy.text[12]}
-                </span>
-              </summary>
-              <ol className="mt-5 grid grid-cols-1 gap-2 lg:grid-cols-3">
-                {navigationSections.map(({ heading }, index) => (
-                  <li key={heading.id}>
-                    <a
-                      href={`#${heading.id}`}
-                      className="group flex gap-3 rounded-xl border border-slate-200 bg-[#f7f8f2] px-3 py-2.5 text-base leading-6 text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50"
-                    >
-                      <span className="font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                      <span className="group-hover:text-emerald-800">
-                        {heading.text}
-                      </span>
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </details>
-          </div>
-        </nav>
-      )}
-
-      <div id="research-content">
-        {sections.map((section, sectionIndex) => (
-          <DashboardCollapsibleSection
-            key={section.heading?.id ?? "opening"}
-            id={section.heading?.id}
-            title={section.heading ? <InlineContent text={section.heading.text} /> : undefined}
-            titleClassName="max-w-4xl text-slate-950"
-            contentClassName="mt-8"
-            className={
-              sectionIndex % 2 === 0
-                ? "scroll-mt-8 bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16"
-                : "scroll-mt-8 border-y border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16"
-            }
+      <div className="relative isolate overflow-hidden bg-[#f2f5ef]">
+        <div
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_8%_10%,rgba(16,87,64,0.07),transparent_30%),radial-gradient(ellipse_at_90%_88%,rgba(163,217,119,0.14),transparent_34%)]"
+          aria-hidden="true"
+        />
+        <div className="relative mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14 lg:px-10 lg:py-16">
+          <div
+            className={`grid gap-7 lg:gap-10 ${
+              navigationSections.length > 0
+                ? "lg:grid-cols-[minmax(15rem,0.8fr)_minmax(0,2fr)]"
+                : "grid-cols-1"
+            }`}
           >
-            <div className="mx-auto max-w-7xl">
-              <div
-                className={
-                  section.heading ? "max-w-5xl sm:ml-15" : "max-w-5xl"
-                }
-              >
-                {section.blocks.map((block, blockIndex) => (
-                  <MarkdownBlockView
-                    key={`${section.heading?.id ?? "opening"}-${blockIndex}`}
-                    block={block}
-                  />
+            {navigationSections.length > 0 && (
+              <aside className="lg:sticky lg:top-8 lg:self-start">
+                <nav
+                  aria-label={copy.text[9]}
+                  className="overflow-hidden rounded-xl border border-emerald-950/10 bg-white shadow-sm"
+                >
+                  <div className="border-b border-emerald-950/10 bg-[#e9f0e7] px-5 py-5">
+                    <p className="uppercase text-emerald-900 text-sm font-bold tracking-wide leading-5">
+                      {copy.text[10]}
+                    </p>
+                    <p className="mt-1 text-slate-600 text-sm font-normal tracking-normal leading-5">
+                      {copy.text[11]}
+                      {navigationSections.length} {copy.text[12]}
+                    </p>
+                  </div>
+                  <ol className="max-h-64 space-y-1 overflow-y-auto p-3 lg:max-h-[calc(100vh-12rem)]">
+                    {navigationSections.map(({ heading }, index) => (
+                      <li key={heading.id}>
+                        <a
+                          href={`#${heading.id}`}
+                          className="group flex items-start gap-3 rounded-xl px-3 py-2.5 text-slate-700 transition hover:bg-emerald-50 hover:text-emerald-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+                        >
+                          <span className="mt-0.5 font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+                          <span className="text-sm font-medium leading-5">
+                            {heading.text}
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
+              </aside>
+            )}
+
+            <div id="research-content" className="min-w-0 scroll-mt-8">
+              <div className="space-y-5">
+                {sections.map((section, sectionIndex) => (
+                  <DashboardCollapsibleSection
+                    key={section.heading?.id ?? "opening"}
+                    id={section.heading?.id}
+                    title={
+                      section.heading ? (
+                        <InlineContent text={section.heading.text} />
+                      ) : undefined
+                    }
+                    titleClassName="max-w-4xl text-slate-950"
+                    contentClassName="mt-5"
+                    className={`scroll-mt-24 rounded-xl border border-emerald-950/10 bg-white px-5 py-7 shadow-[0_8px_24px_rgba(20,55,47,0.05)] sm:px-8 sm:py-9 lg:px-10 ${
+                      sectionIndex === 0
+                        ? "border-l-4 border-l-lime-500"
+                        : "transition-shadow hover:shadow-[0_12px_30px_rgba(20,55,47,0.09)]"
+                    }`}
+                  >
+                    <div className="max-w-4xl">
+                      {section.blocks.map((block, blockIndex) => (
+                        <MarkdownBlockView
+                          key={`${section.heading?.id ?? "opening"}-${blockIndex}`}
+                          block={block}
+                        />
+                      ))}
+                    </div>
+                  </DashboardCollapsibleSection>
                 ))}
               </div>
             </div>
-          </DashboardCollapsibleSection>
-        ))}
-      </div>
+          </div>
 
-      <section className={`text-slate-900 ${sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-emerald-800/20 bg-white/70 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
-            {copy.text[1]}
-          </p>
-          <p className="mt-3 max-w-3xl text-lg font-semibold tracking-normal leading-snug">
-            {copy.text[13]}
-          </p>
+          <div
+            className={`mt-7 grid gap-7 lg:gap-10 ${
+              navigationSections.length > 0
+                ? "lg:grid-cols-[minmax(15rem,0.8fr)_minmax(0,2fr)]"
+                : "grid-cols-1"
+            }`}
+          >
+            {navigationSections.length > 0 && (
+              <div aria-hidden="true" className="hidden lg:block" />
+            )}
+            <section className="relative isolate overflow-hidden rounded-xl bg-[#14372f] px-6 py-7 text-white shadow-[0_14px_36px_rgba(20,55,47,0.16)] sm:px-8 sm:py-9">
+              <div
+                className="pointer-events-none absolute -right-16 -top-20 -z-10 h-64 w-64 rounded-full border border-lime-200/10"
+                aria-hidden="true"
+              />
+              <p className="before:inline-block before:mr-2 before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit rounded-full border border-lime-200/20 bg-white/[0.06] px-4 py-2 uppercase text-lime-200 text-xs font-semibold tracking-wide leading-5">
+                {copy.text[1]}
+              </p>
+              <p className="mt-4 max-w-3xl text-lg font-semibold tracking-normal leading-snug text-white sm:text-xl">
+                {copy.text[13]}
+              </p>
+            </section>
+          </div>
         </div>
-      </section>
+      </div>
     </main>
   );
 }
