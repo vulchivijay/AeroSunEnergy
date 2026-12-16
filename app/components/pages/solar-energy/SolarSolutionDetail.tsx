@@ -261,12 +261,6 @@ export function SolarSolutionDetail({
           </div>
         </header>
 
-        <SolarSolutionsNavigation
-          solutions={solutions}
-          labels={labels}
-          currentSolution={currentSolution}
-        />
-
         {isResidentialSolution ? (
           <>
         <section id="solution-details" className={`relative overflow-hidden ${theme.detailBackground}`}>
@@ -508,6 +502,12 @@ export function SolarSolutionDetail({
             </div>
           </div>
         </section>
+
+        <SolarSolutionsNavigation
+          solutions={solutions}
+          labels={labels}
+          currentSolution={currentSolution}
+        />
       </main>
     </>
   )

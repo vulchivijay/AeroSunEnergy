@@ -12,7 +12,6 @@ export default async function SolarEnergyPage() {
 
   return (
     <main className="overflow-hidden bg-white text-slate-900">
-      <SolarSolutionsNavigation solutions={t.solarSolutions} labels={t.solarSolutionsUi} />
       <SolarHeroSections t={t} />
       {/* <SharedHeroSlider slides={solarSlidesLocalized} ariaLabel={solarPage.hero.eyebrow} /> */}
       <SolarOfferingsSections t={t} />
@@ -20,6 +19,7 @@ export default async function SolarEnergyPage() {
       <SolarSubsidySections t={t} />
       <SolarComparisonAndMeasurementSections t={t} />
       <SolarStructuringLinkSection content={t.solarStructuringPage.discoveryLink} />
+      <SolarSolutionsNavigation solutions={t.solarSolutions} labels={t.solarSolutionsUi} />
     </main>
   )
 }
