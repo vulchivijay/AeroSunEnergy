@@ -82,7 +82,9 @@ export function AboutStorySection({ t }: { t: Translations }) {
 export function AboutGovernanceSection({ t }: { t: Translations }) {
   const a = t.about
   const content = a.pageContent
-  const approvalRowsData = a.governanceRows
+  const approvalRowsData = a.governanceRows.filter(
+    (row) => !row.label.toLowerCase().includes('certificate'),
+  )
   const counts = {
     approved: approvalRowsData.filter((row) => row.statusType === 'approved').length,
     inProcess: approvalRowsData.filter((row) => row.statusType === 'inProcess').length,

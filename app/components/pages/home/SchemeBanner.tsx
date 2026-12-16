@@ -169,12 +169,12 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
-            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[8%] z-[11] h-64 w-64 -translate-x-1/2 sm:top-[18%] sm:h-80 sm:w-80">
+            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[12%] z-[11] h-48 w-48 -translate-x-1/2 sm:top-[20%] sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
                 const animationClass = isLongRay
-                  ? 'h-12 motion-safe:animate-[sun-ray-long_1.8s_ease-in-out_infinite]'
-                  : 'h-8 motion-safe:animate-[sun-ray-short_1.8s_ease-in-out_infinite]'
+                  ? 'h-9 motion-safe:animate-[sun-ray-long_1.8s_ease-in-out_infinite]'
+                  : 'h-6 motion-safe:animate-[sun-ray-short_1.8s_ease-in-out_infinite]'
 
                 return (
                   <span
@@ -201,13 +201,21 @@ export function SchemeBanner({ t }: { t: Translations }) {
               className="pointer-events-none absolute -bottom-35 right-0 z-10 h-auto w-full object-contain"
             />
             <Image
+              src="/images/aerosun_energy_office.png"
+              alt="AeroSun Energy office"
+              width={1536}
+              height={1024}
+              sizes="(min-width: 1024px) 46vw, 100vw"
+              className="pointer-events-none absolute bottom-0 right-[-18%] z-[21] h-[115%] w-[145%] max-w-none object-contain object-[right_bottom]"
+            />
+            <Image
               src="/images/narendra-modi.webp"
               alt={banner.presidentName}
               width={1024}
               height={1536}
               sizes="(min-width: 1024px) 46vw, 100vw"
               preload
-              className="absolute inset-0 z-20 h-full w-full object-contain object-[15%_bottom] max-sm:object-[0%_bottom]"
+              className="absolute bottom-0 right-[4%] z-20 h-[84%] w-[84%] object-contain object-[15%_bottom] max-sm:object-[0%_bottom]"
             />
             <blockquote className="absolute right-3 top-4 z-20 flex w-[45%] max-w-58 gap-1 sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
