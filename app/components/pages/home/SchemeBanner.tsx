@@ -101,12 +101,12 @@ export function SchemeBanner({ t }: { t: Translations }) {
           }}
         >
           <Image
-            src="/images/aerosun_energy_office.png"
+            src="/images/aerosun_energy_office-v2.png"
             alt="AeroSun Energy office"
             width={1671}
             height={941}
             sizes="100vw"
-            className="pointer-events-none absolute bottom-0 left-0 z-1 h-auto w-full max-w-none hidden"
+            className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-full max-w-none"
           />
           <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
