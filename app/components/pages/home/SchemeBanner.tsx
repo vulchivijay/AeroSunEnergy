@@ -125,7 +125,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           }}
         >
           <Image
-            src="/images/aerosun_energy_office-v2.png"
+            src="/images/aerosun_energy_office.png"
             alt="AeroSun Energy office"
             width={1671}
             height={941}
