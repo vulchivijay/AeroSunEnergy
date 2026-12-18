@@ -97,6 +97,14 @@ export function SchemeBanner({ t }: { t: Translations }) {
           {banner.learnMore}
         </div>
         <div className="relative overflow-hidden grid bg-black/50 lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
+          <Image
+            src="/images/aerosun_energy_office-1.png"
+            alt="AeroSun Energy office"
+            width={1448}
+            height={1086}
+            sizes="100vw"
+            className="pointer-events-none absolute bottom-0 left-0 z-10 h-auto w-full max-w-none"
+          />
           <div className="relative z-20 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
@@ -191,23 +199,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
               })}
               <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#ffc46b] via-[#f47b3f] to-[#b83232] shadow-[0_0_70px_rgba(234,88,12,0.3)]" />
             </div>
-            <Image
-              src="/images/scheme-banner-flag.png"
-              alt=""
-              width={1536}
-              height={1024}
-              sizes="(min-width: 1024px) 46vw, 100vw"
-              unoptimized
-              className="pointer-events-none absolute -bottom-35 right-0 z-10 h-auto w-full object-contain"
-            />
-            <Image
-              src="/images/aerosun_energy_office.png"
-              alt="AeroSun Energy office"
-              width={1536}
-              height={1024}
-              sizes="(min-width: 1024px) 46vw, 100vw"
-              className="pointer-events-none absolute bottom-[-1.4%] right-[3%] z-21 h-[115%] w-[145%] max-w-none object-contain object-[right_bottom]"
-            />
             <Image
               src="/images/narendra-modi.webp"
               alt={banner.presidentName}
