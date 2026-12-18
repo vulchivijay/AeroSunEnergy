@@ -45,10 +45,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
       </div>
       <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-[#ede9fe]/55 blur-3xl" />
-      <div className="relative isolate overflow-hidden text-white shadow-xl" style={{
-          background:
-            'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
-        }}>
+      <div className="relative isolate overflow-hidden text-white shadow-xl">
         <div className="pointer-events-none absolute left-1/2 top-4 z-10 h-16 w-16 -translate-x-1/2" aria-hidden="true">
           <span className="absolute left-2 top-2 h-2 w-2 rounded-full bg-amber-100 shadow-[0_0_12px_rgba(255,237,196,0.95)] motion-safe:animate-[scheme-energy-float_3.4s_ease-in-out_infinite]" />
           <span className="absolute bottom-2 left-5 h-1.5 w-1.5 rounded-full bg-emerald-100 shadow-[0_0_10px_rgba(209,250,229,0.95)] motion-safe:animate-[scheme-energy-float_3.8s_ease-in-out_infinite]" style={{ animationDelay: '-2s' }} />
@@ -96,14 +93,20 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </span>
           {banner.learnMore}
         </div>
-        <div className="relative overflow-hidden grid bg-transparent lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
+        <div
+          className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
+          style={{
+            background:
+              'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
+          }}
+        >
           <Image
             src="/images/aerosun_energy_office.png"
             alt="AeroSun Energy office"
             width={1671}
             height={941}
             sizes="100vw"
-            className="pointer-events-none absolute bottom-0 left-0 z-30 h-auto w-full max-w-none"
+            className="pointer-events-none absolute bottom-0 left-0 z-1 h-auto w-full max-w-none hidden"
           />
           <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
@@ -177,7 +180,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
-            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[12%] z-40 h-48 w-48 -translate-x-1/2 sm:top-[20%] sm:h-60 sm:w-60">
+            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[12%] z-10 h-48 w-48 -translate-x-1/2 sm:top-[20%] sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
                 const animationClass = isLongRay
