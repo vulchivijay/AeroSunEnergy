@@ -25,22 +25,28 @@ const TARGET_DATE = new Date('2027-03-31T23:59:59+05:30')
 const metricIcons = [IndianRupee, CalendarDays, ShieldCheck, Leaf]
 const benefitIcons = [Leaf, House, Zap, Globe2]
 const metricCardThemes = [
-  'border-sky-200/30 from-slate-950/95 to-blue-950/90',
-  'border-emerald-200/30 from-slate-950/95 to-emerald-950/90',
-  'border-amber-200/30 from-slate-950/95 to-amber-950/90',
-  'border-violet-200/30 from-slate-950/95 to-violet-950/90',
+  'border-sky-200/70 from-blue-600 via-blue-800 to-indigo-950 shadow-[0_12px_28px_rgba(14,116,204,0.34)]',
+  'border-emerald-200/70 from-green-500 via-green-700 to-emerald-950 shadow-[0_12px_28px_rgba(16,185,129,0.32)]',
+  'border-amber-200/70 from-amber-500 via-orange-700 to-orange-950 shadow-[0_12px_28px_rgba(245,158,11,0.32)]',
+  'border-violet-200/70 from-fuchsia-600 via-purple-800 to-indigo-950 shadow-[0_12px_28px_rgba(168,85,247,0.32)]',
 ] as const
 const metricIconThemes = [
-  'border-sky-200/30 bg-sky-300/10 text-sky-100',
-  'border-emerald-200/30 bg-emerald-300/10 text-emerald-100',
-  'border-amber-200/30 bg-amber-300/10 text-amber-100',
-  'border-violet-200/30 bg-violet-300/10 text-violet-100',
+  'border-white/50 bg-white/15 text-white shadow-[inset_0_1px_8px_rgba(255,255,255,0.25)]',
+  'border-white/50 bg-white/15 text-white shadow-[inset_0_1px_8px_rgba(255,255,255,0.25)]',
+  'border-white/50 bg-white/15 text-white shadow-[inset_0_1px_8px_rgba(255,255,255,0.25)]',
+  'border-white/50 bg-white/15 text-white shadow-[inset_0_1px_8px_rgba(255,255,255,0.25)]',
 ] as const
 const benefitIconThemes = [
   'border-emerald-200 bg-emerald-50 text-emerald-700',
   'border-sky-200 bg-sky-50 text-sky-700',
   'border-amber-200 bg-amber-50 text-amber-700',
   'border-violet-200 bg-violet-50 text-violet-700',
+] as const
+const benefitAccentThemes = [
+  'bg-emerald-500',
+  'bg-sky-500',
+  'bg-amber-500',
+  'bg-violet-500',
 ] as const
 const sunRayAngles = Array.from({ length: 16 }, (_, index) => index * 22.5)
 const bannerSparklePositions = [
@@ -149,22 +155,25 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
 
-            <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+            <div className="mt-6 grid grid-cols-2 gap-3 2xl:grid-cols-4">
               {banner.metrics.map((metric, index) => {
                 const MetricIcon = metricIcons[index] ?? BadgeCheck
 
                 return (
                   <div
                     key={metric.label}
-                    className={`flex min-h-28 min-w-0 flex-col items-center justify-center rounded-2xl border bg-gradient-to-br px-2.5 py-3 text-center shadow-[0_10px_26px_rgba(2,6,23,0.32)] backdrop-blur-md transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(2,6,23,0.42)] ${metricCardThemes[index] ?? metricCardThemes[0]}`}
+                    className={`relative flex min-h-24 min-w-0 items-center gap-3 overflow-hidden rounded-[1.4rem] border bg-gradient-to-br px-3 py-3 ring-1 ring-white/20 transition duration-200 hover:-translate-y-0.5 ${metricCardThemes[index] ?? metricCardThemes[0]}`}
                   >
-                    <span className={`flex h-10 w-10 items-center justify-center rounded-xl border shadow-inner sm:h-11 sm:w-11 ${metricIconThemes[index] ?? metricIconThemes[0]}`}>
-                      <MetricIcon className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
+                    <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/20 to-transparent" />
+                    <span className={`relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border ${metricIconThemes[index] ?? metricIconThemes[0]}`}>
+                      <MetricIcon className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={2.2} aria-hidden="true" />
                     </span>
-                    <p className="mt-2 whitespace-nowrap text-sm font-extrabold tracking-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.55)] sm:text-base lg:text-lg">
-                      <DigitalNumber value={metric.value} />
-                    </p>
-                    <p className="mt-1 text-center text-[11px] font-medium leading-4 text-white/95 sm:text-xs">{metric.label}</p>
+                    <span className="relative z-10 min-w-0 text-left">
+                      <span className="block text-xs font-extrabold leading-4 tracking-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:text-sm xl:text-base">
+                        <DigitalNumber value={metric.value} />
+                      </span>
+                      <span className="mt-1 block text-[10px] font-medium leading-4 text-white/95 sm:text-[11px]">{metric.label}</span>
+                    </span>
                   </div>
                 )
               })}
@@ -187,15 +196,16 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </Link>
             </div>
 
-            <div className="mt-5 grid grid-cols-1 gap-2 rounded-2xl border border-emerald-950/15 bg-[#fffdf3] p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 sm:p-3 2xl:grid-cols-4 2xl:rounded-full">
+            <div className="mt-5 grid grid-cols-1 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 sm:p-3 2xl:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
-                  <div key={benefit} className="flex min-h-12 min-w-0 items-center gap-3 rounded-xl border border-emerald-950/10 bg-white/90 px-3 py-2 text-sm font-semibold leading-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md sm:text-base">
-                    <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border shadow-inner ${benefitIconThemes[index] ?? benefitIconThemes[0]}`}>
-                      <BenefitIcon className="h-4 w-4" aria-hidden="true" />
+                  <div key={benefit} className="relative flex min-h-16 min-w-0 items-center gap-3 rounded-2xl px-3 py-2 transition duration-200 hover:bg-white hover:shadow-md">
+                    <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border shadow-[inset_0_1px_5px_rgba(255,255,255,0.85)] ${benefitIconThemes[index] ?? benefitIconThemes[0]}`}>
+                      <BenefitIcon className="h-5 w-5" aria-hidden="true" />
                     </span>
-                    <span className="text-[#173c3b]">{benefit}</span>
+                    <span className="min-w-0 pb-1 text-xs font-bold leading-4 text-[#102d46] sm:text-sm">{benefit}</span>
+                    <span aria-hidden="true" className={`absolute bottom-2 left-[4.25rem] h-0.5 w-10 rounded-full ${benefitAccentThemes[index] ?? benefitAccentThemes[0]}`} />
                   </div>
                 )
               })}
