@@ -98,7 +98,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
         </div>
         <div className="relative overflow-hidden grid bg-black/50 lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
           <Image
-            src="/images/aerosun_energy_office-1.png"
+            src="/images/aerosun_energy_office.png"
             alt="AeroSun Energy office"
             width={1448}
             height={1086}
