@@ -96,16 +96,16 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </span>
           {banner.learnMore}
         </div>
-        <div className="relative overflow-hidden grid bg-black/50 lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
+        <div className="relative overflow-hidden grid bg-transparent lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]">
           <Image
             src="/images/aerosun_energy_office.png"
             alt="AeroSun Energy office"
-            width={1448}
-            height={1086}
+            width={1671}
+            height={941}
             sizes="100vw"
-            className="pointer-events-none absolute bottom-0 left-0 z-10 h-auto w-full max-w-none"
+            className="pointer-events-none absolute bottom-0 left-0 z-30 h-auto w-full max-w-none"
           />
-          <div className="relative z-20 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
+          <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
@@ -177,7 +177,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
-            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[12%] z-[11] h-48 w-48 -translate-x-1/2 sm:top-[20%] sm:h-60 sm:w-60">
+            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[12%] z-40 h-48 w-48 -translate-x-1/2 sm:top-[20%] sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
                 const animationClass = isLongRay
@@ -208,7 +208,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               preload
               className="absolute bottom-0 right-[4%] z-20 h-[84%] w-[84%] object-contain object-[15%_bottom] max-sm:object-[0%_bottom]"
             />
-            <blockquote className="absolute right-3 top-4 z-20 flex w-[45%] max-w-58 gap-1 sm:right-6 sm:top-8">
+            <blockquote className="absolute right-3 top-4 z-40 flex w-[45%] max-w-58 gap-1 sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
               <div className="min-w-0">
                 <p className="text-[10px] font-semibold leading-[1.35] text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>
