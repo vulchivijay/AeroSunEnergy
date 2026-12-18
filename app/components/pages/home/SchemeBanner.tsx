@@ -110,7 +110,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </span>
         </div>
         <div
-          className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-white/90 transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl"
+          className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-white/90 drop-shadow-[0_1px_5px_rgba(0,0,0,0.95)] transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl"
         >
           <span className="flex h-12 w-8 items-center justify-center rounded-full border border-amber-200 bg-[#20a44a]">
             <ArrowDown className="h-6 w-5 text-slate-200 motion-safe:animate-bounce" aria-hidden="true" />
@@ -130,10 +130,10 @@ export function SchemeBanner({ t }: { t: Translations }) {
             width={1671}
             height={941}
             sizes="100vw"
-            className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-full max-w-none"
+            className="pointer-events-none absolute top-0 left-0 z-0 h-auto w-full max-w-none"
           />
           <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
-            <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-2.5 backdrop-blur-sm">
+            <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/30 bg-[#06143f]/75 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
                 <Landmark className="relative h-8 w-8 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
@@ -145,13 +145,15 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </span>
             </div>
 
-            <h2 className="mt-6 text-4xl font-extrabold !tracking-tight leading-[1.03] sm:text-5xl xl:text-6xl">
-              {banner.title}
-              <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
-            </h2>
-            <p className="mt-4 max-w-xl text-sm leading-6 text-blue-50/90 sm:text-base sm:leading-7">
-              <DigitalNumber value={banner.description} />
-            </p>
+            <div className="mt-6 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/80 px-5 py-4 shadow-xl backdrop-blur-md">
+              <h2 className="text-4xl font-extrabold !tracking-tight leading-[1.03] sm:text-5xl xl:text-6xl">
+                {banner.title}
+                <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
+              </h2>
+              <p className="mt-3 max-w-xl text-base leading-6 text-white sm:text-lg sm:leading-7">
+                <DigitalNumber value={banner.description} />
+              </p>
+            </div>
 
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
 
@@ -213,7 +215,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
-            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[12%] z-10 h-48 w-48 -translate-x-1/2 sm:top-[20%] sm:h-60 sm:w-60">
+            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[6%] z-10 h-48 w-48 -translate-x-1/2 sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
                 const animationClass = isLongRay
@@ -244,7 +246,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               preload
               className="absolute bottom-0 left-1/2 z-20 h-[84%] w-[84%] -translate-x-1/2 object-contain object-[50%_bottom] lg:left-auto lg:right-[4%] lg:translate-x-0 lg:object-[15%_bottom]"
             />
-            <blockquote className="absolute right-3 top-4 z-40 flex w-[45%] max-w-58 gap-1 sm:right-6 sm:top-8">
+            <blockquote className="absolute right-3 top-4 z-40 flex w-[45%] max-w-58 gap-1 rounded-xl border border-white/25 bg-[#06143f]/75 p-3 shadow-lg backdrop-blur-sm sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
               <div className="min-w-0">
                 <p className="text-[10px] font-semibold leading-[1.35] text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>
