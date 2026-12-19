@@ -735,7 +735,12 @@
       "city": "शहर",
       "cityPlaceholder": "जैसे, तिरुपति",
       "submit": "पात्रता जांच का अनुरोध करें",
-      "submitting": "अनुरोध भेज रहे हैं..."
+      "submitting": "अनुरोध भेज रहे हैं...",
+      "submission": {
+        "state": "आंध्र प्रदेश",
+        "projectType": "PM Surya Ghar सब्सिडी पात्रता",
+        "message": "मुखपृष्ठ अनुरोध: वर्तमान PM Surya Ghar सब्सिडी पात्रता और स्थानीय सेवा उपलब्धता की पुष्टि करें।"
+      }
     },
     "localServiceAreas": {
       "eyebrow": "तिरुपति में स्थित • APSPDCL क्षेत्र",
@@ -4566,36 +4571,32 @@
     },
     "solutions": [
       {
-        "label": "आवासीय सौर समाधान",
-        "href": "/solar-energy"
+        "label": "आवासीय सौर ऊर्जा",
+        "href": "/solar-energy/residential-solar"
       },
       {
-        "label": "वाणिज्यिक एवं औद्योगिक सौर",
-        "href": "/solar-energy"
+        "label": "व्यावसायिक सौर ऊर्जा",
+        "href": "/solar-energy/commercial-solar"
       },
       {
-        "label": "सौर कृषि पंप",
-        "href": "/solar-energy"
+        "label": "औद्योगिक सौर ऊर्जा",
+        "href": "/solar-energy/industrial-solar"
       },
       {
-        "label": "पवन जनरेटर सिस्टम",
-        "href": "/wind-energy"
+        "label": "सौर बैटरी भंडारण",
+        "href": "/solar-energy/solar-battery-storage"
       },
       {
-        "label": "ऊर्ध्वाधर अक्ष पवन टर्बाइन",
-        "href": "/wind-energy"
+        "label": "सौर जल पंप",
+        "href": "/solar-energy/solar-water-pumps"
       },
       {
-        "label": "सौर-पवन हाइब्रिड सिस्टम",
-        "href": "/hybrid-energy"
+        "label": "सौर-पवन हाइब्रिड",
+        "href": "/solar-energy/solar-wind-hybrid"
       },
       {
-        "label": "बैटरी ऊर्जा भंडारण",
-        "href": "/hybrid-energy"
-      },
-      {
-        "label": "ऑफ-ग्रिड पावर सॉल्यूशंस",
-        "href": "/hybrid-energy"
+        "label": "माइक्रोग्रिड समाधान",
+        "href": "/solar-energy/microgrid-solutions"
       }
     ],
     "address": "Do.no. 11-184, गोलावनिगुंटा, टी.एन. पल्लेम, तिरूपति, आंध्र प्रदेश, भारत - 517501.",

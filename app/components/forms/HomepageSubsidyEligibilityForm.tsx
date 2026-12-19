@@ -49,9 +49,9 @@ export function HomepageSubsidyEligibilityForm({
         phone,
         pinCode,
         townCity,
-        state: 'Andhra Pradesh',
-        projectType: 'PM Surya Ghar subsidy eligibility',
-        message: 'Homepage request to confirm current PM Surya Ghar subsidy eligibility and local service availability.',
+        state: content.submission.state,
+        projectType: content.submission.projectType,
+        message: content.submission.message,
       })
       trackGoogleAdsConversion()
       toast.success(`${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)

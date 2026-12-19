@@ -4965,7 +4965,12 @@
       "city": "ನಗರ",
       "cityPlaceholder": "ಉದಾ., ತಿರುಪತಿ",
       "submit": "ಅರ್ಹತೆ ಪರಿಶೀಲನೆಗೆ ವಿನಂತಿಸಿ",
-      "submitting": "ವಿನಂತಿ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ..."
+      "submitting": "ವಿನಂತಿ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...",
+      "submission": {
+        "state": "ಆಂಧ್ರ ಪ್ರದೇಶ",
+        "projectType": "PM Surya Ghar ಸಬ್ಸಿಡಿ ಅರ್ಹತೆ",
+        "message": "ಮುಖಪುಟದ ವಿನಂತಿ: ಪ್ರಸ್ತುತ PM Surya Ghar ಸಬ್ಸಿಡಿ ಅರ್ಹತೆ ಮತ್ತು ಸ್ಥಳೀಯ ಸೇವೆಗಳ ಲಭ್ಯತೆಯನ್ನು ಖಚಿತಪಡಿಸಿ."
+      }
     },
     "localServiceAreas": {
       "eyebrow": "ತಿರುಪತಿಯಲ್ಲಿ ನೆಲೆ • APSPDCL ಪ್ರದೇಶ",
@@ -9379,36 +9384,32 @@
     },
     "solutions": [
       {
-        "label": "ವಸತಿ ಸೌರ ಪರಿಹಾರಗಳು",
-        "href": "/solar-energy"
+        "label": "ವಸತಿ ಸೌರ ವಿದ್ಯುತ್",
+        "href": "/solar-energy/residential-solar"
       },
       {
-        "label": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ ಸೌರಶಕ್ತಿ",
-        "href": "/solar-energy"
+        "label": "ವಾಣಿಜ್ಯ ಸೌರ ವಿದ್ಯುತ್",
+        "href": "/solar-energy/commercial-solar"
       },
       {
-        "label": "ಕೃಷಿ ಸೌರ ಪಂಪ್‌ಗಳು",
-        "href": "/solar-energy"
+        "label": "ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್",
+        "href": "/solar-energy/industrial-solar"
       },
       {
-        "label": "ಗಾಳಿ ವಿದ್ಯುತ್ ಉತ್ಪಾದನಾ ವ್ಯವಸ್ಥೆಗಳು",
-        "href": "/wind-energy"
+        "label": "ಸೌರ ಬ್ಯಾಟರಿ ಸಂಗ್ರಹಣೆ",
+        "href": "/solar-energy/solar-battery-storage"
       },
       {
-        "label": "ಲಂಬ ಅಕ್ಷದ ಗಾಳಿ ಟರ್ಬೈನ್‌ಗಳು",
-        "href": "/wind-energy"
+        "label": "ಸೌರ ನೀರಿನ ಪಂಪ್‌ಗಳು",
+        "href": "/solar-energy/solar-water-pumps"
       },
       {
-        "label": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳು",
-        "href": "/hybrid-energy"
+        "label": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್",
+        "href": "/solar-energy/solar-wind-hybrid"
       },
       {
-        "label": "ಬ್ಯಾಟರಿ ಶಕ್ತಿ ಸಂಗ್ರಹಣೆ",
-        "href": "/hybrid-energy"
-      },
-      {
-        "label": "ಗ್ರಿಡ್ ಸಂಪರ್ಕವಿಲ್ಲದ ವಿದ್ಯುತ್ ಪರಿಹಾರಗಳು",
-        "href": "/hybrid-energy"
+        "label": "ಮೈಕ್ರೋಗ್ರಿಡ್ ಪರಿಹಾರಗಳು",
+        "href": "/solar-energy/microgrid-solutions"
       }
     ],
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",

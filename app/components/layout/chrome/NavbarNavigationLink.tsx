@@ -1,6 +1,7 @@
 import { createElement } from 'react'
 import Link from 'next/link'
 import type { LucideIcon } from 'lucide-react'
+import { comingSoonNavigationBadgeClassName, isComingSoonNavigationLink } from './navigation'
 
 export type NavigationLink = {
   label: string
@@ -28,17 +29,18 @@ export function NavbarNavigationLink({
   goToLabel: string
 }) {
   const disabled = Boolean(link.disabled)
+  const comingSoon = isComingSoonNavigationLink(link.href)
   const active = isActive(link.href) && !disabled
   const hasActiveSubpage = !disabled && (
     (link.href === '/about' && pathname.startsWith('/about/')) ||
     (link.href === '/solar-energy' && pathname.startsWith('/solar-energy/'))
   )
   const subpageOutline = hasActiveSubpage
-    ? 'bg-[#137c63]/20 outline outline-1 outline-offset-[-2px] outline-[#137c63]'
+    ? ''
     : ''
   const navigationIcon = getNavigationIcon(link.href)
   const classes = mobile
-    ? `flex min-h-12 w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition ${subpageOutline} ${
+    ? `relative flex min-h-12 w-full items-center justify-between text-sm ${subpageOutline} ${
         disabled
           ? 'cursor-not-allowed text-white/50'
           : active
@@ -56,7 +58,14 @@ export function NavbarNavigationLink({
   const content = (
     <span className={mobile ? 'flex w-full items-center justify-between gap-3' : 'flex w-full min-w-0 flex-col items-center gap-1'}>
       {mobile ? (
-        <span>{link.label}</span>
+        <span className={comingSoon ? 'relative inline-flex flex-col items-center pb-4' : ''}>
+          {link.label}
+          {comingSoon && (
+            <span className={`absolute bottom-0 left-0 z-20 whitespace-nowrap text-[11px] leading-3 tracking-wide text-[#F59E0B] ${comingSoonNavigationBadgeClassName}`}>
+              {comingSoonLabel}
+            </span>
+          )}
+        </span>
       ) : (
         <div className="flex w-full min-w-0 flex-col items-center">
           <span
@@ -77,8 +86,13 @@ export function NavbarNavigationLink({
               </span>
             )}
           </span>
-          <span className="block min-w-0 w-full max-w-full whitespace-normal break-keep text-center leading-tight line-clamp-2">
+          <span className={`relative block min-w-0 w-full max-w-full whitespace-normal break-keep text-center leading-tight line-clamp-2 ${comingSoon ? 'pb-4' : ''}`}>
             {link.label}
+            {comingSoon && (
+              <span className={`absolute bottom-0 left-0 z-20 whitespace-nowrap text-[11px] leading-3 tracking-wide text-[#F59E0B] ${comingSoonNavigationBadgeClassName}`}>
+                {comingSoonLabel}
+              </span>
+            )}
           </span>
         </div>
       )}
@@ -108,7 +122,7 @@ export function NavbarNavigationLink({
         if (mobile) closeMenu()
       }}
       aria-current={active ? 'page' : undefined}
-      aria-label={`${goToLabel} ${link.label}`}
+      aria-label={`${goToLabel} ${link.label}${comingSoon ? ` - ${comingSoonLabel}` : ''}`}
       className={classes}
     >
       {content}

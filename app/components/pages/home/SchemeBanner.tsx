@@ -121,7 +121,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
           style={{
             background:
-              'radial-gradient(at 82% 80%, rgba(255, 180, 89, 0.38), transparent 34%), radial-gradient(at 54% 8%, rgba(70, 151, 255, 0.25), transparent 36%), linear-gradient(90deg, rgb(2 21 92) 0%, rgb(8 75 239) 34%, rgb(73, 50, 179) 64%, rgb(93 52 205) 82%, rgb(212 82 152) 100%)',
+              'linear-gradient(90deg, rgb(0 21 100) 0%, rgb(0 28 114) 7%, rgb(1 32 128) 15%, rgb(0 35 137) 20%, rgb(19 93 239) 30%, rgb(37 100 247) 40%, rgb(37 100 247) 50%, rgb(46 75 227) 60%, rgb(52 64 217) 70%, rgb(145 60 191) 80%, rgb(148 58 189) 90%, rgb(145 62 189) 90%, rgb(207 80 155) 100%)',
           }}
         >
           <Image
@@ -132,8 +132,8 @@ export function SchemeBanner({ t }: { t: Translations }) {
             sizes="100vw"
             className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-full max-w-none"
           />
-          <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
-            <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/30 bg-[#06143f]/75 px-4 py-2.5 shadow-lg backdrop-blur-md">
+          <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8">
+            <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/75 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
                 <Landmark className="relative h-8 w-8 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
@@ -145,19 +145,31 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </span>
             </div>
 
-            <div className="mt-6 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/80 px-5 py-4 shadow-xl backdrop-blur-md">
-              <h2 className="text-4xl font-extrabold !tracking-tight leading-[1.03] sm:text-5xl xl:text-6xl">
-                {banner.title}
-                <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
-              </h2>
-              <p className="mt-3 max-w-xl text-base leading-6 text-white sm:text-lg sm:leading-7">
+            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/80 px-3 py-4 shadow-xl backdrop-blur-md sm:px-5">
+              <div className="flex items-center gap-3 sm:gap-4">
+                <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-amber-200 shadow-xl bg-black/25 sm:h-36 sm:w-36">
+                  <Image
+                    src="/images/narendra-modi.webp"
+                    alt={banner.presidentName}
+                    fill
+                    sizes="(min-width: 640px) 128px, 96px"
+                    preload
+                    className="object-cover object-top"
+                  />
+                </span>
+                <h2 className="min-w-0 text-2xl font-extrabold !tracking-tight leading-[1.03] sm:text-5xl xl:text-6xl">
+                  <span className="block">{banner.title}</span>
+                  <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
+                </h2>
+              </div>
+              <p className="mt-3 text-base leading-7 text-white">
                 <DigitalNumber value={banner.description} />
               </p>
             </div>
 
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
 
-            <div className="mt-6 grid grid-cols-2 gap-3 2xl:grid-cols-4">
+            <div className="mt-3 grid grid-cols-2 gap-3 xl:grid-cols-4">
               {banner.metrics.map((metric, index) => {
                 const MetricIcon = metricIcons[index] ?? BadgeCheck
 
@@ -181,7 +193,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               })}
             </div>
 
-            <div className="mt-5 hidden flex-wrap gap-3">
+            <div className="mt-3 hidden flex-wrap gap-3">
               <Link
                 href="/contact"
                 prefetch={false}
@@ -198,11 +210,15 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </Link>
             </div>
 
-            <div className="mt-5 grid grid-cols-1 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 sm:p-3 2xl:grid-cols-4">
+          </div>
+
+          <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:h-full lg:min-h-[650px]">
+            
+            <div className="absolute bottom-4 sm:bottom-6 lg:bottom-8 right-4 sm:right-6 lg:right-8 z-40 grid grid-cols-1 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 sm:p-3 lg:grid-cols-4 lg:p-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
-                  <div key={benefit} className="relative flex min-h-16 min-w-0 items-center gap-3 rounded-2xl px-3 py-2 transition duration-200 hover:bg-white hover:shadow-md">
+                  <div key={benefit} className="relative flex min-h-16 min-w-0 items-center gap-2 rounded-2xl p-2 transition duration-200 hover:bg-white hover:shadow-md">
                     <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border shadow-[inset_0_1px_5px_rgba(255,255,255,0.85)] ${benefitIconThemes[index] ?? benefitIconThemes[0]}`}>
                       <BenefitIcon className="h-5 w-5" aria-hidden="true" />
                     </span>
@@ -212,9 +228,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 )
               })}
             </div>
-          </div>
 
-          <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
             <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[6%] z-10 h-48 w-48 -translate-x-1/2 sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
@@ -237,16 +251,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               })}
               <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#ffc46b] via-[#f47b3f] to-[#b83232] shadow-[0_0_70px_rgba(234,88,12,0.3)]" />
             </div>
-            <Image
-              src="/images/narendra-modi.webp"
-              alt={banner.presidentName}
-              width={1024}
-              height={1536}
-              sizes="(min-width: 1024px) 46vw, 100vw"
-              preload
-              className="absolute bottom-0 left-1/2 z-20 h-[84%] w-[84%] -translate-x-1/2 object-contain object-[50%_bottom] lg:left-auto lg:right-[4%] lg:translate-x-0 lg:object-[15%_bottom]"
-            />
-            <blockquote className="absolute right-3 top-4 z-40 flex w-[45%] max-w-58 gap-1 rounded-xl border border-white/25 bg-[#06143f]/75 p-3 shadow-lg backdrop-blur-sm sm:right-6 sm:top-8">
+            <blockquote className="absolute right-3 top-4 z-40 flex w-[55%] max-w-65 gap-1 rounded-xl border border-white/25 bg-[#06143f]/75 p-3 shadow-lg backdrop-blur-sm sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
               <div className="min-w-0">
                 <p className="text-[10px] font-semibold leading-[1.35] text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>

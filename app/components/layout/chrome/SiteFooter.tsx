@@ -14,6 +14,7 @@ import { FooterContactInformation } from './FooterContactInformation'
 import { FooterNewsletterSignup } from './FooterNewsletterSignup'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import { CompanyAge } from './CompanyAge'
+import { comingSoonNavigationBadgeClassName, isComingSoonNavigationLink } from './navigation'
 
 const socialIconClassName = 'h-5 w-5 shrink-0'
 
@@ -195,9 +196,16 @@ export default function Footer() {
                     <span className="min-w-0">{link.label}</span>{comingSoonBadge}
                   </span>
 									) : (
-  <Link href={link.href} aria-current={isActive(link.href) ? 'page' : undefined} className={`group inline-flex min-h-9 items-center gap-2 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200 ${isActive(link.href) ? 'text-amber-200' : 'text-white/80 hover:text-amber-100 focus-visible:text-amber-100'}`}>
+  <Link href={link.href} aria-current={isActive(link.href) ? 'page' : undefined} aria-label={`${link.label}${isComingSoonNavigationLink(link.href) ? ` - ${t.navbar.comingSoon}` : ''}`} className={`group relative inline-flex min-h-9 items-center gap-2 text-sm transition-colors ${isActive(link.href) ? 'text-amber-200' : 'text-white/80 hover:text-amber-100'}`}>
     <span className={`h-px transition-all group-hover:w-3 group-focus-visible:w-3 ${isActive(link.href) ? 'w-3 bg-[#A5D6A7]' : 'w-0 bg-[#A5D6A7]'}`} aria-hidden="true" />
-    {link.label}
+    <span className={isComingSoonNavigationLink(link.href) ? 'relative inline-flex flex-col items-center pb-4' : ''}>
+      {link.label}
+      {isComingSoonNavigationLink(link.href) && (
+        <span className={`absolute bottom-0 left-0 z-10 whitespace-nowrap text-[11px] leading-3 tracking-wide text-[#F59E0B] ${comingSoonNavigationBadgeClassName}`}>
+          {t.navbar.comingSoon}
+        </span>
+      )}
+    </span>
   </Link>
 									)}
               </li>

@@ -4965,7 +4965,12 @@
       "city": "நகரம்",
       "cityPlaceholder": "எ.கா., திருப்பதி",
       "submit": "தகுதி சரிபார்ப்பைக் கோருங்கள்",
-      "submitting": "கோரிக்கை அனுப்பப்படுகிறது..."
+      "submitting": "கோரிக்கை அனுப்பப்படுகிறது...",
+      "submission": {
+        "state": "ஆந்திரப் பிரதேசம்",
+        "projectType": "PM Surya Ghar மானியத் தகுதி",
+        "message": "முகப்புப் பக்கக் கோரிக்கை: தற்போதைய PM Surya Ghar மானியத் தகுதி மற்றும் உள்ளூர் சேவை கிடைப்பை உறுதிப்படுத்தவும்."
+      }
     },
     "localServiceAreas": {
       "eyebrow": "திருப்பதியில் அமைந்துள்ளது • APSPDCL பகுதி",
@@ -9379,36 +9384,32 @@
     },
     "solutions": [
       {
-        "label": "குடியிருப்பு சூரிய ஆற்றல் தீர்வுகள்",
-        "href": "/solar-energy"
+        "label": "வீட்டு சோலார்",
+        "href": "/solar-energy/residential-solar"
       },
       {
-        "label": "வணிக மற்றும் தொழில்துறை சூரிய ஆற்றல்",
-        "href": "/solar-energy"
+        "label": "வணிக சோலார்",
+        "href": "/solar-energy/commercial-solar"
       },
       {
-        "label": "விவசாய சூரிய பம்புகள்",
-        "href": "/solar-energy"
+        "label": "தொழில்துறை சோலார்",
+        "href": "/solar-energy/industrial-solar"
       },
       {
-        "label": "காற்றாலை மின்உற்பத்தி அமைப்புகள்",
-        "href": "/wind-energy"
+        "label": "சோலார் பேட்டரி சேமிப்பு",
+        "href": "/solar-energy/solar-battery-storage"
       },
       {
-        "label": "செங்குத்து அச்சு காற்றாலை விசையாழிகள்",
-        "href": "/wind-energy"
+        "label": "சோலார் நீர் பம்புகள்",
+        "href": "/solar-energy/solar-water-pumps"
       },
       {
-        "label": "சூரிய-காற்று கலப்பு அமைப்புகள்",
-        "href": "/hybrid-energy"
+        "label": "சோலார்-காற்றாலை ஹைப்ரிட்",
+        "href": "/solar-energy/solar-wind-hybrid"
       },
       {
-        "label": "மின்கல ஆற்றல் சேமிப்பு",
-        "href": "/hybrid-energy"
-      },
-      {
-        "label": "மின்வலையமைப்பற்ற மின்சாரத் தீர்வுகள்",
-        "href": "/hybrid-energy"
+        "label": "மைக்ரோகிரிட் தீர்வுகள்",
+        "href": "/solar-energy/microgrid-solutions"
       }
     ],
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",

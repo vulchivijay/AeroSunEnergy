@@ -1126,7 +1126,12 @@
       "city": "నగరం",
       "cityPlaceholder": "ఉదా., తిరుపతి",
       "submit": "అర్హత తనిఖీని అభ్యర్థించండి",
-      "submitting": "అభ్యర్థన పంపుతోంది..."
+      "submitting": "అభ్యర్థన పంపుతోంది...",
+      "submission": {
+        "state": "ఆంధ్రప్రదేశ్",
+        "projectType": "PM Surya Ghar సబ్సిడీ అర్హత",
+        "message": "హోమ్‌పేజీ అభ్యర్థన: ప్రస్తుత PM Surya Ghar సబ్సిడీ అర్హత మరియు స్థానిక సేవల లభ్యతను నిర్ధారించండి."
+      }
     },
     "localServiceAreas": {
       "eyebrow": "తిరుపతిలో స్థాపితం • APSPDCL పరిధి",
@@ -4566,36 +4571,32 @@
     },
     "solutions": [
       {
-        "label": "నివాస సౌర పరిష్కారాలు",
-        "href": "/solar-energy"
+        "label": "గృహ సౌర విద్యుత్",
+        "href": "/solar-energy/residential-solar"
       },
       {
-        "label": "కమర్షియల్ & ఇండస్ట్రియల్ సోలార్",
-        "href": "/solar-energy"
+        "label": "వాణిజ్య సౌర విద్యుత్",
+        "href": "/solar-energy/commercial-solar"
       },
       {
-        "label": "సోలార్ అగ్రికల్చరల్ పంపులు",
-        "href": "/solar-energy"
+        "label": "పారిశ్రామిక సౌర విద్యుత్",
+        "href": "/solar-energy/industrial-solar"
       },
       {
-        "label": "గాలి జనరేటర్ సిస్టమ్స్",
-        "href": "/wind-energy"
+        "label": "సౌర బ్యాటరీ నిల్వ",
+        "href": "/solar-energy/solar-battery-storage"
       },
       {
-        "label": "వర్టికల్ యాక్సిస్ విండ్ టర్బైన్లు",
-        "href": "/wind-energy"
+        "label": "సౌర నీటి పంపులు",
+        "href": "/solar-energy/solar-water-pumps"
       },
       {
-        "label": "సోలార్-విండ్ హైబ్రిడ్ సిస్టమ్స్",
-        "href": "/hybrid-energy"
+        "label": "సౌర-పవన హైబ్రిడ్",
+        "href": "/solar-energy/solar-wind-hybrid"
       },
       {
-        "label": "బ్యాటరీ శక్తి నిల్వ",
-        "href": "/hybrid-energy"
-      },
-      {
-        "label": "ఆఫ్-గ్రిడ్ పవర్ సొల్యూషన్స్",
-        "href": "/hybrid-energy"
+        "label": "మైక్రోగ్రిడ్ పరిష్కారాలు",
+        "href": "/solar-energy/microgrid-solutions"
       }
     ],
     "address": "డో.నెం 11-184, గొల్లవానిగుంట, T.N. పల్లెం, తిరుపతి, ఆంధ్రప్రదేశ్, భారతదేశం - 517501.",

@@ -4965,7 +4965,12 @@
       "city": "City",
       "cityPlaceholder": "e.g. Tirupati",
       "submit": "Request eligibility check",
-      "submitting": "Sending request..."
+      "submitting": "Sending request...",
+      "submission": {
+        "state": "Andhra Pradesh",
+        "projectType": "PM Surya Ghar subsidy eligibility",
+        "message": "Homepage request to confirm current PM Surya Ghar subsidy eligibility and local service availability."
+      }
     },
     "localServiceAreas": {
       "eyebrow": "Based in Tirupati • APSPDCL area",
@@ -9393,36 +9398,32 @@
     },
     "solutions": [
       {
-        "label": "Residential Solar Solutions",
-        "href": "/solar-energy"
+        "label": "Residential solar",
+        "href": "/solar-energy/residential-solar"
       },
       {
-        "label": "Commercial & Industrial Solar",
-        "href": "/solar-energy"
+        "label": "Commercial solar",
+        "href": "/solar-energy/commercial-solar"
       },
       {
-        "label": "Solar Agricultural Pumps",
-        "href": "/solar-energy"
+        "label": "Industrial solar",
+        "href": "/solar-energy/industrial-solar"
       },
       {
-        "label": "Wind Generator Systems",
-        "href": "/wind-energy"
+        "label": "Solar battery storage",
+        "href": "/solar-energy/solar-battery-storage"
       },
       {
-        "label": "Vertical Axis Wind Turbines",
-        "href": "/wind-energy"
+        "label": "Solar water pumps",
+        "href": "/solar-energy/solar-water-pumps"
       },
       {
-        "label": "Solar-Wind Hybrid Systems",
-        "href": "/hybrid-energy"
+        "label": "Solar-wind hybrid",
+        "href": "/solar-energy/solar-wind-hybrid"
       },
       {
-        "label": "Battery Energy Storage",
-        "href": "/hybrid-energy"
-      },
-      {
-        "label": "Off-grid Power Solutions",
-        "href": "/hybrid-energy"
+        "label": "Microgrid solutions",
+        "href": "/solar-energy/microgrid-solutions"
       }
     ],
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",

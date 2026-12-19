@@ -4965,7 +4965,12 @@
       "city": "നഗരം",
       "cityPlaceholder": "ഉദാ., തിരുപ്പതി",
       "submit": "യോഗ്യതാ പരിശോധന അഭ്യർത്ഥിക്കുക",
-      "submitting": "അഭ്യർത്ഥന അയയ്ക്കുന്നു..."
+      "submitting": "അഭ്യർത്ഥന അയയ്ക്കുന്നു...",
+      "submission": {
+        "state": "ആന്ധ്രാപ്രദേശ്",
+        "projectType": "PM Surya Ghar സബ്സിഡി യോഗ്യത",
+        "message": "ഹോംപേജ് അഭ്യർത്ഥന: നിലവിലെ PM Surya Ghar സബ്സിഡി യോഗ്യതയും പ്രാദേശിക സേവനലഭ്യതയും സ്ഥിരീകരിക്കുക."
+      }
     },
     "localServiceAreas": {
       "eyebrow": "തിരുപ്പതിയിൽ പ്രവർത്തിക്കുന്നു • APSPDCL മേഖല",
@@ -9379,36 +9384,32 @@
     },
     "solutions": [
       {
-        "label": "ഗാർഹിക സൗരോർജ പരിഹാരങ്ങൾ",
-        "href": "/solar-energy"
+        "label": "വീട്ടിലെ സൗരോർജം",
+        "href": "/solar-energy/residential-solar"
       },
       {
-        "label": "വാണിജ്യ, വ്യാവസായിക സൗരോർജം",
-        "href": "/solar-energy"
+        "label": "വാണിജ്യ സോളാർ",
+        "href": "/solar-energy/commercial-solar"
       },
       {
-        "label": "കൃഷിക്കുള്ള സൗര പമ്പുകൾ",
-        "href": "/solar-energy"
+        "label": "വ്യവസായ സോളാർ",
+        "href": "/solar-energy/industrial-solar"
       },
       {
-        "label": "കാറ്റാടി വൈദ്യുതോൽപ്പാദന സംവിധാനങ്ങൾ",
-        "href": "/wind-energy"
+        "label": "സോളാർ ബാറ്ററി സംഭരണം",
+        "href": "/solar-energy/solar-battery-storage"
       },
       {
-        "label": "ലംബ അച്ചുതണ്ടുള്ള കാറ്റാടി ടർബൈനുകൾ",
-        "href": "/wind-energy"
+        "label": "സോളാർ ജല പമ്പുകൾ",
+        "href": "/solar-energy/solar-water-pumps"
       },
       {
-        "label": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് സംവിധാനങ്ങൾ",
-        "href": "/hybrid-energy"
+        "label": "സോളാർ-കാറ്റാടി ഹൈബ്രിഡ്",
+        "href": "/solar-energy/solar-wind-hybrid"
       },
       {
-        "label": "ബാറ്ററി ഊർജ സംഭരണം",
-        "href": "/hybrid-energy"
-      },
-      {
-        "label": "ഗ്രിഡ് ബന്ധമില്ലാത്ത വൈദ്യുതി പരിഹാരങ്ങൾ",
-        "href": "/hybrid-energy"
+        "label": "മൈക്രോഗ്രിഡ് പരിഹാരങ്ങൾ",
+        "href": "/solar-energy/microgrid-solutions"
       }
     ],
     "address": "Do.no 11-184, Gollavanigunta, T.N. Pallem, Tirupati, Andhra Pradesh, India - 517501.",
