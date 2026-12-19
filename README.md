@@ -128,6 +128,14 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+### Clear the build cache
+
+If you encounter stale build output, clear the Next.js build cache and TypeScript build info with:
+
+```bash
+npm run clean:cache
+```
+
 ### Build for production
 
 ```bash

@@ -121,7 +121,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
           style={{
             background:
-              'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)',
+              'radial-gradient(at 82% 80%, rgba(255, 180, 89, 0.38), transparent 34%), radial-gradient(at 54% 8%, rgba(70, 151, 255, 0.25), transparent 36%), linear-gradient(90deg, rgb(2 21 92) 0%, rgb(8 75 239) 34%, rgb(73, 50, 179) 64%, rgb(93 52 205) 82%, rgb(212 82 152) 100%)',
           }}
         >
           <Image
@@ -130,9 +130,9 @@ export function SchemeBanner({ t }: { t: Translations }) {
             width={1671}
             height={941}
             sizes="100vw"
-            className="pointer-events-none absolute top-0 left-0 z-0 h-auto w-full max-w-none"
+            className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-full max-w-none"
           />
-          <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10">
+          <div className="relative z-40 order-1 flex flex-col p-5 sm:p-8 lg:order-1 lg:p-10 opacity-0">
             <div className="inline-flex w-fit items-center gap-3 rounded-2xl border border-white/30 bg-[#06143f]/75 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
@@ -214,7 +214,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             </div>
           </div>
 
-          <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px]">
+          <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:order-2 lg:h-full lg:min-h-[650px] opacity-0">
             <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[6%] z-10 h-48 w-48 -translate-x-1/2 sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
