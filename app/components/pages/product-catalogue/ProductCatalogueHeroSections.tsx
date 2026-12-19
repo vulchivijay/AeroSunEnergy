@@ -1,4 +1,5 @@
-import { Building2, Download, Sun, Tractor, Zap } from "lucide-react";
+import { ArrowUpRight, Building2, Download, Sun, Tractor, Zap } from "lucide-react";
+import Link from 'next/link'
 import type { Translations } from '@/lib/LocaleContext';
 
 function SectionHeading({
@@ -59,6 +60,9 @@ function DetailCard({
 
 export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
   const c = t.productCataloguePage
+  const productsLinkLabel =
+    t.navbar.links.find(({ href }) => href === '/about/product-catalogue')?.label ??
+    c.hero.title
   return (
     <>
       <section className="relative isolate overflow-hidden bg-[#0b1c2b] text-white">
@@ -89,6 +93,13 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             <Download className="h-4 w-4" aria-hidden="true" />
             {c.hero.downloadLabel}
           </a>
+          <Link
+            href="/products"
+            className="mt-3 inline-flex min-h-12 items-center gap-2 border border-cyan-100/30 bg-white/[0.06] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+          >
+            {productsLinkLabel}
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {c.hero.audiences.map(({ label, description }, index) => {
                     const Icon = [Sun, Building2, Tractor, Zap][index]

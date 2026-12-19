@@ -62,7 +62,9 @@ export default function Footer() {
 	const queries = t.navbar.quiries || []
 	const quickEnquiries = queries
 	const visibleNavLinks = [
-		...navLinks.filter((link) => link.href !== '/policies'),
+		...navLinks.filter((link) => link.href === '/'),
+		{ label: footer.aboutLinkLabel, href: '/about' },
+		...navLinks.filter((link) => link.href !== '/' && link.href !== '/policies'),
 		...footer.quickLinkItems.filter((link) => (
 			process.env.NODE_ENV !== 'production' || link.href !== '/research-development'
 		)),

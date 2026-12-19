@@ -1,10 +1,12 @@
 import type { MetadataRoute } from 'next'
+import { products } from '@/lib/products'
 
 const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-05')
 const HOME_LAST_MODIFIED = new Date('2026-12-08')
 const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
 const PROJECT_PAGES_LAST_MODIFIED = new Date('2026-12-16')
+const PRODUCT_PAGES_LAST_MODIFIED = new Date('2026-12-19')
 const REVIEW_PAGE_LAST_MODIFIED = new Date('2026-12-14')
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -30,6 +32,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/wind-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/hybrid-energy`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/projects`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/products`, lastModified: PRODUCT_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    ...products.map(({ slug }) => ({
+      url: `${SITE_URL}/products/${slug}`,
+      lastModified: PRODUCT_PAGES_LAST_MODIFIED,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
     { url: `${SITE_URL}/projects/residential-solar`, lastModified: PROJECT_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/projects/commercial-industrial`, lastModified: PROJECT_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/projects/agricultural-rural`, lastModified: PROJECT_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },

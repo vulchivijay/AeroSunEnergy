@@ -937,6 +937,23 @@ export const pageSeoMetadata = {
       'solar power plant',
     ],
   }),
+  products: createPublicSeoMetadata({
+    canonical: '/products',
+    title: 'Solar, Wind & Renewable Energy Products | AeroSun Energy',
+    description:
+      'Explore residential and commercial solar, agricultural solar pumping, off-grid systems, battery storage, small wind-generator development and solar-wind hybrid solutions from AeroSun Energy.',
+    keywords: [
+      'AeroSun Energy products',
+      'renewable energy products India',
+      'residential solar systems',
+      'commercial industrial solar',
+      'agricultural solar pumping',
+      'off-grid solar systems',
+      'solar battery storage',
+      'small wind generators',
+      'solar wind hybrid systems',
+    ],
+  }),
   referralProgramme: createPublicSeoMetadata({
     canonical: '/referral-programme',
     title: 'Solar Referral Programme & Rewards',

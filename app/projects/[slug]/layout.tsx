@@ -27,7 +27,7 @@ export async function generateMetadata({
     keywords: project.seo.keywords,
     canonical: project.seo.canonical,
     openGraphTitle: project.seo.openGraphTitle,
-    openGraphImage: project.seo.openGraphImage,
+    openGraphImage: `/images/opengraph/projects/${slug}.png`,
     robots: project.seo.robots,
   });
 }

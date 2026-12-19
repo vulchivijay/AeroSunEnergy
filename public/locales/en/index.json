@@ -4295,10 +4295,6 @@
         "href": "/"
       },
       {
-        "label": "About",
-        "href": "/about"
-      },
-      {
         "label": "Solar Energy",
         "href": "/solar-energy"
       },
@@ -4309,6 +4305,10 @@
       {
         "label": "Hybrid Energy",
         "href": "/hybrid-energy"
+      },
+      {
+        "label": "Products",
+        "href": "/products"
       },
       {
         "label": "Services",
@@ -4382,7 +4382,7 @@
       "/": "house",
       "/about": "info",
       "/about/company-profile": "building",
-      "/about/product-catalogue": "package",
+      "/products": "package",
       "/solar-energy": "sun",
       "/wind-energy": "wind",
       "/hybrid-energy": "zap",
@@ -9335,6 +9335,7 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "Quick Links",
+    "aboutLinkLabel": "About",
     "quickLinkItems": [
       {
         "label": "Referral Programme",

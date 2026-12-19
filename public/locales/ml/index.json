@@ -4295,10 +4295,6 @@
         "href": "/"
       },
       {
-        "label": "ഞങ്ങളെക്കുറിച്ച്",
-        "href": "/about"
-      },
-      {
         "label": "സൗരോർജ്ജം",
         "href": "/solar-energy"
       },
@@ -4309,6 +4305,10 @@
       {
         "label": "ഹൈബ്രിഡ് ഊർജ്ജം",
         "href": "/hybrid-energy"
+      },
+      {
+        "label": "ഉൽപ്പന്നങ്ങൾ",
+        "href": "/products"
       },
       {
         "label": "സേവനങ്ങൾ",
@@ -4382,7 +4382,7 @@
       "/": "house",
       "/about": "info",
       "/about/company-profile": "building",
-      "/about/product-catalogue": "package",
+      "/products": "package",
       "/solar-energy": "sun",
       "/wind-energy": "wind",
       "/hybrid-energy": "zap",
@@ -9321,6 +9321,7 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "ദ്രുത ലിങ്കുകൾ",
+    "aboutLinkLabel": "ഞങ്ങളെക്കുറിച്ച്",
     "quickLinkItems": [
       {
         "label": "റഫറൽ പ്രോഗ്രാം",

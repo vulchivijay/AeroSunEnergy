@@ -66,10 +66,6 @@
         "href": "/"
       },
       {
-        "label": "మా గురించి",
-        "href": "/about"
-      },
-      {
         "label": "సౌర శక్తి",
         "href": "/solar-energy"
       },
@@ -80,6 +76,10 @@
       {
         "label": "హైబ్రిడ్ శక్తి",
         "href": "/hybrid-energy"
+      },
+      {
+        "label": "ఉత్పత్తులు",
+        "href": "/products"
       },
       {
         "label": "సర్వీసులు",
@@ -153,7 +153,7 @@
       "/": "house",
       "/about": "info",
       "/about/company-profile": "building",
-      "/about/product-catalogue": "package",
+      "/products": "package",
       "/solar-energy": "sun",
       "/wind-energy": "wind",
       "/hybrid-energy": "zap",
@@ -4507,6 +4507,7 @@
     "website": "aerosunenergy.in",
     "trust": "sanatanadharmam.in",
     "quickLinks": "శీఘ్ర లింకులు",
+    "aboutLinkLabel": "మా గురించి",
     "quickLinkItems": [
       {
         "label": "రిఫరల్ ప్రోగ్రామ్",
