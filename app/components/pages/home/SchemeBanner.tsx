@@ -121,7 +121,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
           style={{
             background:
-              'linear-gradient(90deg, rgb(0 21 100) 0%, rgb(0 28 114) 5%, rgb(1 32 128) 15%, rgb(0 35 137) 20%, rgb(19 93 239) 25%,rgb(19 93 239) 30%, rgb(19 93 239) 35%g, rgb(37 100 247) 40%, rgb(19 93 239) 45%, rgb(37 100 247) 50%, rgb(19 93 239) 55%, rgb(46 75 227) 60%, rgb(19 93 239) 65%, rgb(52 64 217) 70%, rgb(19 93 239) 75%, rgb(145 60 191) 80%, rgb(19 93 239) 85%, rgb(148 58 189) 90%, rgb(145 62 189) 95%, rgb(207 80 155) 100%)',
+              'linear-gradient(90deg, rgb(0, 21, 100) 0%, rgb(0, 28, 114) 5%, rgb(0, 28, 114) 10%, rgb(1, 32, 128) 15%, rgb(0, 35, 137) 20%, rgb(19, 93, 239) 25%, rgb(19, 93, 239) 30%, rgb(19, 93, 239) 35%, rgb(37, 100, 247) 40%, rgb(19, 93, 239) 45%, rgb(37, 100, 247) 50%, rgb(19, 93, 239) 55%, rgb(46, 75, 227) 60%, rgb(19, 93, 239) 65%, rgb(52, 64, 217) 70%, rgb(19, 93, 239) 75%, rgb(145, 60, 191) 80%, rgb(19, 93, 239) 85%, rgb(148, 58, 189) 90%, rgb(145, 62, 189) 95%, rgb(207, 80, 155) 100%)',
           }}
         >
           <Image
@@ -144,7 +144,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 <span className="block text-xs leading-5 text-blue-100/80">{banner.badgeSubtitle}</span>
               </span>
             </div>
-
             <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-3 py-4 shadow-xl backdrop-blur-md sm:px-5">
               <div className="flex items-center gap-3 sm:gap-4">
                 <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-2 border-amber-200 shadow-xl bg-black/25 sm:h-36 sm:w-36">
@@ -166,9 +165,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 <DigitalNumber value={banner.description} />
               </p>
             </div>
-
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
-
             <div className="mt-3 grid grid-cols-2 gap-3 xl:grid-cols-4">
               {banner.metrics.map((metric, index) => {
                 const MetricIcon = metricIcons[index] ?? BadgeCheck
@@ -192,7 +189,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 )
               })}
             </div>
-
             <div className="mt-3 hidden flex-wrap gap-3">
               <Link
                 href="/contact"
@@ -209,12 +205,10 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 {banner.ctaSecondary}
               </Link>
             </div>
-
           </div>
 
-          <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:h-full lg:min-h-[650px]">
-            
-            <div className="absolute bottom-4 sm:bottom-6 lg:bottom-8 right-4 sm:right-6 lg:right-8 z-40 grid grid-cols-1 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 lg:grid-cols-4">
+          <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px]">
+            <div className="absolute bottom-20 sm:bottom-20 lg:bottom-8 right-4 sm:right-6 lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
@@ -228,7 +222,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 )
               })}
             </div>
-
             <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[6%] z-10 h-48 w-48 -translate-x-1/2 sm:h-60 sm:w-60">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
@@ -301,7 +294,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
             </div>
           </div>
         </div>
-
         <div className="mt-5 sm:mt-8 lg:mt-10 grid items-stretch gap-5 xl:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] xl:gap-6">
           <div className="flex flex-col items-start justify-center rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
             <p className="text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
