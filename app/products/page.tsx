@@ -1,10 +1,13 @@
 import { ArrowUpRight, PackageCheck } from 'lucide-react'
 import Link from 'next/link'
-import { getRequestTranslations } from '@/lib/serverLocale'
-import { products } from '@/lib/products'
+import { getRequestProductsCatalog, getRequestTranslations } from '@/lib/serverLocale'
+import ProductCatalog from './ProductCatalog'
 
 export default async function ProductsPage() {
-  const t = await getRequestTranslations()
+  const [t, consumer] = await Promise.all([
+    getRequestTranslations(),
+    getRequestProductsCatalog(),
+  ])
   const catalogue = t.productCataloguePage
 
   return (
@@ -44,38 +47,18 @@ export default async function ProductsPage() {
         aria-label={catalogue.hero.title + ' ' + catalogue.hero.titleAccent}
         className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20"
       >
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((product, index) => {
-            const section = catalogue[product.sectionKey]
-
-            return (
-              <Link
-                key={product.slug}
-                href={`/products/${product.slug}`}
-                className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-teal-300 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-700"
-              >
-                <div className="mb-6 flex items-center justify-between gap-4">
-                  <span className="font-mono text-sm font-bold tracking-widest text-teal-800">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
-                  <ArrowUpRight
-                    className="h-5 w-5 text-slate-400 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-teal-700"
-                    aria-hidden="true"
-                  />
-                </div>
-                <p className="text-xs font-bold uppercase tracking-[0.14em] text-teal-800">
-                  {section.eyebrow}
-                </p>
-                <h2 className="mt-3 text-2xl font-semibold leading-snug !tracking-tight text-slate-950">
-                  {section.title}
-                </h2>
-                <p className="mt-3 flex-1 text-base leading-7 text-slate-600">
-                  {section.description}
-                </p>
-              </Link>
-            )
-          })}
-        </div>
+        <ProductCatalog
+          categories={consumer.categories}
+          items={consumer.items}
+          labels={{
+            allCategories: consumer.allCategories,
+            searchLabel: consumer.searchLabel,
+            searchPlaceholder: consumer.searchPlaceholder,
+            noResults: consumer.noResults,
+            highPriority: consumer.highPriority,
+            mediumPriority: consumer.mediumPriority,
+          }}
+        />
 
         <p className="mt-8 rounded-xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-slate-700">
           {catalogue.disclaimer}

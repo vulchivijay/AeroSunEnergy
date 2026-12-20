@@ -61,7 +61,7 @@ export function NavbarNavigationLink({
         <span className={comingSoon ? 'relative inline-flex flex-col items-center pb-4' : ''}>
           {link.label}
           {comingSoon && (
-            <span className={`absolute bottom-0 left-0 z-20 whitespace-nowrap text-[11px] leading-3 tracking-wide text-[#F59E0B] ${comingSoonNavigationBadgeClassName}`}>
+            <span className={`absolute bottom-0 left-0 z-20 whitespace-nowrap text-[11px] leading-3 tracking-wide ${active ? 'text-white' : 'text-[#F59E0B]'} ${comingSoonNavigationBadgeClassName}`}>
               {comingSoonLabel}
             </span>
           )}
@@ -89,7 +89,7 @@ export function NavbarNavigationLink({
           <span className={`relative block min-w-0 w-full max-w-full whitespace-normal break-keep text-center leading-tight line-clamp-2 ${comingSoon ? 'pb-4' : ''}`}>
             {link.label}
             {comingSoon && (
-              <span className={`absolute bottom-0 left-0 z-20 whitespace-nowrap text-[11px] leading-3 tracking-wide text-[#F59E0B] ${comingSoonNavigationBadgeClassName}`}>
+              <span className={`absolute bottom-0 left-0 z-20 whitespace-nowrap text-[11px] leading-3 tracking-wide ${active ? 'text-white' : 'text-[#F59E0B]'} ${comingSoonNavigationBadgeClassName}`}>
                 {comingSoonLabel}
               </span>
             )}
