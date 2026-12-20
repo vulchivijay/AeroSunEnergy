@@ -75,17 +75,17 @@ export function HomepageSubsidyEligibilityForm({
   }
 
   return (
-    <section className="mt-5 rounded-2xl border border-white/20 bg-white p-4 text-slate-950 shadow-xl sm:p-5" aria-labelledby="subsidy-eligibility-title">
-      <p className="text-xs font-bold uppercase tracking-wide text-indigo-800 hidden">{content.eyebrow}</p>
-      <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-bold leading-snug text-slate-950">
+    <section className="mt-5 rounded-2xl border border-white/20 bg-[#06143f]/90 p-4 text-slate-950 shadow-xl sm:p-5" aria-labelledby="subsidy-eligibility-title">
+      <p className="text-xs font-bold uppercase tracking-wide text-slate-100">{content.eyebrow}</p>
+      <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-bold leading-snug text-[#ffd42a]">
         {content.title}
       </h3>
-      <p className="mt-1 text-xs leading-5 text-slate-600 hidden">{content.description}</p>
+      <p className="mt-1 text-xs leading-5 text-slate-200">{content.description}</p>
 
       <form onSubmit={handleSubmit} className="mt-4 grid gap-3 sm:grid-cols-2">
-        <label htmlFor={nameInputId} className="block text-xs font-semibold text-slate-800">
+        <label htmlFor={nameInputId} className="block text-xs font-semibold text-slate-200">
           <span className="flex items-center gap-1.5">
-            <UserRound className="h-3.5 w-3.5 text-indigo-700" aria-hidden="true" />
+            <UserRound className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
             {content.fullName}
           </span>
           <input
@@ -100,9 +100,9 @@ export function HomepageSubsidyEligibilityForm({
             className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
           />
         </label>
-        <label htmlFor={phoneInputId} className="block text-xs font-semibold text-slate-800">
+        <label htmlFor={phoneInputId} className="block text-xs font-semibold text-slate-200">
           <span className="flex items-center gap-1.5">
-            <Phone className="h-3.5 w-3.5 text-indigo-700" aria-hidden="true" />
+            <Phone className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
             {content.whatsAppNumber}
           </span>
           <input
@@ -118,9 +118,9 @@ export function HomepageSubsidyEligibilityForm({
             className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
           />
         </label>
-        <label htmlFor={cityInputId} className="block text-xs font-semibold text-slate-800">
+        <label htmlFor={cityInputId} className="block text-xs font-semibold text-slate-200">
           <span className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-indigo-700" aria-hidden="true" />
+            <MapPin className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
             {content.city}
           </span>
           <input
@@ -135,9 +135,9 @@ export function HomepageSubsidyEligibilityForm({
             className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
           />
         </label>
-        <label htmlFor={pinCodeInputId} className="block text-xs font-semibold text-slate-800">
+        <label htmlFor={pinCodeInputId} className="block text-xs font-semibold text-slate-200">
           <span className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-indigo-700" aria-hidden="true" />
+            <MapPin className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
             {content.pinCode}
           </span>
           <input
@@ -156,12 +156,12 @@ export function HomepageSubsidyEligibilityForm({
         <button
           type="submit"
           disabled={isSubmitting}
-          className="inline-flex min-h-11 items-center justify-center rounded-full bg-indigo-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:cursor-wait disabled:opacity-70 sm:col-span-2"
+          className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#ffd42a] px-5 py-3 text-sm font-semibold text-[#06143f] transition hover:bg-[#06143f]/90 hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:cursor-wait disabled:opacity-70 sm:col-span-2"
         >
           {isSubmitting ? content.submitting : content.submit}
         </button>
         <div className="sm:col-span-2">
-          <FormDataNotice className="text-xs text-slate-500" />
+          <FormDataNotice className="text-xs text-slate-100" />
         </div>
       </form>
     </section>

@@ -110,10 +110,10 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </span>
         </div>
         <div
-          className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-white/90 drop-shadow-[0_1px_5px_rgba(0,0,0,0.95)] transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl"
+          className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-black/90 drop-shadow-[0_1px_5px_rgba(0,0,0,0.95)] transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl"
         >
-          <span className="flex h-12 w-8 items-center justify-center rounded-full border border-amber-200 bg-[#20a44a]">
-            <ArrowDown className="h-6 w-5 text-slate-200 motion-safe:animate-bounce" aria-hidden="true" />
+          <span className="flex h-12 w-8 items-center justify-center rounded-full border border-amber-200 bg-[#ffd42a]">
+            <ArrowDown className="h-6 w-5 text-slate-900 motion-safe:animate-bounce" aria-hidden="true" />
           </span>
           {banner.learnMore}
         </div>
@@ -121,7 +121,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
           style={{
             background:
-              'linear-gradient(90deg, rgb(0 21 100) 0%, rgb(0 28 114) 7%, rgb(1 32 128) 15%, rgb(0 35 137) 20%, rgb(19 93 239) 30%, rgb(37 100 247) 40%, rgb(37 100 247) 50%, rgb(46 75 227) 60%, rgb(52 64 217) 70%, rgb(145 60 191) 80%, rgb(148 58 189) 90%, rgb(145 62 189) 90%, rgb(207 80 155) 100%)',
+              'linear-gradient(90deg, rgb(0 21 100) 0%, rgb(0 28 114) 5%, rgb(1 32 128) 15%, rgb(0 35 137) 20%, rgb(19 93 239) 25%,rgb(19 93 239) 30%, rgb(19 93 239) 35%g, rgb(37 100 247) 40%, rgb(19 93 239) 45%, rgb(37 100 247) 50%, rgb(19 93 239) 55%, rgb(46 75 227) 60%, rgb(19 93 239) 65%, rgb(52 64 217) 70%, rgb(19 93 239) 75%, rgb(145 60 191) 80%, rgb(19 93 239) 85%, rgb(148 58 189) 90%, rgb(145 62 189) 95%, rgb(207 80 155) 100%)',
           }}
         >
           <Image
@@ -133,7 +133,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-full max-w-none"
           />
           <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8">
-            <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/75 px-4 py-2.5 shadow-lg backdrop-blur-md">
+            <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/50 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
                 <Landmark className="relative h-8 w-8 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
@@ -145,9 +145,9 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </span>
             </div>
 
-            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/80 px-3 py-4 shadow-xl backdrop-blur-md sm:px-5">
+            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-3 py-4 shadow-xl backdrop-blur-md sm:px-5">
               <div className="flex items-center gap-3 sm:gap-4">
-                <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-amber-200 shadow-xl bg-black/25 sm:h-36 sm:w-36">
+                <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-2 border-amber-200 shadow-xl bg-black/25 sm:h-36 sm:w-36">
                   <Image
                     src="/images/narendra-modi.webp"
                     alt={banner.presidentName}
@@ -214,15 +214,15 @@ export function SchemeBanner({ t }: { t: Translations }) {
 
           <div className="relative order-2 h-[310px] overflow-hidden bg-transparent sm:h-[390px] lg:h-full lg:min-h-[650px]">
             
-            <div className="absolute bottom-4 sm:bottom-6 lg:bottom-8 right-4 sm:right-6 lg:right-8 z-40 grid grid-cols-1 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 sm:p-3 lg:grid-cols-4 lg:p-4">
+            <div className="absolute bottom-4 sm:bottom-6 lg:bottom-8 right-4 sm:right-6 lg:right-8 z-40 grid grid-cols-1 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] sm:grid-cols-2 lg:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
-                  <div key={benefit} className="relative flex min-h-16 min-w-0 items-center gap-2 rounded-2xl p-2 transition duration-200 hover:bg-white hover:shadow-md">
-                    <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border shadow-[inset_0_1px_5px_rgba(255,255,255,0.85)] ${benefitIconThemes[index] ?? benefitIconThemes[0]}`}>
+                  <div key={benefit} className="relative flex min-h-16 min-w-0 items-center gap-1 rounded-2xl p-1 transition duration-200 hover:bg-white hover:shadow-md">
+                    <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-sm border shadow-[inset_0_1px_5px_rgba(255,255,255,0.85)] ${benefitIconThemes[index] ?? benefitIconThemes[0]}`}>
                       <BenefitIcon className="h-5 w-5" aria-hidden="true" />
                     </span>
-                    <span className="min-w-0 pb-1 text-xs font-bold leading-4 text-[#102d46] sm:text-sm">{benefit}</span>
+                    <span className="min-w-0 pb-1 text-[14px] font-bold leading-4 text-[#102d46]">{benefit}</span>
                     <span aria-hidden="true" className={`absolute bottom-2 left-[4.25rem] h-0.5 w-10 rounded-full ${benefitAccentThemes[index] ?? benefitAccentThemes[0]}`} />
                   </div>
                 )
