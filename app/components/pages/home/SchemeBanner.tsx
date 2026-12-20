@@ -121,7 +121,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
           style={{
             background:
-              'linear-gradient(90deg, rgb(0, 21, 100) 0%, rgb(0, 28, 114) 5%, rgb(0, 28, 114) 10%, rgb(1, 32, 128) 15%, rgb(0, 35, 137) 20%, rgb(19, 93, 239) 25%, rgb(19, 93, 239) 30%, rgb(19, 93, 239) 35%, rgb(37, 100, 247) 40%, rgb(19, 93, 239) 45%, rgb(37, 100, 247) 50%, rgb(19, 93, 239) 55%, rgb(46, 75, 227) 60%, rgb(19, 93, 239) 65%, rgb(52, 64, 217) 70%, rgb(19, 93, 239) 75%, rgb(145, 60, 191) 80%, rgb(19, 93, 239) 85%, rgb(148, 58, 189) 90%, rgb(145, 62, 189) 95%, rgb(207, 80, 155) 100%)',
+              'linear-gradient(90deg, rgb(2, 22, 102) 0%, rgb(4, 28, 107) 5%, rgb(1, 27, 118) 10%, rgb(1, 32, 128) 15%, rgb(1, 34, 141) 20%, rgb(14, 58, 180) 25%, rgb(14, 58, 179) 30%, rgb(1, 67, 206) 35%, rgb(16, 87, 234) 40%, rgb(25, 99, 244) 45%, rgb(34, 94, 239) 50%, rgb(34, 85, 233) 55%, rgb(44, 78, 228) 60%, rgb(51, 71, 224) 65%, rgb(57, 55, 209) 70%, rgb(19, 93, 239) 75%, rgb(145, 60, 191) 80%, rgb(19, 93, 239) 85%, rgb(148, 58, 189) 90%, rgb(145, 62, 189) 95%, rgb(207, 80, 155) 100%)',
           }}
         >
           <Image
@@ -132,7 +132,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             sizes="(min-width: 640px) 100vw, 180vw"
             className="pointer-events-none absolute bottom-0 left-[-75%] z-0 h-auto w-[180%] max-w-none sm:left-0 sm:w-full"
           />
-          <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8">
+          <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8 opacity-0">
             <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/50 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
@@ -207,7 +207,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             </div>
           </div>
 
-          <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px]">
+          <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px] opacity-0">
             <div className="absolute bottom-32 left-4 right-4 sm:bottom-32 sm:left-6 sm:right-6 lg:bottom-8 lg:left-auto lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
