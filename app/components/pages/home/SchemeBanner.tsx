@@ -132,7 +132,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             sizes="(min-width: 640px) 100vw, 180vw"
             className="pointer-events-none absolute bottom-0 left-[-75%] z-0 h-auto w-[180%] max-w-none sm:left-0 sm:w-full"
           />
-          <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8 opacity-0">
+          <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8">
             <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/50 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
@@ -207,7 +207,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             </div>
           </div>
 
-          <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px] opacity-0">
+          <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px]">
             <div className="absolute bottom-32 left-4 right-4 sm:bottom-32 sm:left-6 sm:right-6 lg:bottom-8 lg:left-auto lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
