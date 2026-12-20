@@ -1,12 +1,14 @@
 'use client'
 
 import { useMemo, useState } from 'react'
+import Link from 'next/link'
 
 type CatalogProduct = {
   id: string
   name: string
   category: string
   priority?: string
+  manufacturer: string
   description?: string
   features?: string[]
 }
@@ -21,11 +23,14 @@ type ProductCatalogProps = {
   items: CatalogProduct[]
   labels: {
     allCategories: string
+    filterLabel: string
     searchLabel: string
     searchPlaceholder: string
     noResults: string
     highPriority: string
     mediumPriority: string
+    viewDetails: string
+    manufacturerLabel: string
   }
 }
 
@@ -69,41 +74,27 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
           />
         </div>
 
-        <div className="flex flex-wrap gap-2" aria-label={labels.allCategories}>
-          <button
-            type="button"
-            aria-pressed={!selectedCategory}
-            onClick={() => setSelectedCategory('')}
-            className={`min-h-10 rounded-full border px-4 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700 ${
-              !selectedCategory
-                ? 'border-teal-800 bg-teal-800 text-white'
-                : 'border-slate-300 bg-white text-slate-700 hover:border-teal-700'
-            }`}
+        <div className="sm:max-w-xl">
+          <label htmlFor="product-category" className="mb-2 block text-sm font-semibold text-slate-800">
+            {labels.filterLabel}
+          </label>
+          <select
+            id="product-category"
+            value={selectedCategory}
+            onChange={(event) => setSelectedCategory(event.target.value)}
+            className="min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 text-base text-slate-900 shadow-sm outline-none transition focus:border-teal-700 focus:ring-2 focus:ring-teal-700/20"
           >
-            {labels.allCategories}
-            <span className="ml-2 opacity-75">{items.length}</span>
-          </button>
-          {categories.map((category) => {
-            const count = items.filter((product) => product.category === category.id).length
-            const isSelected = selectedCategory === category.id
+            <option value="">{labels.allCategories} ({items.length})</option>
+            {categories.map((category) => {
+              const count = items.filter((product) => product.category === category.id).length
 
-            return (
-              <button
-                key={category.id}
-                type="button"
-                aria-pressed={isSelected}
-                onClick={() => setSelectedCategory(isSelected ? '' : category.id)}
-                className={`min-h-10 rounded-full border px-4 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700 ${
-                  isSelected
-                    ? 'border-teal-800 bg-teal-800 text-white'
-                    : 'border-slate-300 bg-white text-slate-700 hover:border-teal-700'
-                }`}
-              >
-                {category.label}
-                <span className="ml-2 opacity-75">{count}</span>
-              </button>
-            )
-          })}
+              return (
+                <option key={category.id} value={category.id}>
+                  {category.label} ({count})
+                </option>
+              )
+            })}
+          </select>
         </div>
       </div>
 
@@ -113,9 +104,10 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
             const isMedium = product.priority === 'medium'
 
             return (
-              <article
+              <Link
                 key={product.id}
-                className="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+                href={`/products/${product.id}`}
+                className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-700"
               >
                 <div className="flex items-start justify-between gap-4">
                   <span className="font-mono text-xs font-bold tracking-widest text-teal-800">
@@ -137,6 +129,9 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                 <h2 className="mt-3 text-lg font-semibold leading-snug text-slate-950">
                   {product.name}
                 </h2>
+                <p className="mt-2 text-sm font-medium text-slate-600">
+                  {labels.manufacturerLabel} {product.manufacturer}
+                </p>
                 {product.description && (
                   <p className="mt-3 flex-1 text-sm leading-6 text-slate-600">
                     {product.description}
@@ -152,7 +147,11 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                     ))}
                   </ul>
                 )}
-              </article>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-teal-800 group-hover:text-teal-950">
+                  {labels.viewDetails}
+                  <span aria-hidden="true">→</span>
+                </span>
+              </Link>
             )
           })}
         </div>

@@ -52,11 +52,14 @@ export default async function ProductsPage() {
           items={consumer.items}
           labels={{
             allCategories: consumer.allCategories,
+            filterLabel: consumer.filterLabel,
             searchLabel: consumer.searchLabel,
             searchPlaceholder: consumer.searchPlaceholder,
             noResults: consumer.noResults,
             highPriority: consumer.highPriority,
             mediumPriority: consumer.mediumPriority,
+            viewDetails: consumer.viewDetails,
+            manufacturerLabel: consumer.manufacturerLabel,
           }}
         />
 
