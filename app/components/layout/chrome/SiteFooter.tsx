@@ -269,8 +269,8 @@ export default function Footer() {
             </Fragment>
 						))}
         </div>
-        <p className="flex flex-col flex-wrap items-center justify-center text-white/50 tabular-nums text-xs font-normal tracking-normal leading-6 sm:leading-7">
-          <span className="flex items-center">
+        <p className="flex w-full max-w-2xl flex-col items-center justify-center text-center text-white/50 tabular-nums text-xs font-normal tracking-normal leading-6 sm:leading-7 lg:w-auto">
+          <span className="flex w-full flex-wrap items-center justify-center gap-x-1">
             <span>{footer.attribution.beforeLove}</span>
             <Heart className="h-3.5 w-3.5 mx-1 shrink-0 text-rose-400" aria-hidden="true" />
             <span className="sr-only">{footer.attribution.loveLabel}</span>
@@ -279,7 +279,7 @@ export default function Footer() {
             <span className="sr-only">{footer.attribution.passionLabel}</span>
             <span>{footer.attribution.afterPassion}</span>
           </span>
-          <span className="flex">
+          <span className="w-full text-center">
             <DigitalNumber value={footer.copyright.replace('{year}', String(currentYear))} />{' '}
             {footer.allRightsReserved}
           </span>
