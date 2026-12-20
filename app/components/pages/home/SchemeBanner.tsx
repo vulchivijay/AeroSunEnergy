@@ -129,8 +129,8 @@ export function SchemeBanner({ t }: { t: Translations }) {
             alt="AeroSun Energy office"
             width={1671}
             height={941}
-            sizes="100vw"
-            className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-full max-w-none"
+            sizes="(min-width: 640px) 100vw, 180vw"
+            className="pointer-events-none absolute bottom-0 left-[-75%] z-0 h-auto w-[180%] max-w-none sm:left-0 sm:w-full"
           />
           <div className="relative z-40 order-1 flex flex-col p-4 sm:p-6 lg:p-8">
             <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/50 px-4 py-2.5 shadow-lg backdrop-blur-md">
@@ -208,7 +208,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px]">
-            <div className="absolute bottom-20 sm:bottom-20 lg:bottom-8 right-4 sm:right-6 lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
+            <div className="absolute bottom-32 left-4 right-4 sm:bottom-32 sm:left-6 sm:right-6 lg:bottom-8 lg:left-auto lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
@@ -222,7 +222,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 )
               })}
             </div>
-            <div aria-hidden="true" className="pointer-events-none absolute left-[39%] top-[6%] z-10 h-48 w-48 -translate-x-1/2 sm:h-60 sm:w-60">
+            <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-[6%] z-10 h-48 w-48 -translate-x-1/2 sm:h-60 sm:w-60 lg:left-[39%]">
               {sunRayAngles.map((angle, index) => {
                 const isLongRay = index % 2 === 1
                 const animationClass = isLongRay
