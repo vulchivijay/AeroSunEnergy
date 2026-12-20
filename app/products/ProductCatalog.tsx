@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
+import { ChevronDown, Search, SlidersHorizontal } from 'lucide-react'
 
 type CatalogProduct = {
   id: string
@@ -57,42 +58,55 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
 
   return (
     <>
-      <div className="mb-8 space-y-5">
-        <div>
-          <label htmlFor="product-search" className="mb-2 block text-sm font-semibold text-slate-800">
-            {labels.searchLabel}
-          </label>
-          <input
-            id="product-search"
-            type="search"
-            value={search}
-            onChange={(event) => setSearch(event.target.value)}
-            placeholder={labels.searchPlaceholder}
-            className="min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-teal-700 focus:ring-2 focus:ring-teal-700/20 sm:max-w-xl"
-          />
-        </div>
+      <div className="relative mb-8 overflow-hidden rounded-3xl border border-slate-200 bg-[linear-gradient(135deg,#ffffff_0%,#f1f7f5_100%)] p-4 shadow-sm sm:p-6">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-14 -top-20 h-56 w-56 rounded-full bg-[radial-gradient(circle,rgba(20,184,166,0.12),transparent_70%)]"
+        />
+        <div className="relative grid gap-5 md:grid-cols-[minmax(0,1.35fr)_minmax(16rem,0.85fr)] md:items-end">
+          <div>
+            <label htmlFor="product-search" className="mb-2 block text-xs font-bold uppercase tracking-[0.12em] text-slate-600">
+              {labels.searchLabel}
+            </label>
+            <div className="relative">
+              <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-800" aria-hidden="true" />
+              <input
+                id="product-search"
+                type="search"
+                value={search}
+                onChange={(event) => setSearch(event.target.value)}
+                placeholder={labels.searchPlaceholder}
+                className="min-h-14 w-full rounded-2xl border border-slate-200 bg-white/90 py-3 pl-12 pr-4 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 hover:border-slate-300 focus:border-teal-700 focus:ring-4 focus:ring-teal-700/10"
+              />
+            </div>
+          </div>
 
-        <div className="sm:max-w-xl">
-          <label htmlFor="product-category" className="mb-2 block text-sm font-semibold text-slate-800">
-            {labels.filterLabel}
-          </label>
-          <select
-            id="product-category"
-            value={selectedCategory}
-            onChange={(event) => setSelectedCategory(event.target.value)}
-            className="min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 text-base text-slate-900 shadow-sm outline-none transition focus:border-teal-700 focus:ring-2 focus:ring-teal-700/20"
-          >
-            <option value="">{labels.allCategories} ({items.length})</option>
-            {categories.map((category) => {
-              const count = items.filter((product) => product.category === category.id).length
+          <div>
+            <label htmlFor="product-category" className="mb-2 block text-xs font-bold uppercase tracking-[0.12em] text-slate-600">
+              {labels.filterLabel}
+            </label>
+            <div className="relative">
+              <SlidersHorizontal className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-800" aria-hidden="true" />
+              <select
+                id="product-category"
+                value={selectedCategory}
+                onChange={(event) => setSelectedCategory(event.target.value)}
+                className="min-h-14 w-full appearance-none rounded-2xl border border-slate-200 bg-white/90 py-3 pl-12 pr-11 text-base text-slate-900 shadow-sm outline-none transition hover:border-slate-300 focus:border-teal-700 focus:ring-4 focus:ring-teal-700/10"
+              >
+                <option value="">{labels.allCategories} ({items.length})</option>
+                {categories.map((category) => {
+                  const count = items.filter((product) => product.category === category.id).length
 
-              return (
-                <option key={category.id} value={category.id}>
-                  {category.label} ({count})
-                </option>
-              )
-            })}
-          </select>
+                  return (
+                    <option key={category.id} value={category.id}>
+                      {category.label} ({count})
+                    </option>
+                  )
+                })}
+              </select>
+              <ChevronDown className="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" aria-hidden="true" />
+            </div>
+          </div>
         </div>
       </div>
 
