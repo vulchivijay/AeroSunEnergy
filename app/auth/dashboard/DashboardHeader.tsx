@@ -4,19 +4,13 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import {
-  CalendarDays,
   ChevronLeft,
-  ClipboardCheck,
-  FileText,
-  FlaskConical,
   Headset,
-  Handshake,
   LayoutDashboard,
   Receipt,
   Search,
   ShieldCheck,
   ShoppingCart,
-  Users,
 } from 'lucide-react'
 
 import { useLocale } from '@/lib/LocaleContext'
@@ -36,27 +30,10 @@ const dashboardGroups = [
     ],
   },
   {
-    label: 'CUSTOMERS',
-    links: [
-      { key: 'customerEnquiry', href: '/auth/dashboard/customer-enquiry', icon: Users },
-      { key: 'customerAgreement', href: '/customer-agreement', icon: Handshake },
-    ],
-  },
-  {
-    label: 'OPERATIONS',
-    links: [
-      { key: 'installationChecklist', href: '/installation-checklist', icon: ClipboardCheck },
-      { key: 'tracker', href: '/auth/dashboard/nintydays-tracker', icon: CalendarDays },
-      { key: 'researchDevelopment', href: '/research-development', icon: FlaskConical },
-    ],
-  },
-  {
     label: 'DOCUMENTS',
     links: [
       { key: 'invoiceReceipt', href: '/auth/dashboard/invoice-receipt', icon: Receipt },
       { key: 'purchaseOrder', href: '/auth/dashboard/purchase-order', icon: ShoppingCart },
-      { key: 'warrantyPolicy', href: '/warranty-policy', icon: ShieldCheck },
-      { key: 'termsConditions', href: '/terms-conditions', icon: FileText },
     ],
   },
 ] as const

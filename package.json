@@ -12,7 +12,7 @@
     "url": "https://aerosunenergy.in"
   },
   "scripts": {
-    "dev": "next dev --webpack",
+    "dev": "node scripts/dev.mjs",
     "prebuild": "npm run clean:cache && node scripts/report-google-integrations.mjs",
     "build": "next build",
     "clean:cache": "node -e \"require('node:fs').rmSync('.next', { recursive: true, force: true }); require('node:fs').rmSync('tsconfig.tsbuildinfo', { force: true })\"",

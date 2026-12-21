@@ -3,6 +3,7 @@ import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { getSessionToken, getSessionUser } from '@/lib/auth/session'
+import { isLocalDashboardReadOnlyPreview } from '@/lib/auth/localDashboardPreview'
 
 export const runtime = 'nodejs'
 
@@ -52,7 +53,14 @@ function getErrorCode(error: unknown): string {
   return 'UNKNOWN'
 }
 
-async function getDashboardAccess(): Promise<DashboardAccess> {
+async function getDashboardAccess(localReadOnlyRequest?: Request): Promise<DashboardAccess> {
+  if (
+    localReadOnlyRequest &&
+    isLocalDashboardReadOnlyPreview(localReadOnlyRequest.headers.get('host'))
+  ) {
+    return { role: 'monitor', userId: 'local-readonly' }
+  }
+
   const token = await getSessionToken()
   if (!token) return { response: jsonResponse({ error: 'unauthorized' }, 401) }
 
@@ -64,6 +72,12 @@ async function getDashboardAccess(): Promise<DashboardAccess> {
     console.error('Dashboard API authentication check failed.', getErrorCode(error))
     return { response: jsonResponse({ error: 'service_unavailable' }, 503) }
   }
+}
+
+function rejectLocalPreviewWrite(request: Request): Response | null {
+  return isLocalDashboardReadOnlyPreview(request.headers.get('host'))
+    ? jsonResponse({ error: 'read_only' }, 403)
+    : null
 }
 
 function isResponse(value: DashboardAccess): value is { response: Response } {
@@ -182,7 +196,7 @@ async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof g
 }
 
 async function getDashboard(request: Request): Promise<Response> {
-  const access = await getDashboardAccess()
+  const access = await getDashboardAccess(request)
   if (isResponse(access)) return access.response
 
   try {
@@ -255,6 +269,9 @@ async function getDashboard(request: Request): Promise<Response> {
 }
 
 async function createDashboardRecord(request: Request): Promise<Response> {
+  const localReadOnlyResponse = rejectLocalPreviewWrite(request)
+  if (localReadOnlyResponse) return localReadOnlyResponse
+
   const access = await getDashboardAccess()
   if (isResponse(access)) return access.response
 
@@ -290,6 +307,9 @@ async function createDashboardRecord(request: Request): Promise<Response> {
 }
 
 async function updateDashboardRecord(request: Request): Promise<Response> {
+  const localReadOnlyResponse = rejectLocalPreviewWrite(request)
+  if (localReadOnlyResponse) return localReadOnlyResponse
+
   const access = await getDashboardAccess()
   if (isResponse(access)) return access.response
 
@@ -412,6 +432,9 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
 }
 
 async function deleteDashboardRecord(request: Request): Promise<Response> {
+  const localReadOnlyResponse = rejectLocalPreviewWrite(request)
+  if (localReadOnlyResponse) return localReadOnlyResponse
+
   const access = await getDashboardAccess()
   if (isResponse(access)) return access.response
 
