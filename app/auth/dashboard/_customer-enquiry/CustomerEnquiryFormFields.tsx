@@ -8,7 +8,7 @@ export function CustomerEnquirySectionTitle({ number, title }: SectionTitleProps
       </span>
       <h2
         id={`quotation-section-${number}`}
-        className="scroll-mt-28 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug"
+        className="scroll-mt-28 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug"
       >
         {title}
       </h2>

@@ -67,7 +67,7 @@ export function SolarAssessmentLeadForm({
         <p className="uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
           {e.freeAssessmentLabel}
         </p>
-        <h2 id={`${leadFormId}-title`} className="mt-3 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+        <h2 id={`${leadFormId}-title`} className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
           {e.freeAssessmentCta}
         </h2>
         <div className="mt-6 space-y-3">

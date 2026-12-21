@@ -267,7 +267,7 @@ export default function DashboardProjectsPage() {
           </p>
         ) : (
           <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
-            <table className="min-w-[900px] w-full text-left text-sm text-slate-800">
+            <table className="min-w-225 w-full text-left text-sm text-slate-800">
               <thead className="bg-slate-100 text-xs font-bold uppercase tracking-wide text-slate-600">
                 <tr>
                   <th scope="col" className="px-4 py-3">Project</th>

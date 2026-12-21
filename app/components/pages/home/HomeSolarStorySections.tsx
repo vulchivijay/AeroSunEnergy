@@ -78,7 +78,7 @@ function WhySolarSection({ t }: { t: Translations }) {
           sizes="(min-width: 1280px) 55vw, (min-width: 640px) 70vw, 100vw"
           className="object-cover object-[72%_28%] opacity-35 [mask-image:linear-gradient(to_left,black,transparent_95%)]"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#fff1df]/20 to-[#fff1df]" />
+        <div className="absolute inset-0 bg-linear-to-b from-transparent via-[#fff1df]/20 to-[#fff1df]" />
       </div>
       <Leaf className="pointer-events-none absolute -bottom-8 -left-7 hidden h-28 w-28 -rotate-45 fill-lime-600/50 text-lime-700/40 sm:block" aria-hidden="true" />
       <Leaf className="pointer-events-none absolute -bottom-12 left-12 hidden h-24 w-24 rotate-45 fill-lime-600/40 text-lime-700/30 sm:block" aria-hidden="true" />
@@ -88,7 +88,7 @@ function WhySolarSection({ t }: { t: Translations }) {
           <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full bg-[#1450e8] px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-white shadow-sm">
             {content.eyebrow}
           </p>
-          <h2 id="why-solar-title" className="mt-4 max-w-3xl font-serif text-3xl font-bold leading-[1.08] !tracking-tight text-[#10204b] sm:text-4xl lg:text-5xl">
+          <h2 id="why-solar-title" className="mt-4 max-w-3xl font-serif text-3xl font-bold leading-[1.08] tracking-tight! text-[#10204b] sm:text-4xl lg:text-5xl">
             {content.title}
           </h2>
           <span className="mt-4 block h-1.5 w-20 rounded-full bg-orange-500" aria-hidden="true" />
@@ -103,12 +103,12 @@ function WhySolarSection({ t }: { t: Translations }) {
                 key={card.title}
                 className={`flex h-full flex-col overflow-hidden rounded-2xl border border-orange-100 border-t-[5px] ${accent.border} bg-[#fffdf8] px-5 pb-6 pt-4 shadow-[0_10px_20px_-14px_rgba(74,49,22,0.5)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_16px_24px_-14px_rgba(74,49,22,0.35)] sm:px-6`}
               >
-                <span className={`text-4xl font-extrabold leading-none !tracking-tight ${accent.number}`} aria-label={`Review item ${String(index + 1).padStart(2, '0')}`}>
+                <span className={`text-4xl font-extrabold leading-none tracking-tight! ${accent.number}`} aria-label={`Review item ${String(index + 1).padStart(2, '0')}`}>
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <span className={`mt-2 h-1.5 w-10 -rotate-12 rounded-full ${accent.stroke}`} aria-hidden="true" />
                 <SolarReviewIllustration index={index} />
-                <h3 className="mt-1 font-serif text-xl font-bold leading-tight !tracking-tight text-[#10204b] sm:text-2xl">
+                <h3 className="mt-1 font-serif text-xl font-bold leading-tight tracking-tight! text-[#10204b] sm:text-2xl">
                   {card.title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-[#24314f] sm:text-base sm:leading-6">
@@ -146,7 +146,7 @@ function SolarJourneySection({ t }: { t: Translations }) {
               <p className="inline-flex w-fit items-center rounded-md border border-amber-500 px-3 py-1 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-amber-400 sm:text-xs">
                 {content.eyebrow}
               </p>
-              <h2 id="solar-journey-title" className="mt-5 max-w-lg text-4xl font-bold leading-[0.98] !tracking-tight text-white sm:text-5xl lg:text-6xl">
+              <h2 id="solar-journey-title" className="mt-5 max-w-lg text-4xl font-bold leading-[0.98] tracking-tight! text-white sm:text-5xl lg:text-6xl">
                 From bill
                 <br />
                 to build.
@@ -198,14 +198,14 @@ function SolarJourneySection({ t }: { t: Translations }) {
                     className={`relative z-10 lg:absolute lg:w-[78%] ${stepPositions[index] ?? 'lg:top-[80%]'} ${isLeftAligned ? 'lg:left-4' : 'lg:right-4'}`}
                   >
                     <article className="relative grid min-h-[6.25rem] grid-cols-[2.5rem_3.25rem_minmax(0,1fr)] items-center gap-3 rounded-xl border border-sky-200/20 bg-[linear-gradient(110deg,rgba(24,41,54,0.78),rgba(12,27,40,0.78))] px-3 py-3 shadow-[0_12px_30px_rgba(0,0,0,0.25)] backdrop-blur-sm sm:grid-cols-[3rem_3.5rem_minmax(0,1fr)] sm:gap-4 sm:px-4 lg:h-[9rem]">
-                      <span className="text-center text-3xl font-bold leading-none !tracking-tight text-lime-400 sm:text-4xl">
+                      <span className="text-center text-3xl font-bold leading-none tracking-tight! text-lime-400 sm:text-4xl">
                         {String(index + 1).padStart(2, '0')}
                       </span>
                       <span className="grid h-12 place-items-center border-l border-slate-400/60 pl-3 text-slate-100 sm:h-14 sm:pl-4">
                         <StepIcon className="h-8 w-8 stroke-[1.7] sm:h-9 sm:w-9" aria-hidden="true" />
                       </span>
                       <div className="min-w-0">
-                        <h3 className="text-base font-semibold leading-snug !tracking-tight text-white sm:text-lg">
+                        <h3 className="text-base font-semibold leading-snug tracking-tight! text-white sm:text-lg">
                           {step.title}
                         </h3>
                         <p className="mt-1 text-xs leading-5 text-slate-300 sm:text-sm sm:leading-5">

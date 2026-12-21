@@ -44,7 +44,7 @@ export function RooftopSolarContentBlock({
           sizes="(min-width: 1280px) 28vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#12224e]/25 via-transparent to-white/10" aria-hidden="true" />
+        <div className="absolute inset-0 bg-linear-to-t from-[#12224e]/25 via-transparent to-white/10" aria-hidden="true" />
         <div className="absolute left-4 right-4 top-5 flex items-center justify-center gap-3 rounded-full border border-white/80 bg-white/90 px-3 py-3 text-[#10235a] shadow-lg shadow-slate-900/10 backdrop-blur-sm sm:left-6 sm:right-6 sm:gap-4 sm:px-5">
           <div className="flex shrink-0 items-center gap-2">
             <Sun className="h-7 w-7 text-amber-500" strokeWidth={1.7} aria-hidden="true" />
@@ -61,7 +61,7 @@ export function RooftopSolarContentBlock({
       </figure>
 
       <div className="flex flex-col justify-center py-2 sm:py-4 lg:py-6">
-        <h3 className="text-2xl font-semibold leading-tight !tracking-tight text-[#0b1c50] sm:text-3xl leading-snug">
+        <h3 className="text-2xl font-semibold leading-tight tracking-tight! text-[#0b1c50] sm:text-3xl leading-snug">
           {title}
         </h3>
         <div className="mt-3 h-1.5 w-24 rounded-full bg-amber-400" aria-hidden="true" />

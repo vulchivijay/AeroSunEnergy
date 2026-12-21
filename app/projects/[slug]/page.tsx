@@ -150,7 +150,7 @@ function DetailValue({
       <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">
         {label}
       </dt>
-      <dd className="mt-1 break-words text-sm font-semibold leading-6 text-slate-900">
+      <dd className="mt-1 wrap-break-word text-sm font-semibold leading-6 text-slate-900">
         {value}
       </dd>
     </div>
@@ -218,7 +218,7 @@ export default async function ProjectCategoryPage({
           <div className="flex flex-wrap items-center justify-between gap-4">
             <Link
               href="/projects"
-              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 text-sm font-semibold text-slate-100 transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/15 bg-white/6 px-4 text-sm font-semibold text-slate-100 transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               {labels.projectOverview}
@@ -231,7 +231,7 @@ export default async function ProjectCategoryPage({
           </div>
 
           <div className="mt-6 grid gap-5 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]">
-            <section className="relative flex flex-col justify-center overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.045] p-6 sm:p-9 lg:p-11">
+            <section className="relative flex flex-col justify-center overflow-hidden rounded-4xl border border-white/10 bg-white/4.5 p-6 sm:p-9 lg:p-11">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full border border-white/10"
@@ -243,13 +243,13 @@ export default async function ProjectCategoryPage({
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-300">
                   {details.projectName}
                 </p>
-                <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.06] !tracking-tight text-white sm:text-5xl lg:text-6xl">
+                <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.06] tracking-tight! text-white sm:text-5xl lg:text-6xl">
                   {project.title}
                 </h1>
                 <p className="mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
                   {project.description}
                 </p>
-                <div className="mt-6 inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 text-sm text-slate-100">
+                <div className="mt-6 inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-white/6 px-4 py-3 text-sm text-slate-100">
                   <Clock3 className="h-5 w-5 shrink-0 text-amber-200" aria-hidden="true" />
                   <span>{detailLabels.projectDuration}</span>
                   <span className="font-bold text-white">
@@ -260,7 +260,7 @@ export default async function ProjectCategoryPage({
               </div>
             </section>
 
-            <div className="relative isolate min-h-[22rem] overflow-hidden rounded-[2rem] border border-white/10 bg-[#163a41] shadow-[0_28px_80px_rgba(0,0,0,0.28)] sm:min-h-[26rem]">
+            <div className="relative isolate min-h-88 overflow-hidden rounded-4xl border border-white/10 bg-[#163a41] shadow-[0_28px_80px_rgba(0,0,0,0.28)] sm:min-h-104">
               {heroImage ? (
                 <OptimizedImage
                   src={heroImage.src}
@@ -290,7 +290,7 @@ export default async function ProjectCategoryPage({
                     {detailLabels.capacity}
                   </p>
                 </div>
-                <p className="mt-2 text-3xl font-bold leading-tight !tracking-tight text-white sm:text-4xl">
+                <p className="mt-2 text-3xl font-bold leading-tight tracking-tight! text-white sm:text-4xl">
                   {details.systemCapacity}
                 </p>
                 <div className="mt-5 flex items-start gap-3 border-t border-white/20 pt-4 text-sm leading-6 text-slate-200">
@@ -301,7 +301,7 @@ export default async function ProjectCategoryPage({
             </div>
           </div>
 
-          <p className="mt-5 rounded-2xl border border-amber-200/20 bg-amber-100/[0.06] px-4 py-3 text-sm leading-6 text-amber-50/90">
+          <p className="mt-5 rounded-2xl border border-amber-200/20 bg-amber-100/6 px-4 py-3 text-sm leading-6 text-amber-50/90">
             {detailLabels.demoNotice}
           </p>
         </div>
@@ -313,7 +313,7 @@ export default async function ProjectCategoryPage({
             <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-blue-800">
               <CalendarDays className="h-5 w-5" aria-hidden="true" />
             </span>
-            <h2 className="text-xl font-bold !tracking-tight text-slate-950 sm:text-2xl">
+            <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
               {detailLabels.snapshotTitle}
             </h2>
           </div>
@@ -339,7 +339,7 @@ export default async function ProjectCategoryPage({
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-300/10 text-amber-200">
                 <Banknote className="h-5 w-5" aria-hidden="true" />
               </span>
-              <h2 className="text-xl font-bold !tracking-tight sm:text-2xl">
+              <h2 className="text-xl font-bold tracking-tight! sm:text-2xl">
                 {detailLabels.pricingTitle}
               </h2>
             </div>
@@ -359,7 +359,7 @@ export default async function ProjectCategoryPage({
 
           <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">
             <div className="flex items-center justify-between gap-3">
-              <h2 className="text-xl font-bold !tracking-tight text-slate-950 sm:text-2xl">
+              <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
                 {detailLabels.subsidyTitle}
               </h2>
               <span
@@ -386,7 +386,7 @@ export default async function ProjectCategoryPage({
 
           <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">
             <div className="flex items-center justify-between gap-3">
-              <h2 className="text-xl font-bold !tracking-tight text-slate-950 sm:text-2xl">
+              <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
                 {detailLabels.financeTitle}
               </h2>
               <span
@@ -426,7 +426,7 @@ export default async function ProjectCategoryPage({
             <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-50 text-violet-800">
               <PackageCheck className="h-5 w-5" aria-hidden="true" />
             </span>
-            <h2 className="text-xl font-bold !tracking-tight text-slate-950 sm:text-2xl">
+            <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
               {detailLabels.materialsTitle}
             </h2>
           </div>
@@ -453,7 +453,7 @@ export default async function ProjectCategoryPage({
               <Clock3 className="h-5 w-5" aria-hidden="true" />
             </span>
             <div>
-              <h2 className="text-xl font-bold !tracking-tight text-slate-950 sm:text-2xl">
+              <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
                 {detailLabels.timelineTitle}
               </h2>
               <p className="mt-1 text-sm leading-6 text-slate-600">
@@ -518,7 +518,7 @@ export default async function ProjectCategoryPage({
               <Images className="h-5 w-5" aria-hidden="true" />
             </span>
             <div>
-              <h2 className="text-xl font-bold !tracking-tight text-slate-950 sm:text-2xl">
+              <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
                 {detailLabels.galleryTitle}
               </h2>
               <p className="mt-1 text-sm leading-6 text-slate-600">
@@ -531,7 +531,7 @@ export default async function ProjectCategoryPage({
               <figure key={media.src} className="overflow-hidden rounded-2xl bg-slate-100">
                 {media.kind === "video" ? (
                   <>
-                    <div className="relative aspect-[16/10]">
+                    <div className="relative aspect-16/10">
                       <video
                         src={media.src}
                         aria-label={media.alt}
@@ -549,7 +549,7 @@ export default async function ProjectCategoryPage({
                   </>
                 ) : (
                   <>
-                    <div className="relative aspect-[16/10]">
+                    <div className="relative aspect-16/10">
                       <OptimizedImage
                         src={media.src}
                         alt={media.alt}

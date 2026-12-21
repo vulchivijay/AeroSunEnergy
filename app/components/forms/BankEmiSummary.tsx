@@ -42,7 +42,7 @@ export function BankEmiSummary({
                 <span className="mt-2 text-sm text-blue-100 sm:text-base">{labels.month}</span>
               </div>
             ) : (
-              <span className="mt-2 max-w-full break-words text-sm font-medium leading-5 text-amber-400">
+              <span className="mt-2 max-w-full wrap-break-word text-sm font-medium leading-5 text-amber-400">
                 {labels.enterHomeLoanRate}
               </span>
             )}
@@ -53,7 +53,7 @@ export function BankEmiSummary({
             <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 max-w-full rounded-full border border-amber-300/60 bg-blue-950/60 px-3 py-1.5 text-center text-xs leading-5 text-white">
               <DigitalNumber value={formattedTenure} />
             </span>
-            <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 max-w-full break-words rounded-full border border-amber-300/60 bg-blue-950/60 px-3 py-1.5 text-center text-xs leading-5 text-white">
+            <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 max-w-full wrap-break-word rounded-full border border-amber-300/60 bg-blue-950/60 px-3 py-1.5 text-center text-xs leading-5 text-white">
               {labels.calculatedInterestRate}:{' '}
               <DigitalNumber value={calculation.interestRate.toFixed(2)} />%
             </span>

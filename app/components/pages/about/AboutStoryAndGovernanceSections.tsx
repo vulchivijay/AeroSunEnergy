@@ -45,14 +45,14 @@ export function AboutStorySection({ t }: { t: Translations }) {
   }
 
   return (
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="bg-linear-to-br from-[#f1f2f6] to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="grid gap-5 border-b border-slate-200 pb-7 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:gap-x-8 lg:gap-x-12 lg:pb-9">
-            <h2 className="mt-0 max-w-4xl border-l-[3px] border-[#087a61] pl-5 text-[#152b29] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-0 max-w-4xl border-l-[3px] border-[#087a61] pl-5 text-[#152b29] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {pageStrings.storyHeading}
             </h2>
             <p className="mb-1 inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/75 px-4 py-2 uppercase text-[#137c63] before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] text-xs font-semibold tracking-wide leading-5">{pageStrings.storyBadge}</p>
-            <div className="h-px w-full bg-gradient-to-r from-[#137c63]/25 via-amber-500/25 to-transparent sm:col-span-2" />
+            <div className="h-px w-full bg-linear-to-r from-[#137c63]/25 via-amber-500/25 to-transparent sm:col-span-2" />
           </div>
           <div className="grid gap-7 pt-8 text-sm leading-7 text-slate-600 sm:grid-cols-2 sm:text-base sm:leading-8 lg:grid-cols-3 lg:gap-10">
             <p className="border-l-2 border-slate-200 pl-5 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -123,7 +123,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
               <div className="absolute inset-0 -z-10" aria-hidden="true">
                   <div className="absolute inset-0 bg-[url('/images/projects/1/1.png')] bg-cover bg-center" />
                 <div className="absolute inset-0 bg-[linear-gradient(100deg,#0b1838_0%,rgba(11,24,56,0.96)_40%,rgba(11,24,56,0.08)_100%)]" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0b1838]/45 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-[#0b1838]/45 via-transparent to-transparent" />
                 <div className="absolute -right-24 -top-36 h-80 w-80 rounded-full border-[18px] border-sky-300/40" />
               </div>
               <div className="relative grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
@@ -133,7 +133,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                     {a.governanceBadge}
                     <span className="hidden h-px w-20 bg-sky-300/50 sm:inline-block" aria-hidden="true" />
                   </p>
-                  <h2 id="governance-title" className="mt-2 max-w-[32rem] text-white text-3xl sm:text-4xl lg:text-[2.75rem] font-bold !tracking-tight leading-[1.03]">
+                  <h2 id="governance-title" className="mt-2 max-w-[32rem] text-white text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight! leading-[1.03]">
                     {a.governanceHeading}
                   </h2>
                   <p className="mt-2 max-w-2xl text-emerald-50/90 text-sm sm:text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -185,7 +185,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                     key={row.label}
                     className="flex min-h-[68px] items-center gap-2 overflow-hidden rounded-2xl border border-slate-200 bg-[linear-gradient(120deg,#ffffff_0%,#f8f9fc_100%)] p-2 shadow-[0_5px_16px_rgba(30,41,59,0.08)] transition-shadow hover:shadow-[0_9px_22px_rgba(30,41,59,0.12)] sm:gap-2.5 sm:p-2.5"
                   >
-                    <div className="flex h-12 w-9 shrink-0 items-center justify-center bg-gradient-to-b from-slate-700 to-indigo-950 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:h-14 sm:w-10">
+                    <div className="flex h-12 w-9 shrink-0 items-center justify-center bg-linear-to-b from-slate-700 to-indigo-950 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:h-14 sm:w-10">
                       <span className="pr-1 font-mono text-xs font-bold tracking-normal tabular-nums sm:text-sm">
                         {String(index + 1).padStart(2, '0')}
                       </span>
@@ -208,7 +208,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 )
               })}
             </div>
-            <div className="relative mt-4 hidden items-center gap-3 overflow-hidden rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-slate-50 to-indigo-50 px-4 py-4 sm:gap-4 sm:px-6">
+            <div className="relative mt-4 hidden items-center gap-3 overflow-hidden rounded-2xl border border-amber-200 bg-linear-to-r from-amber-50 via-slate-50 to-indigo-50 px-4 py-4 sm:gap-4 sm:px-6">
               <div aria-hidden="true" className="pointer-events-none absolute -bottom-16 right-0 h-32 w-64 rotate-[-12deg] rounded-full border-[18px] border-indigo-300/30" />
               <Handshake className="relative h-8 w-8 shrink-0 text-indigo-900" strokeWidth={2} aria-hidden="true" />
               <span className="relative h-9 w-px shrink-0 bg-amber-500" aria-hidden="true" />

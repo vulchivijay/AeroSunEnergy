@@ -49,7 +49,7 @@ export function ResidentialSolarCostTable() {
   return (
     <section
       aria-labelledby="residential-solar-comparison-title"
-      className="border-y border-amber-200 bg-gradient-to-br from-white to-[#fff8ed]"
+      className="border-y border-amber-200 bg-linear-to-br from-white to-[#fff8ed]"
     >
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
         <div className="max-w-3xl">
@@ -58,7 +58,7 @@ export function ResidentialSolarCostTable() {
           </p>
           <h2
             id="residential-solar-comparison-title"
-            className="mt-3 text-2xl font-semibold leading-snug !tracking-tight text-slate-950 sm:text-3xl"
+            className="mt-3 text-2xl font-semibold leading-snug tracking-tight! text-slate-950 sm:text-3xl"
           >
             Compare 3 kW, 5 kW, and 10 kW systems
           </h2>

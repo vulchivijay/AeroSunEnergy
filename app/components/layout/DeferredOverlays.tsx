@@ -79,7 +79,7 @@ function CookieConsent() {
             <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">
               {labels.title}
             </p>
-            <h2 className="mt-2 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-2 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {labels.headline}
             </h2>
             <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -249,7 +249,7 @@ function Lord() {
             />
           </div>
 
-          <h2 id="lord-blessing-title" className="mb-2 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{blessing.title}</h2>
+          <h2 id="lord-blessing-title" className="mb-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{blessing.title}</h2>
           <p id="lord-blessing-description" className="max-w-md text-gray-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {blessing.body}
           </p>

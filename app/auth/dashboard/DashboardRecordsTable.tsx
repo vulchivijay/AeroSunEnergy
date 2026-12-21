@@ -98,7 +98,7 @@ export function DashboardRecordsTable({
                   <tr className={`align-top text-slate-700 ${rowTint} transition-colors`}>
                     {columns.map((column) => (
                       <td key={column} className={`${column === "payload" ? "min-w-[20rem] max-w-[34rem]" : "min-w-[8rem] max-w-[28rem]"} whitespace-normal px-4 py-3`}>
-                        <div className="break-words">{renderCell(row, column)}</div>
+                        <div className="wrap-break-word">{renderCell(row, column)}</div>
                       </td>
                     ))}
                     {showActions && (

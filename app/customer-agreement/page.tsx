@@ -83,7 +83,7 @@ export default function CustomerAgreementPage() {
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {content.hero.badge}
             </div>
-            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {content.hero.titleStart}
               <span className="mt-1 block text-sky-300">{content.hero.titleEnd}</span>
             </h1>
@@ -91,7 +91,7 @@ export default function CustomerAgreementPage() {
               {content.hero.description}
             </p>
           </div>
-          <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/[0.06] px-5 py-4 backdrop-blur">
+          <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/6 px-5 py-4 backdrop-blur">
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-300/10 text-xl text-indigo-200">7</span>
             <span className="text-base leading-5 text-slate-300">
               {content.hero.lifecycle}
@@ -108,7 +108,7 @@ export default function CustomerAgreementPage() {
 
       <CustomerAgreementProcessGuide content={content} />
 
-      <section id="customer-agreement-form" className={`scroll-mt-28 mx-auto max-w-7xl px-5 pb-16 sm:px-8 lg:px-10 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
+      <section id="customer-agreement-form" className={`scroll-mt-28 mx-auto max-w-7xl px-5 pb-16 sm:px-8 lg:px-10 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <form
             onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? t.formSubmission.error))}
@@ -123,7 +123,7 @@ export default function CustomerAgreementPage() {
                   </div>
                   <div>
                     <p className="uppercase text-indigo-100/85 text-xs font-semibold tracking-wide leading-5">{formCopy.agreement}</p>
-                    <h2 className="mt-1 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.title}</h2>
+                    <h2 className="mt-1 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.title}</h2>
                   </div>
                 </div>
 
@@ -145,12 +145,12 @@ export default function CustomerAgreementPage() {
             </header>
 
             <div className="grid grid-cols-1 gap-5">
-              <section className={`space-y-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-[#f1f2f6] to-white' : 'bg-gradient-to-br from-white to-[#f1f2f6]'}`}>
+              <section className={`space-y-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
                 <div className="grid grid-cols-1 gap-4">
                   <div className="rounded-xl border border-sky-200 bg-linear-to-br from-[#ebf8ff] via-white to-[#f5fbff] p-4 shadow-sm sm:p-5">
                     <div className="mb-3 flex items-center gap-3">
                       <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-sky-700 to-cyan-700 text-lg font-bold text-white shadow-sm tracking-normal">1</span>
-                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.agreementDetails}</h2>
+                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.agreementDetails}</h2>
                     </div>
                     <div className="space-y-4">
                       <Field label={formCopy.agreementNumber} name="agreementNumber" placeholder={formCopy.agreementNumberPlaceholder} register={register} compact />
@@ -162,7 +162,7 @@ export default function CustomerAgreementPage() {
                   <div className="rounded-xl border border-emerald-200 bg-linear-to-br from-[#f1fff9] via-white to-[#f7fff7] p-4 shadow-sm sm:p-5">
                     <div className="mb-3 flex items-center gap-3">
                       <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-emerald-500 to-lime-500 text-lg font-bold text-slate-950 shadow-sm tracking-normal">2</span>
-                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.customerDetails}</h2>
+                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.customerDetails}</h2>
                     </div>
                     <div className="space-y-4">
                       <Field label={formCopy.customerName} name="customerName" placeholder={formCopy.customerNamePlaceholder} register={register} error={errors.customerName} compact />
@@ -176,7 +176,7 @@ export default function CustomerAgreementPage() {
                 <div className="rounded-xl border border-violet-200 bg-linear-to-br from-[#f6f1ff] via-white to-[#f7f8ff] p-4 shadow-sm sm:p-5">
                   <div className="mb-4 flex items-center gap-3 border-b border-violet-200 pb-3">
                     <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-violet-700 to-indigo-600 text-lg font-bold text-white shadow-sm tracking-normal">3</span>
-                    <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.projectDetails}</h2>
+                    <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.projectDetails}</h2>
                   </div>
 
                   <div className="grid grid-cols-1 gap-4">
@@ -200,10 +200,10 @@ export default function CustomerAgreementPage() {
                 </div>
 
                 <div className="grid grid-cols-1 gap-4">
-                  <section className={`rounded-xl border border-amber-200 p-4 shadow-sm sm:p-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
+                  <section className={`rounded-xl border border-amber-200 p-4 shadow-sm sm:p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
                     <div className="mb-3 flex items-center gap-3 border-b border-amber-200 pb-3">
                       <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-amber-400 to-orange-500 text-lg font-bold text-slate-950 shadow-sm tracking-normal">4</span>
-                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.commercialTerms}</h2>
+                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.commercialTerms}</h2>
                     </div>
 
                     <div className="overflow-hidden rounded-xl border border-amber-200 bg-white/80">
@@ -221,10 +221,10 @@ export default function CustomerAgreementPage() {
                     </div>
                   </section>
 
-                  <section className={`rounded-xl border border-emerald-200 p-4 shadow-sm sm:p-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-[#f1f2f6] to-white' : 'bg-gradient-to-br from-white to-[#f1f2f6]'}`}>
+                  <section className={`rounded-xl border border-emerald-200 p-4 shadow-sm sm:p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
                     <div className="mb-3 flex items-center gap-3 border-b border-emerald-200 pb-3">
                       <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-emerald-500 to-teal-500 text-lg font-bold text-slate-950 shadow-sm tracking-normal">5</span>
-                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.scopeOfWork}</h2>
+                      <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.scopeOfWork}</h2>
                     </div>
 
                     <div className="space-y-2 text-base text-slate-700">
@@ -238,10 +238,10 @@ export default function CustomerAgreementPage() {
                   </section>
                 </div>
 
-                <section className={`rounded-xl border border-rose-200 p-4 shadow-sm sm:p-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
+                <section className={`rounded-xl border border-rose-200 p-4 shadow-sm sm:p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
                   <div className="mb-3 flex items-center gap-3 border-b border-rose-200 pb-3">
                     <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-rose-500 to-pink-500 text-lg font-bold text-white shadow-sm tracking-normal">6</span>
-                    <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.termsAndConditions}</h2>
+                    <h2 className="text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.termsAndConditions}</h2>
                   </div>
 
                   <ol className="space-y-2 text-base leading-7 text-slate-700">
@@ -258,7 +258,7 @@ export default function CustomerAgreementPage() {
               <section className="rounded-xl border border-indigo-200 bg-linear-to-br from-[#0b1e46] via-[#132c5e] to-[#0a1d45] p-4 text-white shadow-sm sm:p-5">
                 <div className="mb-4 flex items-center gap-3 border-b border-slate-700 pb-3">
                   <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-lg font-bold tracking-normal">7</span>
-                  <h2 className="text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formCopy.acceptance}</h2>
+                  <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.acceptance}</h2>
                 </div>
 
                 <div className="space-y-4">

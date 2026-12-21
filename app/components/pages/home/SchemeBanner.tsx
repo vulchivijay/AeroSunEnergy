@@ -63,7 +63,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
   const capacityRows = t.solarPage.capacityTable.rows
 
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 text-[#172554]">
+    <section className="relative isolate overflow-hidden bg-linear-to-br from-slate-50 via-white to-emerald-50/60 text-[#172554]">
       <div className="absolute top-0 left-[50%] -translate-x-1/2 z-99 flex h-8">
         <HomeSiteSearch />
       </div>
@@ -105,7 +105,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           <span className="absolute left-[81%] top-[84%] h-2 w-2 rounded-full bg-white shadow-[0_0_12px_rgba(255,255,255,0.9)] motion-safe:animate-[scheme-energy-float_4.3s_ease-in-out_infinite]" style={{ animationDelay: '-1.1s' }} />
         </div>
         <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden" aria-hidden="true">
-          <span className="absolute left-[-10%] top-[18%] h-0.5 w-36 bg-gradient-to-r from-transparent via-amber-100/90 to-white shadow-[0_0_12px_rgba(255,255,255,0.95)] motion-safe:animate-[scheme-shooting-star_10s_linear_infinite]">
+          <span className="absolute left-[-10%] top-[18%] h-0.5 w-36 bg-linear-to-r from-transparent via-amber-100/90 to-white shadow-[0_0_12px_rgba(255,255,255,0.95)] motion-safe:animate-[scheme-shooting-star_10s_linear_infinite]">
             <span className="absolute -right-1 -top-1.5 h-3.5 w-3.5 rounded-full bg-white shadow-[0_0_18px_rgba(255,255,255,1)]" />
           </span>
         </div>
@@ -156,7 +156,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                     className="object-cover object-top"
                   />
                 </span>
-                <h2 className="min-w-0 text-2xl font-extrabold !tracking-tight leading-[1.03] sm:text-5xl xl:text-6xl">
+                <h2 className="min-w-0 text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-5xl xl:text-6xl">
                   <span className="block">{banner.title}</span>
                   <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
                 </h2>
@@ -173,9 +173,9 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 return (
                   <div
                     key={metric.label}
-                    className={`relative flex min-h-24 min-w-0 items-center gap-3 overflow-hidden rounded-[1.4rem] border bg-gradient-to-br px-3 py-3 ring-1 ring-white/20 transition duration-200 hover:-translate-y-0.5 ${metricCardThemes[index] ?? metricCardThemes[0]}`}
+                    className={`relative flex min-h-24 min-w-0 items-center gap-3 overflow-hidden rounded-[1.4rem] border bg-linear-to-br px-3 py-3 ring-1 ring-white/20 transition duration-200 hover:-translate-y-0.5 ${metricCardThemes[index] ?? metricCardThemes[0]}`}
                   >
-                    <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/20 to-transparent" />
+                    <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-linear-to-b from-white/20 to-transparent" />
                     <span className={`relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border ${metricIconThemes[index] ?? metricIconThemes[0]}`}>
                       <MetricIcon className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={2.2} aria-hidden="true" />
                     </span>
@@ -208,7 +208,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </div>
 
           <div className="relative order-2 h-[430px] overflow-hidden bg-transparent sm:h-[470px] lg:h-full lg:min-h-[650px]">
-            <div className="absolute bottom-32 left-4 right-4 sm:bottom-32 sm:left-6 sm:right-6 lg:bottom-8 lg:left-auto lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-gradient-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
+            <div className="absolute bottom-32 left-4 right-4 sm:bottom-32 sm:left-6 sm:right-6 lg:bottom-8 lg:left-auto lg:right-8 z-40 grid grid-cols-2 gap-1 overflow-hidden rounded-[1.75rem] border border-emerald-200/90 bg-linear-to-br from-white via-sky-50 to-white p-2 text-[#173c3b] shadow-[0_14px_30px_rgba(2,24,21,0.2)] lg:grid-cols-4">
               {banner.benefits.map((benefit, index) => {
                 const BenefitIcon = benefitIcons[index] ?? Leaf
                 return (
@@ -242,7 +242,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                   </span>
                 )
               })}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#ffc46b] via-[#f47b3f] to-[#b83232] shadow-[0_0_70px_rgba(234,88,12,0.3)]" />
+              <div className="absolute inset-0 rounded-full bg-linear-to-br from-[#ffc46b] via-[#f47b3f] to-[#b83232] shadow-[0_0_70px_rgba(234,88,12,0.3)]" />
             </div>
             <blockquote className="absolute right-3 top-4 z-40 flex w-[55%] max-w-65 gap-1 rounded-xl border border-white/25 bg-[#06143f]/75 p-3 shadow-lg backdrop-blur-sm sm:right-6 sm:top-8">
               <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
@@ -271,20 +271,20 @@ export function SchemeBanner({ t }: { t: Translations }) {
       </div>
       <div id="scheme-banner-details" className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="grid items-stretch gap-4 lg:grid-cols-[1.15fr_0.85fr]">
-          <div className="flex items-center gap-5 rounded-2xl border border-amber-200 bg-gradient-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
+          <div className="flex items-center gap-5 rounded-2xl border border-amber-200 bg-linear-to-br from-[#fffdf7] to-[#fff3d8] p-5 shadow-sm sm:p-6">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-amber-950 shadow-sm">
               <Info className="h-5 w-5" aria-hidden="true" />
             </span>
             <p className="text-sm leading-6 text-amber-950 sm:text-base sm:leading-7"><DigitalNumber value={t.subsidyNotice} /></p>
           </div>
 
-          <div className="flex items-center justify-between gap-5 rounded-2xl border border-slate-700 bg-gradient-to-br from-[#102a43] to-[#0c4a4b] p-5 text-white shadow-sm sm:p-6">
+          <div className="flex items-center justify-between gap-5 rounded-2xl border border-slate-700 bg-linear-to-br from-[#102a43] to-[#0c4a4b] p-5 text-white shadow-sm sm:p-6">
             <div className="min-w-0">
               <p className="text-xs font-semibold uppercase leading-5 tracking-wide text-amber-200">{banner.offerLabel}</p>
               <p className="mt-1 text-sm leading-5 text-white sm:text-base"><DigitalNumber value={banner.offerText} /></p>
               <p className="mt-2 text-xs font-semibold text-emerald-200"><DigitalNumber value={banner.badgeSuffix} /></p>
             </div>
-            <div className="shrink-0 rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-center">
+            <div className="shrink-0 rounded-xl border border-white/15 bg-white/6 px-4 py-3 text-center">
               <span className="block text-3xl font-bold leading-none tabular-nums text-cyan-200" style={digitalFontStyle}>
                 <CountdownDays targetTime={TARGET_DATE.getTime()} />
               </span>

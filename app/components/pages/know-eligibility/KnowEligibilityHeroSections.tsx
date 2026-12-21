@@ -19,7 +19,7 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {labels.badge}
             </div>
-            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {labels.heroTitle}
               <span className="mt-1 block text-emerald-300">{labels.heroTitleAccent}</span>
             </h1>
@@ -27,7 +27,7 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
               {labels.heroDescription}
             </p>
           </div>
-          <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/[0.06] px-5 py-4 backdrop-blur">
+          <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/6 px-5 py-4 backdrop-blur">
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-300/10 text-xl text-emerald-200">₹</span>
             <span className="text-xs leading-5 text-slate-300">
               {labels.subsidySnapshot}

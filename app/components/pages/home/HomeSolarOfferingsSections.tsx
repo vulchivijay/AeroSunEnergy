@@ -10,7 +10,7 @@ function SystemTypeIllustration({ index }: { index: number }) {
 
   return (
     <div className={`relative mx-[-0.5rem] h-[13.5rem] overflow-hidden sm:mx-0 ${index === 0 ? 'bg-[#e6f0dc]' : isOffGrid ? 'bg-[#ffedc8]' : 'bg-[#dff0e9]'}`} aria-hidden="true">
-      <span className="absolute left-4 top-3 z-20 text-4xl font-extrabold leading-none !tracking-tight text-[#1450e8]">
+      <span className="absolute left-4 top-3 z-20 text-4xl font-extrabold leading-none tracking-tight! text-[#1450e8]">
         {String(index + 1).padStart(2, '0')}
       </span>
       <svg viewBox="0 0 360 190" className="h-full w-full" fill="none">
@@ -92,10 +92,10 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
   const whySolar = home.whySolar
   return (
     <>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
+      <section className="bg-linear-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl">
           <div id="what-we-offer-content">
-            <div role="region" aria-labelledby="system-types-title" className="relative isolate scroll-mt-24 overflow-hidden rounded-[2rem] px-4 py-8 sm:px-7 sm:py-10 lg:px-9">
+            <div role="region" aria-labelledby="system-types-title" className="relative isolate scroll-mt-24 overflow-hidden rounded-4xl px-4 py-8 sm:px-7 sm:py-10 lg:px-9">
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_0%_0%,rgba(255,230,167,0.42),transparent_35%),radial-gradient(ellipse_at_100%_0%,rgba(147,171,89,0.15),transparent_24%)]" />
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,224,153,0.28),transparent_48%)]" aria-hidden="true" />
               <Sun className="pointer-events-none absolute left-1/2 top-5 hidden h-6 w-6 -translate-x-[7.2rem] text-amber-400 sm:block" aria-hidden="true" />
@@ -108,7 +108,7 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
 
               <div className="relative z-10 mx-auto w-full max-w-none">
                 <SectionEyebrow>{home.systemTypeSection.eyebrow}</SectionEyebrow>
-                <h3 id="system-types-title" className="mt-3 font-sans text-3xl font-bold leading-tight !tracking-tight text-[#0b4327] sm:text-4xl lg:text-[2.5rem]">
+                <h3 id="system-types-title" className="mt-3 font-sans text-3xl font-bold leading-tight tracking-tight! text-[#0b4327] sm:text-4xl lg:text-[2.5rem]">
                   {home.systemTypeSection.title}
                 </h3>
                 <span className="mx-auto mt-3 block h-1.5 w-36 -rotate-2 rounded-full bg-amber-400" aria-hidden="true" />
@@ -147,7 +147,7 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
                       className={`flex h-full flex-col overflow-hidden rounded-[1.5rem] border ${style.border} ${style.background} p-4 shadow-[0_10px_18px_-12px_rgba(47,54,34,0.45)] sm:p-5 lg:p-6`}
                     >
                       <SystemTypeIllustration index={index} />
-                      <h4 className="mt-1 flex min-h-12 items-center justify-center rounded-full bg-[#155d38] px-3 py-2 text-center font-semibold text-xl !tracking-tight text-white">
+                      <h4 className="mt-1 flex min-h-12 items-center justify-center rounded-full bg-[#155d38] px-3 py-2 text-center font-semibold text-xl tracking-tight! text-white">
                         {item.title}
                       </h4>
                       <ul className="mt-4 grid flex-1 content-start gap-3">
@@ -171,7 +171,7 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
                 })}
               </div>
             </div>
-            <div className="relative isolate mt-12 overflow-hidden rounded-[2rem] p-5 sm:p-7 lg:p-9">
+            <div className="relative isolate mt-12 overflow-hidden rounded-4xl p-5 sm:p-7 lg:p-9">
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_0%_0%,rgba(255,230,167,0.42),transparent_35%),radial-gradient(ellipse_at_100%_0%,rgba(147,171,89,0.15),transparent_24%)]" />
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,224,153,0.28),transparent_48%)]" aria-hidden="true" />
               <Sun className="pointer-events-none absolute left-1/2 top-5 hidden h-6 w-6 -translate-x-[7.2rem] text-amber-400 sm:block" aria-hidden="true" />
@@ -183,7 +183,7 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
               </svg>
               <div className="relative z-10 mb-6">
                 <SectionEyebrow>{home.whySolarSection.eyebrow}</SectionEyebrow>
-                <h3 className="mt-3 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+                <h3 className="mt-3 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                   {home.whySolarSection.title}
                 </h3>
               </div>
@@ -196,7 +196,7 @@ export function HomeSolarOfferingsSections({ t }: { t: Translations }) {
             </div>
             <div className="mt-12 mb-8 gap-4">
               <SectionEyebrow>{offer.eyebrow}</SectionEyebrow>
-              <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+              <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                 {offer.title}
               </h2>
             </div>

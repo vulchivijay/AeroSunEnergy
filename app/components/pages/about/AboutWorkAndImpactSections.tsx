@@ -21,7 +21,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
     }))
   return (
     <>
-      <section id="about" className="relative isolate overflow-hidden bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-12 text-[#152b29] sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+      <section id="about" className="relative isolate overflow-hidden bg-linear-to-br from-[#f1f2f6] to-white px-4 py-12 text-[#152b29] sm:px-6 sm:py-14 lg:px-10 lg:py-16">
         <div className="pointer-events-none absolute -right-28 top-0 h-[30rem] w-[30rem] rounded-full border border-teal-800/10" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-20 top-8 h-[25rem] w-[25rem] rounded-full border border-amber-700/[0.08]" aria-hidden="true" />
 
@@ -34,7 +34,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
                 {aboutSection.eyebrow} {aboutSection.brandFirst} {aboutSection.brandSecond}
               </p>
 
-              <h2 className="mt-6 max-w-3xl text-[#152b29] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+              <h2 className="mt-6 max-w-3xl text-[#152b29] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                 {aboutSection.title}
               </h2>
               <div className="mt-8 flex flex-wrap gap-2.5">
@@ -88,7 +88,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
           <div className="mt-12 grid gap-5 xl:grid-cols-2 xl:gap-6">
             <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
               <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{aboutSection.solutionsEyebrow}</p>
-              <h3 className="mt-3 text-[#152b29] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{aboutSection.solutionsTitle}</h3>
+              <h3 className="mt-3 text-[#152b29] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{aboutSection.solutionsTitle}</h3>
               <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.solutionsDescription}</p>
             </article>
 
@@ -108,7 +108,7 @@ export function AboutWorkAndImpactSections({ t }: { t: Translations }) {
           <div className="mt-5 grid gap-5 xl:grid-cols-[0.9fr_1.1fr]">
             <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
               <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">{aboutSection.technologyEyebrow}</p>
-              <h3 className="mt-3 text-[#112c2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{aboutSection.technologyTitle}</h3>
+              <h3 className="mt-3 text-[#112c2a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{aboutSection.technologyTitle}</h3>
               <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{aboutSection.technologyDescription}</p>
             </article>
 

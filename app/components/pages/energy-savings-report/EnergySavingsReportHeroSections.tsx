@@ -5,7 +5,7 @@ export function EnergySavingsReportHeroSections({ t }: { t: Translations }) {
   const content = t.energySavingsReport
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-white to-[#f1f2f6] text-[#152b29]">
+    <section className="relative overflow-hidden bg-linear-to-br from-white to-[#f1f2f6] text-[#152b29]">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-10">
         <nav aria-label={content.breadcrumbLabel} className="text-sm text-slate-600">
           <ol className="flex flex-wrap items-center gap-2">

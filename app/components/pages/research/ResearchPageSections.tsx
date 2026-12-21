@@ -8,18 +8,18 @@ export function ResearchPageSections({ t }: { t: Translations }) {
     <>
       <section className="relative isolate overflow-hidden bg-[#17162d] text-white">
         <div
-          className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(196,181,253,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(196,181,253,0.06)_1px,transparent_1px),radial-gradient(ellipse_at_82%_10%,rgba(139,92,246,0.25),transparent_38%),radial-gradient(ellipse_at_0%_100%,rgba(45,212,191,0.12),transparent_36%)] bg-[size:44px_44px,44px_44px,auto,auto]"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(196,181,253,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(196,181,253,0.06)_1px,transparent_1px),radial-gradient(ellipse_at_82%_10%,rgba(139,92,246,0.25),transparent_38%),radial-gradient(ellipse_at_0%_100%,rgba(45,212,191,0.12),transparent_36%)] bg-size-[44px_44px,44px_44px,auto,auto]"
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
-          <p className="inline-flex items-center gap-2 border border-violet-200/25 bg-white/[0.06] px-4 py-2 uppercase text-violet-200 text-xs font-semibold tracking-[0.18em] leading-5">
+          <p className="inline-flex items-center gap-2 border border-violet-200/25 bg-white/6 px-4 py-2 uppercase text-violet-200 text-xs font-semibold tracking-[0.18em] leading-5">
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.innovationEyebrow}
           </p>
-          <h1 className="mt-6 max-w-4xl text-white text-4xl sm:text-5xl lg:text-6xl font-bold !tracking-tight leading-tight">
+          <h1 className="mt-6 max-w-4xl text-white text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight! leading-tight">
             {t.navbar.researchDevelopment}
           </h1>
-          <h2 className="mt-4 max-w-3xl text-violet-200 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-4 max-w-3xl text-violet-200 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
             {research.technologyDevelopmentTitle}
           </h2>
           <p className="mt-5 max-w-3xl text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -34,7 +34,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.innovationEyebrow}
           </p>
-          <h2 className="mt-4 text-[#22213b] text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-4 text-[#22213b] text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug">
             {research.innovationTitle}
           </h2>
           <p className="mt-4 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -65,7 +65,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.technologyDevelopmentEyebrow}
           </p>
-          <h2 className="mt-4 text-[#22213b] text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-4 text-[#22213b] text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug">
             {research.technologyDevelopmentTitle}
           </h2>
           <p className="mt-4 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">

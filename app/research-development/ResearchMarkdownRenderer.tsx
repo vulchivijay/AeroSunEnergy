@@ -138,7 +138,7 @@ export function MarkdownBlockView({ block }: { block: ContentBlock }) {
       return (
         <h3
           id={block.id}
-          className={`mb-4 mt-11 scroll-mt-24 border-l-2 border-emerald-500 pl-4 ${classes} text-xl sm:text-2xl font-semibold !tracking-tight leading-snug`}
+          className={`mb-4 mt-11 scroll-mt-24 border-l-2 border-emerald-500 pl-4 ${classes} text-xl sm:text-2xl font-semibold tracking-tight! leading-snug`}
         >
           <InlineContent text={block.text} />
         </h3>
@@ -148,14 +148,14 @@ export function MarkdownBlockView({ block }: { block: ContentBlock }) {
       return (
         <h4
           id={block.id}
-          className={`mb-3 mt-8 ${classes} text-lg font-semibold !tracking-tight leading-snug`}
+          className={`mb-3 mt-8 ${classes} text-lg font-semibold tracking-tight! leading-snug`}
         >
           <InlineContent text={block.text} />
         </h4>
       );
     }
     return (
-      <h5 id={block.id} className={`mb-3 mt-6 ${classes} text-base font-semibold !tracking-tight leading-snug`}>
+      <h5 id={block.id} className={`mb-3 mt-6 ${classes} text-base font-semibold tracking-tight! leading-snug`}>
         <InlineContent text={block.text} />
       </h5>
     );

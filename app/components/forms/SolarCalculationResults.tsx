@@ -86,11 +86,11 @@ export function SolarCalculationResults({
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-700 pb-4">
             <div className="flex items-center gap-3">
               <span className="h-8 w-1 rounded-full bg-linear-to-b from-indigo-300 to-sky-300" aria-hidden="true" />
-              <h2 className="uppercase text-white text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+              <h2 className="uppercase text-white text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                 {calculatorText.pricingBreakdown}
               </h2>
             </div>
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-700 bg-white/[0.06] px-3 py-1.5 text-slate-200 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-700 bg-white/6 px-3 py-1.5 text-slate-200 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
               <DigitalNumber value={formatSystemCapacity(calculation.recommendedKw, e.capacityUnit)} /> · {currentPropertyType}
             </p>
           </div>

@@ -132,7 +132,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
               <span className="h-2 w-2 shrink-0 rounded-full bg-current" aria-hidden="true" />
               {section.eyebrow}
             </p>
-            <h2 id="brand-section-title" className="mt-6 max-w-5xl text-[#0b1745] text-3xl sm:text-4xl font-semibold !tracking-tight leading-[1.1]">
+            <h2 id="brand-section-title" className="mt-6 max-w-5xl text-[#0b1745] text-3xl sm:text-4xl font-semibold tracking-tight! leading-[1.1]">
               {section.title}
             </h2>
             <p className="mt-2 max-w-4xl text-slate-600 text-base lg:text-2xl font-normal tracking-normal leading-6 lg:leading-8">
@@ -174,7 +174,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                     <path d="M0 56c72-25 122 1 190-5s112-21 170-9v28H0z" fill={`hsl(${brand.hue} 74% 77%)`} fillOpacity=".58" />
                   </svg>
                   <div className="relative z-10 flex min-h-0 flex-1 flex-col">
-                    <h3 className="text-left text-slate-900 text-xl sm:text-2xl font-bold !tracking-tight leading-snug lg:text-[2rem]">
+                    <h3 className="text-left text-slate-900 text-xl sm:text-2xl font-bold tracking-tight! leading-snug lg:text-[2rem]">
                       {brandName}
                     </h3>
                     <div className="mt-3 h-px w-full lg:mt-4" style={{ backgroundColor: `hsl(${brand.hue} 42% 70%)` }} aria-hidden="true" />

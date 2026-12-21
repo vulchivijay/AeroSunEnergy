@@ -18,7 +18,7 @@ function SectionHeading({
       <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-xs font-semibold tracking-[0.18em] leading-5`}>
         {number} / {eyebrow}
       </p>
-      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug`}>
+      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}>
         {title}
       </h2>
       {description && (
@@ -37,7 +37,7 @@ function DetailCard({
 }) {
   return (
     <div className="border border-sky-900/10 border-l-4 border-l-sky-600 bg-white p-5 shadow-sm sm:p-6">
-      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{title}</h3>
+      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{title}</h3>
       {children}
     </div>
   )
@@ -65,7 +65,7 @@ export function ProductCatalogueConsultationSections({ t }: { t: Translations })
                     ))}
             </div>
           </DetailCard>
-          <h3 className="mb-5 mt-8 text-[#12283a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{c.consultation.processLabel}</h3>
+          <h3 className="mb-5 mt-8 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{c.consultation.processLabel}</h3>
           <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {c.consultation.process.map(({ title, detail }, index) => (
               <li key={title} className="border border-sky-900/10 border-t-2 border-t-cyan-600 bg-white p-5 shadow-sm">

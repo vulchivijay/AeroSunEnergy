@@ -34,7 +34,7 @@ export function SolarSolutionsNavigation({
             <p className={`inline-flex rounded-full border bg-white/80 px-3 py-1 uppercase text-xs font-semibold tracking-wide leading-5 ${isResidentialSolar ? 'border-amber-200 text-amber-900' : 'border-emerald-200 text-emerald-800'}`}>
               {labels.overviewEyebrow}
             </p>
-            <h2 className="mt-2 text-slate-950 text-lg font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-2 text-slate-950 text-lg font-semibold tracking-tight! leading-snug">
               {labels.overviewTitle}
             </h2>
           </div>
@@ -103,7 +103,7 @@ export function SolarSolutionsNavigation({
           <p className="rounded-full border border-emerald-200 bg-white/80 px-3 py-1 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5 hidden">
             {labels.overviewEyebrow}
           </p>
-          <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {labels.overviewTitle}
           </h2>
           <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 hidden">

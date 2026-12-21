@@ -58,7 +58,7 @@ export function ElectricityBillAnalyzer() {
     : null
 
   return (
-    <main className="min-h-[70vh] bg-gradient-to-br from-slate-50 via-white to-emerald-50/60 px-4 py-12 text-slate-900 sm:px-6 sm:py-16 lg:px-10">
+    <main className="min-h-[70vh] bg-linear-to-br from-slate-50 via-white to-emerald-50/60 px-4 py-12 text-slate-900 sm:px-6 sm:py-16 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <header className="max-w-3xl">
           <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">

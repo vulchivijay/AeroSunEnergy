@@ -11,7 +11,7 @@ export function AboutServicesAndCommitmentsSections({ t }: { t: Translations }) 
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="relative mb-8 max-w-3xl">
             <p className="inline-flex w-fit items-center gap-2 rounded-full border border-amber-200 bg-white/80 px-4 py-2 uppercase text-amber-800 before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] text-xs font-semibold tracking-wide leading-5">{content.commitmentsBadge}</p>
-            <h2 className="mt-4 text-[#102a36] text-3xl sm:text-4xl font-semibold !tracking-tight leading-tight">{content.commitmentsHeading}</h2>
+            <h2 className="mt-4 text-[#102a36] text-3xl sm:text-4xl font-semibold tracking-tight! leading-tight">{content.commitmentsHeading}</h2>
           </div>
           <div className="relative grid gap-4 lg:grid-cols-[0.85fr_1.15fr]">
             {[
@@ -27,7 +27,7 @@ export function AboutServicesAndCommitmentsSections({ t }: { t: Translations }) 
                 <p className={`font-mono text-xs font-bold tracking-[0.2em] ${groupIndex === 0 ? 'text-amber-200' : 'text-emerald-700'}`}>
                   0{groupIndex + 1}
                 </p>
-                <h3 className={`mt-4 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug ${groupIndex === 0 ? 'text-white' : 'text-[#102a36]'}`}>
+                <h3 className={`mt-4 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug ${groupIndex === 0 ? 'text-white' : 'text-[#102a36]'}`}>
                   {group.title}
                 </h3>
                 <ul className="mt-5 space-y-0">
@@ -61,7 +61,7 @@ export function AboutServicesAndCommitmentsSections({ t }: { t: Translations }) 
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 max-w-3xl">
             <p className="inline-flex w-fit items-center gap-2 rounded-full border border-cyan-100/20 bg-white/10 px-4 py-2 uppercase text-cyan-100 before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] text-xs font-semibold tracking-wide leading-5">{content.workBadge}</p>
-            <h2 className="mt-3 text-white text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.workHeading}</h2>
+            <h2 className="mt-3 text-white text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.workHeading}</h2>
           </div>
           <div className="grid gap-5 lg:grid-cols-2">
             <article className="rounded-2xl border-t-4 border-sky-500 bg-white p-6 text-slate-900 shadow-sm sm:p-8">

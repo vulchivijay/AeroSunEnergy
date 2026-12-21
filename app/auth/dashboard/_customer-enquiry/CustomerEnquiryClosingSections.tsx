@@ -13,7 +13,7 @@ export function CustomerEnquiryClosingSections({
 }) {
   return (
     <>
-      <section className="rounded-xl border border-sky-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+      <section className="rounded-xl border border-sky-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
         <SectionTitle number="12" title={page.sections[11]} />
         <p className="mb-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {page.paymentScheduleIntro}
@@ -67,7 +67,7 @@ export function CustomerEnquiryClosingSections({
         </p>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <SectionTitle number="13" title={page.sections[12]} />
         <ol className="grid grid-cols-1 gap-2">
           {page.termsAndConditions.map((term, index) => (
@@ -84,7 +84,7 @@ export function CustomerEnquiryClosingSections({
         </ol>
       </section>
 
-      <section className="rounded-xl border border-emerald-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+      <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
         <SectionTitle number="14" title={page.sections[13]} />
         <p className="mb-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {page.acceptanceCopy}
@@ -97,7 +97,7 @@ export function CustomerEnquiryClosingSections({
         </div>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <SectionTitle number="15" title={page.sections[14]} />
         <p className="mb-4 text-slate-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {page.forCompany}

@@ -17,7 +17,7 @@ export function EnergyDevelopmentNotice({
       }`}
     >
       <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-indigo-100 text-indigo-800" aria-hidden="true">
-        <Info className="h-[18px] w-[18px]" strokeWidth={2.2} />
+        <Info className="h-4.5 w-4.5" strokeWidth={2.2} />
       </span>
       <p>{children}</p>
     </div>

@@ -35,7 +35,7 @@ export function DashboardCollectionOverview({
     <>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h2 className="capitalize text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{formatCollectionName(activeCollection || "Collections")}</h2>
+          <h2 className="capitalize text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formatCollectionName(activeCollection || "Collections")}</h2>
           <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {role === "admin"
               ? "Admin access · manage collection records and account roles."

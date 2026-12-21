@@ -85,7 +85,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
             </p>
             <span className="h-px flex-1 bg-amber-300/90" aria-hidden="true" />
           </div>
-          <h2 className="mt-4 max-w-[540px] border-l-[5px] border-amber-400 pl-4 font-serif text-[#fffaf1] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-4 max-w-[540px] border-l-[5px] border-amber-400 pl-4 font-serif text-[#fffaf1] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {t.home.recognitionHeader.title}
           </h2>
           <p className="mt-3 max-w-[480px] pl-5 text-blue-50/90 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -119,7 +119,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
                 />
               </svg>
               <div className="flex items-center gap-3">
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#fffaf1]/80 bg-white/[0.06] text-blue-50 sm:h-12 sm:w-12">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#fffaf1]/80 bg-white/6 text-blue-50 sm:h-12 sm:w-12">
                   {index === 0 ? (
                     <BriefcaseBusiness className="h-6 w-6" strokeWidth={1.7} aria-hidden="true" />
                   ) : (
@@ -131,7 +131,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
               <p className={`before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 mt-3 w-fit max-w-full rounded-full px-3 py-1 uppercase text-[#101b54] ${index === 0 ? 'bg-[#cde4ff]' : ' bg-[#ffb52e] '} text-xs font-semibold tracking-wide leading-5`}>
                 {item.subtitle}
               </p>
-              <h3 className="mt-2 font-serif text-[#fffaf1] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+              <h3 className="mt-2 font-serif text-[#fffaf1] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                 {item.title}
               </h3>
               <span className="mt-2 h-[3px] w-12 bg-amber-400" aria-hidden="true" />
@@ -162,7 +162,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
 
   return (
     <section
-      className="relative isolate overflow-clip bg-gradient-to-br from-[#fbf9ff] via-[#f5f4ff] to-[#eaf2ff] px-4 py-12 text-slate-900 sm:px-6 sm:py-14 lg:px-10 lg:py-16"
+      className="relative isolate overflow-clip bg-linear-to-br from-[#fbf9ff] via-[#f5f4ff] to-[#eaf2ff] px-4 py-12 text-slate-900 sm:px-6 sm:py-14 lg:px-10 lg:py-16"
       aria-labelledby="company-trust-title"
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_14%_14%,rgba(255,255,255,0.92),transparent_38%),radial-gradient(ellipse_at_88%_22%,rgba(196,181,253,0.25),transparent_36%),radial-gradient(ellipse_at_75%_100%,rgba(147,197,253,0.22),transparent_40%)]" aria-hidden="true" />
@@ -174,15 +174,15 @@ function CompanyTrustSection({ t }: { t: Translations }) {
           sizes="(min-width: 1024px) 43vw, 78vw"
           className="object-cover object-left-bottom"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-transparent via-[#f6f5fd]/45 to-[#f6f5fd]" />
-        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#f6f5fd]" />
+        <div className="absolute inset-0 bg-linear-to-t from-transparent via-[#f6f5fd]/45 to-[#f6f5fd]" />
+        <div className="absolute inset-0 bg-linear-to-r from-transparent via-transparent to-[#f6f5fd]" />
       </div>
       <div className="relative z-10 mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(18rem,0.72fr)_minmax(0,1.6fr)] lg:items-start lg:gap-10">
         <div className="relative flex min-h-[25rem] flex-col justify-center pb-36 sm:min-h-[27rem] sm:pb-40 lg:sticky lg:top-24 lg:min-h-0 lg:justify-start lg:self-start lg:pb-0">
           <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-violet-500 bg-white/75 px-4 py-2 uppercase text-violet-700 text-xs font-bold tracking-[0.06em] leading-5 shadow-sm">
             {content.eyebrow}
           </p>
-          <h2 id="company-trust-title" className="mt-5 max-w-xl text-slate-950 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold !tracking-tight leading-[1.05]">
+          <h2 id="company-trust-title" className="mt-5 max-w-xl text-slate-950 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight! leading-[1.05]">
             {content.title}
           </h2>
           <div className="mt-3 h-2 w-36 -rotate-2 rounded-full bg-emerald-600" aria-hidden="true" />

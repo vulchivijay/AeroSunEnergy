@@ -12,7 +12,7 @@ function HomeHeroSlider({ t }: { t: Translations }) {
   return (
     <Slider autoplay interval={5000} pauseOnHover ariaLabel={t.home.heroSliderAriaLabel}>
       {slides.map((slide, index) => (
-        <div key={slide.title} className="relative h-full w-full overflow-hidden bg-gradient-to-br from-white to-[#f1f2f6]">
+        <div key={slide.title} className="relative h-full w-full overflow-hidden bg-linear-to-br from-white to-[#f1f2f6]">
           <div className="absolute inset-0">
             <OptimizedImage
               src={slide.image}
@@ -25,9 +25,9 @@ function HomeHeroSlider({ t }: { t: Translations }) {
           </div>
           <div className="absolute inset-0 bg-black/35" />
           <div className="absolute left-4 top-1/2 hidden -translate-y-1/2 flex-col gap-2 lg:flex" aria-hidden="true">
-            <span className="h-14 w-px bg-gradient-to-b from-transparent via-[#137c63]/50 to-transparent" />
+            <span className="h-14 w-px bg-linear-to-b from-transparent via-[#137c63]/50 to-transparent" />
             <span className="h-1.5 w-1.5 rounded-full bg-[#f59e0b]" />
-            <span className="h-14 w-px bg-gradient-to-b from-transparent via-[#137c63]/50 to-transparent" />
+            <span className="h-14 w-px bg-linear-to-b from-transparent via-[#137c63]/50 to-transparent" />
           </div>
           <div className="group relative z-10 flex h-full w-full items-center justify-start p-3 sm:p-8 lg:pl-[7vw] lg:pr-[5vw]">
             <div className="relative w-full max-w-[720px] overflow-hidden rounded-xl border border-slate-200 bg-[linear-gradient(135deg,rgba(255,255,255,0.9),rgba(244,250,246,0.78))] shadow-md backdrop-blur-md before:absolute before:inset-y-0 before:left-0 before:w-1 before:bg-[linear-gradient(180deg,#ff9933_0%,#ff9933_33%,#ffffff_33%,#ffffff_66%,#138808_66%,#138808_100%)] before: before:content-[''] after:absolute after:-right-14 after:-top-16 after:h-36 after:w-36 after:rounded-full after:border after:border-[#137c63]/10 after:content-[''] lg:w-1/2">

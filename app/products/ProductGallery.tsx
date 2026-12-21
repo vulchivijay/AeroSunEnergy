@@ -70,7 +70,7 @@ export default function ProductGallery({ productName, images, labels }: ProductG
 
     if (!slide) {
       return (
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-white via-slate-50 to-slate-200 text-slate-500">
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-linear-to-br from-white via-slate-50 to-slate-200 text-slate-500">
           <div className="flex h-20 w-20 items-center justify-center rounded-full border border-slate-200 bg-white/80 shadow-sm">
             <ImageIcon className="h-9 w-9" aria-hidden="true" />
           </div>

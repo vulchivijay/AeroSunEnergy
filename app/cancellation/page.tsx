@@ -15,7 +15,7 @@ export default async function CancellationRefundPage() {
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
               {content.badge}
             </div>
-            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {content.title}
             </h1>
             <p className="mt-5 max-w-2xl text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -32,13 +32,13 @@ export default async function CancellationRefundPage() {
         <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.intro}</p>
           <div className="mt-6 rounded-xl border-l-4 border-emerald-700 bg-[#eaf2e9] p-5">
-            <h2 className="uppercase text-emerald-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.commitmentTitle}</h2>
+            <h2 className="uppercase text-emerald-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.commitmentTitle}</h2>
             <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.commitment}</p>
           </div>
         </section>
 
         <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.definitionsTitle}</h2>
+          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.definitionsTitle}</h2>
           <dl className="mt-5 grid gap-3 sm:grid-cols-2">
             {content.definitions.map((item) => (
               <div key={item.term} className="rounded-xl bg-slate-50 p-4">
@@ -50,15 +50,15 @@ export default async function CancellationRefundPage() {
         </section>
 
         <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.policyTitle}</h2>
+          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.policyTitle}</h2>
 
           <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50/70 p-5">
-            <h3 className="text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{content.clientCancellationTitle}</h3>
+            <h3 className="text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{content.clientCancellationTitle}</h3>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.clientCancellation}</p>
           </div>
 
           <div className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50/50 p-5">
-            <h3 className="text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{content.automaticRefundTitle}</h3>
+            <h3 className="text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{content.automaticRefundTitle}</h3>
             <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.automaticRefundIntro}</p>
             <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-7 text-slate-700">
               {content.automaticRefundCases.map((item) => <li key={item}>{item}</li>)}
@@ -66,7 +66,7 @@ export default async function CancellationRefundPage() {
           </div>
 
           <div className="mt-5 rounded-xl border border-slate-200 bg-slate-50/70 p-5">
-            <h3 className="text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{content.companyCancellationTitle}</h3>
+            <h3 className="text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{content.companyCancellationTitle}</h3>
             <div className="mt-4 space-y-4">
               {content.companyCancellationCases.map((item) => (
                 <div key={item.heading} className="rounded-lg bg-white p-4">
@@ -83,14 +83,14 @@ export default async function CancellationRefundPage() {
         </section>
 
         <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.refundProcessTitle}</h2>
+          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.refundProcessTitle}</h2>
           <ol className="mt-5 list-decimal space-y-3 pl-5 text-sm leading-7 text-slate-700">
             {content.refundProcess.map((item) => <li key={item}>{item}</li>)}
           </ol>
         </section>
 
         <section className="rounded-xl bg-[#102a43] p-6 text-white shadow-sm sm:p-8">
-          <h2 className="text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.contactTitle}</h2>
+          <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.contactTitle}</h2>
           <p className="mt-2 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contactIntro}</p>
           <dl className="mt-5 grid gap-4 text-sm sm:grid-cols-2">
             <div>

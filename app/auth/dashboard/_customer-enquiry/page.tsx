@@ -65,7 +65,7 @@ export default function CustomerEnquiryPage() {
         <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
           {page.eyebrow}
         </p>
-        <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+        <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
           {page.title}
         </h1>
         <p className="mt-3 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.description}</p>
@@ -93,7 +93,7 @@ export default function CustomerEnquiryPage() {
             <p className="uppercase text-lime-300 text-xs font-semibold tracking-wide leading-5">
               {page.companyName}
             </p>
-            <h1 className="mt-2 uppercase text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-2 uppercase text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {page.title}
             </h1>
             <p className="mt-2 text-emerald-100 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -143,8 +143,8 @@ export default function CustomerEnquiryPage() {
 
           <CustomerEnquiryClosingSections page={page} paymentMilestones={paymentMilestones} />
 
-          <section className="rounded-xl bg-gradient-to-br from-[#f1f2f6] to-white p-5 text-slate-900 sm:p-7">
-            <h2 className="uppercase text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <section className="rounded-xl bg-linear-to-br from-[#f1f2f6] to-white p-5 text-slate-900 sm:p-7">
+            <h2 className="uppercase text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {page.thankYou}
             </h2>
             <p className="mt-2 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.companyName}</p>
@@ -186,7 +186,7 @@ export default function CustomerEnquiryPage() {
           {isSubmitting && <p className="text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{dashboardCopy.formSubmission.saving}</p>}
         </form>
         <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="mb-4 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mb-4 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {page.quotationSectionsTitle}
           </h2>
           <nav aria-label={page.quotationSectionsAriaLabel}>

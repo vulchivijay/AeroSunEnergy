@@ -24,8 +24,8 @@ export function DashboardCollapsibleSection({
   const Heading = headingLevel
   const headingClasses =
     headingLevel === 'h3'
-      ? 'text-xl sm:text-2xl font-semibold !tracking-tight leading-snug'
-      : 'text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug'
+      ? 'text-xl sm:text-2xl font-semibold tracking-tight! leading-snug'
+      : 'text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug'
 
   return (
     <section id={id} className={className} aria-label={ariaLabel}>

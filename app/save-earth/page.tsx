@@ -22,7 +22,7 @@ function renderBlocks(blocks: DocumentaryBlock[]) {
           <h3
             key={block.id}
             id={block.id}
-            className="mt-9 scroll-mt-28 border-b border-slate-200 pb-3 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug"
+            className="mt-9 scroll-mt-28 border-b border-slate-200 pb-3 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug"
           >
             {block.text}
           </h3>
@@ -120,7 +120,7 @@ export default async function SaveEarthPage() {
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {content.heroBadge}
             </div>
-            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {content.title}
             </h1>
             <p className="mt-4 max-w-2xl text-amber-100 text-lg font-semibold tracking-normal leading-snug">
@@ -217,7 +217,7 @@ export default async function SaveEarthPage() {
         <article className="min-w-0 space-y-8">
           <section
             id="documentary"
-            className="scroll-mt-28 overflow-hidden rounded-xl border border-amber-200/20 bg-gradient-to-br from-white to-[#f1f2f6] p-6 text-slate-900 shadow-sm sm:p-8"
+            className="scroll-mt-28 overflow-hidden rounded-xl border border-amber-200/20 bg-linear-to-br from-white to-[#f1f2f6] p-6 text-slate-900 shadow-sm sm:p-8"
           >
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-8 bg-amber-300" />
@@ -232,7 +232,7 @@ export default async function SaveEarthPage() {
             <section
               key={section.heading.id}
               id={section.heading.id}
-              className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 ${index % 2 === 0 ? 'bg-gradient-to-br from-[#f1f2f6] to-white' : 'bg-gradient-to-br from-white to-[#f1f2f6]'}`}
+              className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 ${index % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}
             >
               <div
                 className={`border-b border-slate-200 px-6 py-7 sm:px-9 sm:py-8 ${
@@ -248,7 +248,7 @@ export default async function SaveEarthPage() {
                     {String(index + 1).padStart(2, '0')}
                   </span>
                 </div>
-                <h2 className="max-w-4xl text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                <h2 className="max-w-4xl text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                   {section.heading.text}
                 </h2>
               </div>

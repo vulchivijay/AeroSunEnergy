@@ -103,7 +103,7 @@ export function CustomSolarProposalGenerator({
         </p>
         <h2
           id="custom-proposal-generator-title"
-          className="mt-2 text-2xl font-semibold !tracking-tight leading-snug text-slate-950 sm:text-3xl"
+          className="mt-2 text-2xl font-semibold tracking-tight! leading-snug text-slate-950 sm:text-3xl"
         >
           {content.title}
         </h2>
@@ -180,7 +180,7 @@ export function CustomSolarProposalGenerator({
               </p>
               <h3
                 id="generated-proposal-title"
-                className="mt-2 text-xl font-semibold !tracking-tight leading-snug text-slate-950 sm:text-2xl"
+                className="mt-2 text-xl font-semibold tracking-tight! leading-snug text-slate-950 sm:text-2xl"
               >
                 {content.reportTitle}
               </h3>

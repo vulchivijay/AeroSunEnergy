@@ -71,7 +71,7 @@ function SectionHeading({
           {eyebrow}
         </p>
       )}
-      <h2 className={`mt-3 text-3xl font-bold leading-[1.08] !tracking-tight sm:text-4xl ${light ? 'text-white' : 'text-slate-950'}`}>
+      <h2 className={`mt-3 text-3xl font-bold leading-[1.08] tracking-tight! sm:text-4xl ${light ? 'text-white' : 'text-slate-950'}`}>
         {title}
       </h2>
       {description && (
@@ -132,7 +132,7 @@ function ContentTable({
       <thead className="bg-[#263548] text-white">
           <tr>
             {headers.map((header) => (
-            <th key={header} scope="col" className="break-words border-b-2 border-amber-400 px-2 py-3 font-mono text-[0.65rem] font-bold uppercase tracking-wider sm:px-5 sm:text-xs">
+            <th key={header} scope="col" className="wrap-break-word border-b-2 border-amber-400 px-2 py-3 font-mono text-[0.65rem] font-bold uppercase tracking-wider sm:px-5 sm:text-xs">
                 {header}
               </th>
             ))}
@@ -143,8 +143,8 @@ function ContentTable({
           <tr key={`${row[0]}-${rowIndex}`} className="odd:bg-white even:bg-[#f5f6f7] hover:bg-amber-50">
               {row.map((cell, cellIndex) => (
                 cellIndex === 0
-                ? <th key={`${cell}-${cellIndex}`} scope="row" className="break-words px-2 py-3 font-semibold text-emerald-950 sm:px-5">{cell}</th>
-                : <td key={`${cell}-${cellIndex}`} className="break-words px-2 py-3 text-slate-600 sm:px-5">{cell}</td>
+                ? <th key={`${cell}-${cellIndex}`} scope="row" className="wrap-break-word px-2 py-3 font-semibold text-emerald-950 sm:px-5">{cell}</th>
+                : <td key={`${cell}-${cellIndex}`} className="wrap-break-word px-2 py-3 text-slate-600 sm:px-5">{cell}</td>
               ))}
             </tr>
           ))}
@@ -168,7 +168,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
           sizes="100vw"
           className="z-0 object-cover object-center opacity-40"
         />
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-[#03170f] via-[#041b12]/90 to-[#041b12]/55" />
+        <div className="absolute inset-0 z-10 bg-linear-to-r from-[#03170f] via-[#041b12]/90 to-[#041b12]/55" />
         <div aria-hidden="true" className="absolute -right-36 -top-40 z-20 h-[36rem] w-[36rem] rounded-full border border-emerald-100/10" />
         <div aria-hidden="true" className="absolute -right-16 -top-20 z-20 h-[28rem] w-[28rem] rounded-full border border-emerald-100/10" />
         <div className="relative z-30 mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[1fr_auto] lg:items-end lg:px-10">
@@ -177,7 +177,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
               <span className="h-2 w-2 rounded-full bg-amber-300" aria-hidden="true" />
               {page.hero.eyebrow}
             </p>
-            <h1 className="mt-7 text-4xl font-bold leading-[1.06] !tracking-tight sm:text-5xl lg:text-7xl">
+            <h1 className="mt-7 text-4xl font-bold leading-[1.06] tracking-tight! sm:text-5xl lg:text-7xl">
               {page.hero.title}
               <span className="mt-2 block text-amber-300">{page.hero.titleAccent}</span>
             </h1>
@@ -356,7 +356,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             <h3 className="text-lg font-bold">{page.priceGuide.popularChoices.title}</h3>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
               {page.priceGuide.popularChoices.items.map(([audience, recommendation]) => (
-                <li key={audience} className="border border-white/15 bg-white/[0.06] p-4 text-sm leading-6 text-slate-100">
+                <li key={audience} className="border border-white/15 bg-white/6 p-4 text-sm leading-6 text-slate-100">
                   <span className="mb-2 block font-bold text-amber-200">{audience}</span>
                   {recommendation}
                 </li>
@@ -373,7 +373,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             <span className="inline-flex border border-amber-900/20 bg-amber-200 px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-[0.18em] text-amber-950">
               {page.subsidyGuide.subtitle}
             </span>
-            <h2 className="mt-5 text-3xl font-bold !tracking-tight text-slate-950 sm:text-4xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-tight! text-slate-950 sm:text-4xl">
               {page.subsidyGuide.title}
             </h2>
             <p className="mt-5 text-sm leading-7 text-slate-700 sm:text-base">
@@ -680,7 +680,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
           <div className="mt-12 border-t border-emerald-900/20 pt-8">
             <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
               <div>
-                <h3 className="text-2xl font-bold !tracking-tight text-slate-950">{page.structureServices.title}</h3>
+                <h3 className="text-2xl font-bold tracking-tight! text-slate-950">{page.structureServices.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-slate-600">{page.structureServices.description}</p>
               </div>
               <ol className="grid gap-3 sm:grid-cols-2">
@@ -711,7 +711,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
           </div>
           <div className="flex flex-col items-start justify-center border border-sky-700 bg-[#2d4d69] p-6 sm:p-8">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-100">{page.hero.eyebrow}</p>
-            <h2 className="mt-3 text-2xl font-bold !tracking-tight text-white sm:text-3xl">{page.contact.title}</h2>
+            <h2 className="mt-3 text-2xl font-bold tracking-tight! text-white sm:text-3xl">{page.contact.title}</h2>
             <p className="mt-3 text-sm leading-7 text-emerald-50/80">{page.contact.description}</p>
             <Link
               href="/contact"

@@ -50,14 +50,14 @@ export default function ProjectStatusFilter({
   return (
     <section
       id="project-pipeline"
-      className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] shadow-sm"
+      className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] shadow-sm"
     >
       <div className="flex items-start gap-4 p-5 sm:p-6">
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-blue-200 bg-blue-50 font-mono text-base font-bold text-blue-800 tracking-normal tabular-nums">
           02
         </span>
         <div className="min-w-0 flex-1">
-          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {content.labels.statusOverview}
           </h2>
           <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -91,7 +91,7 @@ export default function ProjectStatusFilter({
             <div className="pt-5">
               {filteredProjects.length === 0 ? (
                 <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 px-5 py-10 text-center">
-                  <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+                  <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                     {content.labels.emptyProjectsTitle.replace(
                       "{status}",
                       getStatusTabLabel(activeTab),
@@ -119,7 +119,7 @@ export default function ProjectStatusFilter({
                         aria-hidden="true"
                       />
                       <div className="mt-4 flex items-start justify-between gap-3">
-                        <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+                        <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                           {project.title}
                         </h3>
                         <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700" aria-hidden="true" />

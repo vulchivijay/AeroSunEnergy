@@ -22,7 +22,7 @@ function SectionHeading({
         {number} / {eyebrow}
       </p>
       <h2
-        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium !tracking-tight leading-snug`}
+        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium tracking-tight! leading-snug`}
       >
         {title}
       </h2>
@@ -80,7 +80,7 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
               <div className="flex h-11 w-11 items-center justify-center bg-[#e8eee6] text-emerald-900">
                 <Sun className="h-5 w-5" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{cp.solarTitle}</h3>
+              <h3 className="mt-5 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{cp.solarTitle}</h3>
               <div className="mt-4">
                 <BulletList items={solarSolutions} />
               </div>
@@ -89,7 +89,7 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
               <div className="flex h-11 w-11 items-center justify-center bg-sky-50 text-sky-800">
                 <Wind className="h-5 w-5" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{cp.windTitle}</h3>
+              <h3 className="mt-5 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{cp.windTitle}</h3>
               <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {cp.windProductIntro}
               </p>
@@ -101,7 +101,7 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
               <div className="flex h-11 w-11 items-center justify-center bg-amber-50 text-amber-800">
                 <Zap className="h-5 w-5" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{cp.hybridTitle}</h3>
+              <h3 className="mt-5 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{cp.hybridTitle}</h3>
               <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {cp.hybridIntro}
               </p>

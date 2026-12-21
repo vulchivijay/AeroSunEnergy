@@ -33,7 +33,7 @@ export default function ProjectEvidenceSection({
 
   return (
     <section
-      className="bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-14 sm:px-6 lg:px-10 lg:py-18"
+      className="bg-linear-to-br from-white to-[#f1f2f6] px-4 py-14 sm:px-6 lg:px-10 lg:py-18"
       aria-labelledby="testimonials-title"
     >
       <div className="mx-auto max-w-7xl">
@@ -44,7 +44,7 @@ export default function ProjectEvidenceSection({
             </p>
             <h2
               id="testimonials-title"
-              className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug"
+              className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug"
             >
               {content.title}
             </h2>

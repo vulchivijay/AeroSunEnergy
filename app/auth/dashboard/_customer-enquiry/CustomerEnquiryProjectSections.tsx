@@ -14,7 +14,7 @@ export function CustomerEnquiryProjectSections({
 }) {
   return (
     <>
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <CustomerEnquirySectionTitle number="01" title={page.sections[0]} />
         <div className="grid grid-cols-1 gap-3 text-base text-slate-700">
           <p>
@@ -47,7 +47,7 @@ export function CustomerEnquiryProjectSections({
         </div>
       </section>
 
-      <section className="rounded-xl border border-sky-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+      <section className="rounded-xl border border-sky-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
         <CustomerEnquirySectionTitle number="02" title={page.sections[1]} />
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
           <CustomerEnquiryTextField
@@ -120,7 +120,7 @@ export function CustomerEnquiryProjectSections({
         </div>
       </section>
 
-      <section className="rounded-xl border border-emerald-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <CustomerEnquirySectionTitle number="03" title={page.sections[2]} />
         <div className="grid grid-cols-1 gap-3">
           <CustomerEnquiryTextField
@@ -151,7 +151,7 @@ export function CustomerEnquiryProjectSections({
           />
         </div>
         <div className="mt-4 rounded-xl border border-slate-200 bg-white p-4">
-          <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+          <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
             {page.projectObjective}
           </h3>
           <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -160,7 +160,7 @@ export function CustomerEnquiryProjectSections({
         </div>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
         <CustomerEnquirySectionTitle number="04" title={page.sections[3]} />
         <CustomerEnquiryEditableTable
           rowHeader={page.parameter}
@@ -188,7 +188,7 @@ export function CustomerEnquiryProjectSections({
         </p>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <CustomerEnquirySectionTitle number="05" title={page.sections[4]} />
         <CustomerEnquiryEditableTable
           rowHeader={page.billOfMaterialsRowHeader}

@@ -77,7 +77,7 @@ export function ContentFeatureCard({
             sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 to-transparent" aria-hidden="true" />
+          <div className="absolute inset-0 bg-linear-to-t from-slate-950/20 to-transparent" aria-hidden="true" />
           <span className="absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-slate-900 shadow-sm backdrop-blur-sm [&_svg]:h-6 [&_svg]:w-6">
             {icon}
           </span>
@@ -95,7 +95,7 @@ export function ContentFeatureCard({
             <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white/80">{icon}</span>
           </div>
         )}
-        <h3 className={`${hasImage ? 'mt-2 ' : ''}${titleClassName} ${hasImage ? 'text-lg font-semibold leading-snug' : 'text-xl sm:text-2xl font-semibold !tracking-tight leading-snug'}`}>
+        <h3 className={`${hasImage ? 'mt-2 ' : ''}${titleClassName} ${hasImage ? 'text-lg font-semibold leading-snug' : 'text-xl sm:text-2xl font-semibold tracking-tight! leading-snug'}`}>
           {title}
         </h3>
         <p className={`mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 ${descriptionClassName}`}>{description}</p>

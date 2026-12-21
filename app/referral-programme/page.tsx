@@ -25,7 +25,7 @@ function ReferralProgramSection({
     <>
       <section
         aria-labelledby="referral-landing-title"
-        className="relative isolate overflow-hidden bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-12 text-slate-900 sm:px-6 lg:px-10 lg:py-16 sm:py-14"
+        className="relative isolate overflow-hidden bg-linear-to-br from-white to-[#f1f2f6] px-4 py-12 text-slate-900 sm:px-6 lg:px-10 lg:py-16 sm:py-14"
       >
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(129,140,248,0.13),transparent_35%),radial-gradient(ellipse_at_100%_100%,rgba(56,189,248,0.12),transparent_32%)]" aria-hidden="true" />
         <div className="relative mx-auto grid max-w-7xl gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
@@ -34,7 +34,7 @@ function ReferralProgramSection({
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
               {landing.badge}
             </p>
-            <h1 id="referral-landing-title" className="mt-4 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 id="referral-landing-title" className="mt-4 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {landing.titlePrefix}
               <span className="block text-[#087a61]">{landing.titleHighlight}</span>
             </h1>
@@ -70,7 +70,7 @@ function ReferralProgramSection({
 
       <section
         id="referral-program"
-        className="relative isolate overflow-hidden bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-14 text-slate-900 sm:px-6 lg:px-10 lg:py-18"
+        className="relative isolate overflow-hidden bg-linear-to-br from-[#f1f2f6] to-white px-4 py-14 text-slate-900 sm:px-6 lg:px-10 lg:py-18"
         aria-labelledby="referral-program-title"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 lg:gap-10 xl:grid-cols-[0.82fr_1.18fr] xl:items-center">
@@ -78,7 +78,7 @@ function ReferralProgramSection({
             <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
               {content.eyebrow}
             </p>
-            <h2 id="referral-program-title" className="mt-5 max-w-2xl text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 id="referral-program-title" className="mt-5 max-w-2xl text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {content.title}
             </h2>
             <p className="mt-5 max-w-2xl text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -112,13 +112,13 @@ function ReferralProgramSection({
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-14 sm:px-6 lg:px-10 lg:py-18" aria-labelledby="referral-process-title">
+      <section className="bg-linear-to-br from-white to-[#f1f2f6] px-4 py-14 sm:px-6 lg:px-10 lg:py-18" aria-labelledby="referral-process-title">
         <div className="mx-auto max-w-7xl">
           <div className="max-w-3xl">
             <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
               {landing.processEyebrow}
             </p>
-            <h2 id="referral-process-title" className="mt-3 text-emerald-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 id="referral-process-title" className="mt-3 text-emerald-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {landing.processTitle}
             </h2>
           </div>
@@ -128,7 +128,7 @@ function ReferralProgramSection({
                 <span className="font-mono text-emerald-700 text-xs font-semibold tracking-wide leading-5 tabular-nums">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h3 className="mt-4 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{step.title}</h3>
+                <h3 className="mt-4 text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{step.title}</h3>
                 <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{step.description}</p>
               </li>
           ))}
@@ -136,7 +136,7 @@ function ReferralProgramSection({
         </div>
       </section>
 
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-14 text-slate-900 sm:px-6 lg:px-10 lg:py-18" aria-labelledby="referral-earnings-title">
+      <section className="relative isolate overflow-hidden bg-linear-to-br from-[#f1f2f6] to-white px-4 py-14 text-slate-900 sm:px-6 lg:px-10 lg:py-18" aria-labelledby="referral-earnings-title">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(129,140,248,0.13),transparent_35%),radial-gradient(ellipse_at_100%_100%,rgba(56,189,248,0.12),transparent_32%)]" aria-hidden="true" />
         <div className="relative mx-auto max-w-7xl">
           <div className="grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
@@ -144,7 +144,7 @@ function ReferralProgramSection({
               <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 uppercase text-indigo-700 text-xs font-semibold tracking-wide leading-5">
                 {landing.earningsEyebrow}
               </p>
-              <h2 id="referral-earnings-title" className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+              <h2 id="referral-earnings-title" className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                 {landing.earningsTitle}
               </h2>
             </header>
@@ -211,12 +211,12 @@ function ReferralProgramSection({
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-12 sm:px-6 lg:px-10 lg:py-16 sm:py-14" aria-labelledby="referral-faq-title">
+      <section className="bg-linear-to-br from-white to-[#f1f2f6] px-4 py-12 sm:px-6 lg:px-10 lg:py-16 sm:py-14" aria-labelledby="referral-faq-title">
         <div className="mx-auto max-w-7xl">
           <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf3fc] px-4 py-2 uppercase text-[#075da8] text-xs font-semibold tracking-wide leading-5">
             {landing.faqEyebrow}
           </p>
-          <h2 id="referral-faq-title" className="mt-4 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 id="referral-faq-title" className="mt-4 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {landing.faqTitle}
           </h2>
           <dl className="mt-7 grid gap-4 sm:grid-cols-3">

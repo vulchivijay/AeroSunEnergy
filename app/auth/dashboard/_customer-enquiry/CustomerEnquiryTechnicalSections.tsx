@@ -13,7 +13,7 @@ export function CustomerEnquiryTechnicalSections({
 }) {
   return (
     <>
-      <section className="rounded-xl border border-sky-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-sky-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <CustomerEnquirySectionTitle number="07" title={page.sections[6]} />
         <CustomerEnquiryEditableTable
           rowHeader={page.parameter}
@@ -24,7 +24,7 @@ export function CustomerEnquiryTechnicalSections({
             fields: [{ label, name, type: "number", min: 0, step: "any" }],
           }))}
         />
-        <h3 className="mb-3 mt-5 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+        <h3 className="mb-3 mt-5 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
           {page.generationAssumptions}
         </h3>
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
@@ -37,7 +37,7 @@ export function CustomerEnquiryTechnicalSections({
         </p>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
         <CustomerEnquirySectionTitle number="08" title={page.sections[7]} />
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
           {page.financialParameters.map((parameter) => (
@@ -51,7 +51,7 @@ export function CustomerEnquiryTechnicalSections({
             />
           ))}
         </div>
-        <h3 className="mb-3 mt-5 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+        <h3 className="mb-3 mt-5 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
           {page.calculationAssumptions}
         </h3>
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
@@ -97,7 +97,7 @@ export function CustomerEnquiryTechnicalSections({
         </p>
       </section>
 
-      <section className="rounded-xl border border-emerald-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <CustomerEnquirySectionTitle number="09" title={page.sections[8]} />
         <p className="mb-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {page.scopeInstructions}
@@ -113,7 +113,7 @@ export function CustomerEnquiryTechnicalSections({
             />
           ))}
         </div>
-        <h3 className="mb-3 mt-6 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+        <h3 className="mb-3 mt-6 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
           {page.scheduleTitle}
         </h3>
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-4">
@@ -131,7 +131,7 @@ export function CustomerEnquiryTechnicalSections({
         </p>
       </section>
 
-      <section className="rounded-xl border border-amber-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+      <section className="rounded-xl border border-amber-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
         <CustomerEnquirySectionTitle number="10" title={page.sections[9]} />
         <p className="mb-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {page.exclusionsIntro}
@@ -162,7 +162,7 @@ export function CustomerEnquiryTechnicalSections({
         </label>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+      <section className="rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
         <CustomerEnquirySectionTitle number="11" title={page.sections[10]} />
         <CustomerEnquiryEditableTable
           rowHeader={page.equipment}

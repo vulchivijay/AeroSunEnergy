@@ -150,7 +150,7 @@ export default function DashboardHeader({
       <aside
         id="dashboard-sidebar"
         className={`flex flex-col border-b border-white/15 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] px-0 py-0 text-white md:sticky md:top-0 md:h-screen md:shrink-0 md:overflow-hidden md:border-b-0 md:border-r md:px-0 ${
-          sidebarCollapsed ? 'md:w-[72px] md:px-2' : 'md:w-[320px]'
+          sidebarCollapsed ? 'md:w-18 md:px-2' : 'md:w-[320px]'
         }`}
       >
         <div
@@ -248,7 +248,7 @@ export default function DashboardHeader({
                           } ${sidebarCollapsed ? 'md:justify-center md:px-0' : ''}`}
                         >
                           <Icon
-                            className={`h-[18px] w-[18px] shrink-0 ${active ? 'text-emerald-800' : 'text-white/70'}`}
+                            className={`h-4.5 w-4.5 shrink-0 ${active ? 'text-emerald-800' : 'text-white/70'}`}
                             aria-hidden="true"
                           />
                           <span className={sidebarCollapsed ? 'hidden' : 'truncate'}>

@@ -38,7 +38,7 @@ type SolarSolutionTheme = {
 const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   residentialSolar: {
     heroBase: 'bg-amber-950',
-    heroOverlay: 'bg-gradient-to-br from-amber-950/95 via-amber-950/65 to-orange-400/25',
+    heroOverlay: 'bg-linear-to-br from-amber-950/95 via-amber-950/65 to-orange-400/25',
     heroBadge: 'border-amber-200/30 bg-amber-100/10 text-amber-100',
     detailBackground: 'bg-[#fff8ed]',
     detailEyebrow: 'border-amber-200 bg-white text-amber-900',
@@ -50,7 +50,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     applicationCard: 'first:md:col-span-2 rounded-2xl border border-amber-200 bg-white p-5 shadow-sm sm:p-6',
     applicationMarker: 'rounded-full bg-amber-100 text-amber-900',
     applicationText: 'text-slate-700',
-    contactBackground: 'bg-gradient-to-br from-amber-900 via-amber-950 to-orange-950',
+    contactBackground: 'bg-linear-to-br from-amber-900 via-amber-950 to-orange-950',
     contactDecoration: 'border-amber-100/20',
     contactButtonShape: 'rounded-full',
     primaryAction: 'bg-amber-300 text-amber-950 shadow-md hover:bg-amber-200 hover:shadow-lg focus-visible:outline-amber-300',
@@ -58,7 +58,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   },
   commercialSolar: {
     heroBase: 'bg-sky-950',
-    heroOverlay: 'bg-gradient-to-br from-sky-950/95 via-sky-950/65 to-cyan-400/25',
+    heroOverlay: 'bg-linear-to-br from-sky-950/95 via-sky-950/65 to-cyan-400/25',
     heroBadge: 'border-cyan-200/30 bg-cyan-100/10 text-cyan-100',
     detailBackground: 'bg-[#eef8fc]',
     detailEyebrow: 'border-sky-200 bg-white text-sky-900',
@@ -70,7 +70,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     applicationCard: 'flex flex-1 items-start gap-4 p-5 sm:p-6',
     applicationMarker: 'bg-sky-100 text-sky-900',
     applicationText: 'text-slate-700',
-    contactBackground: 'bg-gradient-to-br from-sky-900 via-slate-950 to-cyan-950',
+    contactBackground: 'bg-linear-to-br from-sky-900 via-slate-950 to-cyan-950',
     contactDecoration: 'border-cyan-100/20',
     contactButtonShape: 'rounded-xl',
     primaryAction: 'bg-cyan-300 text-sky-950 shadow-md hover:bg-cyan-200 hover:shadow-lg focus-visible:outline-cyan-300',
@@ -78,7 +78,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   },
   industrialSolar: {
     heroBase: 'bg-slate-950',
-    heroOverlay: 'bg-gradient-to-br from-slate-950/95 via-slate-900/70 to-orange-500/25',
+    heroOverlay: 'bg-linear-to-br from-slate-950/95 via-slate-900/70 to-orange-500/25',
     heroBadge: 'border-orange-200/30 bg-orange-100/10 text-orange-100',
     detailBackground: 'bg-[#f3f5f7]',
     detailEyebrow: 'border-orange-200 bg-white text-orange-900',
@@ -90,7 +90,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     applicationCard: 'flex items-start gap-5 border border-slate-300 border-l-4 border-l-orange-400 bg-slate-900 p-5 text-white sm:p-6',
     applicationMarker: 'bg-orange-300 text-slate-950',
     applicationText: 'text-white/85',
-    contactBackground: 'bg-gradient-to-br from-slate-800 via-slate-950 to-orange-950',
+    contactBackground: 'bg-linear-to-br from-slate-800 via-slate-950 to-orange-950',
     contactDecoration: 'border-orange-100/20',
     contactButtonShape: 'rounded-md',
     primaryAction: 'bg-orange-300 text-slate-950 shadow-md hover:bg-orange-200 hover:shadow-lg focus-visible:outline-orange-300',
@@ -98,19 +98,19 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   },
   solarBatteryStorage: {
     heroBase: 'bg-violet-950',
-    heroOverlay: 'bg-gradient-to-br from-violet-950/95 via-indigo-950/70 to-fuchsia-400/25',
+    heroOverlay: 'bg-linear-to-br from-violet-950/95 via-indigo-950/70 to-fuchsia-400/25',
     heroBadge: 'border-violet-200/30 bg-violet-100/10 text-violet-100',
     detailBackground: 'bg-[#f6f1fc]',
     detailEyebrow: 'border-violet-200 bg-white text-violet-900',
     benefitCard: 'border-violet-200 bg-white',
     benefitIcon: 'bg-violet-100 text-violet-900',
-    planningCard: 'rounded-xl border-violet-200 bg-gradient-to-br from-white to-violet-100 shadow-sm',
+    planningCard: 'rounded-xl border-violet-200 bg-linear-to-br from-white to-violet-100 shadow-sm',
     planningMarker: 'rounded-lg bg-violet-200 text-violet-950',
     applicationLayout: 'grid gap-4 md:grid-cols-3',
-    applicationCard: 'rounded-xl border border-violet-200 bg-gradient-to-br from-white to-violet-50 p-5 shadow-sm sm:p-6',
+    applicationCard: 'rounded-xl border border-violet-200 bg-linear-to-br from-white to-violet-50 p-5 shadow-sm sm:p-6',
     applicationMarker: 'rounded-lg bg-violet-200 text-violet-950',
     applicationText: 'text-slate-700',
-    contactBackground: 'bg-gradient-to-br from-violet-900 via-indigo-950 to-fuchsia-950',
+    contactBackground: 'bg-linear-to-br from-violet-900 via-indigo-950 to-fuchsia-950',
     contactDecoration: 'border-violet-100/20',
     contactButtonShape: 'rounded-2xl',
     primaryAction: 'bg-violet-200 text-violet-950 shadow-md hover:bg-violet-100 hover:shadow-lg focus-visible:outline-violet-200',
@@ -118,7 +118,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   },
   solarWaterPumps: {
     heroBase: 'bg-cyan-950',
-    heroOverlay: 'bg-gradient-to-br from-cyan-950/95 via-sky-950/65 to-teal-400/25',
+    heroOverlay: 'bg-linear-to-br from-cyan-950/95 via-sky-950/65 to-teal-400/25',
     heroBadge: 'border-cyan-200/30 bg-cyan-100/10 text-cyan-100',
     detailBackground: 'bg-[#effafa]',
     detailEyebrow: 'border-cyan-200 bg-white text-cyan-900',
@@ -130,7 +130,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     applicationCard: 'rounded-[2rem_0.5rem_2rem_0.5rem] border border-cyan-200 bg-white p-5 shadow-sm sm:p-6',
     applicationMarker: 'rounded-full border-2 border-cyan-200 bg-cyan-50 text-cyan-950',
     applicationText: 'text-slate-700',
-    contactBackground: 'bg-gradient-to-br from-cyan-900 via-teal-950 to-blue-950',
+    contactBackground: 'bg-linear-to-br from-cyan-900 via-teal-950 to-blue-950',
     contactDecoration: 'border-teal-100/20',
     contactButtonShape: 'rounded-[1.25rem_0.25rem_1.25rem_0.25rem]',
     primaryAction: 'bg-teal-300 text-teal-950 shadow-md hover:bg-teal-200 hover:shadow-lg focus-visible:outline-teal-300',
@@ -138,7 +138,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   },
   solarWindHybrid: {
     heroBase: 'bg-emerald-950',
-    heroOverlay: 'bg-gradient-to-br from-emerald-950/95 via-teal-950/70 to-lime-400/20',
+    heroOverlay: 'bg-linear-to-br from-emerald-950/95 via-teal-950/70 to-lime-400/20',
     heroBadge: 'border-emerald-200/30 bg-emerald-100/10 text-emerald-100',
     detailBackground: 'bg-[#f0f8f2]',
     detailEyebrow: 'border-emerald-200 bg-white text-emerald-900',
@@ -150,7 +150,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     applicationCard: 'relative border-t-4 border-emerald-400 bg-white p-5 pt-6 shadow-sm sm:p-6',
     applicationMarker: 'rounded-full bg-emerald-100 text-emerald-950',
     applicationText: 'text-slate-700',
-    contactBackground: 'bg-gradient-to-br from-emerald-900 via-emerald-950 to-teal-950',
+    contactBackground: 'bg-linear-to-br from-emerald-900 via-emerald-950 to-teal-950',
     contactDecoration: 'border-lime-100/20',
     contactButtonShape: 'rounded-full',
     primaryAction: 'bg-lime-300 text-emerald-950 shadow-md hover:bg-lime-200 hover:shadow-lg focus-visible:outline-lime-300',
@@ -158,7 +158,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
   },
   microgridSolutions: {
     heroBase: 'bg-indigo-950',
-    heroOverlay: 'bg-gradient-to-br from-indigo-950/95 via-blue-950/70 to-fuchsia-400/25',
+    heroOverlay: 'bg-linear-to-br from-indigo-950/95 via-blue-950/70 to-fuchsia-400/25',
     heroBadge: 'border-indigo-200/30 bg-indigo-100/10 text-indigo-100',
     detailBackground: 'bg-[#f1f3fc]',
     detailEyebrow: 'border-indigo-200 bg-white text-indigo-900',
@@ -170,7 +170,7 @@ const solarSolutionThemes: Record<SolarSolutionKey, SolarSolutionTheme> = {
     applicationCard: 'rounded-xl border border-dashed border-indigo-300 bg-white p-5 shadow-[inset_0_0_0_4px_rgb(238_242_255)] sm:p-6',
     applicationMarker: 'rounded-md bg-indigo-950 text-white',
     applicationText: 'text-slate-700',
-    contactBackground: 'bg-gradient-to-br from-indigo-900 via-slate-950 to-violet-950',
+    contactBackground: 'bg-linear-to-br from-indigo-900 via-slate-950 to-violet-950',
     contactDecoration: 'border-indigo-100/20',
     contactButtonShape: 'rounded-lg',
     primaryAction: 'bg-indigo-200 text-indigo-950 shadow-md hover:bg-indigo-100 hover:shadow-lg focus-visible:outline-indigo-200',
@@ -240,7 +240,7 @@ export function SolarSolutionDetail({
               className="object-cover opacity-45"
             />
             <div className={`absolute inset-0 ${theme.heroOverlay}`} />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/10" />
+            <div className="absolute inset-0 bg-linear-to-t from-black/50 via-transparent to-black/10" />
           </div>
 
           <div className="mx-auto flex min-h-[520px] max-w-7xl flex-col px-4 py-12 sm:min-h-[580px] sm:px-6 sm:py-16 lg:px-10">
@@ -250,7 +250,7 @@ export function SolarSolutionDetail({
                   <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
                   {content.eyebrow}
                 </span>
-                <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+                <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
                   {content.title}
                 </h1>
                 <p className="mt-6 max-w-3xl text-white/80 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -271,7 +271,7 @@ export function SolarSolutionDetail({
                 <span className="mr-2 font-mono opacity-60">01</span>
                 {labels.detailEyebrow}
               </p>
-              <h2 className="mt-6 text-slate-950 text-4xl sm:text-5xl font-semibold !tracking-tight leading-[1.08]">
+              <h2 className="mt-6 text-slate-950 text-4xl sm:text-5xl font-semibold tracking-tight! leading-[1.08]">
                 {content.sectionTitle}
               </h2>
               <p className="mt-6 max-w-xl text-slate-600 text-base font-normal tracking-normal leading-7 sm:text-lg sm:leading-8">
@@ -279,7 +279,7 @@ export function SolarSolutionDetail({
               </p>
             </div>
 
-            <div className="relative isolate overflow-hidden rounded-[2rem] bg-gradient-to-br from-amber-950 via-amber-900 to-orange-900 p-6 text-white shadow-2xl shadow-amber-950/15 sm:p-8 lg:p-10">
+            <div className="relative isolate overflow-hidden rounded-4xl bg-linear-to-br from-amber-950 via-amber-900 to-orange-900 p-6 text-white shadow-2xl shadow-amber-950/15 sm:p-8 lg:p-10">
               <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 -z-10 h-64 w-64 rounded-full border border-amber-100/15">
                 <div className="absolute inset-8 rounded-full border border-amber-100/10" />
                 <div className="absolute inset-16 rounded-full border border-amber-100/10" />
@@ -315,7 +315,7 @@ export function SolarSolutionDetail({
                 <span className="mr-2 font-mono opacity-60">02</span>
                 {labels.applicationsEyebrow}
                 </p>
-                <h2 className="mt-5 max-w-3xl text-slate-950 text-4xl sm:text-5xl font-semibold !tracking-tight leading-[1.08]">
+                <h2 className="mt-5 max-w-3xl text-slate-950 text-4xl sm:text-5xl font-semibold tracking-tight! leading-[1.08]">
                   {labels.applicationsHeading}
                 </h2>
               </div>
@@ -349,7 +349,7 @@ export function SolarSolutionDetail({
                   <span className="mr-2 font-mono opacity-60">03</span>
                   {labels.planningEyebrow}
                 </p>
-                <h2 className="mt-5 text-slate-950 text-3xl sm:text-4xl font-semibold !tracking-tight leading-tight">
+                <h2 className="mt-5 text-slate-950 text-3xl sm:text-4xl font-semibold tracking-tight! leading-tight">
                   {labels.planningHeading}
                 </h2>
               </div>
@@ -385,7 +385,7 @@ export function SolarSolutionDetail({
                   <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                     {labels.detailEyebrow}
                   </p>
-                  <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                  <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                     {content.sectionTitle}
                   </h2>
                   <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -417,7 +417,7 @@ export function SolarSolutionDetail({
                   <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                     {labels.applicationsEyebrow}
                   </p>
-                  <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                  <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                     {labels.applicationsHeading}
                   </h2>
                   <p className="mt-3 text-slate-600 text-base leading-6 sm:leading-7">
@@ -445,7 +445,7 @@ export function SolarSolutionDetail({
                   <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                     {labels.planningEyebrow}
                   </p>
-                  <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+                  <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
                     {labels.planningHeading}
                   </h2>
                   <p className="mt-3 text-slate-600 text-base leading-6 sm:leading-7">
@@ -478,7 +478,7 @@ export function SolarSolutionDetail({
           </div>
           <div className="relative mx-auto flex max-w-7xl flex-col gap-8 px-4 py-14 sm:px-6 sm:py-16 lg:flex-row lg:items-center lg:justify-between lg:px-10 lg:py-20">
             <div className="max-w-2xl">
-              <h2 className="text-white text-3xl sm:text-4xl font-semibold !tracking-tight leading-tight">
+              <h2 className="text-white text-3xl sm:text-4xl font-semibold tracking-tight! leading-tight">
                 {labels.contactHeading}
               </h2>
               <p className="mt-4 text-white/90 text-base leading-7 sm:text-lg sm:leading-8">

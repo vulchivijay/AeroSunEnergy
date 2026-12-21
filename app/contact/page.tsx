@@ -57,7 +57,7 @@ export default async function Contact() {
                 <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-amber-200">
                   {c.badge}
                 </p>
-                <h1 id="contact-form-title" className="mt-7 max-w-xl text-3xl font-extrabold !tracking-tight leading-tight sm:text-4xl lg:text-5xl">
+                <h1 id="contact-form-title" className="mt-7 max-w-xl text-3xl font-extrabold tracking-tight! leading-tight sm:text-4xl lg:text-5xl">
                   {c.form.title}
                   <span className="mt-1 block text-amber-300">{c.form.titleAccent}</span>
                 </h1>
@@ -113,7 +113,7 @@ export default async function Contact() {
             <p className="inline-flex items-center rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-indigo-800">
               {c.faqHeader}
             </p>
-            <h2 id="contact-faq-title" className="mt-4 max-w-md text-3xl font-semibold !tracking-tight leading-tight text-slate-950 sm:text-4xl">
+            <h2 id="contact-faq-title" className="mt-4 max-w-md text-3xl font-semibold tracking-tight! leading-tight text-slate-950 sm:text-4xl">
               {c.faqTitle}
             </h2>
             <p className="mt-4 max-w-md text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">

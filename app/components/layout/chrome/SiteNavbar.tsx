@@ -199,7 +199,7 @@ export default function Navbar() {
 
         <nav aria-label={t.navbar.primaryNavigationLabel} className="hidden min-w-0 flex-1 items-center justify-center xl:flex">
           <div className="relative grid min-w-0 grid-flow-col auto-cols-fr items-stretch justify-center gap-1">
-            <span className="pointer-events-none absolute left-[8%] right-[8%] top-[1.375rem] h-px bg-gradient-to-r from-transparent via-white/25 to-transparent" aria-hidden="true" />
+            <span className="pointer-events-none absolute left-[8%] right-[8%] top-[1.375rem] h-px bg-linear-to-r from-transparent via-white/25 to-transparent" aria-hidden="true" />
             {navLinks.map((link) => (
               <NavbarNavigationLink key={link.href} link={link} getNavigationIcon={getNavigationIcon} isActive={isActive} pathname={pathname} closeMenu={closeMenu} comingSoonLabel={t.navbar.comingSoon} goToLabel={t.navbar.goTo} />
             ))}

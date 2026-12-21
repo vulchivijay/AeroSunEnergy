@@ -14,11 +14,11 @@ export function HomeHybridEnergySection({ t }: { t: Translations }) {
   const hybrid = t.home.hybrid;
 
   return (
-    <section className="bg-gradient-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
+    <section className="bg-linear-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
       <div className="mx-auto max-w-7xl">
         <div className="mb-8 gap-4">
           <HybridSectionEyebrow>{hybrid.eyebrow}</HybridSectionEyebrow>
-          <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {hybrid.title}
           </h2>
           <EnergyDevelopmentNotice variant="inline">{hybrid.notice}</EnergyDevelopmentNotice>

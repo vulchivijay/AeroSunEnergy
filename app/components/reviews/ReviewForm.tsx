@@ -59,7 +59,7 @@ export function ReviewForm({ content }: { content: ReviewPageContent }) {
           <MessageSquareQuote className="h-4 w-4" aria-hidden="true" />
           {content.eyebrow}
         </p>
-        <h1 className="mt-5 text-3xl font-semibold !tracking-tight sm:text-4xl">{content.title}</h1>
+        <h1 className="mt-5 text-3xl font-semibold tracking-tight! sm:text-4xl">{content.title}</h1>
         <p className="mt-3 max-w-2xl text-sm leading-6 text-violet-100 sm:text-base sm:leading-7">{content.description}</p>
       </header>
 

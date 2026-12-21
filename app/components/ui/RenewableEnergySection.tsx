@@ -14,8 +14,8 @@ export default function RenewableEnergySection({
   const content = t.renewableEnergySeo
   const backgroundClassName =
     background === 'first'
-      ? 'bg-gradient-to-br from-white to-[#f1f2f6]'
-      : 'bg-gradient-to-br from-[#f1f2f6] to-white'
+      ? 'bg-linear-to-br from-white to-[#f1f2f6]'
+      : 'bg-linear-to-br from-[#f1f2f6] to-white'
 
   return (
     <section className={`${backgroundClassName}`}>
@@ -29,9 +29,9 @@ export default function RenewableEnergySection({
             sizes="(min-width: 1688px) 1648px, calc(100vw - 2.5rem)"
             className="object-cover object-[right_55%] lg:object-[center_55%]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#071b49]/95 via-[#071b49]/60 to-[#071b49]/15 lg:bg-gradient-to-r lg:from-[#071b49]/95 lg:via-[#102868]/45 lg:via-55% lg:to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-[#071b49]/95 via-[#071b49]/60 to-[#071b49]/15 lg:bg-linear-to-r lg:from-[#071b49]/95 lg:via-[#102868]/45 lg:via-55% lg:to-transparent" />
           <div className="pointer-events-none absolute right-[6%] top-0 z-[2] h-full w-32 sm:w-40 lg:w-56" aria-hidden="true">
-            <div className="absolute bottom-[35%] left-1/2 top-[30%] w-3 -translate-x-1/2 rounded-t-full bg-gradient-to-r from-[#b5bfd0] via-[#f5f0e7] to-[#b5bfd0] shadow-md sm:w-3.5 lg:w-4" />
+            <div className="absolute bottom-[35%] left-1/2 top-[30%] w-3 -translate-x-1/2 rounded-t-full bg-linear-to-r from-[#b5bfd0] via-[#f5f0e7] to-[#b5bfd0] shadow-md sm:w-3.5 lg:w-4" />
             <div className="absolute left-1/2 top-[calc(30%_-_4rem)] h-32 w-32 -translate-x-1/2 motion-safe:animate-[spin_24s_linear_infinite] motion-reduce:animate-none sm:top-[calc(30%_-_5rem)] sm:h-40 sm:w-40 lg:top-[calc(30%_-_7rem)] lg:h-56 lg:w-56">
               <svg viewBox="0 0 200 200" className="h-full w-full overflow-visible drop-shadow-md">
                 <g transform="translate(100 100) rotate(15)" fill="#F5F0E7">

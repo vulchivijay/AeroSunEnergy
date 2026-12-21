@@ -162,7 +162,7 @@ export function renderSubmissionDetails(
           <dt className="inline text-xs font-semibold text-slate-500 tracking-normal">
             {field === "uploadedBillId" ? billLabels.field : formatFieldLabel(field)}:
           </dt>
-          <dd className={`inline text-sm text-slate-800 ${field === "message" ? "line-clamp-2" : "break-words"}`}>
+          <dd className={`inline text-sm text-slate-800 ${field === "message" ? "line-clamp-2" : "wrap-break-word"}`}>
             {field === "uploadedBillId" && typeof value === "string" && /^[a-f\d]{24}$/i.test(value)
               ? canDownloadBill
                 ? <a href={`/api/energy-savings-reports/bills/${value}`} className="font-semibold text-emerald-800 underline underline-offset-2">{billLabels.download}</a>

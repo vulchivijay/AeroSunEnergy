@@ -334,7 +334,7 @@ export default function DashboardOverviewPage({
             </p>
           )}
           <div className={`grid gap-3 sm:grid-cols-2 ${canViewCustomerReviews ? "xl:grid-cols-4" : "xl:grid-cols-3"}`}>
-            <article className="min-h-36 rounded-2xl bg-gradient-to-br from-emerald-900 to-emerald-700 p-5 text-white shadow-sm">
+            <article className="min-h-36 rounded-2xl bg-linear-to-br from-emerald-900 to-emerald-700 p-5 text-white shadow-sm">
               <div className="flex items-center justify-between">
                 <p className="text-sm font-medium text-white/85">Total projects</p>
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/15">

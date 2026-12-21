@@ -7,7 +7,7 @@ export function HomeLocalServiceAreas({ t }: { t: Translations }) {
 
   return (
     <section className="bg-white px-4 py-10 sm:px-6 sm:py-12 lg:px-10" aria-labelledby="local-service-areas-title">
-      <div className="mx-auto grid max-w-7xl gap-6 rounded-3xl border border-indigo-100 bg-gradient-to-br from-indigo-50 via-white to-amber-50 p-6 shadow-sm sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
+      <div className="mx-auto grid max-w-7xl gap-6 rounded-3xl border border-indigo-100 bg-linear-to-br from-indigo-50 via-white to-amber-50 p-6 shadow-sm sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-white px-3 py-1.5 text-xs font-bold uppercase tracking-wide text-indigo-800">
             <MapPin className="h-3.5 w-3.5" aria-hidden="true" />

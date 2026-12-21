@@ -22,7 +22,7 @@ function SectionHeading({
         {number} / {eyebrow}
       </p>
       <h2
-        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium !tracking-tight leading-snug`}
+        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium tracking-tight! leading-snug`}
       >
         {title}
       </h2>
@@ -54,7 +54,7 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
             />
             {cp.badge}
           </p>
-          <h1 className="mt-6 max-w-4xl font-serif text-emerald-900 text-4xl sm:text-5xl lg:text-6xl font-medium !tracking-tight leading-[1.08]">
+          <h1 className="mt-6 max-w-4xl font-serif text-emerald-900 text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight! leading-[1.08]">
             {cp.title}
             <span className="mt-2 block text-[#283f37]"> {cp.subtitle} </span>
           </h1>

@@ -71,7 +71,7 @@ export default function WarrantyPolicyPage() {
                 </div>
                 <div>
                   <p className="uppercase text-sky-100/80 text-xs font-semibold tracking-wide leading-5">{labels.badge}</p>
-                  <h1 className="mt-1 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">{labels.title}</h1>
+                  <h1 className="mt-1 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">{labels.title}</h1>
                 </div>
               </div>
 

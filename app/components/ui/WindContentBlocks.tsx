@@ -62,7 +62,7 @@ export function WindFeatureCard({
           sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 to-transparent" aria-hidden="true" />
+        <div className="absolute inset-0 bg-linear-to-t from-slate-950/20 to-transparent" aria-hidden="true" />
         <span className="absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-slate-900 shadow-sm backdrop-blur-sm [&_svg]:h-6 [&_svg]:w-6">
           {renderWindIcon(contentAccentText[accent])}
         </span>

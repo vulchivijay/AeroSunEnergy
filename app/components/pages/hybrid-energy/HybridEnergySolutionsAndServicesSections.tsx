@@ -10,7 +10,7 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
   const serviceSectionsLocalized = hybridPage.sections
   return (
     <>
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <section className="bg-linear-to-br from-white to-[#f1f2f6]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <HybridContentBlock
             eyebrow={hybridPage.hero.eyebrow}
@@ -29,11 +29,11 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
           </div>
         </div>
       </section>
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white">
+      <section className="bg-linear-to-br from-[#f1f2f6] to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 max-w-3xl">
             <HybridSectionEyebrow>{hybridPage.solutions.eyebrow}</HybridSectionEyebrow>
-            <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{hybridPage.solutions.title}</h2>
+            <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{hybridPage.solutions.title}</h2>
           </div>
 
           <div className="space-y-8">
@@ -42,7 +42,7 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
                 <div className="mb-6 flex items-center justify-between gap-3">
                   <>
                     <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.servicePrefix} {index + 1}</p>
-                    <h3 className="mt-2 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{service.title}</h3>
+                    <h3 className="mt-2 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{service.title}</h3>
                   </>
                   <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 hidden rounded-full border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs uppercase text-emerald-700 sm:block text-xs font-semibold tracking-wide leading-5">
                     {hybridPage.labels.systemBadge}

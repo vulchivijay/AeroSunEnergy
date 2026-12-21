@@ -3,10 +3,10 @@ import { CustomerEnquirySectionTitle, CustomerEnquiryTextField } from "./Custome
 
 export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryCopy }) {
   return (
-    <section className="rounded-xl border border-emerald-200 bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+    <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-[#f1f2f6] to-white p-5">
       <CustomerEnquirySectionTitle number="06" title={page.sections[5]} />
       <div className="overflow-x-auto rounded-xl border border-slate-200">
-        <table className="w-full min-w-[520px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
+        <table className="w-full min-w-130 border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
           <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
             <tr>
               <th className="px-3 py-3">{page.serialNumber}</th>

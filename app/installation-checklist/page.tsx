@@ -75,7 +75,7 @@ export default function InstallationChecklistPage() {
             <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
             {labels.badge}
           </div>
-          <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+          <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
             {labels.heroTitle}
             <span className="mt-1 block text-amber-300">{labels.heroTitleAccent}</span>
           </h1>
@@ -83,7 +83,7 @@ export default function InstallationChecklistPage() {
             {labels.heroDescription}
           </p>
         </div>
-        <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/[0.06] px-5 py-4 backdrop-blur">
+        <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/6 px-5 py-4 backdrop-blur">
           <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300/10 text-xl text-amber-200">{content.sections.length}</span>
           <span className="text-base leading-5 text-slate-300">
             {labels.projectLifecycle}
@@ -131,7 +131,7 @@ export default function InstallationChecklistPage() {
               title={section.title}
               titleClassName="text-slate-950"
               contentClassName="mt-3"
-              className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 p-5 shadow-sm sm:p-6 ${index % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}
+              className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 p-5 shadow-sm sm:p-6 ${index % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}
             >
               <div className="flex items-start gap-4">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-amber-200 bg-amber-50 font-mono text-base font-bold text-amber-800 tracking-normal tabular-nums">
@@ -184,7 +184,7 @@ export default function InstallationChecklistPage() {
           </ol>
         </nav>
 
-        <section className={`rounded-xl border border-amber-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
+        <section className={`rounded-xl border border-amber-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
           <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{labels.projectEssentials}</p>
           <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
             {labels.projectEssentialsItems.map((item) => <li key={item}>{item}</li>)}
@@ -194,7 +194,7 @@ export default function InstallationChecklistPage() {
 
         <section className="rounded-xl border border-amber-200 bg-[#101c32] p-5 text-white shadow-sm">
           <p className="uppercase text-amber-300 text-xs font-semibold tracking-wide leading-5">{labels.submissionForm}</p>
-          <h2 className="mt-2 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.recordStatus}</h2>
+          <h2 className="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.recordStatus}</h2>
           <form
             onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? t.formSubmission.error))}
             noValidate

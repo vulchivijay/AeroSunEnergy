@@ -120,7 +120,7 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                 className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-700"
               >
                 <div className="relative -mx-5 -mt-5 mb-5 aspect-[4/3] overflow-hidden rounded-t-2xl bg-slate-100">
-                  <div className="absolute inset-3 flex items-center justify-center rounded-xl border border-dashed border-slate-300 bg-gradient-to-br from-white to-slate-100">
+                  <div className="absolute inset-3 flex items-center justify-center rounded-xl border border-dashed border-slate-300 bg-linear-to-br from-white to-slate-100">
                     <span className="rounded-full border border-slate-200 bg-white/90 px-4 py-2 text-sm font-semibold text-slate-500 shadow-sm">
                       {labels.comingSoon}
                     </span>

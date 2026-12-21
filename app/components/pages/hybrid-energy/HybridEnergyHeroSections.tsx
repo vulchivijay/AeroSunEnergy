@@ -25,7 +25,7 @@ export function HybridEnergyHeroSections({ t }: { t: Translations }) {
           />
                 )}
           <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,25,47,0.94)_0%,rgba(22,48,82,0.78)_52%,rgba(22,48,82,0.28)_100%)]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#102a43]/80 via-transparent to-[#102a43]/25" />
+          <div className="absolute inset-0 bg-linear-to-t from-[#102a43]/80 via-transparent to-[#102a43]/25" />
         </div>
         <div className="relative mx-auto flex min-h-[620px] max-w-7xl flex-col justify-between px-4 py-10 sm:min-h-[680px] sm:px-6 sm:py-14 lg:px-10">
           <div className="flex items-center gap-4">
@@ -36,7 +36,7 @@ export function HybridEnergyHeroSections({ t }: { t: Translations }) {
           </div>
           <div className="grid items-end gap-10 py-16 lg:grid-cols-[1.25fr_0.75fr] lg:py-20">
             <div className="max-w-4xl">
-              <h1 className="text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+              <h1 className="text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
                 {hybridPage.hero.title}
                 <span className="block text-amber-200">{hybridPage.hero.titleAccent}</span>
               </h1>

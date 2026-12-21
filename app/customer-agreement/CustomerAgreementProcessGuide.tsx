@@ -10,7 +10,7 @@ export function CustomerAgreementProcessGuide({
   return (
     <div className="mx-auto grid grid-cols-1 max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:gap-12 lg:px-10 lg:py-16">
       <article className="min-w-0">
-        <section className="mb-8 rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
+        <section className="mb-8 rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
           <div className="flex items-start gap-4">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-100 text-lg text-indigo-800">i</span>
             <div>
@@ -31,7 +31,7 @@ export function CustomerAgreementProcessGuide({
               </div>
             ))}
           </div>
-          <h2 className="mt-6 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.overview.coreStepsTitle}</h2>
+          <h2 className="mt-6 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.overview.coreStepsTitle}</h2>
           <ol className="mt-3 grid grid-cols-1 gap-2">
             {content.overview.steps.map((step, index) => (
               <li key={step} className="flex gap-3 rounded-xl bg-[#f4f8fc] p-3 text-base leading-5 text-slate-600">
@@ -47,14 +47,14 @@ export function CustomerAgreementProcessGuide({
             <section
               key={section.title}
               id={`agreement-process-${index + 1}`}
-              className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 shadow-sm ${index % 2 === 0 ? "bg-gradient-to-br from-[#f1f2f6] to-white" : "bg-gradient-to-br from-white to-[#f1f2f6]"}`}
+              className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 shadow-sm ${index % 2 === 0 ? "bg-linear-to-br from-[#f1f2f6] to-white" : "bg-linear-to-br from-white to-[#f1f2f6]"}`}
             >
               <div className="flex items-start gap-4 p-5 sm:p-6">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-indigo-200 bg-indigo-50 font-mono text-base font-bold text-indigo-800 tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div className="min-w-0 flex-1">
-                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{section.title.replace(/^(?:\d+\.\s*)/, "")}</h2>
+                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{section.title.replace(/^(?:\d+\.\s*)/, "")}</h2>
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.text}</p>
                   <ul className="mt-4 space-y-2.5">
                     {section.points.map((point) => (
@@ -100,7 +100,7 @@ export function CustomerAgreementProcessGuide({
             </li>
           </ol>
         </nav>
-        <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? "bg-gradient-to-br from-[#f1f2f6] to-white" : "bg-gradient-to-br from-white to-[#f1f2f6]"}`}>
+        <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? "bg-linear-to-br from-[#f1f2f6] to-white" : "bg-linear-to-br from-white to-[#f1f2f6]"}`}>
           <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">{content.beforeAccepting.title}</p>
           <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
             {content.beforeAccepting.items.map((item) => <li key={item}>{item}</li>)}

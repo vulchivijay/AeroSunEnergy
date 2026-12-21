@@ -19,7 +19,7 @@ export default function TermsPage() {
                 <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
                 {content.badge}
               </div>
-              <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+              <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
                 {content.titleStart} <span className="text-amber-200">{content.titleJoiner}</span> {content.titleEnd}
               </h1>
               <p className="mt-5 max-w-2xl text-violet-100 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -85,7 +85,7 @@ export default function TermsPage() {
                 ariaLabel={section.heading}
                 title={section.heading}
                 titleClassName="text-slate-950"
-                className={`scroll-mt-28 rounded-xl border border-slate-200 p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6 ${index % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}
+                className={`scroll-mt-28 rounded-xl border border-slate-200 p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6 ${index % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}
               >
                 <div className="flex items-start gap-4">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#3730a3] text-sm font-bold text-white tracking-normal">
@@ -110,16 +110,16 @@ export default function TermsPage() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 gap-5">
-            <section className={`rounded-xl p-6 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
+            <section className={`rounded-xl p-6 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
               <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{content.keyPointsTitle}</p>
-              <h2 className="mt-2 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.responsibleTitle}</h2>
+              <h2 className="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.responsibleTitle}</h2>
               <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
                 {content.keyPoints.map((item) => <li key={item}>{item}</li>)}
               </ul>
             </section>
-            <section className={`rounded-xl border border-amber-200 p-6 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-[#f1f2f6] to-white' : 'bg-gradient-to-br from-white to-[#f1f2f6]'}`}>
+            <section className={`rounded-xl border border-amber-200 p-6 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
               <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{content.importantTitle}</p>
-              <h2 className="mt-2 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{content.projectInfoTitle}</h2>
+              <h2 className="mt-2 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.projectInfoTitle}</h2>
               <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
                 {content.projectInfo.map((item) => <li key={item}>{item}</li>)}
               </ul>

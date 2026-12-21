@@ -20,7 +20,7 @@ export default async function PoliciesPage() {
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {content.badge}
             </div>
-            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-6 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               {content.title}
               <span className="mt-1 block text-sky-300">{content.titleAccent}</span>
             </h1>
@@ -73,14 +73,14 @@ export default async function PoliciesPage() {
               <section
                 key={section.heading}
                 id={`privacy-${index + 1}`}
-                className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 ${index % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}
+                className={`scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 ${index % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}
               >
                 <div className="flex items-start gap-4 p-5 sm:p-6">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-sky-200 bg-sky-50 font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{section.heading}</h2>
+                    <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{section.heading}</h2>
                     <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.content}</p>
                     <ul className="mt-4 space-y-2.5">
                       {section.bullets.map((item) => (
@@ -127,14 +127,14 @@ export default async function PoliciesPage() {
             </ol>
           </nav>
 
-          <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-white to-[#f1f2f6]' : 'bg-gradient-to-br from-[#f1f2f6] to-white'}`}>
+          <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
             <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{content.protectedInfoTitle}</p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
               {content.protectedInfo.map((item) => <li key={item}>{item}</li>)}
             </ul>
           </section>
 
-          <section className={`rounded-xl border border-slate-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-gradient-to-br from-[#f1f2f6] to-white' : 'bg-gradient-to-br from-white to-[#f1f2f6]'}`}>
+          <section className={`rounded-xl border border-slate-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
             <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{content.principlesTitle}</p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
               {content.principles.map((item) => <li key={item}>{item}</li>)}

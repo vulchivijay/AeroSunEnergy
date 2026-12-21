@@ -24,7 +24,7 @@ export default function NinetyDayTrackerPage() {
     <main className="overflow-hidden bg-[#f5f0e7] text-[#202b43]">
       <section
         id="tracker"
-        className="relative isolate overflow-hidden bg-gradient-to-br from-white to-[#f1f2f6] text-slate-900"
+        className="relative isolate overflow-hidden bg-linear-to-br from-white to-[#f1f2f6] text-slate-900"
       >
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_8%,rgba(242,184,75,0.22),transparent_38%),radial-gradient(ellipse_at_5%_100%,rgba(237,115,87,0.18),transparent_35%)]" />
         <div className="absolute -right-36 top-20 -z-10 h-[34rem] w-[34rem] rounded-full border border-slate-700 sm:right-[-8rem]">
@@ -45,7 +45,7 @@ export default function NinetyDayTrackerPage() {
               {trackerPage.hero.badge}
             </div>
 
-            <h1 className="mt-7 uppercase text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+            <h1 className="mt-7 uppercase text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
               AeroSun Energy
               <span className="mt-2 block text-amber-800">{trackerPage.hero.title}</span>
             </h1>
@@ -136,7 +136,7 @@ export default function NinetyDayTrackerPage() {
         eyebrow={<p className="uppercase text-[#9b4b42] text-xs font-semibold tracking-wide leading-5">{trackerPage.plan.eyebrow}</p>}
         titleClassName="max-w-3xl text-[#202b43]"
         contentClassName="mt-10"
-        className="bg-gradient-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:py-20 lg:px-10"
+        className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:py-20 lg:px-10"
       >
         <div className="mx-auto max-w-7xl">
 
@@ -144,13 +144,13 @@ export default function NinetyDayTrackerPage() {
         </div>
       </DashboardCollapsibleSection>
 
-      <section className="mx-auto max-w-7xl bg-gradient-to-br from-white to-[#f1f2f6] px-5 pt-14 pb-14 sm:px-8 sm:pt-20 sm:pb-20 lg:px-10">
+      <section className="mx-auto max-w-7xl bg-linear-to-br from-white to-[#f1f2f6] px-5 pt-14 pb-14 sm:px-8 sm:pt-20 sm:pb-20 lg:px-10">
         <div className="grid grid-cols-1 gap-10 lg:gap-16">
           <div>
             <p className="uppercase text-[#9b4b42] text-xs font-semibold tracking-wide leading-5">
               {trackerPage.workbook.eyebrow}
             </p>
-            <h2 className="mt-4 max-w-md text-[#202b43] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-4 max-w-md text-[#202b43] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {trackerPage.workbook.title}
             </h2>
             <div className="mt-6 h-1 w-16 rounded-full bg-[#ed7357]" />
@@ -176,7 +176,7 @@ export default function NinetyDayTrackerPage() {
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:pb-20 lg:px-10">
+      <section className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:pb-20 lg:px-10">
         <div className="mx-auto max-w-7xl rounded-xl border border-[#e5b997] bg-[#f7e3d3] p-7 shadow-sm">
           <p className="uppercase text-[#9b4b42] text-xs font-semibold tracking-wide leading-5">
             {trackerPage.assumptionsTitle}
@@ -195,13 +195,13 @@ export default function NinetyDayTrackerPage() {
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6] px-5 py-14 sm:px-8 sm:pb-20 lg:px-10">
+      <section className="bg-linear-to-br from-white to-[#f1f2f6] px-5 py-14 sm:px-8 sm:pb-20 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8">
             <p className="uppercase text-[#a34f41] text-xs font-semibold tracking-wide leading-5">
               {trackerPage.plan.phasesEyebrow}
             </p>
-            <h2 className="mt-4 max-w-3xl text-[#202b43] text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-4 max-w-3xl text-[#202b43] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {trackerPage.plan.phasesTitle}
             </h2>
           </div>
@@ -213,7 +213,7 @@ export default function NinetyDayTrackerPage() {
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-[#f1f2f6] to-white px-5 py-14 text-slate-900 sm:px-8 sm:pb-20 lg:px-10">
+      <section className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 text-slate-900 sm:px-8 sm:pb-20 lg:px-10">
         <div className="mx-auto max-w-7xl rounded-xl border border-slate-700 bg-[#263451] p-7 shadow-sm">
           <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">
             {trackerPage.recommendation.eyebrow}

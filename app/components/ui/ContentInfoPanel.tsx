@@ -19,7 +19,7 @@ export function ContentInfoPanel({
             <path d="M5 13.5 9 17l10-10" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <h3 className={` ${titleClassName} text-xl sm:text-2xl font-semibold !tracking-tight leading-snug`}>{title}</h3>
+        <h3 className={` ${titleClassName} text-xl sm:text-2xl font-semibold tracking-tight! leading-snug`}>{title}</h3>
       </div>
       <ul className="mt-4 space-y-3 text-base leading-6 sm:leading-7 text-slate-600">
         {content.map((item) => (
@@ -71,7 +71,7 @@ export function SuitableForPanel({
             <path d="M5 13.5 9 17l10-10" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <h3 className={`${titleClassName} text-xl sm:text-2xl font-semibold !tracking-tight leading-snug`}>{title}</h3>
+        <h3 className={`${titleClassName} text-xl sm:text-2xl font-semibold tracking-tight! leading-snug`}>{title}</h3>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">

@@ -32,12 +32,12 @@ export default async function ProjectsPage() {
         />
         <div className="relative mx-auto max-w-7xl px-4 py-9 sm:px-6 sm:py-12 lg:px-10 lg:py-14">
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(20rem,0.9fr)]">
-            <section className="flex flex-col justify-center rounded-[2rem] border border-white/80 bg-white/75 p-6 shadow-[0_24px_70px_rgba(15,35,28,0.08)] backdrop-blur sm:p-9 lg:p-11">
+            <section className="flex flex-col justify-center rounded-4xl border border-white/80 bg-white/75 p-6 shadow-[0_24px_70px_rgba(15,35,28,0.08)] backdrop-blur sm:p-9 lg:p-11">
               <div className="inline-flex w-fit items-center gap-2 rounded-full border border-emerald-800/15 bg-emerald-50 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-emerald-900">
                 <span className="h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
                 {labels.badge}
               </div>
-              <h1 className="mt-7 max-w-4xl text-4xl font-bold leading-[1.06] !tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
+              <h1 className="mt-7 max-w-4xl text-4xl font-bold leading-[1.06] tracking-tight! text-slate-950 sm:text-5xl lg:text-6xl">
                 {labels.heroTitle}
                 <span className="mt-1 block text-emerald-800">{labels.heroTitleAccent}</span>
               </h1>
@@ -53,7 +53,7 @@ export default async function ProjectsPage() {
               </Link>
             </section>
 
-            <aside className="relative isolate min-h-[22rem] overflow-hidden rounded-[2rem] bg-[#103c37] p-6 text-white shadow-[0_24px_70px_rgba(15,35,28,0.18)] sm:p-8 lg:min-h-full">
+            <aside className="relative isolate min-h-88 overflow-hidden rounded-4xl bg-[#103c37] p-6 text-white shadow-[0_24px_70px_rgba(15,35,28,0.18)] sm:p-8 lg:min-h-full">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-emerald-100/15"
@@ -104,7 +104,7 @@ export default async function ProjectsPage() {
 
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[minmax(0,1fr)_290px] lg:gap-12 lg:px-10 lg:py-16">
         <article className="min-w-0">
-          <section id="project-approach" className="scroll-mt-28 mb-8 rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
+          <section id="project-approach" className="scroll-mt-28 mb-8 rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
             <div className="flex items-start gap-4">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
               <div>
@@ -122,11 +122,11 @@ export default async function ProjectsPage() {
             </div>
           </section>
 
-          <section id="project-categories" className="scroll-mt-28 mb-8 overflow-hidden rounded-xl border border-slate-200 bg-gradient-to-br from-[#f1f2f6] to-white shadow-sm">
+          <section id="project-categories" className="scroll-mt-28 mb-8 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm">
             <div className="flex items-start gap-4 p-5 sm:p-6">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-base font-bold text-emerald-800 tracking-normal tabular-nums">01</span>
               <div className="min-w-0 flex-1">
-                <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.solutions}</h2>
+                <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.solutions}</h2>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   {projectCategoriesData.map((project, index) => (
                     <Link
@@ -138,7 +138,7 @@ export default async function ProjectsPage() {
                         <div className={`h-1.5 flex-1 rounded-full bg-linear-to-r ${projectCategoryAccents[index] ?? projectCategoryAccents[0]}`} aria-hidden="true" />
                         <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700" aria-hidden="true" />
                       </div>
-                      <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{project.title}</h3>
+                      <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{project.title}</h3>
                       <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{project.description}</p>
                       <ul className="mt-3 flex flex-wrap gap-2">
                         {project.outcomes.map((outcome) => (
@@ -183,13 +183,13 @@ export default async function ProjectsPage() {
               ))}
             </ol>
           </nav>
-          <section className="rounded-xl bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+          <section className="rounded-xl bg-linear-to-br from-[#f1f2f6] to-white p-5">
             <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.planningPriorities}</p>
             <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
               {labels.planningSteps.map((step) => <li key={step}>{step}</li>)}
             </ul>
           </section>
-          <section className="rounded-xl border border-emerald-200 bg-gradient-to-br from-white to-[#f1f2f6] p-5">
+          <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
             <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/75 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.startConversation}</p>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.startConversationDescription}</p>
             <a href="/contact#contact-form-title" className="mt-4 inline-flex rounded-full bg-[#101c32] px-4 py-2.5 text-base font-bold text-white transition hover:bg-emerald-900 tracking-normal">{labels.requestConsultation}</a>

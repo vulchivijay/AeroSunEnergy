@@ -46,7 +46,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
     leadershipIntro: a.leadershipIntro,
   }
   return (
-      <section id="leadership" className="relative isolate overflow-hidden bg-gradient-to-br from-white via-[#f8faf9] to-[#f1f2f6]">
+      <section id="leadership" className="relative isolate overflow-hidden bg-linear-to-br from-white via-[#f8faf9] to-[#f1f2f6]">
         <div aria-hidden="true" className="pointer-events-none absolute -right-28 -top-32 h-96 w-96 rounded-full border border-indigo-900/[0.07]">
           <div className="absolute inset-10 rounded-full border border-indigo-900/[0.06]" />
           <div className="absolute inset-20 rounded-full border border-indigo-900/[0.05]" />
@@ -57,7 +57,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
               <UsersRound aria-hidden="true" className="h-4 w-4" />
               {pageStrings.leadershipBadge}
             </p>
-            <h2 className="mt-4 text-[#102a36] text-3xl sm:text-4xl font-bold !tracking-tight leading-tight">
+            <h2 className="mt-4 text-[#102a36] text-3xl sm:text-4xl font-bold tracking-tight! leading-tight">
               {pageStrings.leadershipHeading}
             </h2>
             <div aria-hidden="true" className="mt-2 h-1 w-20 rounded-full bg-indigo-600" />
@@ -82,7 +82,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
                     </span>
                     <span aria-hidden="true" className={`h-12 w-px ${accent.divider} border-l`} />
                     <div className="min-w-0">
-                      <h3 className="text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+                      <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                         {profile.name}
                       </h3>
                       <p className={`mt-1 uppercase text-xs font-bold tracking-wide leading-5 ${accent.role}`}>
@@ -114,7 +114,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
                   <span className="font-mono text-sm font-bold tracking-[0.2em] text-indigo-700 tabular-nums">
                     {String(index + 1).padStart(2, '0')}
                   </span>
-                  <h3 className="mt-6 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+                  <h3 className="mt-6 text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                     {value.title}
                   </h3>
                   <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -144,7 +144,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
             <p className="inline-flex rounded-full border border-amber-200/30 bg-amber-200/10 px-4 py-2 uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">
               {content.whySectionBadge}
             </p>
-            <h2 className="mt-4 max-w-2xl text-white text-3xl sm:text-4xl font-semibold !tracking-tight leading-tight">
+            <h2 className="mt-4 max-w-2xl text-white text-3xl sm:text-4xl font-semibold tracking-tight! leading-tight">
               {content.whyHeading}
             </h2>
           </div>
@@ -155,7 +155,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
 
         <div className="mt-7 grid grid-cols-2 gap-3 xl:grid-cols-4">
           {content.companyStrengthsStats.map((stat) => (
-            <div key={stat.label} className="border-l-2 border-amber-300 bg-white/[0.06] p-4 sm:p-5">
+            <div key={stat.label} className="border-l-2 border-amber-300 bg-white/6 p-4 sm:p-5">
               <p className="text-amber-200 text-xl sm:text-2xl font-semibold tracking-normal leading-snug tabular-nums">
                 <DigitalNumber value={stat.value} />
               </p>
@@ -166,7 +166,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
 
         <div className="mt-5 grid gap-4 lg:grid-cols-2">
           <article className="rounded-2xl bg-[#f1f2fb] p-5 text-[#102a36] sm:p-6">
-            <h3 className="text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{content.strengthsHeading}</h3>
+            <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{content.strengthsHeading}</h3>
             <ul className="mt-4 space-y-3">
               {content.companyStrengths.map((item) => (
                 <li key={item} className="flex gap-3 text-sm leading-7 text-slate-700">
@@ -177,7 +177,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
             </ul>
           </article>
           <article className="rounded-2xl border border-white/15 bg-white/[0.05] p-5 sm:p-6">
-            <h3 className="text-white text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{content.customerReasonsHeading}</h3>
+            <h3 className="text-white text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{content.customerReasonsHeading}</h3>
             <ul className="mt-4 space-y-3">
               {content.whyChooseUs.map((item) => (
                 <li key={item} className="flex gap-3 text-sm leading-7 text-white/75">

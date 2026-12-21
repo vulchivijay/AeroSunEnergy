@@ -12,10 +12,10 @@ export function CompanyProfileContactSections({ t }: { t: Translations }) {
             <div className="relative overflow-hidden bg-emerald-950 p-7 text-white sm:p-10">
               <div aria-hidden="true" className="absolute -bottom-16 -right-10 h-48 w-48 rounded-full border border-amber-300/30" />
               <div aria-hidden="true" className="absolute -bottom-8 -right-2 h-32 w-32 rounded-full border border-amber-300/20" />
-              <p className="relative inline-flex w-fit items-center gap-2 border border-amber-300/30 bg-white/[0.06] px-3 py-1.5 uppercase text-amber-200 text-xs font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">
+              <p className="relative inline-flex w-fit items-center gap-2 border border-amber-300/30 bg-white/6 px-3 py-1.5 uppercase text-amber-200 text-xs font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">
                 13 / {cp.contactEyebrow}
               </p>
-              <h2 className="relative mt-5 font-serif text-3xl sm:text-4xl font-medium !tracking-tight leading-snug">
+              <h2 className="relative mt-5 font-serif text-3xl sm:text-4xl font-medium tracking-tight! leading-snug">
                 {cp.contactTitle}
               </h2>
               <p className="relative mt-5 italic text-emerald-100 text-lg font-semibold tracking-normal leading-snug">
@@ -23,7 +23,7 @@ export function CompanyProfileContactSections({ t }: { t: Translations }) {
               </p>
             </div>
             <div className="space-y-5 p-7 sm:p-10">
-              <h3 className="text-[#112c2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+              <h3 className="text-[#112c2a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                 {cp.contactCompany}
               </h3>
               <p className="flex gap-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">

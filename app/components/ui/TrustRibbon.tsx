@@ -182,10 +182,10 @@ export function TrustRibbon({
 
             <Heading
               id="aerosun-banner-title"
-              className="mt-3 max-w-[650px] font-serif text-white md:mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight"
+              className="mt-3 max-w-[650px] font-serif text-white md:mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight"
             >
               <span className="block whitespace-nowrap">{content.titleFirst}</span>
-              <span className="mt-1 block whitespace-nowrap bg-gradient-to-r from-amber-100 via-orange-200 to-rose-200 bg-clip-text italic text-transparent">
+              <span className="mt-1 block whitespace-nowrap bg-linear-to-r from-amber-100 via-orange-200 to-rose-200 bg-clip-text italic text-transparent">
                 {content.titleSecond}
               </span>
             </Heading>
@@ -221,7 +221,7 @@ export function TrustRibbon({
             </svg>
 
             <div
-              className="absolute left-1/2 top-0 z-20 grid h-[68px] w-[68px] -translate-x-1/2 place-items-center rounded-full border border-amber-200/20 bg-white/[0.06] sm:h-[82px] sm:w-[82px] md:left-[7%] md:top-[1%] md:h-[86px] md:w-[86px] md:translate-x-0"
+              className="absolute left-1/2 top-0 z-20 grid h-[68px] w-[68px] -translate-x-1/2 place-items-center rounded-full border border-amber-200/20 bg-white/6 sm:h-[82px] sm:w-[82px] md:left-[7%] md:top-[1%] md:h-[86px] md:w-[86px] md:translate-x-0"
               aria-hidden="true"
             >
               <span className="absolute inset-2 rounded-full border border-sky-200/20" />

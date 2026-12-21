@@ -118,7 +118,7 @@ export default async function ProductDetailsPage({
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-teal-800">
               {category.label}
             </p>
-            <h1 className="mt-4 text-3xl font-bold leading-tight !tracking-tight text-slate-950 sm:text-4xl">
+            <h1 className="mt-4 text-3xl font-bold leading-tight tracking-tight! text-slate-950 sm:text-4xl">
               {product.name}
             </h1>
             <p className="mt-3 text-sm font-medium text-slate-600">

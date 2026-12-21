@@ -65,10 +65,10 @@ export default function PurchaseOrderPage() {
     <main className="min-h-screen bg-[radial-gradient(circle_at_top_left,rgba(16,185,129,0.12),transparent_18%),linear-gradient(180deg,#f8fafc_0%,#ecfdf5_28%,#f8fafc_100%)] px-4 py-10 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 text-center">
-          <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-emerald-200 bg-white/80 px-4 py-2 text-xs uppercase text-emerald-700 shadow-sm backdrop-blur-sm text-xs font-semibold tracking-wide leading-5">
+          <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-emerald-200 bg-white/80 px-4 py-2 text-xs uppercase text-emerald-700 shadow-sm backdrop-blur-sm font-semibold tracking-wide leading-5">
             {labels.badge}
           </span>
-          <h1 className="mt-5 text-slate-900 text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+          <h1 className="mt-5 text-slate-900 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
             {labels.title}
           </h1>
           <p className="mx-auto mt-4 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -80,31 +80,31 @@ export default function PurchaseOrderPage() {
           <Card className="overflow-hidden border border-slate-200 bg-white/85 shadow-sm backdrop-blur-md">
             <CardContent className="p-5 sm:p-7 lg:p-8">
               <div className="space-y-6">
-                <DashboardCollapsibleSection title={labels.sections.summary.title} className="bg-gradient-to-br from-white to-[#f1f2f6]">
+                <DashboardCollapsibleSection title={labels.sections.summary.title} className="bg-linear-to-br from-white to-[#f1f2f6]">
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.summary.text}
                   </p>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.commercialTerms.title} className="bg-gradient-to-br from-[#f1f2f6] to-white">
+                <DashboardCollapsibleSection title={labels.sections.commercialTerms.title} className="bg-linear-to-br from-[#f1f2f6] to-white">
                   <div className="mt-3 space-y-3 text-base leading-7 text-slate-600">
                     {labels.sections.commercialTerms.items.map((item) => <p key={item.label}><span className="font-semibold text-slate-800 tracking-normal">{item.label}</span> {item.text}</p>)}
                   </div>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.delivery.title} className="bg-gradient-to-br from-white to-[#f1f2f6]">
+                <DashboardCollapsibleSection title={labels.sections.delivery.title} className="bg-linear-to-br from-white to-[#f1f2f6]">
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.delivery.text}
                   </p>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.warranty.title} className="bg-gradient-to-br from-[#f1f2f6] to-white">
+                <DashboardCollapsibleSection title={labels.sections.warranty.title} className="bg-linear-to-br from-[#f1f2f6] to-white">
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.warranty.text}
                   </p>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.riskCompliance.title} className="bg-gradient-to-br from-white to-[#f1f2f6]">
+                <DashboardCollapsibleSection title={labels.sections.riskCompliance.title} className="bg-linear-to-br from-white to-[#f1f2f6]">
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.riskCompliance.text}
                   </p>
@@ -116,7 +116,7 @@ export default function PurchaseOrderPage() {
           <Card className="overflow-hidden border border-slate-200 bg-linear-to-br from-slate-950 via-slate-900 to-emerald-950 text-white shadow-sm">
             <CardContent className="p-5 sm:p-7">
               <p className="uppercase text-emerald-200 text-xs font-semibold tracking-wide leading-5">{labels.formTitle}</p>
-              <h2 className="mt-3 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.formHeading}</h2>
+              <h2 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.formHeading}</h2>
 
               <form
                 onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? dashboardCopy.formSubmission.error))}

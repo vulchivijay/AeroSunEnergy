@@ -21,7 +21,7 @@ function SectionHeading({
         {number} / {eyebrow}
       </p>
       <h2
-        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium !tracking-tight leading-snug`}
+        className={`mt-4 font-serif ${inverse ? "text-white" : "text-[#173c32]"} text-3xl sm:text-4xl font-medium tracking-tight! leading-snug`}
       >
         {title}
       </h2>

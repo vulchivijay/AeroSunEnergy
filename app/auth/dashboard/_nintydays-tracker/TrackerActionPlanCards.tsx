@@ -19,7 +19,7 @@ export function TrackerActionPlanCards({
             <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-linear-to-br from-[#f2b84b] to-[#ed7357] text-base font-bold text-[#30243a] tracking-normal">
               {index + 1}
             </span>
-            <h3 className="text-[#202b43] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+            <h3 className="text-[#202b43] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
               {stage.title}
             </h3>
           </div>
@@ -64,7 +64,7 @@ export function TrackerPhaseCards({
               <p className="uppercase text-[#cbd6e5] text-xs font-semibold tracking-wide leading-5">
                 {phase.period}
               </p>
-              <h3 className="text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{phase.title}</h3>
+              <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{phase.title}</h3>
             </div>
           </div>
           <div className="p-5">

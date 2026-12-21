@@ -7,17 +7,17 @@ export function WindEnergyServicesSections({ t }: { t: Translations }) {
   const serviceSectionsLocalized = windPage.sections
   return (
     <>
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6]">
+      <section className="bg-linear-to-br from-white to-[#f1f2f6]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 max-w-3xl">
             <WindSectionEyebrow>{windPage.labels.serviceSections}</WindSectionEyebrow>
-            <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{windPage.labels.serviceSectionsTitle}</h2>
+            <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{windPage.labels.serviceSectionsTitle}</h2>
           </div>
 
           <div className="grid gap-8 lg:grid-cols-2">
             {serviceSectionsLocalized.map((section) => (
               <div key={section.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{section.title}</h3>
+                <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{section.title}</h3>
                 <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.heading}</p>
                 <p className="mt-4 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.overview}</p>
 

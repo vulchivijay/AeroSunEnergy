@@ -80,7 +80,7 @@ export default function ReferralForm({
           <p className="uppercase text-[#087a61] text-xs font-semibold tracking-wide leading-5">
             {content.title}
           </p>
-          <h3 className="mt-3 text-[#122b2a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+          <h3 className="mt-3 text-[#122b2a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
             {content.conversationTitle}
           </h3>
           <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">

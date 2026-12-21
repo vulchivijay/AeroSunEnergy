@@ -46,7 +46,7 @@ export function AboutSubpagesNavigation({
             <p className="inline-flex rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
               {section.eyebrow}
             </p>
-            <h2 className="mt-2 text-slate-950 text-lg font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-2 text-slate-950 text-lg font-semibold tracking-tight! leading-snug">
               {section.title}
             </h2>
           </div>
@@ -94,7 +94,7 @@ export function AboutSubpagesNavigation({
           <p className="rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5 hidden">
             {section.eyebrow}
           </p>
-          <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+          <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
             {section.title}
           </h2>
           <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 hidden">

@@ -94,7 +94,7 @@ function ErrorIllustration({
         </div>
       ) : (
         <div>
-          <div className="absolute inset-x-[16%] top-[34%] h-[1px] bg-gradient-to-r from-transparent via-[#a3d977]/55 to-transparent" />
+          <div className="absolute inset-x-[16%] top-[34%] h-[1px] bg-linear-to-r from-transparent via-[#a3d977]/55 to-transparent" />
           <div className="absolute left-[22%] top-[34%] h-2 w-2 rounded-full bg-[#a3d977] shadow-sm" />
           <div className="absolute right-[22%] top-[34%] h-2 w-2 rounded-full bg-[#f5c76a] shadow-sm" />
           <div className="absolute left-[23%] top-[28%] h-12 w-12 rounded-xl border border-[#a3d977]/20 bg-[#a3d977]/[0.06]" />
@@ -104,7 +104,7 @@ function ErrorIllustration({
           <div className="absolute bottom-[24%] left-1/2 flex h-20 w-20 -translate-x-1/2 items-center justify-center rounded-xl border border-slate-700 bg-[#071b17]/80 shadow-sm">
             <Zap className="h-9 w-9 text-[#a3d977]" strokeWidth={1.3} />
           </div>
-          <div className="absolute bottom-[14%] left-[18%] right-[18%] h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent" />
+          <div className="absolute bottom-[14%] left-[18%] right-[18%] h-[1px] bg-linear-to-r from-transparent via-white/20 to-transparent" />
         </div>
       )}
     </div>
@@ -137,7 +137,7 @@ export function ErrorExperience({
           <p className="mt-7 font-mono text-[#f5c76a] tabular-nums text-xs font-semibold tracking-wide leading-5">
             {code}
           </p>
-          <h1 className="mt-4 text-white text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+          <h1 className="mt-4 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
             {title}
           </h1>
           <p className="mt-5 max-w-lg text-white/70 text-base font-normal tracking-normal leading-6 sm:leading-7">

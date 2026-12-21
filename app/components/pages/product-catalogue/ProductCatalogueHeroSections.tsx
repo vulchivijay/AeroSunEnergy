@@ -20,7 +20,7 @@ function SectionHeading({
       <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-xs font-semibold tracking-[0.18em] leading-5`}>
         {number} / {eyebrow}
       </p>
-      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold !tracking-tight leading-snug`}>
+      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}>
         {title}
       </h2>
       {description && (
@@ -52,7 +52,7 @@ function DetailCard({
 }) {
   return (
     <div className="border border-sky-900/10 border-l-4 border-l-sky-600 bg-white p-5 shadow-sm sm:p-6">
-      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{title}</h3>
+      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{title}</h3>
       {children}
     </div>
   )
@@ -75,7 +75,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {c.hero.badge}
           </p>
-          <h1 className="mt-6 max-w-5xl text-white text-4xl sm:text-5xl lg:text-6xl font-bold !tracking-tight leading-tight">
+          <h1 className="mt-6 max-w-5xl text-white text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight! leading-tight">
             {c.hero.title}
             <span className="mt-2 text-cyan-300"> {c.hero.titleAccent} </span>
           </h1>
@@ -95,7 +95,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
           </a>
           <Link
             href="/products"
-            className="mt-3 inline-flex min-h-12 items-center gap-2 border border-cyan-100/30 bg-white/[0.06] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+            className="mt-3 inline-flex min-h-12 items-center gap-2 border border-cyan-100/30 bg-white/6 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
           >
             {productsLinkLabel}
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -104,7 +104,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             {c.hero.audiences.map(({ label, description }, index) => {
                     const Icon = [Sun, Building2, Tractor, Zap][index]
                     return (
-                      <div key={label} className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/[0.06] p-5 backdrop-blur-sm">
+                      <div key={label} className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/6 p-5 backdrop-blur-sm">
                         <Icon className="h-5 w-5 text-cyan-300" aria-hidden="true" />
                         <p className="mt-4 uppercase text-cyan-200 text-xs font-semibold tracking-[0.16em] leading-5">{label}</p>
                         <p className="mt-1 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>

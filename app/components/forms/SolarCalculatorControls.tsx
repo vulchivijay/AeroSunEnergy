@@ -60,7 +60,7 @@ export function SolarCalculatorControls({
 }) {
   return (
     <div className="bg-linear-to-r from-[#137c63] to-[#20A44A] p-6 text-white sm:p-8 lg:p-10">
-      <h2 className="max-w-sm text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+      <h2 className="max-w-sm text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
         {e.savingsTitle} <span className="text-emerald-400">{e.savingsTitleAccent}</span>
       </h2>
       <p className="mt-3 max-w-sm text-emerald-100/80 text-base font-normal tracking-normal leading-6 sm:leading-7">

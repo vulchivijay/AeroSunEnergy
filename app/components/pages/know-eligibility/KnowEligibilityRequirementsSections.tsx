@@ -23,7 +23,7 @@ async function ConsumerRegistrationProcess() {
     <section aria-labelledby="consumer-registration-title" className="mt-5 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
       <header className="mb-5 text-center">
         <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{process.eyebrow}</p>
-        <h3 id="consumer-registration-title" className="mt-2 text-slate-950 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+        <h3 id="consumer-registration-title" className="mt-2 text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
           <span className="text-sky-700">{process.titleAccent}</span>{' '}{process.title}
         </h3>
         <p className="mx-auto mt-2 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{process.description}</p>
@@ -65,7 +65,7 @@ async function ConsumerRegistrationProcess() {
       </ol>
 
       <section aria-labelledby="consumer-benefits-title" className="mt-8 border-t border-slate-200 pt-6">
-        <h3 id="consumer-benefits-title" className="text-center text-sky-700 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
+        <h3 id="consumer-benefits-title" className="text-center text-sky-700 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
           {benefits.title}
         </h3>
         <div className="mt-5 grid gap-6 lg:grid-cols-2">
@@ -133,7 +133,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
     <>
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[minmax(0,1fr)_290px] lg:gap-12 lg:px-10 lg:py-16">
         <article className="min-w-0">
-          <section id="eligibility-requirements" className="scroll-mt-28 mb-8 rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
+          <section id="eligibility-requirements" className="scroll-mt-28 mb-8 rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
             <div className="flex items-start gap-4">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
               <>
@@ -154,14 +154,14 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                 </div>
                     ))}
             </div>
-            <h2 className="mt-7 text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.checkEligibility}</h2>
+            <h2 className="mt-7 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.checkEligibility}</h2>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               {page.eligibilityChecks.map((item, index) => (
                 <div key={item.title} className="rounded-xl border border-slate-200 bg-[#f8fafc] p-4">
                   <div className="flex items-start gap-3">
                     <span className="font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums"><DigitalNumber value={String(index + 1).padStart(2, '0')} /></span>
                     <>
-                      <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{item.title}</h3>
+                      <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{item.title}</h3>
                       <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
                     </>
                   </div>
@@ -171,11 +171,11 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
           </section>
 
           <div className="space-y-4">
-            <section id="subsidy-overview" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-gradient-to-br from-[#f1f2f6] to-white shadow-sm">
+            <section id="subsidy-overview" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="01" /></span>
                 <div className="min-w-0 flex-1">
-                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.subsidyTitle}</h2>
+                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.subsidyTitle}</h2>
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.subsidyDescription}</p>
                   <p className="mt-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-emerald-950 text-base font-normal tracking-normal leading-6 sm:leading-7">{t.subsidyNotice}</p>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -192,20 +192,20 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
               <div className="h-px bg-linear-to-r from-emerald-100 via-sky-100 to-transparent" />
             </section>
 
-            <section id="scheme-categories" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] shadow-sm">
+            <section id="scheme-categories" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="02" /></span>
                 <div className="min-w-0 flex-1">
-                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.schemeCategoriesTitle}</h2>
+                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.schemeCategoriesTitle}</h2>
                   <div className="mt-4 grid gap-3">
                     {page.schemeOverviewCards.map((card) => (
                       <div key={card.title} className="rounded-xl bg-[#f4f8fc] p-4">
-                        <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{card.title}</h3>
+                        <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{card.title}</h3>
                         <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{card.detail}</p>
                       </div>
                           ))}
                   </div>
-                  <h3 className="mt-6 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{labels.pmKusumTitle}</h3>
+                  <h3 className="mt-6 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{labels.pmKusumTitle}</h3>
                   <div className="mt-3 grid gap-3 sm:grid-cols-3">
                     {page.pmKusumComponents.map((item, index) => (
                       <div key={item.title} className="rounded-xl border border-slate-200 bg-sky-50/70 p-4">
@@ -220,11 +220,11 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
               <div className="h-px bg-linear-to-r from-emerald-100 via-sky-100 to-transparent" />
             </section>
 
-            <section id="application-process" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-gradient-to-br from-[#f1f2f6] to-white shadow-sm">
+            <section id="application-process" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="03" /></span>
                 <div className="min-w-0 flex-1">
-                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.processTitle}</h2>
+                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.processTitle}</h2>
                   <ol className="mt-4 space-y-3">
                     {page.processSteps.map((step, index) => (
                       <li key={step} className="flex items-start gap-3 text-base leading-6 text-slate-600">
@@ -239,11 +239,11 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
               <div className="h-px bg-linear-to-r from-emerald-100 via-sky-100 to-transparent" />
             </section>
 
-            <section id="verification-and-exclusions" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-gradient-to-br from-white to-[#f1f2f6] shadow-sm">
+            <section id="verification-and-exclusions" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="04" /></span>
                 <div className="min-w-0 flex-1">
-                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.verifyTitle}</h2>
+                  <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.verifyTitle}</h2>
                   <ul className="mt-4 space-y-3">
                     {[...page.importantNotes, ...page.schemeEligibilityNotes].map((note) => (
                       <li key={note} className="flex items-start gap-3 text-base leading-6 text-slate-600">
@@ -252,7 +252,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                       </li>
                           ))}
                   </ul>
-                  <h3 className="mt-6 text-slate-900 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">{labels.rejectionReasonsTitle}</h3>
+                  <h3 className="mt-6 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{labels.rejectionReasonsTitle}</h3>
                   <ul className="mt-3 space-y-2.5">
                     {page.commonRejectionReasons.map((reason) => (
                       <li key={reason} className="flex items-start gap-3 text-base leading-6 text-slate-600">
@@ -298,7 +298,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
             </ol>
           </nav>
 
-          <section className="rounded-xl bg-gradient-to-br from-[#f1f2f6] to-white p-5">
+          <section className="rounded-xl bg-linear-to-br from-[#f1f2f6] to-white p-5">
             <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.important}</p>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.importantDescription}</p>
             <a href="https://pmsuryaghar.gov.in/" target="_blank" rel="noreferrer" className="mt-4 inline-flex text-base font-bold text-emerald-800 underline decoration-emerald-300/50 underline-offset-4 hover:text-emerald-950 tracking-normal">{labels.portalLink}</a>

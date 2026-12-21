@@ -161,13 +161,13 @@ export function BankEMICalculator() {
           <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
           {labels.badge}
         </p>
-        <h2 className="max-w-6xl text-left text-black text-3xl sm:text-4xl lg:text-5xl font-bold !tracking-tight leading-tight">
+        <h2 className="max-w-6xl text-left text-black text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
           {labels.title}
           <span className="text-indigo-700"> {labels.titleAccent}</span>
         </h2>
       </div>
       <div
-        className="relative mx-auto grid max-w-7xl overflow-hidden rounded-[2rem] border border-orange-100 bg-[#fffaf2] shadow-xl shadow-slate-900/10 lg:grid-cols-[minmax(19rem,0.82fr)_minmax(0,1.18fr)]"
+        className="relative mx-auto grid max-w-7xl overflow-hidden rounded-4xl border border-orange-100 bg-[#fffaf2] shadow-xl shadow-slate-900/10 lg:grid-cols-[minmax(19rem,0.82fr)_minmax(0,1.18fr)]"
       >
         <BankEmiSummary
           labels={labels}

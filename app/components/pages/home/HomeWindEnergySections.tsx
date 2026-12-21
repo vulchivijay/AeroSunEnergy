@@ -12,11 +12,11 @@ export function HomeWindEnergySections({ t }: { t: Translations }) {
   return (
     <>
       <RenewableEnergySection />
-      <section className="bg-gradient-to-br from-white to-[#f1f2f6] px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
+      <section className="bg-linear-to-br from-white to-[#f1f2f6] px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 gap-4">
             <WindSectionEyebrow>{wind.eyebrow}</WindSectionEyebrow>
-            <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">
+            <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {wind.title}
             </h2>
             <EnergyDevelopmentNotice variant="inline">{wind.notice}</EnergyDevelopmentNotice>

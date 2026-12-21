@@ -203,7 +203,7 @@ export default function ContactForm({
           <FormDataNotice className="text-slate-600" />
         </div>
         <button
-          className="group inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-gradient-to-r from-indigo-700 via-violet-700 to-[#4c1d95] px-5 py-3 text-base font-bold text-white shadow-[0_8px_18px_-8px_rgba(79,70,229,0.55)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-8px_rgba(79,70,229,0.6)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-700 disabled:cursor-wait disabled:opacity-70"
+          className="group inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-linear-to-r from-indigo-700 via-violet-700 to-[#4c1d95] px-5 py-3 text-base font-bold text-white shadow-[0_8px_18px_-8px_rgba(79,70,229,0.55)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-8px_rgba(79,70,229,0.6)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-700 disabled:cursor-wait disabled:opacity-70"
           type="submit"
           disabled={isSubmitting}
         >
