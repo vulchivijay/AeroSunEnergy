@@ -68,12 +68,12 @@ export default function DashboardDataTabs() {
   }, [setDashboardSidebarContent])
 
   useEffect(() => {
-    const workspaceCollections = collections.filter(
+    const visibleCollections = collections.filter(
       (collection) => collection !== COLLECTIONS.users,
     )
     setDashboardSidebarContent?.(
       <DashboardCollectionSidebar
-        collections={workspaceCollections}
+        collections={visibleCollections}
         counts={collectionCounts}
         activeCollection={activeCollection}
         onChooseCollection={chooseCollection}

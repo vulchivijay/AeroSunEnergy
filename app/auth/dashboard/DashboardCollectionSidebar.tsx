@@ -18,8 +18,7 @@ export function DashboardCollectionSidebar({
   onChooseCollection: (collection: string) => void;
 }) {
   return (
-    <section aria-label="Workspace collections" className="w-full min-w-0">
-      <p className="px-2 pb-1 pt-2 uppercase text-white/75 text-[11px] font-semibold tracking-[0.14em] leading-5">Workspace</p>
+    <section aria-label="Data collections" className="w-full min-w-0">
       <nav className="flex gap-2 overflow-x-auto pb-1 md:flex-col md:overflow-visible" aria-label="Database collections">
         {collections.map((collection) => {
           const Icon: LucideIcon = getCollectionIcon(collection);

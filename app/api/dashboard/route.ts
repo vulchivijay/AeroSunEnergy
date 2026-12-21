@@ -25,6 +25,18 @@ const formTypes = [
   'installation_checklist',
   'energy_savings_report',
 ] as const
+const overviewSubmissionCollections = [
+  COLLECTIONS.contactSubmissions,
+  COLLECTIONS.newsletterSubmissions,
+  COLLECTIONS.solarAssessmentSubmissions,
+  COLLECTIONS.customerEnquirySubmissions,
+  COLLECTIONS.warrantyPolicySubmissions,
+  COLLECTIONS.purchaseOrderSubmissions,
+  COLLECTIONS.invoiceReceiptSubmissions,
+  COLLECTIONS.customerAgreementSubmissions,
+  COLLECTIONS.installationChecklistSubmissions,
+  COLLECTIONS.energySavingsReportSubmissions,
+]
 const sensitiveField = /password|token|secret|credential|private.?key|api.?key/i
 const accountCollections = new Set<string>([COLLECTIONS.users, COLLECTIONS.sessions])
 const internalCollections = new Set<string>([
@@ -167,6 +179,17 @@ async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof g
     .sort((left, right) => left.localeCompare(right))
 }
 
+function toOverviewIsoDate(value: unknown): string | null {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    return value.toISOString()
+  }
+  if (typeof value === 'string') {
+    const date = new Date(value)
+    if (!Number.isNaN(date.getTime())) return date.toISOString()
+  }
+  return null
+}
+
 async function getDashboard(request: Request): Promise<Response> {
   const access = await getDashboardAccess(request)
   if (isDashboardAccessResponse(access)) return access.response
@@ -175,8 +198,102 @@ async function getDashboard(request: Request): Promise<Response> {
     const database = await getDatabase()
     const collectionNames = await getAvailableCollectionNames(database)
     const searchParams = new URL(request.url).searchParams
+    if (searchParams.get('list') === 'overview') {
+      const endDate = new Date()
+      endDate.setUTCHours(0, 0, 0, 0)
+      endDate.setUTCDate(endDate.getUTCDate() + 1)
+      const startDate = new Date(endDate)
+      startDate.setUTCDate(startDate.getUTCDate() - 14)
+
+      type OverviewFacets = {
+        totals: Array<{ count: number }>
+        activity: Array<{ _id: string; count: number }>
+        recent: Array<{
+          collection: string
+          created_at?: Date | string
+          status?: unknown
+          form_type?: unknown
+        }>
+      }
+
+      const [firstCollection, ...otherCollections] = overviewSubmissionCollections
+      const projection = { _id: 0, created_at: 1, status: 1, form_type: 1 }
+      const pipeline: Document[] = [
+        { $project: projection },
+        { $set: { collection: { $literal: firstCollection } } },
+        ...otherCollections.map((collection) => ({
+          $unionWith: {
+            coll: collection,
+            pipeline: [
+              { $project: projection },
+              { $set: { collection: { $literal: collection } } },
+            ],
+          },
+        })),
+        {
+          $facet: {
+            totals: [{ $count: 'count' }],
+            activity: [
+              { $match: { created_at: { $gte: startDate, $lt: endDate } } },
+              {
+                $group: {
+                  _id: {
+                    $dateToString: {
+                      format: '%Y-%m-%d',
+                      date: '$created_at',
+                      timezone: 'UTC',
+                    },
+                  },
+                  count: { $sum: 1 },
+                },
+              },
+            ],
+            recent: [
+              { $sort: { created_at: -1 } },
+              { $limit: 8 },
+              { $project: { collection: 1, created_at: 1, status: 1, form_type: 1 } },
+            ],
+          },
+        },
+      ]
+      const [overview] = await database
+        .collection(firstCollection)
+        .aggregate<OverviewFacets>(pipeline)
+        .toArray()
+      const activityByDate = new Map(
+        (overview?.activity ?? []).map(({ _id, count }) => [_id, count]),
+      )
+      const activity = Array.from({ length: 14 }, (_, index) => {
+        const date = new Date(startDate)
+        date.setUTCDate(startDate.getUTCDate() + index)
+        const dateKey = date.toISOString().slice(0, 10)
+        return { date: dateKey, count: activityByDate.get(dateKey) ?? 0 }
+      })
+
+      return jsonResponse({
+        totalSubmissions: overview?.totals[0]?.count ?? 0,
+        activity,
+        recentSubmissions: (overview?.recent ?? []).map((submission) => ({
+          collection: submission.collection,
+          createdAt: toOverviewIsoDate(submission.created_at),
+          status: typeof submission.status === 'string' ? submission.status : null,
+          formType: typeof submission.form_type === 'string' ? submission.form_type : null,
+        })),
+      }, 200)
+    }
+
     if (searchParams.get('list') === 'collections') {
-      const collections = collectionNames.filter((name) =>
+      const defaultCollections: string[] = [
+        COLLECTIONS.contactSubmissions,
+        ...(access.role === 'admin' ? [COLLECTIONS.customerReviews] : []),
+        COLLECTIONS.newsletterSubmissions,
+      ]
+      const collections = [
+        ...defaultCollections,
+        ...collectionNames
+          .filter((name) => !defaultCollections.includes(name))
+          .sort((left, right) => left.localeCompare(right)),
+      ].filter((name) =>
         name !== COLLECTIONS.sessions &&
         (name !== COLLECTIONS.customerReviews || access.role === 'admin'),
       )
