@@ -19,13 +19,13 @@
         "systemCapacity": "5 kWp (5,000 Wp)",
         "systemType": "ಗ್ರಿಡ್‌ಗೆ ಸಂಪರ್ಕಿತ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್",
         "marketPrice": "₹4,60,000",
-        "finalPrice": "₹3,82,000",
-        "estimatedCompletionDate": "2026-12-27",
+        "finalPrice": "₹1,99,000",
+        "estimatedCompletionDate": "2026-11-23",
         "actualCompletionDate": null,
         "subsidy": {
           "applied": true,
           "amount": "₹78,000 (ಮಾದರಿ ಮೊತ್ತ)",
-          "registeredDate": "2026-11-27"
+          "registeredDate": "2026-11-23"
         },
         "finance": {
           "applied": true,
@@ -34,7 +34,7 @@
           "interestRate": "ವರ್ಷಕ್ಕೆ 10.5% (ಮಾದರಿ)",
           "tenure": "48 ತಿಂಗಳು",
           "monthlyEmi": "₹5,115 (ಮಾದರಿ)",
-          "initialCreditDate": "2026-12-10",
+          "initialCreditDate": "2026-12-05",
           "initialCreditAmount": "₹1,00,000 (ಮಾದರಿ)"
         },
         "materials": [
@@ -48,11 +48,11 @@
           },
           {
             "material": "ಆರೋಹಣ ರಚನೆ",
-            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: RoofFrame ಗ್ಯಾಲ್ವನೈಸ್ ಮಾಡಿದ ಉಕ್ಕು"
+            "brandModel": "ಬ್ರ್ಯಾಂಡ್: RoofFrame JSW ಗ್ಯಾಲ್ವನೈಸ್ ಮಾಡಿದ ಉಕ್ಕು"
           },
           {
             "material": "ವಿದ್ಯುತ್ ರಕ್ಷಣೆ",
-            "brandModel": "ಮಾದರಿ ಬ್ರ್ಯಾಂಡ್: SafeLine AC/DC ರಕ್ಷಣಾ ಕಿಟ್"
+            "brandModel": "ಬ್ರ್ಯಾಂಡ್: Polycab AC ಮತ್ತು DC ರಕ್ಷಣಾ ಕಿಟ್"
           },
           {
             "material": "ಕೇಬಲ್‌ಗಳು ಮತ್ತು ಕನೆಕ್ಟರ್‌ಗಳು",
@@ -75,67 +75,67 @@
         ],
         "timeline": [
           {
-            "date": "2026-11-25",
+            "date": "2026-11-21",
             "duration": "1",
             "status": "completed"
           },
           {
-            "date": "2026-11-27",
+            "date": "2026-11-23",
             "duration": "2",
             "status": "completed"
           },
           {
-            "date": "2026-12-02",
+            "date": "2026-11-24",
             "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-11-25",
+            "duration": "12",
             "status": "completed"
           },
           {
             "date": "2026-12-05",
-            "duration": "3",
+            "duration": "1",
             "status": "completed"
           },
           {
-            "date": "2026-12-08",
-            "duration": "2",
+            "date": "2026-12-06",
+            "duration": "1",
+            "status": "completed"
+          },
+          {
+            "date": "2026-12-09",
+            "duration": "1",
             "status": "completed"
           },
           {
             "date": "2026-12-10",
-            "duration": "2",
+            "duration": "1",
             "status": "completed"
           },
           {
-            "date": "2026-12-18",
-            "duration": "1",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-19",
-            "duration": "1",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-20",
-            "duration": "1",
-            "status": "upcoming"
+            "date": "2026-12-15",
+            "duration": "5",
+            "status": "completed"
           },
           {
             "date": "2026-12-21",
-            "duration": "1",
-            "status": "upcoming"
+            "duration": "5",
+            "status": "completed"
           },
           {
             "date": "2026-12-24",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-26",
             "duration": "1",
             "status": "upcoming"
           },
           {
-            "date": "2026-12-27",
+            "date": "2026-12-25",
+            "duration": "3",
+            "status": "upcoming"
+          },
+          {
+            "date": "2026-12-28",
             "duration": "1",
             "status": "upcoming"
           }
