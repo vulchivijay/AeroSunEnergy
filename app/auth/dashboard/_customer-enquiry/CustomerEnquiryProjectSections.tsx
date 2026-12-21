@@ -1,4 +1,4 @@
-import type { Translations } from "@/lib/LocaleContext";
+import type { CustomerEnquiryCopy } from "../dashboardCopy";
 import {
   CustomerEnquiryChoiceGroup,
   CustomerEnquiryEditableTable,
@@ -6,8 +6,6 @@ import {
   CustomerEnquirySelectField,
   CustomerEnquiryTextField,
 } from "./CustomerEnquiryFormFields";
-
-type CustomerEnquiryCopy = Translations["customerEnquiryPage"];
 
 export function CustomerEnquiryProjectSections({
   page,

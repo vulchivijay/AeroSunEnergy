@@ -2,7 +2,7 @@
 
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
 import { COLLECTIONS } from "@/lib/auth/collections";
-import { useLocale } from "@/lib/LocaleContext";
+import { dashboardCopy } from "./dashboardCopy";
 import {
   formatCollectionName,
   formTypeOptions,
@@ -31,8 +31,6 @@ export function DashboardCollectionOverview({
   onFormTypeChange: (formType: string) => void;
   onToggleCreateForm: () => void;
 }) {
-  const { t } = useLocale();
-
   return (
     <>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
@@ -57,7 +55,7 @@ export function DashboardCollectionOverview({
               >
                 {formTypeOptions.map(([value, label]) => (
                   <option key={value} value={value}>
-                    {value === "energy_savings_report" ? t.energySavingsReport.dashboardFormType : label}
+                    {value === "energy_savings_report" ? dashboardCopy.energySavingsReport.dashboardFormType : label}
                   </option>
                 ))}
               </select>

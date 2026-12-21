@@ -4,16 +4,16 @@ import { z } from 'zod'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { Card, CardContent } from '@/app/components/ui/Card'
-import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
+import { DashboardFormDataNotice } from '../DashboardFormDataNotice'
 import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
-import { useLocale } from '@/lib/LocaleContext'
 import { SharedFormField } from '@/app/components/forms/SharedFormField'
 import { createBusinessContactSchema } from '@/app/components/forms/businessContactSchema'
 import { getFirstFormErrorMessage } from '@/lib/formValidation'
 import { useToast } from '@/app/components/ui/ToastContext'
 import { DashboardCollapsibleSection } from '@/app/components/ui/DashboardCollapsibleSection'
+import { dashboardCopy } from '../dashboardCopy'
 
-const createInvoiceSchema = (validation: typeof import('@/public/locales/en/index.json').businessForms.invoiceReceipt.validation) => z.object({
+const createInvoiceSchema = (validation: typeof dashboardCopy.invoiceReceipt.validation) => z.object({
   ...createBusinessContactSchema(validation).shape,
   invoiceNumber: z.string().trim().min(2, validation.invoiceNumber),
   projectName: z.string().trim().min(3, validation.projectName),
@@ -29,9 +29,8 @@ const createInvoiceSchema = (validation: typeof import('@/public/locales/en/inde
 type InvoiceFormValues = z.infer<ReturnType<typeof createInvoiceSchema>>
 
 export default function InvoiceReceiptPage() {
-  const { t } = useLocale()
   const toast = useToast()
-  const content = t.businessForms.invoiceReceipt
+  const content = dashboardCopy.invoiceReceipt
   const defaultValues = content.defaultValues
   const { labels } = content
   const {
@@ -51,12 +50,12 @@ export default function InvoiceReceiptPage() {
     try {
       referenceCode = await submitWebsiteForm('invoice_receipt', data)
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error)
+      toast.error(isDuplicateSubmissionError(error) ? dashboardCopy.formSubmission.duplicate : dashboardCopy.formSubmission.error)
       return
     }
 
     reset(defaultValues)
-    toast.success(`${content.feedback.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
+    toast.success(`${content.feedback.success} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`)
   }
 
   return (
@@ -123,7 +122,7 @@ export default function InvoiceReceiptPage() {
               <h2 className="mt-3 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">{labels.formHeading}</h2>
 
               <form
-                onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? t.formSubmission.error))}
+                onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? dashboardCopy.formSubmission.error))}
                 noValidate
                 className="mt-6 space-y-4"
               >
@@ -238,13 +237,13 @@ export default function InvoiceReceiptPage() {
                 </label>
                 {errors.paymentReceived && <p className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.paymentReceived.message}</p>}
 
-                <FormDataNotice className="text-slate-300" />
+                <DashboardFormDataNotice className="text-slate-300" />
                 <button
                   type="submit"
                   disabled={isSubmitting}
                   className="inline-flex w-full items-center justify-center rounded-full bg-white px-5 py-3 text-base font-semibold text-slate-900 transition-all duration-200 hover:-translate-y-0.5 hover:bg-orange-100 disabled:cursor-not-allowed disabled:opacity-60 tracking-normal"
                 >
-                  {isSubmitting ? t.formSubmission.saving : labels.submit}
+                  {isSubmitting ? dashboardCopy.formSubmission.saving : labels.submit}
                 </button>
 
               </form>

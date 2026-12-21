@@ -11,6 +11,7 @@ import {
   LogOut,
   Receipt,
   ShoppingCart,
+  Users,
 } from 'lucide-react'
 
 import { createContext, useCallback, useState, type ReactNode } from 'react'
@@ -219,14 +220,14 @@ export default function DashboardHeader({
             Settings
           </p>
           <Link
-            href="/contact"
-            title={sidebarCollapsed ? 'Help Center' : undefined}
+            href="/auth/dashboard?collection=users"
+            title={sidebarCollapsed ? 'Users' : undefined}
             className={`flex min-h-10 items-center gap-2.5 rounded-xl px-2.5 text-sm tracking-normal text-white/80 transition-colors hover:bg-white/10 hover:text-white ${
               sidebarCollapsed ? 'justify-center px-0' : ''
             }`}
           >
-            <Headset className="h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
-            <span className={sidebarCollapsed ? 'hidden' : ''}>Help Center</span>
+            <Users className="h-4 w-4 shrink-0 text-white/70" aria-hidden="true" />
+            <span className={sidebarCollapsed ? 'hidden' : ''}>Users</span>
           </Link>
           <div className={`flex items-center gap-2 ${sidebarCollapsed ? 'justify-center' : 'justify-between'}`}>
             <LogoutButton collapsed={sidebarCollapsed} />
@@ -260,6 +261,15 @@ export default function DashboardHeader({
               >
                 {initials || 'U'}
               </span>
+              <Link
+                href="/contact"
+                aria-label="Help Center"
+                title="Help Center"
+                className="flex h-9 shrink-0 items-center justify-center gap-2 rounded-lg px-2 text-sm font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300 sm:px-3"
+              >
+                <Headset className="h-4 w-4 text-amber-300" aria-hidden="true" />
+                <span className="hidden sm:inline">Help Center</span>
+              </Link>
             </div>
           </div>
         </header>

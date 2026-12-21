@@ -9,8 +9,8 @@ import {
   Sheet,
   WalletCards,
 } from "lucide-react";
-import { useLocale } from "@/lib/LocaleContext";
 import { DashboardCollapsibleSection } from "@/app/components/ui/DashboardCollapsibleSection";
+import { dashboardCopy } from "../dashboardCopy";
 import {
   TrackerActionPlanCards,
   TrackerPhaseCards,
@@ -18,8 +18,7 @@ import {
 } from "./TrackerActionPlanCards";
 
 export default function NinetyDayTrackerPage() {
-  const { t } = useLocale();
-  const trackerPage = t.ninetyDayTrackerPage;
+  const trackerPage = dashboardCopy.ninetyDayTrackerPage;
 
   return (
     <main className="overflow-hidden bg-[#f5f0e7] text-[#202b43]">

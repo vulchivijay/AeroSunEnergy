@@ -1,10 +1,8 @@
-import type { Translations } from "@/lib/LocaleContext";
+import type { CustomerEnquiryCopy } from "../dashboardCopy";
 import {
   CustomerEnquirySectionTitle as SectionTitle,
   CustomerEnquiryTextField as TextField,
 } from "./CustomerEnquiryFormFields";
-
-type CustomerEnquiryCopy = Translations["customerEnquiryPage"];
 
 export function CustomerEnquiryClosingSections({
   page,

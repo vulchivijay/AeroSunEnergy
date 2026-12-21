@@ -1,12 +1,10 @@
-import type { Translations } from "@/lib/LocaleContext";
+import type { CustomerEnquiryCopy } from "../dashboardCopy";
 import {
   CustomerEnquiryEditableTable,
   CustomerEnquirySectionTitle,
   CustomerEnquirySelectField,
   CustomerEnquiryTextField,
 } from "./CustomerEnquiryFormFields";
-
-type CustomerEnquiryCopy = Translations["customerEnquiryPage"];
 
 export function CustomerEnquiryTechnicalSections({
   page,

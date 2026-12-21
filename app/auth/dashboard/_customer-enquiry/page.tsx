@@ -1,10 +1,10 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { useLocale } from "@/lib/LocaleContext";
-import { FormDataNotice } from "@/app/components/forms/FormDataNotice";
+import { DashboardFormDataNotice } from "../DashboardFormDataNotice";
 import { isDuplicateSubmissionError, submitWebsiteForm } from "@/lib/websiteFormSubmission";
 import { useToast } from "@/app/components/ui/ToastContext";
+import { dashboardCopy } from "../dashboardCopy";
 import {
   CustomerEnquiryTextField as TextField,
 } from "./CustomerEnquiryFormFields";
@@ -14,9 +14,8 @@ import { CustomerEnquiryProjectSections } from "./CustomerEnquiryProjectSections
 import { CustomerEnquiryTechnicalSections } from "./CustomerEnquiryTechnicalSections";
 
 export default function CustomerEnquiryPage() {
-  const { t } = useLocale();
   const toast = useToast();
-  const page = t.customerEnquiryPage;
+  const page = dashboardCopy.customerEnquiryPage;
   const [isSubmitting, setIsSubmitting] = useState(false);
   const paymentMilestones = page.paymentMilestones;
 
@@ -51,9 +50,9 @@ export default function CustomerEnquiryPage() {
       );
       const referenceCode = await submitWebsiteForm("customer_enquiry", submissionData);
 
-      toast.success(`${page.feedback} ${t.formSubmission.referenceLabel}: ${referenceCode}`);
+      toast.success(`${page.feedback} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`);
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error);
+      toast.error(isDuplicateSubmissionError(error) ? dashboardCopy.formSubmission.duplicate : dashboardCopy.formSubmission.error);
     } finally {
       setIsSubmitting(false);
     }
@@ -177,14 +176,14 @@ export default function CustomerEnquiryPage() {
               disabled={isSubmitting}
               className="inline-flex min-h-12 items-center justify-center rounded-full bg-emerald-800 px-6 py-3 text-base font-bold text-white transition hover:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 disabled:cursor-wait disabled:opacity-70 tracking-normal"
             >
-              {isSubmitting ? t.formSubmission.saving : page.submit}
+              {isSubmitting ? dashboardCopy.formSubmission.saving : page.submit}
             </button>
           </div>
           <p className="text-right text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {page.requiredFieldsNote}
           </p>
-          <FormDataNotice />
-          {isSubmitting && <p className="text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{t.formSubmission.saving}</p>}
+          <DashboardFormDataNotice />
+          {isSubmitting && <p className="text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{dashboardCopy.formSubmission.saving}</p>}
         </form>
         <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <h2 className="mb-4 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold !tracking-tight leading-snug">

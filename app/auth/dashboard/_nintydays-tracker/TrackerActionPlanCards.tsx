@@ -1,12 +1,12 @@
-import type { Translations } from "@/lib/LocaleContext";
 import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
+import type { NinetyDayTrackerCopy } from "../dashboardCopy";
 
-type ActionPlanStage = Translations["ninetyDayTrackerPage"]["actionPlan"][number];
+type ActionPlanStage = NinetyDayTrackerCopy["actionPlan"][number];
 
 export function TrackerActionPlanCards({
   stages,
 }: {
-  stages: Translations["ninetyDayTrackerPage"]["actionPlan"];
+  stages: NinetyDayTrackerCopy["actionPlan"];
 }) {
   return (
     <div className="grid grid-cols-1 gap-5 xl:grid-cols-3">
@@ -40,13 +40,13 @@ export function TrackerActionPlanCards({
   );
 }
 
-type TrackerPhase = Translations["ninetyDayTrackerPage"]["phases"][number];
+type TrackerPhase = NinetyDayTrackerCopy["phases"][number];
 
 export function TrackerPhaseCards({
   phases,
   expectedResultLabel,
 }: {
-  phases: Translations["ninetyDayTrackerPage"]["phases"];
+  phases: NinetyDayTrackerCopy["phases"];
   expectedResultLabel: string;
 }) {
   return (
@@ -109,7 +109,7 @@ export function TrackerPhaseCards({
 export function TrackerWorkbookRows({
   rows,
 }: {
-  rows: Translations["ninetyDayTrackerPage"]["sheetRows"];
+  rows: NinetyDayTrackerCopy["sheetRows"];
 }) {
   return (
     <tbody className="divide-y divide-emerald-100">

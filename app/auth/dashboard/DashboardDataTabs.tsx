@@ -1,10 +1,11 @@
 'use client'
 
 import { useCallback, useContext, useEffect, useState, type FormEvent } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { useToast } from '@/app/components/ui/ToastContext'
-import { useLocale } from '@/lib/LocaleContext'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { DashboardSidebarContentContext } from './DashboardHeader'
+import { dashboardCopy } from './dashboardCopy'
 import { DashboardRecordsTable } from './DashboardRecordsTable'
 import { DashboardCollectionSidebar } from './DashboardCollectionSidebar'
 import { DashboardCollectionOverview } from './DashboardCollectionOverview'
@@ -27,11 +28,17 @@ import {
 
 export default function DashboardDataTabs() {
   const toast = useToast()
-  const { t } = useLocale()
+  const router = useRouter()
+  const searchParams = useSearchParams()
+  const requestedCollection = searchParams.get('collection') ?? ''
   const setDashboardSidebarContent = useContext(DashboardSidebarContentContext)
   const [collections, setCollections] = useState<string[]>([])
   const [collectionCounts, setCollectionCounts] = useState<Record<string, number>>({})
-  const [activeCollection, setActiveCollection] = useState('')
+  const [defaultCollection, setDefaultCollection] = useState('')
+  const activeCollection =
+    requestedCollection && collections.includes(requestedCollection)
+      ? requestedCollection
+      : defaultCollection
   const [role, setRole] = useState<DashboardRole>('monitor')
   const [formType, setFormType] = useState('all')
   const [page, setPage] = useState(1)
@@ -47,11 +54,13 @@ export default function DashboardDataTabs() {
   const [savingRecord, setSavingRecord] = useState(false)
 
   const chooseCollection = useCallback((collection: string) => {
-    setActiveCollection(collection)
     setPage(1)
     setFormType('all')
     setEditingId(null)
-  }, [])
+    router.replace(`/auth/dashboard?collection=${encodeURIComponent(collection)}`, {
+      scroll: false,
+    })
+  }, [router])
 
   useEffect(() => {
     if (!setDashboardSidebarContent) return
@@ -59,9 +68,12 @@ export default function DashboardDataTabs() {
   }, [setDashboardSidebarContent])
 
   useEffect(() => {
+    const workspaceCollections = collections.filter(
+      (collection) => collection !== COLLECTIONS.users,
+    )
     setDashboardSidebarContent?.(
       <DashboardCollectionSidebar
-        collections={collections}
+        collections={workspaceCollections}
         counts={collectionCounts}
         activeCollection={activeCollection}
         onChooseCollection={chooseCollection}
@@ -86,7 +98,7 @@ export default function DashboardDataTabs() {
         setCollections(result.collections)
         setCollectionCounts(result.counts)
         setRole(result.role)
-        setActiveCollection((current) => {
+        setDefaultCollection((current) => {
           if (current && result.collections.includes(current)) return current
           return result.collections.includes(COLLECTIONS.contactSubmissions)
             ? COLLECTIONS.contactSubmissions
@@ -310,16 +322,16 @@ export default function DashboardDataTabs() {
               column === 'payload'
                 ? isFormSubmissions
                   ? renderSubmissionDetails(row, {
-                      field: t.energySavingsReport.uploadBill,
-                      download: t.energySavingsReport.downloadUploadedBill,
-                      restricted: t.energySavingsReport.billDownloadRestricted,
+                    field: dashboardCopy.energySavingsReport.uploadBill,
+                    download: dashboardCopy.energySavingsReport.downloadUploadedBill,
+                    restricted: dashboardCopy.energySavingsReport.billDownloadRestricted,
                     }, role !== 'monitor')
                   : renderNumericValue(row[column])
                 : column === 'created_at' || column === 'updated_at' || column === 'reviewed_at'
                   ? renderNumericValue(formatSubmissionDate(row[column]))
                   : isFormSubmissions && column === 'form_type'
                     ? row[column] === 'energy_savings_report'
-                      ? t.energySavingsReport.dashboardFormType
+                    ? dashboardCopy.energySavingsReport.dashboardFormType
                       : formTypeOptions.find(([value]) => value === row[column])?.[1] ?? formatValue(row[column])
                     : renderNumericValue(row[column])
             }

@@ -5,7 +5,6 @@ import {
   formatCollectionName,
   getCollectionIcon,
 } from "./DashboardDataUtils";
-import { COLLECTIONS } from "@/lib/auth/collections";
 
 export function DashboardCollectionSidebar({
   collections,
@@ -19,29 +18,28 @@ export function DashboardCollectionSidebar({
   onChooseCollection: (collection: string) => void;
 }) {
   return (
-    <section aria-label="Workspace collections" className="w-full min-w-0 rounded-xl border border-slate-200 bg-white p-2">
-      <p className="px-2 uppercase text-slate-700 text-xs font-semibold tracking-wide leading-5">Workspace</p>
-      <nav className="mt-3 flex gap-2 overflow-x-auto pb-1 md:flex-col md:overflow-visible" aria-label="Database collections">
+    <section aria-label="Workspace collections" className="w-full min-w-0">
+      <p className="px-2 pb-1 pt-2 uppercase text-white/75 text-[11px] font-semibold tracking-[0.14em] leading-5">Workspace</p>
+      <nav className="flex gap-2 overflow-x-auto pb-1 md:flex-col md:overflow-visible" aria-label="Database collections">
         {collections.map((collection) => {
           const Icon: LucideIcon = getCollectionIcon(collection);
-          const activeClasses = collection === COLLECTIONS.customerReviews
-            ? "border-violet-200 bg-violet-50 text-violet-900"
-            : "border-emerald-200 bg-emerald-50 text-emerald-900";
           return (
             <button
               key={collection}
               type="button"
               aria-pressed={activeCollection === collection}
               onClick={() => onChooseCollection(collection)}
-              className={`flex min-h-11 min-w-fit items-center rounded-lg border px-3 text-left text-sm font-bold capitalize transition md:w-full md:min-w-0 ${
+              className={`flex min-h-11 min-w-fit items-center rounded-xl border-l-[3px] px-2.5 py-2 text-left text-sm font-medium capitalize tracking-normal transition md:w-full md:min-w-0 ${
                 activeCollection === collection
-                  ? activeClasses
-                  : "border-transparent text-slate-700 hover:bg-slate-50 hover:text-slate-950"
-              } tracking-normal`}
+                  ? "border-emerald-300 bg-white font-semibold text-slate-900 shadow-sm"
+                  : "border-transparent text-white/80 hover:bg-white/10 hover:text-white"
+              }`}
             >
-              <Icon className="mr-2 h-4 w-4 shrink-0" aria-hidden="true" />
+              <Icon className={`mr-2 h-4 w-4 shrink-0 ${
+                activeCollection === collection ? "text-emerald-800" : "text-white/70"
+              }`} aria-hidden="true" />
               <span>{formatCollectionName(collection)}</span>
-              <span className="ml-auto flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-emerald-100 bg-emerald-50 text-[11px] font-bold tabular-nums text-emerald-800">
+              <span className="ml-auto flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/10 text-[11px] font-bold tabular-nums text-white">
                 {counts[collection] ?? 0}
               </span>
             </button>
