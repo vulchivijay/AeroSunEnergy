@@ -129,6 +129,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             alt="AeroSun Energy office"
             width={1671}
             height={941}
+            loading="eager"
             sizes="(min-width: 640px) 100vw, 180vw"
             className="pointer-events-none absolute bottom-0 left-[-75%] z-0 h-auto w-[180%] max-w-none sm:left-0 sm:w-full"
           />
