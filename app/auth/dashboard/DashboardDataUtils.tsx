@@ -202,9 +202,14 @@ export function editableJson(row: DashboardRow): string {
 export async function getApiError(response: Response): Promise<string> {
   try {
     const body: unknown = await response.json();
-    if (isRecord(body) && typeof body.error === "string") return body.error.replace(/_/g, " ");
+    if (isRecord(body) && typeof body.message === "string") return body.message;
+    if (isRecord(body) && typeof body.error === "string") return body.error;
   } catch {
-    return `Request failed (${response.status}).`;
+    return response.statusText
+      ? `${response.status} ${response.statusText}`
+      : `Request failed (${response.status}).`;
   }
-  return `Request failed (${response.status}).`;
+  return response.statusText
+    ? `${response.status} ${response.statusText}`
+    : `Request failed (${response.status}).`;
 }

@@ -216,7 +216,7 @@ export default function DashboardHeader({
         <div className={`min-h-0 md:flex-1 md:overflow-y-auto md:overscroll-contain ${
           sidebarCollapsed ? 'px-2 md:px-1' : 'px-3 md:px-4'
         }`}>
-          <nav className="flex gap-2 overflow-x-auto py-3 md:block md:space-y-2 md:overflow-visible md:py-4" aria-label="Dashboard pages">
+          <nav className="flex gap-2 overflow-x-auto py-3 md:block md:space-y-2 md:overflow-visible md:pb-0 md:pt-4" aria-label="Dashboard pages">
             {visibleDashboardGroups.map((group) => {
               const links = group.links
               if (!links.length) return null
@@ -255,15 +255,6 @@ export default function DashboardHeader({
                             {item.label}
                           </span>
                         </Link>
-                        {item.href === '/auth/dashboard' &&
-                          pathname === item.href &&
-                          !activeItem.collection &&
-                          sidebarContent &&
-                          !sidebarCollapsed && (
-                            <div className="mt-2 px-2">
-                              {sidebarContent}
-                            </div>
-                          )}
                       </div>
                     )
                   })}
@@ -271,6 +262,11 @@ export default function DashboardHeader({
               )
             })}
           </nav>
+          {pathname === '/auth/dashboard' && sidebarContent && !sidebarCollapsed && (
+            <div className="mt-2 px-2 pb-4">
+              {sidebarContent}
+            </div>
+          )}
         </div>
         <div className={`mt-3 shrink-0 border-t border-white/15 py-3 ${
           sidebarCollapsed ? 'px-2 md:px-1' : 'px-3 md:px-4'}`}>
@@ -302,7 +298,7 @@ export default function DashboardHeader({
         </div>
       </aside>
       <div className="min-w-0 flex-1 md:flex md:h-full md:min-h-0 md:flex-col md:overflow-hidden">
-        <header className="sticky top-0 z-40 h-20 shrink-0 border-b border-white/15 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] text-white shadow-sm">
+        <header className="sticky top-0 z-40 h-20 shrink-0 border-b border-white/15 bg-[linear-gradient(90deg, rgb(32, 43, 86), rgb(44, 46, 100), rgb(58, 35, 92))] text-white shadow-sm">
           <div className="flex h-full min-w-0 items-center justify-between gap-3 px-4 sm:px-6">
             <h1 className="hidden min-w-0 items-center gap-2 truncate text-base font-semibold tracking-normal text-white sm:flex">
               <ActiveIcon className="h-5 w-5 shrink-0 text-amber-300" aria-hidden="true" />

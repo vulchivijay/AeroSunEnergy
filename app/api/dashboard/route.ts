@@ -216,7 +216,19 @@ async function getDashboard(request: Request): Promise<Response> {
       }
 
       const [firstCollection, ...otherCollections] = overviewSubmissionCollections
-      const projection = { _id: 0, created_at: 1, status: 1, form_type: 1 }
+      const projection = {
+        _id: 0,
+        created_at: {
+          $convert: {
+            input: '$created_at',
+            to: 'date',
+            onError: null,
+            onNull: null,
+          },
+        },
+        status: 1,
+        form_type: 1,
+      }
       const pipeline: Document[] = [
         { $project: projection },
         { $set: { collection: { $literal: firstCollection } } },
@@ -349,8 +361,12 @@ async function getDashboard(request: Request): Promise<Response> {
       rows: documents.map(dashboardRow),
     }, 200)
   } catch (error) {
-    console.error('Dashboard data query failed.', { code: getErrorCode(error) })
-    return jsonResponse({ error: 'service_unavailable' }, 503)
+    const code = getErrorCode(error)
+    console.error('Dashboard data query failed.', { code })
+    return jsonResponse({
+      error: 'service_unavailable',
+      message: `Dashboard data query failed (${code}).`,
+    }, 503)
   }
 }
 

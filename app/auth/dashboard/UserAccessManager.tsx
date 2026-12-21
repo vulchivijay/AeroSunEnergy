@@ -2,25 +2,13 @@
 
 import { useState } from "react";
 import { useToast } from "@/app/components/ui/ToastContext";
+import { getApiError } from "./DashboardDataUtils";
 
 type DashboardRole = "admin" | "operator" | "monitor";
 type DashboardRow = Record<string, unknown> & { id?: string };
 
 function isDashboardRole(value: unknown): value is DashboardRole {
   return value === "admin" || value === "operator" || value === "monitor";
-}
-
-async function getApiError(response: Response): Promise<string> {
-  try {
-    const body: unknown = await response.json();
-    if (typeof body === "object" && body !== null && !Array.isArray(body) &&
-      "error" in body && typeof body.error === "string") {
-      return body.error.replace(/_/g, " ");
-    }
-  } catch {
-    return `Request failed (${response.status}).`;
-  }
-  return `Request failed (${response.status}).`;
 }
 
 type UserAccessManagerProps = {

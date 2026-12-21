@@ -95,17 +95,19 @@ export default function DashboardDataTabs() {
           cache: 'no-store',
           signal: controller.signal,
         })
+        if (!response.ok) throw new Error(await getApiError(response))
         const result: unknown = await response.json()
-        if (!response.ok || !isCollectionsResponse(result)) {
-          throw new Error('Collections could not be loaded.')
-        }
+        if (!isCollectionsResponse(result)) throw new Error('The collections response was invalid.')
         setCollections(result.collections)
         setCollectionCounts(result.counts)
         setRole(result.role)
+        setError('')
       } catch (loadError) {
         if (loadError instanceof Error && loadError.name === 'AbortError') return
-        setError('Collections could not be loaded. Please try again.')
-        toast.error('Collections could not be loaded. Please try again.')
+        const message =
+          loadError instanceof Error ? loadError.message : 'Collections could not be loaded.'
+        setError(message)
+        toast.error(message)
       } finally {
         if (!controller.signal.aborted) setLoadingCollections(false)
       }
@@ -135,17 +137,18 @@ export default function DashboardDataTabs() {
           cache: 'no-store',
           signal: controller.signal,
         })
+        if (!response.ok) throw new Error(await getApiError(response))
         const result: unknown = await response.json()
-        if (!response.ok || !isDashboardResponse(result)) {
-          throw new Error('Dashboard records could not be loaded.')
-        }
+        if (!isDashboardResponse(result)) throw new Error('The records response was invalid.')
         setData(result)
         setRole(result.role)
       } catch (loadError) {
         if (loadError instanceof Error && loadError.name === 'AbortError') return
         setData(null)
-        setError('Records could not be loaded. Please try again.')
-        toast.error('Records could not be loaded. Please try again.')
+        const message =
+          loadError instanceof Error ? loadError.message : 'Records could not be loaded.'
+        setError(message)
+        toast.error(message)
       } finally {
         if (!controller.signal.aborted) setLoading(false)
       }

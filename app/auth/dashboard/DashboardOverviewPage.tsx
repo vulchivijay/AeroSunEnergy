@@ -259,7 +259,7 @@ export default function DashboardOverviewPage({
           projectsResponse.json(),
         ]);
         if (!isDashboardOverview(overviewData) || !isProjectsResponse(projectsData)) {
-          throw new Error("Overview data could not be loaded.");
+          throw new Error("The overview response was invalid.");
         }
         setOverview(overviewData);
         setProjects(projectsData.projects);

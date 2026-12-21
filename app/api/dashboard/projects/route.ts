@@ -115,8 +115,12 @@ async function getProjects(request: Request): Promise<Response> {
 
     return jsonResponse({ projects: [...projects, ...customProjects], role: access.role });
   } catch (error) {
-    console.error("Dashboard projects query failed.", { code: getErrorCode(error) });
-    return jsonResponse({ error: "service_unavailable" }, 503);
+    const code = getErrorCode(error);
+    console.error("Dashboard projects query failed.", { code });
+    return jsonResponse({
+      error: "service_unavailable",
+      message: `Dashboard projects query failed (${code}).`,
+    }, 503);
   }
 }
 
