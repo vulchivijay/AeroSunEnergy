@@ -12436,6 +12436,7 @@
         "capacity": "Installed capacity",
         "systemType": "System configuration",
         "estimatedCompletion": "Estimated completion",
+        "projectDuration": "மொத்த திட்ட காலம்",
         "actualCompletion": "Completed on",
         "notYetCompleted": "Not completed yet",
         "notScheduled": "Not scheduled",
@@ -12478,8 +12479,8 @@
         ],
         "date": "Date",
         "stageDuration": "Stage duration",
-        "day": "day",
-        "days": "days",
+        "day": "நாள்",
+        "days": "நாட்கள்",
         "stageStatus": {
           "completed": "Completed",
           "inProgress": "In progress",

@@ -12440,6 +12440,7 @@
         "capacity": "Installed capacity",
         "systemType": "System configuration",
         "estimatedCompletion": "Estimated completion",
+        "projectDuration": "ప్రాజెక్ట్ మొత్తం వ్యవధి",
         "actualCompletion": "Completed on",
         "notYetCompleted": "Not completed yet",
         "notScheduled": "Not scheduled",
@@ -12482,8 +12483,8 @@
         ],
         "date": "Date",
         "stageDuration": "Stage duration",
-        "day": "day",
-        "days": "days",
+        "day": "రోజు",
+        "days": "రోజులు",
         "stageStatus": {
           "completed": "Completed",
           "inProgress": "In progress",

@@ -179,6 +179,16 @@ export default async function ProjectCategoryPage({
   const details = project.installationDetails;
   const detailLabels = labels.installationDetails;
   const galleryMedia = await getProjectMedia(details);
+  const totalDurationDays = details.timeline.reduce((total, stage) => {
+    if (stage.status === "notApplicable") return total;
+
+    const duration = Number(stage.duration);
+    if (!Number.isSafeInteger(duration) || duration < 0) {
+      throw new Error(`Invalid project stage duration for slug: ${slug}`);
+    }
+
+    return total + duration;
+  }, 0);
   const heroImage = galleryMedia.find((media): media is ProjectImage => media.kind === "image");
   const localizedStatus = Object.entries(statusMeta).find(
     ([statusKey]) => statusKey === project.statusKey,
@@ -239,6 +249,14 @@ export default async function ProjectCategoryPage({
                 <p className="mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
                   {project.description}
                 </p>
+                <div className="mt-6 inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3 text-sm text-slate-100">
+                  <Clock3 className="h-5 w-5 shrink-0 text-amber-200" aria-hidden="true" />
+                  <span>{detailLabels.projectDuration}</span>
+                  <span className="font-bold text-white">
+                    {totalDurationDays}{" "}
+                    {totalDurationDays === 1 ? detailLabels.day : detailLabels.days}
+                  </span>
+                </div>
               </div>
             </section>
 

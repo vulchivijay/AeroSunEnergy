@@ -12450,6 +12450,7 @@
         "capacity": "Installed capacity",
         "systemType": "System configuration",
         "estimatedCompletion": "Estimated completion",
+        "projectDuration": "Total project duration",
         "actualCompletion": "Completed on",
         "notYetCompleted": "Not completed yet",
         "notScheduled": "Not scheduled",

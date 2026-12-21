@@ -12436,6 +12436,7 @@
         "capacity": "Installed capacity",
         "systemType": "System configuration",
         "estimatedCompletion": "Estimated completion",
+        "projectDuration": "പ്രോജക്റ്റിന്റെ ആകെ ദൈർഘ്യം",
         "actualCompletion": "Completed on",
         "notYetCompleted": "Not completed yet",
         "notScheduled": "Not scheduled",
@@ -12478,8 +12479,8 @@
         ],
         "date": "Date",
         "stageDuration": "Stage duration",
-        "day": "day",
-        "days": "days",
+        "day": "ദിവസം",
+        "days": "ദിവസങ്ങൾ",
         "stageStatus": {
           "completed": "Completed",
           "inProgress": "In progress",
