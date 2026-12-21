@@ -2,8 +2,12 @@ import { ObjectId, type Document } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
-import { getSessionToken, getSessionUser } from '@/lib/auth/session'
-import { isLocalDashboardReadOnlyPreview } from '@/lib/auth/localDashboardPreview'
+import {
+  getDashboardAccess,
+  isDashboardAccessResponse,
+  rejectLocalPreviewWrite,
+  type DashboardRole,
+} from '@/lib/auth/dashboardAccess'
 
 export const runtime = 'nodejs'
 
@@ -27,10 +31,9 @@ const internalCollections = new Set<string>([
   COLLECTIONS.submissionIdentities,
   COLLECTIONS.submissionIdentityKeys,
   COLLECTIONS.mail,
+  COLLECTIONS.projects,
 ])
 
-type DashboardRole = 'admin' | 'operator' | 'monitor'
-type DashboardAccess = { role: DashboardRole; userId: string } | { response: Response }
 type ParsedBody = { value: Record<string, unknown> } | { response: Response }
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -51,37 +54,6 @@ function getErrorCode(error: unknown): string {
     if (code) return code
   }
   return 'UNKNOWN'
-}
-
-async function getDashboardAccess(localReadOnlyRequest?: Request): Promise<DashboardAccess> {
-  if (
-    localReadOnlyRequest &&
-    isLocalDashboardReadOnlyPreview(localReadOnlyRequest.headers.get('host'))
-  ) {
-    return { role: 'monitor', userId: 'local-readonly' }
-  }
-
-  const token = await getSessionToken()
-  if (!token) return { response: jsonResponse({ error: 'unauthorized' }, 401) }
-
-  try {
-    const user = await getSessionUser(token)
-    if (!user) return { response: jsonResponse({ error: 'unauthorized' }, 401) }
-    return { role: user.role, userId: user.id }
-  } catch (error) {
-    console.error('Dashboard API authentication check failed.', getErrorCode(error))
-    return { response: jsonResponse({ error: 'service_unavailable' }, 503) }
-  }
-}
-
-function rejectLocalPreviewWrite(request: Request): Response | null {
-  return isLocalDashboardReadOnlyPreview(request.headers.get('host'))
-    ? jsonResponse({ error: 'read_only' }, 403)
-    : null
-}
-
-function isResponse(value: DashboardAccess): value is { response: Response } {
-  return 'response' in value
 }
 
 function sanitizeValue(value: unknown): unknown {
@@ -197,7 +169,7 @@ async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof g
 
 async function getDashboard(request: Request): Promise<Response> {
   const access = await getDashboardAccess(request)
-  if (isResponse(access)) return access.response
+  if (isDashboardAccessResponse(access)) return access.response
 
   try {
     const database = await getDatabase()
@@ -273,7 +245,7 @@ async function createDashboardRecord(request: Request): Promise<Response> {
   if (localReadOnlyResponse) return localReadOnlyResponse
 
   const access = await getDashboardAccess()
-  if (isResponse(access)) return access.response
+  if (isDashboardAccessResponse(access)) return access.response
 
   const parsed = await readJsonBody(request)
   if ('response' in parsed) return parsed.response
@@ -311,7 +283,7 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
   if (localReadOnlyResponse) return localReadOnlyResponse
 
   const access = await getDashboardAccess()
-  if (isResponse(access)) return access.response
+  if (isDashboardAccessResponse(access)) return access.response
 
   const parsed = await readJsonBody(request)
   if ('response' in parsed) return parsed.response
@@ -436,7 +408,7 @@ async function deleteDashboardRecord(request: Request): Promise<Response> {
   if (localReadOnlyResponse) return localReadOnlyResponse
 
   const access = await getDashboardAccess()
-  if (isResponse(access)) return access.response
+  if (isDashboardAccessResponse(access)) return access.response
 
   const searchParams = new URL(request.url).searchParams
   const collectionName = searchParams.get('collection')

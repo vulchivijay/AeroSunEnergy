@@ -83,6 +83,7 @@ async function connectDatabase(): Promise<Db> {
       database.collection(COLLECTIONS.energySavingsReportSubmissions).createIndex({ reference_code: 1 }, { unique: true, name: 'uq_energy_savings_report_submissions_reference_code' }),
       database.collection(COLLECTIONS.energySavingsReportSubmissions).createIndex({ status: 1, created_at: -1 }, { name: 'ix_energy_savings_report_submissions_status_created' }),
       database.collection(COLLECTIONS.customerReviews).createIndex({ status: 1, reviewed_at: -1, created_at: -1 }, { name: 'ix_customer_reviews_status_reviewed_created' }),
+      database.collection(COLLECTIONS.projects).createIndex({ slug: 1 }, { unique: true, name: 'uq_projects_slug' }),
     ])
     return database
   } catch (error) {

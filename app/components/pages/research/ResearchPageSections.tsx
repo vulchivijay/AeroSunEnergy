@@ -17,7 +17,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
             {research.innovationEyebrow}
           </p>
           <h1 className="mt-6 max-w-4xl text-white text-4xl sm:text-5xl lg:text-6xl font-bold !tracking-tight leading-tight">
-            {t.navbar.dashboardPages.researchDevelopment}
+            {t.navbar.researchDevelopment}
           </h1>
           <h2 className="mt-4 max-w-3xl text-violet-200 text-xl sm:text-2xl font-semibold !tracking-tight leading-snug">
             {research.technologyDevelopmentTitle}

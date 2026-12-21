@@ -47,7 +47,7 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
         <div
           className="max-w-[16rem] whitespace-normal break-keep text-xs sm:text-sm font-normal tracking-normal leading-5 line-clamp-2 text-white"
         >
-          ---- {t.navbar.brandTagline} ----
+          - {t.navbar.brandTagline} -
         </div>
       </div>
     </Link>

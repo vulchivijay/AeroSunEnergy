@@ -33,7 +33,7 @@ export function AboutSubpagesNavigation({
     {
       key: 'researchDevelopment',
       href: '/about/research',
-      title: t.navbar.dashboardPages.researchDevelopment,
+      title: t.navbar.researchDevelopment,
       description: section.researchDescription,
     },
   ]
