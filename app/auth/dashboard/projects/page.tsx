@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useState, type FormEvent } from "react";
-import { Pencil, Save, X } from "lucide-react";
+import { Pencil, Plus, Save, X } from "lucide-react";
 import { useToast } from "@/app/components/ui/ToastContext";
 import {
   getApiError,
@@ -11,7 +11,9 @@ import {
 import {
   getProjectTemplate,
   getProjectTemplates,
+  createProjectDraft,
   isProjectCategory,
+  isNewProjectCategory,
   isProjectStatus,
   projectStatuses,
   type ProjectCategory,
@@ -27,26 +29,31 @@ function isDashboardRole(value: unknown): value is DashboardRole {
   return value === "admin" || value === "operator" || value === "monitor";
 }
 
+function isDashboardProject(value: unknown): value is ProjectCategory {
+  if (!isRecord(value) || typeof value.slug !== "string") return false;
+  const template = getProjectTemplate(value.slug);
+  return template
+    ? isProjectCategory(value, template)
+    : isNewProjectCategory(value);
+}
+
 function isProjectsResponse(value: unknown): value is ProjectsResponse {
   if (
     !isRecord(value) ||
     !Array.isArray(value.projects) ||
-    value.projects.length !== getProjectTemplates().length ||
+    value.projects.length < getProjectTemplates().length ||
     !isDashboardRole(value.role)
   ) {
     return false;
   }
 
   const slugs = new Set<string>();
-  return value.projects.every((project) => {
-    if (!isRecord(project) || typeof project.slug !== "string") return false;
-    const template = getProjectTemplate(project.slug);
-    if (!template || slugs.has(project.slug) || !isProjectCategory(project, template)) {
-      return false;
-    }
+  const validProjects = value.projects.every((project) => {
+    if (!isDashboardProject(project) || slugs.has(project.slug)) return false;
     slugs.add(project.slug);
     return true;
   });
+  return validProjects && getProjectTemplates().every((project) => slugs.has(project.slug));
 }
 
 function statusStyle(status: ProjectStatus): string {
@@ -72,6 +79,7 @@ export default function DashboardProjectsPage() {
   const [editingSlug, setEditingSlug] = useState<string | null>(null);
   const [editJson, setEditJson] = useState("");
   const [editingStatus, setEditingStatus] = useState<ProjectStatus>("Draft");
+  const [isCreating, setIsCreating] = useState(false);
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
@@ -113,9 +121,36 @@ export default function DashboardProjectsPage() {
       toast.error("This project has an unsupported status.");
       return;
     }
+    setIsCreating(false);
     setEditingSlug(project.slug);
     setEditJson(JSON.stringify(project, null, 2));
     setEditingStatus(project.statusKey);
+  }
+
+  function startCreating() {
+    const baseSlug = `new-project-${Date.now()}`;
+    let slug = baseSlug;
+    let suffix = 2;
+    while (projects.some((project) => project.slug === slug)) {
+      slug = `${baseSlug}-${suffix}`;
+      suffix += 1;
+    }
+
+    const project = createProjectDraft(slug);
+    setProjects((current) => [...current, project]);
+    setEditingSlug(slug);
+    setEditJson(JSON.stringify(project, null, 2));
+    setEditingStatus("Draft");
+    setIsCreating(true);
+  }
+
+  function cancelEditing() {
+    if (isCreating && editingSlug) {
+      setProjects((current) => current.filter((project) => project.slug !== editingSlug));
+    }
+    setEditingSlug(null);
+    setEditJson("");
+    setIsCreating(false);
   }
 
   async function saveProject(event: FormEvent<HTMLFormElement>) {
@@ -134,18 +169,12 @@ export default function DashboardProjectsPage() {
       return;
     }
 
-    const template = getProjectTemplate(editingSlug);
-    if (!template) {
-      toast.error("The selected project could not be found.");
-      return;
-    }
-
     const project = {
       ...parsed,
       status: editingStatus,
       statusKey: editingStatus,
     };
-    if (!isProjectCategory(project, template)) {
+    if (!isDashboardProject(project)) {
       toast.error("Check the project fields and date formats, then try again.");
       return;
     }
@@ -153,7 +182,7 @@ export default function DashboardProjectsPage() {
     setSaving(true);
     try {
       const response = await fetch("/api/dashboard/projects", {
-        method: "PATCH",
+        method: isCreating ? "POST" : "PATCH",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ project }),
       });
@@ -164,7 +193,7 @@ export default function DashboardProjectsPage() {
         throw new Error("The updated project response was invalid.");
       }
       const updatedProject = result.project;
-      if (!isProjectCategory(updatedProject, template)) {
+      if (!isDashboardProject(updatedProject)) {
         throw new Error("The updated project response was invalid.");
       }
 
@@ -173,7 +202,8 @@ export default function DashboardProjectsPage() {
       );
       setEditingSlug(null);
       setEditJson("");
-      toast.success("Project saved.");
+      setIsCreating(false);
+      toast.success(isCreating ? "Project added." : "Project saved.");
     } catch (saveError) {
       toast.error(
         saveError instanceof Error ? saveError.message : "The project could not be saved.",
@@ -200,11 +230,24 @@ export default function DashboardProjectsPage() {
               Review project status and details. Open a project’s details to view all page data.
             </p>
           </div>
-          {loading && (
-            <p className="text-sm font-medium text-slate-500" role="status">
-              Loading projects…
-            </p>
-          )}
+          <div className="flex flex-wrap items-center gap-3">
+            {loading && (
+              <p className="text-sm font-medium text-slate-500" role="status">
+                Loading projects…
+              </p>
+            )}
+            {canEdit && (
+              <button
+                type="button"
+                onClick={startCreating}
+                disabled={saving || editingSlug !== null}
+                className="inline-flex min-h-10 items-center gap-2 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white transition hover:bg-emerald-900 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                <Plus className="h-4 w-4" aria-hidden="true" />
+                Add project
+              </button>
+            )}
+          </div>
         </header>
 
         {error ? (
@@ -281,7 +324,8 @@ export default function DashboardProjectsPage() {
                           {canEdit && (
                             <button
                               type="button"
-                              onClick={() => isEditing ? setEditingSlug(null) : startEditing(project)}
+                              onClick={() => isEditing ? cancelEditing() : startEditing(project)}
+                              disabled={saving || (editingSlug !== null && !isEditing)}
                               aria-label={`${isEditing ? "Cancel editing" : "Edit"} ${project.title}`}
                               className="inline-flex min-h-9 items-center gap-2 rounded-full border border-emerald-200 px-3 text-xs font-bold text-emerald-900 transition hover:bg-emerald-50"
                             >
@@ -321,6 +365,11 @@ export default function DashboardProjectsPage() {
                               </div>
                               <label className="grid gap-2 text-sm font-semibold text-slate-800">
                                 Full project data (JSON)
+                                {isCreating && (
+                                  <span className="font-normal text-slate-600">
+                                    Complete the project details and dates before saving. New dashboard projects use a unique lowercase slug.
+                                  </span>
+                                )}
                                 <textarea
                                   value={editJson}
                                   onChange={(event) => setEditJson(event.target.value)}
@@ -342,7 +391,7 @@ export default function DashboardProjectsPage() {
                                 <button
                                   type="button"
                                   disabled={saving}
-                                  onClick={() => setEditingSlug(null)}
+                                  onClick={cancelEditing}
                                   className="min-h-10 rounded-full border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-60"
                                 >
                                   Cancel

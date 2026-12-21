@@ -34,7 +34,8 @@ function isJsonValue(value: unknown): boolean {
   return isRecord(value) && Object.values(value).every(isJsonValue);
 }
 
-function matchesProjectShape(value: unknown, template: unknown): boolean {
+function matchesProjectShape(value: unknown, template: unknown, fieldName = ""): boolean {
+  if (value === null && /date$/i.test(fieldName)) return true;
   if (template === null) {
     return value === null || typeof value === "string" || typeof value === "number";
   }
@@ -42,7 +43,7 @@ function matchesProjectShape(value: unknown, template: unknown): boolean {
     if (!Array.isArray(value)) return false;
     return template.length === 0
       ? value.every(isJsonValue)
-      : value.every((item) => matchesProjectShape(item, template[0]));
+      : value.every((item) => matchesProjectShape(item, template[0], fieldName));
   }
   if (isRecord(template)) {
     if (!isRecord(value)) return false;
@@ -51,7 +52,7 @@ function matchesProjectShape(value: unknown, template: unknown): boolean {
     return (
       templateKeys.length === valueKeys.length &&
       templateKeys.every(
-        (key) => key in value && matchesProjectShape(value[key], template[key]),
+        (key) => key in value && matchesProjectShape(value[key], template[key], key),
       )
     );
   }
@@ -102,16 +103,103 @@ export function isProjectCategory(
   template: ProjectCategory,
 ): value is ProjectCategory {
   return (
-    matchesProjectShape(value, template) &&
+    isProjectCategoryData(value, template) &&
     isRecord(value) &&
     value.slug === template.slug &&
-    isProjectStatus(value.statusKey) &&
-    value.status === value.statusKey &&
-    hasValidDates(value) &&
-    hasValidTimeline(value, template) &&
     isRecord(value.installationDetails) &&
     value.installationDetails.projectNumber === template.installationDetails.projectNumber
   );
+}
+
+export function isProjectCategoryData(
+  value: unknown,
+  template: ProjectCategory,
+): value is ProjectCategory {
+  return (
+    matchesProjectShape(value, template) &&
+    isRecord(value) &&
+    isProjectStatus(value.statusKey) &&
+    value.status === value.statusKey &&
+    hasValidDates(value) &&
+    hasValidTimeline(value, template)
+  );
+}
+
+export function isNewProjectCategory(value: unknown): value is ProjectCategory {
+  const template = getProjectTemplates().find(
+    (project) => project.installationDetails.projectNumber === null,
+  );
+  return (
+    !!template &&
+    isProjectCategoryData(value, template) &&
+    isRecord(value) &&
+    typeof value.slug === "string" &&
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.slug) &&
+    value.slug.length <= 80 &&
+    isRecord(value.installationDetails) &&
+    value.installationDetails.projectNumber === null
+  );
+}
+
+export function createProjectDraft(slug: string): ProjectCategory {
+  const template = getProjectTemplates().find(
+    (project) => project.installationDetails.projectNumber === null,
+  );
+  if (!template) throw new Error("No project template is available.");
+
+  const project = structuredClone(template);
+  const today = new Date().toISOString().slice(0, 10);
+  project.title = "New Project";
+  project.slug = slug;
+  project.status = "Draft";
+  project.statusKey = "Draft";
+  project.description = "";
+  project.outcomes = [];
+
+  const details = project.installationDetails;
+  details.projectNumber = null;
+  details.projectName = "New Project";
+  details.location = "";
+  details.systemCapacity = "";
+  details.systemType = "";
+  details.marketPrice = "";
+  details.finalPrice = "";
+  details.estimatedCompletionDate = today;
+  details.actualCompletionDate = null;
+  details.subsidy = {
+    applied: false,
+    amount: "",
+    registeredDate: null,
+  };
+  details.finance = {
+    applied: false,
+    lender: "",
+    loanAmount: "",
+    interestRate: "",
+    tenure: "",
+    monthlyEmi: "",
+    initialCreditDate: today,
+    initialCreditAmount: "",
+  };
+  details.materials = [];
+  details.photos = [];
+  details.timeline = details.timeline.map(() => ({
+    date: null,
+    duration: "0",
+    status: "notApplicable",
+  }));
+  project.seo = {
+    ...project.seo,
+    title: "",
+    description: "",
+    keywords: [],
+    canonical: `/projects/${slug}`,
+    openGraphTitle: "",
+    openGraphImage: "",
+    robots: { index: false, follow: false },
+  };
+
+  return project;
 }
 
 export function getProjectTemplate(slug: string): ProjectCategory | undefined {

@@ -69,6 +69,7 @@ export default function DashboardHeader({
     )
     .find((item) => item !== undefined) ?? overviewItem
   const pageTitle = activeItem.label
+  const ActiveIcon = activeItem.icon
   const displayName = user.name || user.email
   const displayNameCharacters = Array.from(displayName)
   const headerDisplayName =
@@ -238,22 +239,23 @@ export default function DashboardHeader({
         </div>
       </aside>
       <div className="min-w-0 flex-1">
-        <header className="sticky top-0 z-40 h-16 border-b border-slate-200 bg-white">
+        <header className="sticky top-0 z-40 h-16 border-b border-white/15 bg-[linear-gradient(135deg,rgba(6,17,39,0.96),rgba(20,33,90,0.92),rgba(56,28,87,0.98))] text-white shadow-sm">
           <div className="flex h-full min-w-0 items-center justify-between gap-3 px-4 sm:px-6">
-            <h1 className="hidden truncate text-base font-semibold tracking-normal text-slate-900 sm:block">
+            <h1 className="hidden min-w-0 items-center gap-2 truncate text-base font-semibold tracking-normal text-white sm:flex">
+              <ActiveIcon className="h-5 w-5 shrink-0 text-amber-300" aria-hidden="true" />
               {pageTitle}
             </h1>
             <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3">
               <div className="hidden min-w-0 text-right sm:block">
                 <p
                   title={displayName}
-                  className="max-w-[min(60ch,40vw)] truncate whitespace-nowrap text-sm font-medium tracking-normal text-slate-800"
+                  className="max-w-[min(60ch,40vw)] truncate whitespace-nowrap text-sm font-medium tracking-normal text-white/90"
                 >
                   {headerDisplayName}
                 </p>
               </div>
               <span
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-xs font-semibold tracking-normal text-slate-700 ring-1 ring-slate-200"
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/15 text-xs font-semibold tracking-normal text-white ring-1 ring-white/30"
                 aria-label={`Signed in as ${displayName}`}
               >
                 {initials || 'U'}
