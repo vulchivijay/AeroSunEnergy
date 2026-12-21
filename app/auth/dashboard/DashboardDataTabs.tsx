@@ -64,11 +64,10 @@ export default function DashboardDataTabs() {
         collections={collections}
         counts={collectionCounts}
         activeCollection={activeCollection}
-        role={role}
         onChooseCollection={chooseCollection}
       />,
     )
-  }, [activeCollection, chooseCollection, collectionCounts, collections, role, setDashboardSidebarContent])
+  }, [activeCollection, chooseCollection, collectionCounts, collections, setDashboardSidebarContent])
 
   useEffect(() => {
     const controller = new AbortController()
