@@ -9,6 +9,7 @@ import { dashboardCopy } from './dashboardCopy'
 import { DashboardRecordsTable } from './DashboardRecordsTable'
 import { DashboardCollectionSidebar } from './DashboardCollectionSidebar'
 import { DashboardCollectionOverview } from './DashboardCollectionOverview'
+import DashboardOverviewPage from './DashboardOverviewPage'
 import {
   editableJson,
   formatCollectionName,
@@ -34,11 +35,10 @@ export default function DashboardDataTabs() {
   const setDashboardSidebarContent = useContext(DashboardSidebarContentContext)
   const [collections, setCollections] = useState<string[]>([])
   const [collectionCounts, setCollectionCounts] = useState<Record<string, number>>({})
-  const [defaultCollection, setDefaultCollection] = useState('')
   const activeCollection =
     requestedCollection && collections.includes(requestedCollection)
       ? requestedCollection
-      : defaultCollection
+      : ''
   const [role, setRole] = useState<DashboardRole>('monitor')
   const [formType, setFormType] = useState('all')
   const [page, setPage] = useState(1)
@@ -69,7 +69,11 @@ export default function DashboardDataTabs() {
 
   useEffect(() => {
     const visibleCollections = collections.filter(
-      (collection) => collection !== COLLECTIONS.users,
+      (collection) =>
+        collection !== COLLECTIONS.users &&
+        collection !== COLLECTIONS.contactSubmissions &&
+        collection !== COLLECTIONS.customerReviews &&
+        collection !== COLLECTIONS.newsletterSubmissions,
     )
     setDashboardSidebarContent?.(
       <DashboardCollectionSidebar
@@ -98,12 +102,6 @@ export default function DashboardDataTabs() {
         setCollections(result.collections)
         setCollectionCounts(result.counts)
         setRole(result.role)
-        setDefaultCollection((current) => {
-          if (current && result.collections.includes(current)) return current
-          return result.collections.includes(COLLECTIONS.contactSubmissions)
-            ? COLLECTIONS.contactSubmissions
-            : result.collections[0] ?? ''
-        })
       } catch (loadError) {
         if (loadError instanceof Error && loadError.name === 'AbortError') return
         setError('Collections could not be loaded. Please try again.')
@@ -243,6 +241,17 @@ export default function DashboardDataTabs() {
     }
   }
 
+  if (!activeCollection) {
+    return (
+      <DashboardOverviewPage
+        collectionCounts={collectionCounts}
+        collectionsLoading={loadingCollections}
+        collectionsError={error}
+        canViewCustomerReviews={role === 'admin'}
+      />
+    )
+  }
+
   return (
     <section className="mt-6 overflow-hidden rounded-xl border border-slate-200 bg-white/25 shadow-sm backdrop-blur-xl">
       <div className="min-w-0 p-4 sm:p-6 lg:p-8" aria-live="polite">
@@ -290,14 +299,9 @@ export default function DashboardDataTabs() {
               Retry
             </button>
           </div>
-        ) : loadingCollections || (activeCollection !== '' && loading) ? (
+        ) : loadingCollections || loading ? (
           <div className="mt-6 rounded-xl bg-slate-50 px-5 py-12 text-center text-sm font-medium text-slate-500 tracking-normal" role="status">
             Loading records…
-          </div>
-        ) : !activeCollection ? (
-          <div className="mt-6 rounded-xl border border-dashed border-slate-300 bg-slate-50 px-5 py-12 text-center">
-            <p className="text-slate-800 text-base font-normal tracking-normal leading-6 sm:leading-7">No collections found</p>
-            <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">Database collections will appear here when available.</p>
           </div>
         ) : data?.rows.length ? (
           <DashboardRecordsTable

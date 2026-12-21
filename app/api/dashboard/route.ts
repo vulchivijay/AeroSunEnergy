@@ -206,7 +206,6 @@ async function getDashboard(request: Request): Promise<Response> {
       startDate.setUTCDate(startDate.getUTCDate() - 14)
 
       type OverviewFacets = {
-        totals: Array<{ count: number }>
         activity: Array<{ _id: string; count: number }>
         recent: Array<{
           collection: string
@@ -232,7 +231,6 @@ async function getDashboard(request: Request): Promise<Response> {
         })),
         {
           $facet: {
-            totals: [{ $count: 'count' }],
             activity: [
               { $match: { created_at: { $gte: startDate, $lt: endDate } } },
               {
@@ -271,7 +269,6 @@ async function getDashboard(request: Request): Promise<Response> {
       })
 
       return jsonResponse({
-        totalSubmissions: overview?.totals[0]?.count ?? 0,
         activity,
         recentSubmissions: (overview?.recent ?? []).map((submission) => ({
           collection: submission.collection,

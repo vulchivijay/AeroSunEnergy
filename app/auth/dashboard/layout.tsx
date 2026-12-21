@@ -18,7 +18,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
   if (!user && !isLocalPreview) redirect('/auth')
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen md:h-screen md:overflow-hidden">
       <DashboardHeader
         user={user ?? { name: 'Local Development', email: 'local@localhost', role: 'monitor' }}
       >
