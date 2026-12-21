@@ -73,8 +73,8 @@ const dashboardGroups: DashboardGroup[] = [
   {
     label: null,
     links: [
-      { label: 'Invoice & receipt', href: '/auth/dashboard/invoice-receipt', icon: Receipt },
-      { label: 'Purchase order', href: '/auth/dashboard/purchase-order', icon: ShoppingCart },
+      { label: 'Invoice & Receipt Template', href: '/auth/dashboard/invoice-receipt', icon: Receipt },
+      { label: 'Purchase Order Template', href: '/auth/dashboard/purchase-order', icon: ShoppingCart },
     ],
   },
 ] as const
@@ -298,7 +298,7 @@ export default function DashboardHeader({
         </div>
       </aside>
       <div className="min-w-0 flex-1 md:flex md:h-full md:min-h-0 md:flex-col md:overflow-hidden">
-        <header className="sticky top-0 z-40 h-20 shrink-0 border-b border-white/15 bg-[linear-gradient(90deg, rgb(32, 43, 86), rgb(44, 46, 100), rgb(58, 35, 92))] text-white shadow-sm">
+        <header className="sticky top-0 z-40 h-20 shrink-0 border-b border-white/15 bg-linear-to-r from-[#202b56] via-[#2c2e64] to-[#3a235c] text-white shadow-sm">
           <div className="flex h-full min-w-0 items-center justify-between gap-3 px-4 sm:px-6">
             <h1 className="hidden min-w-0 items-center gap-2 truncate text-base font-semibold tracking-normal text-white sm:flex">
               <ActiveIcon className="h-5 w-5 shrink-0 text-amber-300" aria-hidden="true" />
