@@ -58,7 +58,7 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
 
   return (
     <>
-      <div className="relative mb-8 overflow-hidden rounded-3xl border border-slate-200 bg-[linear-gradient(135deg,#ffffff_0%,#f1f7f5_100%)] p-4 shadow-sm sm:p-6">
+      <div className="relative mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-[linear-gradient(135deg,#ffffff_0%,#f1f7f5_100%)] p-4 shadow-sm sm:p-6">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-14 -top-20 h-56 w-56 rounded-full bg-[radial-gradient(circle,rgba(20,184,166,0.12),transparent_70%)]"
@@ -111,7 +111,7 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
       </div>
 
       {filteredItems.length > 0 ? (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" aria-live="polite">
           {filteredItems.map((product, index) => {
             return (
               <Link

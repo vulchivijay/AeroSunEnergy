@@ -7,7 +7,9 @@
   "noResults": "உங்கள் தேடலுக்கு பொருந்தும் தயாரிப்புகள் இல்லை.",
   "highPriority": "உயர் முன்னுரிமை",
   "mediumPriority": "நடுத்தர முன்னுரிமை",
-  "viewDetails": "விவரங்களைக் காண்க",
+  "viewDetails": "பார்க்கவும்",
+  "similarProducts": "இதே போன்ற தயாரிப்புகள்",
+  "recentlyViewedProducts": "சமீபத்தில் பார்த்த தயாரிப்புகள்",
   "manufacturerLabel": "உற்பத்தியாளர்",
   "comingSoon": "விரைவில் வருகிறது",
   "galleryLabel": "தயாரிப்பு படத்தொகுப்பு",
@@ -19,6 +21,10 @@
   "productDetails": "தயாரிப்பு விவரங்கள்",
   "priorityLabel": "மேம்பாட்டு முன்னுரிமை",
   "featuresLabel": "முக்கிய அம்சங்கள்",
+  "specificationsLabel": "விவரக்குறிப்புகள்",
+  "materialsLabel": "பொருட்கள்",
+  "storageLabel": "சேமிப்பு",
+  "performanceLabel": "செயல்திறன்",
   "detailsPending": "மேம்பாடு தொடரும்போது கூடுதல் தயாரிப்பு விவரங்கள் சேர்க்கப்படும்.",
   "categories": [
     {

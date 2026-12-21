@@ -7,7 +7,9 @@
   "noResults": "మీ శోధనకు సరిపోలే ఉత్పత్తులు లేవు.",
   "highPriority": "అధిక ప్రాధాన్యత",
   "mediumPriority": "మధ్యస్థ ప్రాధాన్యత",
-  "viewDetails": "వివరాలు చూడండి",
+  "viewDetails": "చూడండి",
+  "similarProducts": "ఇలాంటి ఉత్పత్తులు",
+  "recentlyViewedProducts": "ఇటీవల వీక్షించిన ఉత్పత్తులు",
   "manufacturerLabel": "తయారీదారు",
   "comingSoon": "త్వరలో వస్తుంది",
   "galleryLabel": "ఉత్పత్తి గ్యాలరీ",
@@ -19,6 +21,10 @@
   "productDetails": "ఉత్పత్తి వివరాలు",
   "priorityLabel": "అభివృద్ధి ప్రాధాన్యత",
   "featuresLabel": "ముఖ్య లక్షణాలు",
+  "specificationsLabel": "స్పెసిఫికేషన్లు",
+  "materialsLabel": "పదార్థాలు",
+  "storageLabel": "నిల్వ",
+  "performanceLabel": "పనితీరు",
   "detailsPending": "అభివృద్ధి కొనసాగుతున్నప్పుడు మరిన్ని ఉత్పత్తి వివరాలు చేర్చబడతాయి.",
   "categories": [
     {

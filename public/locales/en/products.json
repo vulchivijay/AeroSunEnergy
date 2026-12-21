@@ -7,7 +7,9 @@
   "noResults": "No products match your search.",
   "highPriority": "High priority",
   "mediumPriority": "Medium priority",
-  "viewDetails": "View details",
+  "viewDetails": "Check out",
+  "similarProducts": "Similar products",
+  "recentlyViewedProducts": "Recently viewed products",
   "manufacturerLabel": "Manufactured by",
   "comingSoon": "Coming Soon",
   "galleryLabel": "Product gallery",
@@ -19,6 +21,10 @@
   "productDetails": "Product details",
   "priorityLabel": "Development priority",
   "featuresLabel": "Key features",
+  "specificationsLabel": "Specifications",
+  "materialsLabel": "Materials",
+  "storageLabel": "Storage",
+  "performanceLabel": "Performance",
   "detailsPending": "More product details will be added as development progresses.",
   "categories": [
     {

@@ -76,9 +76,6 @@ export default async function ProductsPage() {
           }}
         />
 
-        <p className="mt-8 rounded-xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-slate-700">
-          {catalogue.disclaimer}
-        </p>
       </section>
     </main>
   )

@@ -7,7 +7,9 @@
   "highPriority": "उच्च प्राथमिकता",
   "mediumPriority": "मध्यम प्राथमिकता",
   "categoryLabel": "श्रेणी",
-  "viewDetails": "विवरण देखें",
+  "viewDetails": "देखें",
+  "similarProducts": "मिलते-जुलते उत्पाद",
+  "recentlyViewedProducts": "हाल ही में देखे गए उत्पाद",
   "manufacturerLabel": "निर्माता",
   "comingSoon": "जल्द आ रहा है",
   "galleryLabel": "उत्पाद गैलरी",
@@ -19,6 +21,10 @@
   "productDetails": "उत्पाद विवरण",
   "priorityLabel": "विकास प्राथमिकता",
   "featuresLabel": "मुख्य विशेषताएँ",
+  "specificationsLabel": "विशिष्टताएँ",
+  "materialsLabel": "सामग्री",
+  "storageLabel": "भंडारण",
+  "performanceLabel": "प्रदर्शन",
   "detailsPending": "विकास आगे बढ़ने पर उत्पाद का अधिक विवरण जोड़ा जाएगा।",
   "categories": [
     {

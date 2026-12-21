@@ -7,7 +7,9 @@
   "noResults": "ನಿಮ್ಮ ಹುಡುಕಾಟಕ್ಕೆ ಹೊಂದುವ ಉತ್ಪನ್ನಗಳಿಲ್ಲ.",
   "highPriority": "ಹೆಚ್ಚಿನ ಆದ್ಯತೆ",
   "mediumPriority": "ಮಧ್ಯಮ ಆದ್ಯತೆ",
-  "viewDetails": "ವಿವರಗಳನ್ನು ನೋಡಿ",
+  "viewDetails": "ನೋಡಿ",
+  "similarProducts": "ಇದೇ ರೀತಿಯ ಉತ್ಪನ್ನಗಳು",
+  "recentlyViewedProducts": "ಇತ್ತೀಚೆಗೆ ವೀಕ್ಷಿಸಿದ ಉತ್ಪನ್ನಗಳು",
   "manufacturerLabel": "ತಯಾರಕರು",
   "comingSoon": "ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ",
   "galleryLabel": "ಉತ್ಪನ್ನ ಚಿತ್ರ ಗ್ಯಾಲರಿ",
@@ -19,6 +21,10 @@
   "productDetails": "ಉತ್ಪನ್ನ ವಿವರಗಳು",
   "priorityLabel": "ಅಭಿವೃದ್ಧಿ ಆದ್ಯತೆ",
   "featuresLabel": "ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳು",
+  "specificationsLabel": "ವಿಶೇಷಣಗಳು",
+  "materialsLabel": "ವಸ್ತುಗಳು",
+  "storageLabel": "ಸಂಗ್ರಹಣೆ",
+  "performanceLabel": "ಕಾರ್ಯಕ್ಷಮತೆ",
   "detailsPending": "ಅಭಿವೃದ್ಧಿ ಮುಂದುವರಿದಂತೆ ಹೆಚ್ಚಿನ ಉತ್ಪನ್ನ ವಿವರಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
   "categories": [
     {

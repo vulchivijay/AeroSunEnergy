@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import enProducts from '@/public/locales/en/products.json'
 import { getRequestProductsCatalog } from '@/lib/serverLocale'
 import ProductGallery, { type ProductGalleryImage } from '../ProductGallery'
+import ProductRecommendations from './ProductRecommendations'
 
 function isProductGalleryImage(value: unknown): value is ProductGalleryImage {
   return typeof value === 'object' &&
@@ -12,6 +13,31 @@ function isProductGalleryImage(value: unknown): value is ProductGalleryImage {
     typeof value.src === 'string' &&
     'alt' in value &&
     typeof value.alt === 'string'
+}
+
+type ProductSpecifications = {
+  materials?: string
+  storage?: string
+  performance?: string
+}
+
+function getProductSpecifications(product: object): ProductSpecifications {
+  if (!('specifications' in product)) return {}
+
+  const specifications: unknown = product.specifications
+  if (typeof specifications !== 'object' || specifications === null) return {}
+
+  return {
+    materials: 'materials' in specifications && typeof specifications.materials === 'string'
+      ? specifications.materials
+      : undefined,
+    storage: 'storage' in specifications && typeof specifications.storage === 'string'
+      ? specifications.storage
+      : undefined,
+    performance: 'performance' in specifications && typeof specifications.performance === 'string'
+      ? specifications.performance
+      : undefined,
+  }
 }
 
 export function generateStaticParams() {
@@ -30,8 +56,8 @@ export async function generateMetadata({
   if (!product) notFound()
 
   return {
-    title: `${product.name} | AeroSun Energy`,
-    description: product.description ?? `${product.name} from the AeroSun Energy solar products range.`,
+    title: `${product.name} | AeroSun Energy™`,
+    description: product.description ?? `${product.name} from the AeroSun Energy™ solar products range.`,
   }
 }
 
@@ -53,6 +79,12 @@ export default async function ProductDetailsPage({
   const features = 'features' in product && Array.isArray(product.features)
     ? product.features.filter((feature): feature is string => typeof feature === 'string')
     : []
+  const specifications = getProductSpecifications(product)
+  const specificationFields = [
+    { label: catalog.materialsLabel, value: specifications.materials },
+    { label: catalog.storageLabel, value: specifications.storage },
+    { label: catalog.performanceLabel, value: specifications.performance },
+  ]
   const galleryImages = 'images' in product && Array.isArray(product.images)
     ? product.images.filter(isProductGalleryImage)
     : []
@@ -121,11 +153,33 @@ export default async function ProductDetailsPage({
               )}
             </dl>
 
-            {features.length > 0 && (
-              <section aria-labelledby="product-features-heading" className="mt-8">
-                <h2 id="product-features-heading" className="text-xl font-semibold text-slate-950">
-                  {catalog.featuresLabel}
-                </h2>
+            <section aria-labelledby="product-specifications-heading" className="mt-8">
+              <h2 id="product-specifications-heading" className="text-xl font-semibold text-slate-950">
+                {catalog.specificationsLabel}
+              </h2>
+              <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+                {specificationFields.map(({ label, value }) => {
+                  const specification = value?.trim()
+
+                  return (
+                    <div key={label} className="rounded-xl bg-slate-50 p-4">
+                      <dt className="text-xs font-bold uppercase tracking-wide text-slate-500">
+                        {label}
+                      </dt>
+                      <dd className={`mt-2 font-semibold ${specification ? 'text-slate-900' : 'text-slate-400'}`}>
+                        {specification || <span aria-label={catalog.detailsPending}>—</span>}
+                      </dd>
+                    </div>
+                  )
+                })}
+              </dl>
+            </section>
+
+            <section aria-labelledby="product-features-heading" className="mt-8">
+              <h2 id="product-features-heading" className="text-xl font-semibold text-slate-950">
+                {catalog.featuresLabel}
+              </h2>
+              {features.length > 0 ? (
                 <ul className="mt-4 grid gap-3">
                   {features.map((feature) => (
                     <li key={feature} className="flex gap-3 rounded-xl bg-slate-50 p-4 text-slate-700">
@@ -134,10 +188,32 @@ export default async function ProductDetailsPage({
                     </li>
                   ))}
                 </ul>
-              </section>
-            )}
+              ) : (
+                <p className="mt-4 rounded-xl bg-slate-50 p-4 font-semibold text-slate-400">
+                  <span aria-label={catalog.detailsPending}>—</span>
+                </p>
+              )}
+            </section>
           </article>
         </div>
+
+        <ProductRecommendations
+          currentProductId={product.id}
+          currentCategory={product.category}
+          items={catalog.items.map(({ id, name, category, manufacturer }) => ({
+            id,
+            name,
+            category,
+            manufacturer,
+          }))}
+          labels={{
+            similarProducts: catalog.similarProducts,
+            recentlyViewedProducts: catalog.recentlyViewedProducts,
+            manufacturerLabel: catalog.manufacturerLabel,
+            viewDetails: catalog.viewDetails,
+            comingSoon: catalog.comingSoon,
+          }}
+        />
       </div>
     </main>
   )

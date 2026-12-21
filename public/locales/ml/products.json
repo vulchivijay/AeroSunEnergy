@@ -7,7 +7,9 @@
   "noResults": "നിങ്ങളുടെ തിരയലിന് ഉൽപ്പന്നങ്ങളൊന്നും കണ്ടെത്തിയില്ല.",
   "highPriority": "ഉയർന്ന മുൻഗണന",
   "mediumPriority": "ഇടത്തരം മുൻഗണന",
-  "viewDetails": "വിശദാംശങ്ങൾ കാണുക",
+  "viewDetails": "നോക്കൂ",
+  "similarProducts": "സമാന ഉൽപ്പന്നങ്ങൾ",
+  "recentlyViewedProducts": "അടുത്തിടെ കണ്ട ഉൽപ്പന്നങ്ങൾ",
   "manufacturerLabel": "നിർമ്മാതാവ്",
   "comingSoon": "ഉടൻ വരുന്നു",
   "galleryLabel": "ഉൽപ്പന്ന ചിത്ര ഗാലറി",
@@ -19,6 +21,10 @@
   "productDetails": "ഉൽപ്പന്ന വിശദാംശങ്ങൾ",
   "priorityLabel": "വികസന മുൻഗണന",
   "featuresLabel": "പ്രധാന സവിശേഷതകൾ",
+  "specificationsLabel": "സാങ്കേതിക വിവരങ്ങൾ",
+  "materialsLabel": "വസ്തുക്കൾ",
+  "storageLabel": "സംഭരണം",
+  "performanceLabel": "പ്രകടനം",
   "detailsPending": "വികസനം മുന്നേറുമ്പോൾ കൂടുതൽ ഉൽപ്പന്ന വിവരങ്ങൾ ചേർക്കും.",
   "categories": [
     {
