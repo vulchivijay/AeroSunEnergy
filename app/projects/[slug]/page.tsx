@@ -23,6 +23,9 @@ type InstallationLabels =
 type ProjectCategory = typeof projectData.projectCategories[number];
 type ProjectDetails = ProjectCategory["installationDetails"];
 type ProjectPhoto = ProjectDetails["photos"][number];
+type ProjectImage = ProjectPhoto & { kind: "image" };
+type ProjectVideo = { src: string; alt: string; caption: string; kind: "video" };
+type ProjectMedia = ProjectImage | ProjectVideo;
 
 const dateFormatter = new Intl.DateTimeFormat("en-IN", {
   day: "2-digit",
@@ -80,8 +83,10 @@ function getStagePresentation(status: string, labels: InstallationLabels) {
   }
 }
 
-async function getProjectPhotos(details: ProjectDetails): Promise<ProjectPhoto[]> {
-  if (details.projectNumber === null) return details.photos;
+async function getProjectMedia(details: ProjectDetails): Promise<ProjectMedia[]> {
+  if (details.projectNumber === null) {
+    return details.photos.map((photo) => ({ ...photo, kind: "image" }));
+  }
 
   const projectDirectory = join(
     process.cwd(),
@@ -91,33 +96,45 @@ async function getProjectPhotos(details: ProjectDetails): Promise<ProjectPhoto[]
     String(details.projectNumber),
   );
   const entries = await readdir(projectDirectory, { withFileTypes: true });
-  const imageFiles = entries
+  const mediaFiles = entries
     .filter(
       (entry) =>
-        entry.isFile() && /\.(avif|gif|jpe?g|png|webp)$/i.test(entry.name),
+        entry.isFile() &&
+        /\.(avif|gif|jpe?g|png|webp|mp4|webm|ogv|ogg)$/i.test(entry.name),
     )
     .sort((left, right) =>
       left.name.localeCompare(right.name, undefined, { numeric: true }),
     );
 
-  if (imageFiles.length === 0) {
-    throw new Error(`No project images found in ${projectDirectory}`);
+  if (mediaFiles.length === 0) {
+    throw new Error(`No project media found in ${projectDirectory}`);
   }
 
   const configuredPhotos = new Map(
     details.photos.map((photo) => [photo.src, photo]),
   );
 
-  return imageFiles.map((file, index) => {
+  return mediaFiles.map((file, index) => {
     const src = `/images/projects/${details.projectNumber}/${file.name}`;
-    return (
-      configuredPhotos.get(src) ?? {
+    if (/\.(mp4|webm|ogv|ogg)$/i.test(file.name)) {
+      const caption = file.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ");
+      return {
+        src,
+        alt: `${caption} video for project ${details.projectNumber}`,
+        caption,
+        kind: "video",
+      };
+    }
+
+    return {
+      ...(configuredPhotos.get(src) ?? {
         src,
         alt: `Installation image ${index + 1} for project ${details.projectNumber}`,
         caption: `Project ${details.projectNumber} image ${index + 1}`,
-        imageType: "projectPhoto",
-      }
-    );
+        imageType: "projectPhoto" as const,
+      }),
+      kind: "image",
+    };
   });
 }
 
@@ -161,7 +178,8 @@ export default async function ProjectCategoryPage({
 
   const details = project.installationDetails;
   const detailLabels = labels.installationDetails;
-  const galleryPhotos = await getProjectPhotos(details);
+  const galleryMedia = await getProjectMedia(details);
+  const heroImage = galleryMedia.find((media): media is ProjectImage => media.kind === "image");
   const localizedStatus = Object.entries(statusMeta).find(
     ([statusKey]) => statusKey === project.statusKey,
   );
@@ -225,10 +243,10 @@ export default async function ProjectCategoryPage({
             </section>
 
             <div className="relative isolate min-h-[22rem] overflow-hidden rounded-[2rem] border border-white/10 bg-[#163a41] shadow-[0_28px_80px_rgba(0,0,0,0.28)] sm:min-h-[26rem]">
-              {details.projectNumber !== null && galleryPhotos[0] ? (
+              {heroImage ? (
                 <OptimizedImage
-                  src={galleryPhotos[0].src}
-                  alt={galleryPhotos[0].alt}
+                  src={heroImage.src}
+                  alt={heroImage.alt}
                   fill
                   priority
                   sizes="(min-width: 1024px) 55vw, 100vw"
@@ -491,25 +509,47 @@ export default async function ProjectCategoryPage({
             </div>
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            {galleryPhotos.map((photo) => (
-              <figure key={photo.src} className="overflow-hidden rounded-2xl bg-slate-100">
-                <div className="relative aspect-[16/10]">
-                  <OptimizedImage
-                    src={photo.src}
-                    alt={photo.alt}
-                    fill
-                    sizes="(max-width: 640px) 100vw, 50vw"
-                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
-                  />
-                </div>
-                <figcaption className="flex items-center justify-between gap-3 px-4 py-3">
-                  <span className="text-sm font-semibold text-slate-800">{photo.caption}</span>
-                  <span className="shrink-0 rounded-full bg-white px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-slate-500">
-                    {photo.imageType === "projectPhoto"
-                      ? detailLabels.projectPhotoBadge
-                      : detailLabels.visualBadge}
-                  </span>
-                </figcaption>
+            {galleryMedia.map((media) => (
+              <figure key={media.src} className="overflow-hidden rounded-2xl bg-slate-100">
+                {media.kind === "video" ? (
+                  <>
+                    <div className="relative aspect-[16/10]">
+                      <video
+                        src={media.src}
+                        aria-label={media.alt}
+                        controls
+                        preload="metadata"
+                        playsInline
+                        className="absolute inset-0 h-full w-full object-cover"
+                      >
+                        Your browser does not support video playback.
+                      </video>
+                    </div>
+                    <figcaption className="px-4 py-3">
+                      <span className="text-sm font-semibold text-slate-800">{media.caption}</span>
+                    </figcaption>
+                  </>
+                ) : (
+                  <>
+                    <div className="relative aspect-[16/10]">
+                      <OptimizedImage
+                        src={media.src}
+                        alt={media.alt}
+                        fill
+                        sizes="(max-width: 640px) 100vw, 50vw"
+                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+                      />
+                    </div>
+                    <figcaption className="flex items-center justify-between gap-3 px-4 py-3">
+                      <span className="text-sm font-semibold text-slate-800">{media.caption}</span>
+                      <span className="shrink-0 rounded-full bg-white px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-slate-500">
+                        {media.imageType === "projectPhoto"
+                          ? detailLabels.projectPhotoBadge
+                          : detailLabels.visualBadge}
+                      </span>
+                    </figcaption>
+                  </>
+                )}
               </figure>
             ))}
           </div>
