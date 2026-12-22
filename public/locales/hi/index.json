@@ -746,14 +746,12 @@
       "cta": "अपने क्षेत्र में सेवा उपलब्धता जानें"
     },
     "schemeBanner": {
-      "badge": "भारत सरकार की पहल",
-      "badgeSubtitle": "हरित, उज्ज्वल भारत की ओर",
+      "badge": "AeroSun Energy",
+      "badgeSubtitle": "स्वतंत्र सौर सेवा प्रदाता",
       "title": "PM Surya Ghar",
       "titleAccent": "मुफ़्त बिजली योजना",
-      "description": "अपने रूफटॉप सोलर सपने को ₹ 78,000 तक की केंद्रीय सब्सिडी के साथ आसानी से बनाएं और AeroSun Energy से Complete application support पाएं।",
-      "presidentName": "श्री नरेंद्र मोदी",
-      "presidentCaption": "भारत के माननीय प्रधानमंत्री",
-      "presidentQuote": "सौर ऊर्जा हर घर को रोशन करेगी और भारत को अधिक सशक्त व हरित बनाएगी।",
+      "description": "AeroSun Energy पात्र परिवारों के लिए स्वतंत्र रूफटॉप सोलर परामर्श और PM Surya Ghar आवेदन मार्गदर्शन प्रदान करता है।",
+      "providerDisclaimer": "सब्सिडी की पात्रता, राशि और स्वीकृति आधिकारिक योजना नियमों के अनुसार निर्धारित होती है।",
       "metrics": [
         {
           "value": "₹ 78,000",

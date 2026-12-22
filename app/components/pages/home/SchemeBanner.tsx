@@ -9,7 +9,6 @@ import {
   House,
   IndianRupee,
   Info,
-  Landmark,
   Leaf,
   ShieldCheck,
   Zap,
@@ -137,7 +136,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             <div className="inline-flex w-fit items-center gap-2 rounded-2xl border border-white/30 bg-[#06143f]/50 px-4 py-2.5 shadow-lg backdrop-blur-md">
               <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
                 <span className="absolute inset-0 rounded-full bg-amber-300/25 motion-safe:animate-ping" aria-hidden="true" />
-                <Landmark className="relative h-8 w-8 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
+                <Leaf className="relative h-8 w-8 text-amber-200" strokeWidth={1.6} aria-hidden="true" />
               </span>
               <span className="h-9 w-px bg-white/25" aria-hidden="true" />
               <span>
@@ -145,25 +144,16 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 <span className="block text-sm leading-5 text-blue-100/80">{banner.badgeSubtitle}</span>
               </span>
             </div>
-            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-3 py-4 shadow-xl backdrop-blur-md sm:px-5">
-              <div className="flex items-center gap-3 sm:gap-4">
-                <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-2 border-amber-200 shadow-xl bg-black/25 sm:h-36 sm:w-36">
-                  <Image
-                    src="/images/narendra-modi.webp"
-                    alt={banner.presidentName}
-                    fill
-                    sizes="(min-width: 640px) 128px, 96px"
-                    preload
-                    className="object-cover object-top"
-                  />
-                </span>
-                <h2 className="min-w-0 text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-5xl xl:text-6xl">
-                  <span className="block">{banner.title}</span>
-                  <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
-                </h2>
-              </div>
+            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-4 py-4 shadow-xl backdrop-blur-md sm:px-6 sm:py-5">
+              <h2 className="text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-5xl xl:text-6xl">
+                <span className="block">{banner.title}</span>
+                <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
+              </h2>
               <p className="mt-3 text-base leading-7 text-white">
                 <DigitalNumber value={banner.description} />
+              </p>
+              <p className="mt-2 text-xs font-medium leading-5 text-blue-100">
+                {banner.providerDisclaimer}
               </p>
             </div>
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
@@ -245,19 +235,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
               })}
               <div className="absolute inset-0 rounded-full bg-linear-to-br from-[#ffc46b] via-[#f47b3f] to-[#b83232] shadow-[0_0_70px_rgba(234,88,12,0.3)]" />
             </div>
-            <blockquote className="absolute right-3 top-4 z-40 flex w-[55%] max-w-65 gap-1 rounded-xl border border-white/25 bg-[#06143f]/75 p-3 shadow-lg backdrop-blur-sm sm:right-6 sm:top-8">
-              <span aria-hidden="true" className="-mt-2 shrink-0 font-serif text-4xl font-bold leading-none text-blue-100 sm:text-5xl">“</span>
-              <div className="min-w-0">
-                <p className="text-[10px] font-semibold leading-[1.35] text-white sm:text-sm sm:leading-5">{banner.presidentQuote}</p>
-                <div aria-hidden="true" className="mt-2 flex h-1 w-full overflow-hidden rounded-full">
-                  <span className="w-1/3 bg-[#FF9933]" />
-                  <span className="w-1/3 bg-white" />
-                  <span className="w-1/3 bg-[#138808]" />
-                </div>
-                <p className="mt-2 text-[10px] font-bold leading-4 tracking-[0.1em] text-white sm:text-xs">- {banner.presidentName}</p>
-                <p className="text-[9px] leading-4 tracking-[0.1em] text-blue-100/85 sm:text-[11px]">{banner.presidentCaption}</p>
-              </div>
-            </blockquote>
             <div className="pointer-events-none absolute bottom-12 right-5 z-30 h-20 w-20" aria-hidden="true">
               <span className="absolute bottom-1 right-2 h-2.5 w-2.5 rounded-full bg-amber-200 shadow-[0_0_14px_rgba(253,230,138,0.9)] motion-safe:animate-[scheme-energy-float_3.2s_ease-in-out_infinite]" />
               <span className="absolute bottom-7 right-12 h-2 w-2 rounded-full bg-emerald-200 shadow-[0_0_12px_rgba(167,243,208,0.9)] motion-safe:animate-[scheme-energy-float_4s_ease-in-out_infinite]" style={{ animationDelay: '-1.2s' }} />

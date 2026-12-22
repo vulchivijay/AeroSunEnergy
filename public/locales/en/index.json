@@ -4976,14 +4976,12 @@
       "cta": "Check local service availability"
     },
     "schemeBanner": {
-      "badge": "Government of India Initiative",
-      "badgeSubtitle": "Towards a Greener, Brighter India",
+      "badge": "AeroSun Energy",
+      "badgeSubtitle": "Independent solar service provider",
       "title": "PM Surya Ghar",
       "titleAccent": "Muft Bijli Yojana",
-      "description": "Make your rooftop solar dream affordable with up to ₹ 78,000 in central subsidy and a complete application support experience from AeroSun Energy.",
-      "presidentName": "Shri Narendra Modi",
-      "presidentCaption": "Hon’ble Prime Minister of India",
-      "presidentQuote": "Solar energy will light up every home and power a stronger, greener India.",
+      "description": "AeroSun Energy provides independent rooftop solar consultations and PM Surya Ghar application guidance for eligible households.",
+      "providerDisclaimer": "Subsidy eligibility, amount and approval are determined under official scheme rules.",
       "metrics": [
         {
           "value": "₹ 78,000",
