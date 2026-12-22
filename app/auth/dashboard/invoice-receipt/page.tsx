@@ -62,7 +62,7 @@ export default function InvoiceReceiptPage() {
     <main className="min-h-screen bg-[radial-gradient(circle_at_top_left,rgba(249,115,22,0.12),transparent_18%),linear-gradient(180deg,#f8fafc_0%,#fff7ed_30%,#f8fafc_100%)] px-4 py-10 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 text-center">
-          <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-orange-200 bg-white/80 px-4 py-2 text-xs uppercase text-orange-700 shadow-sm backdrop-blur-sm text-xs font-semibold tracking-wide leading-5">
+          <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-orange-200 bg-white/80 px-4 py-2 text-sm uppercase text-orange-700 shadow-sm backdrop-blur-sm text-sm font-semibold tracking-wide leading-5">
             {labels.badge}
           </span>
           <h1 className="mt-5 text-slate-900 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
@@ -118,7 +118,7 @@ export default function InvoiceReceiptPage() {
 
           <Card className="overflow-hidden border border-slate-700 bg-linear-to-br from-slate-950 via-slate-900 to-orange-950 text-white shadow-sm">
             <CardContent className="p-5 sm:p-7">
-              <p className="uppercase text-orange-200 text-xs font-semibold tracking-wide leading-5">{labels.formTitle}</p>
+              <p className="uppercase text-orange-200 text-sm font-semibold tracking-wide leading-5">{labels.formTitle}</p>
               <h2 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.formHeading}</h2>
 
               <form
@@ -193,7 +193,7 @@ export default function InvoiceReceiptPage() {
                 />
 
                 <div>
-                  <label htmlFor="paymentMode" className="mb-2 block text-slate-100 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                  <label htmlFor="paymentMode" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">
                     {labels.fields.paymentMode.label}
                   </label>
                   <select
@@ -210,7 +210,7 @@ export default function InvoiceReceiptPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="receiptNote" className="mb-2 block text-slate-100 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                  <label htmlFor="receiptNote" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">
                     {labels.fields.receiptNote.label}
                   </label>
                   <textarea
@@ -225,7 +225,7 @@ export default function InvoiceReceiptPage() {
                   {errors.receiptNote && <p id="receiptNote-error" className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.receiptNote.message}</p>}
                 </div>
 
-                <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-sm font-semibold tracking-normal leading-5">
                   <input
                     type="checkbox"
                     {...register('paymentReceived')}
@@ -273,9 +273,9 @@ function Field({ label, name, placeholder, type = 'text', register, error }: Fie
       type={type}
       register={register}
       error={error}
-      labelClassName="mb-2 block text-xs sm:text-sm font-semibold leading-5 text-slate-100"
+      labelClassName="mb-2 block text-sm font-semibold leading-5 text-slate-100"
       inputClassName="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-base font-normal tracking-normal leading-6 text-white outline-none transition-all duration-200 placeholder:text-slate-400 focus:border-orange-400 focus:ring-4 focus:ring-orange-500/30"
-      errorClassName="mt-2 text-xs sm:text-sm font-normal tracking-normal leading-5 text-rose-300"
+      errorClassName="mt-2 text-sm font-normal tracking-normal leading-5 text-rose-300"
     />
   )
 }

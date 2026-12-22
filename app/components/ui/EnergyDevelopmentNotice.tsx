@@ -10,7 +10,7 @@ export function EnergyDevelopmentNotice({
 }) {
   const content = (
     <div
-      className={`flex items-center gap-3 text-xs sm:text-sm tracking-normal leading-5 sm:leading-6 ${
+      className={`flex items-center gap-3 text-sm tracking-normal leading-5 sm:leading-6 ${
         variant === "inline"
           ? "inline-flex max-w-4xl rounded-lg border border-indigo-200 bg-indigo-50 px-2 py-1 text-slate-800 shadow-sm"
           : "mx-auto max-w-7xl"

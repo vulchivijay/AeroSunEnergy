@@ -36,7 +36,7 @@ export function EnergySavingsReportProcessSections({ t }: { t: Translations }) {
             <p className="mt-4 max-w-4xl text-sm leading-6 text-teal-50/90 sm:text-base sm:leading-7">
               {content.solutionOptions}
             </p>
-            <p className="mt-4 max-w-4xl text-xs leading-5 text-teal-100/80">
+            <p className="mt-4 max-w-4xl text-sm leading-5 text-teal-100/80">
               {content.savingsCaveat}
             </p>
           </article>

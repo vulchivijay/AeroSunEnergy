@@ -70,7 +70,7 @@ function renderBlocks(blocks: DocumentaryBlock[]) {
         <div key={`table-${index}`} className="my-7 overflow-hidden rounded-xl border border-slate-200">
           <div className="overflow-x-auto">
             <table className="min-w-full divide-y divide-emerald-100 text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
-              <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+              <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
                 <tr>
                   {block.headers.map((header, headerIndex) => (
                     <th key={headerIndex} scope="col" className="px-5 py-4">
@@ -116,7 +116,7 @@ export default async function SaveEarthPage() {
 
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1.15fr_0.85fr] lg:px-10">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-3 rounded-full border border-amber-200/25 bg-white/10 px-4 py-2 uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-3 rounded-full border border-amber-200/25 bg-white/10 px-4 py-2 uppercase text-amber-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {content.heroBadge}
             </div>
@@ -148,12 +148,12 @@ export default async function SaveEarthPage() {
           <div className="relative mx-auto w-full max-w-sm lg:ml-auto">
             <div className="rounded-xl border border-slate-700 bg-white/[0.08] p-5 shadow-sm">
               <div className="flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-xl bg-[linear-gradient(155deg,#7c2d12_0%,#9a3412_58%,#78350f_100%)] p-7">
-                <div className="flex items-center justify-between text-xs uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
+                <div className="flex items-center justify-between text-sm uppercase text-amber-100 text-sm font-semibold tracking-wide leading-5">
                   <span>{content.fieldNotes}</span>
                   <span className="h-2 w-2 rounded-full bg-amber-300" />
                 </div>
                 <div>
-                  <div className="text-white/10 text-xs font-semibold tracking-wide leading-5">
+                  <div className="text-white/10 text-sm font-semibold tracking-wide leading-5">
                     <DigitalNumber value={content.heroNumber} />
                   </div>
                   <p className="-mt-5 max-w-[15rem] text-white text-lg font-semibold tracking-normal leading-snug">
@@ -175,7 +175,7 @@ export default async function SaveEarthPage() {
         </div>
 
         <div className="border-t border-slate-700">
-          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-4 py-5 text-xs uppercase text-amber-100/80 sm:px-6 lg:px-10 text-xs font-semibold tracking-wide leading-5">
+          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-4 py-5 text-sm uppercase text-amber-100/80 sm:px-6 lg:px-10 text-sm font-semibold tracking-wide leading-5">
             {content.highlights.map((highlight) => <span key={highlight}>{highlight}</span>)}
           </div>
         </div>
@@ -188,7 +188,7 @@ export default async function SaveEarthPage() {
             className="overflow-hidden rounded-xl border border-slate-200 bg-white"
           >
             <div className="border-b border-slate-200 px-5 py-5">
-              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
+              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
                 {content.navigateGuide}
               </p>
               <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contentsTitle}</p>
@@ -200,7 +200,7 @@ export default async function SaveEarthPage() {
                     href={`#${section.heading.id}`}
                     className="group flex items-start gap-3 rounded-xl px-3 py-2.5 text-sm leading-5 text-slate-600 transition hover:bg-[#eaf2e9] hover:text-[#075e4b]"
                   >
-                    <span className="shrink-0 font-mono text-xs font-bold text-emerald-600/70 group-hover:text-emerald-700 tracking-normal tabular-nums">
+                    <span className="shrink-0 font-mono text-sm font-bold text-emerald-600/70 group-hover:text-emerald-700 tracking-normal tabular-nums">
                       {String(index + 1).padStart(2, '0')}
                     </span>
                     <span>{section.heading.text}</span>
@@ -221,7 +221,7 @@ export default async function SaveEarthPage() {
           >
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-8 bg-amber-300" />
-              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-amber-800/20 bg-white/70 px-4 py-2 uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">
+              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-amber-800/20 bg-white/70 px-4 py-2 uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">
                 {content.documentaryLabel}
               </p>
             </div>
@@ -240,7 +240,7 @@ export default async function SaveEarthPage() {
                 }`}
               >
                 <div className="mb-4 flex items-center gap-3">
-                  <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
+                  <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-4 py-2 uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
                     {content.sectionLabel} {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="h-px flex-1 bg-slate-200" />
@@ -259,7 +259,7 @@ export default async function SaveEarthPage() {
           <footer className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">
+                <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
                   {content.footerBadge}
                 </p>
                 <p className="mt-2 max-w-xl text-slate-900 text-lg font-semibold tracking-normal leading-snug">

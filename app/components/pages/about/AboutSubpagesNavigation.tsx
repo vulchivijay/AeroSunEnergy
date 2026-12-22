@@ -43,7 +43,7 @@ export function AboutSubpagesNavigation({
       <section className="relative isolate overflow-hidden border-b border-indigo-100 bg-[#f5f5f5]">
         <div className="relative mx-auto grid max-w-7xl gap-4 px-4 py-5 sm:px-6 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-8 lg:px-10">
           <div>
-            <p className="inline-flex rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
+            <p className="inline-flex rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">
               {section.eyebrow}
             </p>
             <h2 className="mt-2 text-slate-950 text-lg font-semibold tracking-tight! leading-snug">
@@ -64,7 +64,7 @@ export function AboutSubpagesNavigation({
                     : 'border-indigo-200 bg-white/75 hover:border-indigo-600 hover:bg-white hover:shadow-md'
                 }`}
               >
-                <span className={`font-mono text-xs font-semibold tracking-[0.2em] tabular-nums ${isActive ? 'text-indigo-900' : 'text-indigo-700'}`}>
+                <span className={`font-mono text-sm font-semibold tracking-[0.2em] tabular-nums ${isActive ? 'text-indigo-900' : 'text-indigo-700'}`}>
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <span className="flex-1 text-sm font-semibold leading-snug">
@@ -91,7 +91,7 @@ export function AboutSubpagesNavigation({
       </div>
       <div className="relative mx-auto grid max-w-7xl gap-8 p-4 sm:p-6 lg:grid-cols-[0.8fr_2.2fr] lg:items-center lg:gap-12">
         <div className="max-w-xl">
-          <p className="rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5 hidden">
+          <p className="rounded-full border border-indigo-200 bg-white/80 px-3 py-1 uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5 hidden">
             {section.eyebrow}
           </p>
           <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -109,7 +109,7 @@ export function AboutSubpagesNavigation({
               href={href}
               className="group flex flex-col border-l-2 border-indigo-200 bg-white/75 px-4 shadow-sm transition hover:border-indigo-600 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 sm:px-5"
             >
-              <span className="font-mono text-xs font-semibold tracking-[0.2em] text-indigo-700 tabular-nums hidden">
+              <span className="font-mono text-sm font-semibold tracking-[0.2em] text-indigo-700 tabular-nums hidden">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <span className="my-2 flex items-start justify-between gap-3 text-slate-950 text-base font-semibold leading-snug">

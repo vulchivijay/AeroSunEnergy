@@ -48,7 +48,7 @@ export function CustomerEnquiryTextField({
   labelTextClassName = "text-slate-700",
 }: TextFieldProps) {
   return (
-    <label className={`block min-w-0 ${className} text-xs sm:text-sm font-semibold tracking-normal leading-5`}>
+    <label className={`block min-w-0 ${className} text-sm font-semibold tracking-normal leading-5`}>
       <span className={`mb-1.5 block text-base font-bold ${labelTextClassName} tracking-normal`}>
         {label}
         {required && <span aria-hidden="true"> *</span>}
@@ -86,7 +86,7 @@ export function CustomerEnquirySelectField({
   placeholder,
 }: SelectFieldProps) {
   return (
-    <label className="block min-w-0 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+    <label className="block min-w-0 text-sm font-semibold tracking-normal leading-5">
       <span className="mb-1.5 block text-base font-bold text-slate-700 tracking-normal">
         {label}
         {required && <span aria-hidden="true"> *</span>}
@@ -134,7 +134,7 @@ export function CustomerEnquiryEditableTable({
   return (
     <div className="overflow-x-auto rounded-xl border border-slate-200">
       <table className="w-full min-w-[640px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
-        <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+        <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
           <tr>
             <th className="border-b border-r border-slate-200 px-3 py-2.5">
               {rowHeader}
@@ -210,7 +210,7 @@ export function CustomerEnquiryChoiceGroup({
         {options.map((option, index) => (
           <label
             key={option}
-            className="flex min-w-0 items-start gap-2 rounded-xl border border-slate-200 bg-white p-2.5 text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5"
+            className="flex min-w-0 items-start gap-2 rounded-xl border border-slate-200 bg-white p-2.5 text-slate-700 text-sm font-semibold tracking-normal leading-5"
           >
             <input
               type="radio"

@@ -15,7 +15,7 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
         </div>
         <div className="mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-slate-200 bg-white/20 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-100/20 bg-white/5 px-3 py-1.5 text-xs uppercase text-emerald-100 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-100/20 bg-white/5 px-3 py-1.5 text-sm uppercase text-emerald-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {labels.badge}
             </div>
@@ -36,7 +36,7 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
           </div>
         </div>
         <div className="border-t border-slate-700">
-          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-xs uppercase text-emerald-100/60 sm:px-8 lg:px-10 text-xs font-semibold tracking-wide leading-5">
+          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-sm uppercase text-emerald-100/60 sm:px-8 lg:px-10 text-sm font-semibold tracking-wide leading-5">
             {labels.quickLinks.map((item) => <span key={item}>{item}</span>)}
           </div>
         </div>

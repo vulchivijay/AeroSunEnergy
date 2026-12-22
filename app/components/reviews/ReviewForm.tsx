@@ -55,7 +55,7 @@ export function ReviewForm({ content }: { content: ReviewPageContent }) {
   return (
     <section className="mx-auto max-w-3xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-violet-950/5">
       <header className="bg-[#201b4b] px-6 py-8 text-white sm:px-10 sm:py-10">
-        <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-wide text-violet-100">
+        <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold uppercase tracking-wide text-violet-100">
           <MessageSquareQuote className="h-4 w-4" aria-hidden="true" />
           {content.eyebrow}
         </p>

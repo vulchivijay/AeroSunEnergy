@@ -152,7 +152,7 @@ function ActivityChart({ days }: { days: ActivityDay[] }) {
           </h3>
           <p className="text-sm text-slate-500">Daily submissions over the past two weeks</p>
         </div>
-        <div className="flex items-center gap-4 text-xs font-medium text-slate-600">
+        <div className="flex items-center gap-4 text-sm font-medium text-slate-600">
           <span className="flex items-center gap-2">
             <span className="h-2.5 w-2.5 rounded-full bg-emerald-800" />
             Last 7 days
@@ -344,7 +344,7 @@ export default function DashboardOverviewPage({
               <p className="mt-3 text-3xl font-semibold tabular-nums">
                 {loading ? "—" : projects.length.toLocaleString()}
               </p>
-              <p className="mt-1 text-xs text-emerald-100">
+              <p className="mt-1 text-sm text-emerald-100">
                 {loading
                   ? "Loading project status…"
                   : `${activeProjects} in progress · ${completedProjects} completed`}
@@ -360,7 +360,7 @@ export default function DashboardOverviewPage({
               <p className="mt-3 text-3xl font-semibold tabular-nums text-slate-950">
                 {collectionsLoading ? "—" : countFor(COLLECTIONS.contactSubmissions)}
               </p>
-              <p className="mt-1 text-xs text-slate-500">Contact form records</p>
+              <p className="mt-1 text-sm text-slate-500">Contact form records</p>
             </article>
             <article className="min-h-36 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between">
@@ -372,7 +372,7 @@ export default function DashboardOverviewPage({
               <p className="mt-3 text-3xl font-semibold tabular-nums text-slate-950">
                 {collectionsLoading ? "—" : countFor(COLLECTIONS.newsletterSubmissions)}
               </p>
-              <p className="mt-1 text-xs text-slate-500">Newsletter sign-ups</p>
+              <p className="mt-1 text-sm text-slate-500">Newsletter sign-ups</p>
             </article>
             {canViewCustomerReviews && (
               <article className="min-h-36 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
@@ -385,7 +385,7 @@ export default function DashboardOverviewPage({
                 <p className="mt-3 text-3xl font-semibold tabular-nums text-slate-950">
                   {collectionsLoading ? "—" : countFor(COLLECTIONS.customerReviews)}
                 </p>
-                <p className="mt-1 text-xs text-slate-500">Customer review records</p>
+                <p className="mt-1 text-sm text-slate-500">Customer review records</p>
               </article>
             )}
           </div>
@@ -403,7 +403,7 @@ export default function DashboardOverviewPage({
               <div className="flex items-center justify-between gap-3 border-b border-slate-100 px-4 py-4 sm:px-5">
                 <div>
                   <h3 className="font-semibold text-slate-950">Current projects</h3>
-                  <p className="mt-1 text-xs text-slate-500">Project status and expected completion</p>
+                  <p className="mt-1 text-sm text-slate-500">Project status and expected completion</p>
                 </div>
                 <Link href="/auth/dashboard/projects" className="text-xs font-semibold text-emerald-800 underline underline-offset-2">
                   View all
@@ -417,7 +417,7 @@ export default function DashboardOverviewPage({
                     <div key={project.slug} className="flex items-center justify-between gap-3 px-4 py-3 sm:px-5">
                       <div className="min-w-0">
                         <p className="truncate text-sm font-semibold text-slate-900">{project.title}</p>
-                        <p className="mt-1 truncate text-xs text-slate-500">{project.installationDetails.location}</p>
+                        <p className="mt-1 truncate text-sm text-slate-500">{project.installationDetails.location}</p>
                       </div>
                       <div className="shrink-0 text-right">
                         <span className={`inline-flex rounded-full border px-2.5 py-1 text-[11px] font-semibold ${projectStatusStyle(project.statusKey)}`}>
@@ -439,7 +439,7 @@ export default function DashboardOverviewPage({
               <div className="flex items-center justify-between gap-3 border-b border-slate-100 px-4 py-4 sm:px-5">
                 <div>
                   <h3 className="font-semibold text-slate-950">Recent submissions</h3>
-                  <p className="mt-1 text-xs text-slate-500">Latest customer activity</p>
+                  <p className="mt-1 text-sm text-slate-500">Latest customer activity</p>
                 </div>
                 <Link href={`/auth/dashboard?collection=${COLLECTIONS.contactSubmissions}`} className="text-xs font-semibold text-emerald-800 underline underline-offset-2">
                   View all
@@ -459,7 +459,7 @@ export default function DashboardOverviewPage({
                         <p className="truncate text-sm font-semibold text-slate-900">
                           {submissionTypeLabel(submission)}
                         </p>
-                        <p className="mt-1 text-xs text-slate-500">{formatCollectionName(submission.collection)}</p>
+                        <p className="mt-1 text-sm text-slate-500">{formatCollectionName(submission.collection)}</p>
                       </div>
                       <div className="shrink-0 text-right">
                         <span className="inline-flex rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-800">

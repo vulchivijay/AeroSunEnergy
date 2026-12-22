@@ -159,7 +159,7 @@ export function renderSubmissionDetails(
     <dl className="grid gap-x-4 gap-y-1 sm:grid-cols-2">
       {details.map(([field, value]) => (
         <div key={field} className="min-w-0">
-          <dt className="inline text-xs font-semibold text-slate-500 tracking-normal">
+          <dt className="inline text-sm font-semibold text-slate-500 tracking-normal">
             {field === "uploadedBillId" ? billLabels.field : formatFieldLabel(field)}:
           </dt>
           <dd className={`inline text-sm text-slate-800 ${field === "message" ? "line-clamp-2" : "wrap-break-word"}`}>

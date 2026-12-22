@@ -108,7 +108,7 @@ export function CustomerEnquiryClosingSections({
           <TextField label={page.authorisedSignature} name="authorised_signature" required minLength={2} />
           <TextField label={page.authorisationDate} name="authorisation_date" type="date" required />
         </div>
-        <label className="mt-3 block text-xs sm:text-sm font-semibold tracking-normal leading-5">
+        <label className="mt-3 block text-sm font-semibold tracking-normal leading-5">
           <span className="mb-1.5 block text-base font-bold text-slate-700 tracking-normal">
             {page.companySeal}
           </span>

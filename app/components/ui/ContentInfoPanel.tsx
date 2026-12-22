@@ -95,7 +95,7 @@ export function SuitableForPanel({
                     {itemTitle}
                   </p>
                   {itemDescription && (
-                    <p className="mt-1 line-clamp-3 text-xs leading-5 text-slate-600 sm:text-sm">
+                    <p className="mt-1 line-clamp-3 text-sm leading-5 text-slate-600 sm:text-sm">
                       {itemDescription}
                     </p>
                   )}

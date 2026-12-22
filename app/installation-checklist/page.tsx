@@ -71,7 +71,7 @@ export default function InstallationChecklistPage() {
       </div>
       <div className="mx-auto my-6 grid grid-cols-1 w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-slate-200 bg-white/20 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:px-10">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-amber-100/20 bg-white/5 px-3 py-1.5 text-xs uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-100/20 bg-white/5 px-3 py-1.5 text-sm uppercase text-amber-100 text-sm font-semibold tracking-wide leading-5">
             <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
             {labels.badge}
           </div>
@@ -92,7 +92,7 @@ export default function InstallationChecklistPage() {
         </div>
       </div>
       <div className="border-t border-slate-700">
-        <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-xs uppercase text-amber-100/60 sm:px-8 lg:px-10 text-xs font-semibold tracking-wide leading-5">
+        <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-sm uppercase text-amber-100/60 sm:px-8 lg:px-10 text-sm font-semibold tracking-wide leading-5">
           {labels.quickLinks.map((item) => <span key={item}>{item}</span>)}
         </div>
       </div>
@@ -104,7 +104,7 @@ export default function InstallationChecklistPage() {
           <div className="flex items-start gap-4">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-lg text-amber-800">i</span>
             <div>
-              <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{labels.glanceTitle}</p>
+              <p className="uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">{labels.glanceTitle}</p>
               <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {labels.glanceDescription}
               </p>
@@ -166,7 +166,7 @@ export default function InstallationChecklistPage() {
       <aside className="space-y-5 lg:self-start">
         <nav aria-label={labels.sectionsLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <div className="border-b border-slate-200 px-5 py-4">
-            <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{labels.findPhase}</p>
+            <p className="uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">{labels.findPhase}</p>
             <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.projectLifecycle}</p>
           </div>
           <ol className="max-h-[45vh] space-y-1 overflow-y-auto p-3">
@@ -185,7 +185,7 @@ export default function InstallationChecklistPage() {
         </nav>
 
         <section className={`rounded-xl border border-amber-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
-          <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{labels.projectEssentials}</p>
+          <p className="uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">{labels.projectEssentials}</p>
           <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
             {labels.projectEssentialsItems.map((item) => <li key={item}>{item}</li>)}
           </ul>
@@ -193,7 +193,7 @@ export default function InstallationChecklistPage() {
       </aside>
 
         <section className="rounded-xl border border-amber-200 bg-[#101c32] p-5 text-white shadow-sm">
-          <p className="uppercase text-amber-300 text-xs font-semibold tracking-wide leading-5">{labels.submissionForm}</p>
+          <p className="uppercase text-amber-300 text-sm font-semibold tracking-wide leading-5">{labels.submissionForm}</p>
           <h2 className="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.recordStatus}</h2>
           <form
             onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? t.formSubmission.error))}
@@ -205,7 +205,7 @@ export default function InstallationChecklistPage() {
 							))}
 
             <div>
-              <label htmlFor="checklistStatus" className="mb-2 block text-slate-100 text-xs sm:text-sm font-semibold tracking-normal leading-5">{labels.fields.checklistStatus.label}</label>
+              <label htmlFor="checklistStatus" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">{labels.fields.checklistStatus.label}</label>
               <select
                 id="checklistStatus"
                 {...register('checklistStatus')}
@@ -219,20 +219,20 @@ export default function InstallationChecklistPage() {
               {errors.checklistStatus && <p id="checklistStatus-error" className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.checklistStatus.message}</p>}
             </div>
 
-            <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-sm font-semibold tracking-normal leading-5">
               <input type="checkbox" {...register('safetyCheck')} aria-invalid={Boolean(errors.safetyCheck)} aria-describedby={errors.safetyCheck ? 'safetyCheck-error' : undefined} className="mt-1 h-4 w-4 rounded-lg border-slate-300 text-amber-500 focus:ring-amber-400" />
               <span>{labels.fields.safetyCheck}</span>
             </label>
             {errors.safetyCheck && <p id="safetyCheck-error" className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.safetyCheck.message}</p>}
 
-            <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-sm font-semibold tracking-normal leading-5">
               <input type="checkbox" {...register('commissioningCheck')} aria-invalid={Boolean(errors.commissioningCheck)} aria-describedby={errors.commissioningCheck ? 'commissioningCheck-error' : undefined} className="mt-1 h-4 w-4 rounded-lg border-slate-300 text-amber-500 focus:ring-amber-400" />
               <span>{labels.fields.commissioningCheck}</span>
             </label>
             {errors.commissioningCheck && <p id="commissioningCheck-error" className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.commissioningCheck.message}</p>}
 
             <div>
-              <label htmlFor="notes" className="mb-2 block text-slate-100 text-xs sm:text-sm font-semibold tracking-normal leading-5">{labels.fields.notes.label}</label>
+              <label htmlFor="notes" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">{labels.fields.notes.label}</label>
               <textarea
                 id="notes"
                 rows={4}
@@ -279,9 +279,9 @@ function Field({ label, name, placeholder, type = 'text', register, error }: Fie
     type={type}
     register={register}
     error={error}
-    labelClassName="mb-2 block text-xs sm:text-sm font-semibold leading-5 text-slate-100"
+    labelClassName="mb-2 block text-sm font-semibold leading-5 text-slate-100"
     inputClassName="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-base font-normal tracking-normal leading-6 text-white placeholder:text-slate-300 outline-none transition-all duration-200 focus:border-amber-400 focus:ring-4 focus:ring-amber-600/30"
-    errorClassName="mt-2 text-xs sm:text-sm font-normal tracking-normal leading-5 text-rose-300"
+    errorClassName="mt-2 text-sm font-normal tracking-normal leading-5 text-rose-300"
   />
 	)
 }

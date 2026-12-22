@@ -98,7 +98,7 @@ export function CustomSolarProposalGenerator({
       aria-labelledby="custom-proposal-generator-title"
     >
       <header className="max-w-3xl">
-        <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
+        <p className="uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">
           {content.eyebrow}
         </p>
         <h2
@@ -175,7 +175,7 @@ export function CustomSolarProposalGenerator({
         >
           <div className="flex flex-col gap-4 border-b border-slate-200 pb-5 sm:flex-row sm:items-start sm:justify-between">
             <div>
-              <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
+              <p className="uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">
                 AeroSun Energy
               </p>
               <h3
@@ -261,7 +261,7 @@ export function CustomSolarProposalGenerator({
           <p className="mt-5 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-amber-950">
             {content.disclaimer}
           </p>
-          <p className="mt-3 text-xs leading-5 text-slate-500">{calculatorText.assumptions}</p>
+          <p className="mt-3 text-sm leading-5 text-slate-500">{calculatorText.assumptions}</p>
         </section>
       )}
     </section>

@@ -64,7 +64,7 @@ export function SolarAssessmentLeadForm({
       aria-labelledby={`${leadFormId}-title`}
     >
       <div className="bg-linear-to-r from-[#137c63] to-[#20A44A] p-6 text-white sm:p-8">
-        <p className="uppercase text-amber-100 text-xs font-semibold tracking-wide leading-5">
+        <p className="uppercase text-amber-100 text-sm font-semibold tracking-wide leading-5">
           {e.freeAssessmentLabel}
         </p>
         <h2 id={`${leadFormId}-title`} className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -99,7 +99,7 @@ export function SolarAssessmentLeadForm({
 
       <form onSubmit={onSubmit} className="p-6 sm:p-8">
         <div className="grid gap-4 sm:grid-cols-2">
-          <label className="block text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-sm font-semibold tracking-normal leading-5">
             <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadName}</span>
             <input
               id={leadNameInputId}
@@ -115,7 +115,7 @@ export function SolarAssessmentLeadForm({
               className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-600 focus:ring-4 focus:ring-sky-100"
             />
           </label>
-          <label className="block text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-sm font-semibold tracking-normal leading-5">
             <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadMobile}</span>
             <input
               id={leadPhoneInputId}
@@ -132,7 +132,7 @@ export function SolarAssessmentLeadForm({
               className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-600 focus:ring-4 focus:ring-sky-100"
             />
           </label>
-          <label className="block text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-sm font-semibold tracking-normal leading-5">
             <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadPinCode}</span>
             <input
               id={leadPinInputId}
@@ -147,7 +147,7 @@ export function SolarAssessmentLeadForm({
               className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-600 focus:ring-4 focus:ring-sky-100"
             />
           </label>
-          <label className="block text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-sm font-semibold tracking-normal leading-5">
             <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadPropertyType}</span>
             <select
               id={leadPropertyTypeInputId}

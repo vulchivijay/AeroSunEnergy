@@ -46,7 +46,7 @@ export function DashboardCollectionOverview({
         </div>
         <div className="flex flex-wrap items-end gap-3">
           {activeCollection === COLLECTIONS.contactSubmissions && (
-            <label className="grid gap-1.5 uppercase text-slate-500 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="grid gap-1.5 uppercase text-slate-500 text-sm font-semibold tracking-normal leading-5">
               Filter by form
               <select
                 value={formType}
@@ -75,21 +75,21 @@ export function DashboardCollectionOverview({
 
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
         <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">Matching records</p>
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">Matching records</p>
           <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
             <DigitalNumber value={data ? data.total.toLocaleString() : "—"} />
           </p>
           <p className="mt-1 truncate text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">{formatCollectionName(activeCollection || "Collections")}</p>
         </article>
         <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">Visible on this page</p>
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">Visible on this page</p>
           <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
             <DigitalNumber value={data ? data.rows.length : "—"} />
           </p>
           <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">Records currently loaded</p>
         </article>
         <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">Page</p>
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">Page</p>
           <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
             <DigitalNumber value={data ? `${data.page} / ${pageCount}` : "—"} />
           </p>

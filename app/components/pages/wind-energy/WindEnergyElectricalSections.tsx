@@ -14,7 +14,7 @@ async function WindComparisonTable({ rows }: { rows: { system: string; detail: s
         aria-label={`${ui.systemType}, ${ui.howItWorks}, ${ui.typicalUse}`}
         className="w-full min-w-[780px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3"
       >
-        <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+        <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
           <tr>
             <th scope="col">{ui.systemType}</th>
             <th scope="col">{ui.howItWorks}</th>

@@ -38,7 +38,7 @@ export default async function Contact() {
             <p className="text-xs font-semibold uppercase leading-5 tracking-wide text-indigo-800">
               AeroSun Energy <span className="mx-2 text-amber-600">/</span> {c.contactUs}
             </p>
-            <span className="hidden text-xs font-semibold uppercase leading-5 tracking-wide text-slate-500 sm:block">
+            <span className="hidden text-sm font-semibold uppercase leading-5 tracking-wide text-slate-500 sm:block">
               {c.location}
             </span>
           </div>
@@ -54,7 +54,7 @@ export default async function Contact() {
                 className="pointer-events-none absolute -bottom-24 -left-20 -z-10 h-72 w-72 rounded-full bg-amber-400/15 blur-3xl"
               />
               <div>
-                <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-amber-200">
+                <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-amber-200">
                   {c.badge}
                 </p>
                 <h1 id="contact-form-title" className="mt-7 max-w-xl text-3xl font-extrabold tracking-tight! leading-tight sm:text-4xl lg:text-5xl">
@@ -110,7 +110,7 @@ export default async function Contact() {
       >
         <div className="mx-auto grid max-w-7xl gap-7 lg:grid-cols-[0.7fr_1.3fr] lg:gap-12">
           <header>
-            <p className="inline-flex items-center rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-indigo-800">
+            <p className="inline-flex items-center rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-indigo-800">
               {c.faqHeader}
             </p>
             <h2 id="contact-faq-title" className="mt-4 max-w-md text-3xl font-semibold tracking-tight! leading-tight text-slate-950 sm:text-4xl">
@@ -129,7 +129,7 @@ export default async function Contact() {
                 className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition-colors open:border-indigo-200 open:bg-indigo-50/30"
               >
                 <summary className="grid cursor-pointer list-none grid-cols-[2.5rem_minmax(0,1fr)_2rem] items-center gap-3 px-4 py-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-indigo-700 [&::-webkit-details-marker]:hidden sm:gap-4 sm:px-6">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-100 font-mono text-xs font-semibold text-amber-900" aria-hidden="true">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-100 font-mono text-sm font-semibold text-amber-900" aria-hidden="true">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="text-sm font-semibold leading-6 text-slate-900 sm:text-base">

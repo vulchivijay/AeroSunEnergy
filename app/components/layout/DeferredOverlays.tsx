@@ -76,7 +76,7 @@ function CookieConsent() {
       >
         <div>
           <div className="w-full">
-            <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">
+            <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">
               {labels.title}
             </p>
             <h2 className="mt-2 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">

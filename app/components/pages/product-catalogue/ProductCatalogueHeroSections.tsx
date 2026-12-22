@@ -17,7 +17,7 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-7 max-w-3xl">
-      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-xs font-semibold tracking-[0.18em] leading-5`}>
+      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-sm font-semibold tracking-[0.18em] leading-5`}>
         {number} / {eyebrow}
       </p>
       <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}>
@@ -71,7 +71,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <p className="inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-cyan-200/10 px-4 py-2 uppercase text-cyan-200 text-xs font-semibold tracking-[0.18em] leading-5">
+          <p className="inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-cyan-200/10 px-4 py-2 uppercase text-cyan-200 text-sm font-semibold tracking-[0.18em] leading-5">
             <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {c.hero.badge}
           </p>
@@ -79,7 +79,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             {c.hero.title}
             <span className="mt-2 text-cyan-300"> {c.hero.titleAccent} </span>
           </h1>
-          <p className="mt-5 uppercase text-cyan-100/80 text-xs font-semibold tracking-[0.2em] leading-5">
+          <p className="mt-5 uppercase text-cyan-100/80 text-sm font-semibold tracking-[0.2em] leading-5">
             {c.hero.tagline}
           </p>
           <p className="mt-6 max-w-3xl text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -106,7 +106,7 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
                     return (
                       <div key={label} className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/6 p-5 backdrop-blur-sm">
                         <Icon className="h-5 w-5 text-cyan-300" aria-hidden="true" />
-                        <p className="mt-4 uppercase text-cyan-200 text-xs font-semibold tracking-[0.16em] leading-5">{label}</p>
+                        <p className="mt-4 uppercase text-cyan-200 text-sm font-semibold tracking-[0.16em] leading-5">{label}</p>
                         <p className="mt-1 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>
                       </div>
                     )

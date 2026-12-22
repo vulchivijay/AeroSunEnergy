@@ -53,7 +53,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
         </div>
         <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="max-w-3xl">
-            <p className="inline-flex w-fit items-center gap-2 rounded-full border border-indigo-200 bg-indigo-100/80 px-4 py-2 uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">
+            <p className="inline-flex w-fit items-center gap-2 rounded-full border border-indigo-200 bg-indigo-100/80 px-4 py-2 uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">
               <UsersRound aria-hidden="true" className="h-4 w-4" />
               {pageStrings.leadershipBadge}
             </p>
@@ -85,7 +85,7 @@ export function AboutLeadershipSection({ t }: { t: Translations }) {
                       <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
                         {profile.name}
                       </h3>
-                      <p className={`mt-1 uppercase text-xs font-bold tracking-wide leading-5 ${accent.role}`}>
+                      <p className={`mt-1 uppercase text-sm font-bold tracking-wide leading-5 ${accent.role}`}>
                         {profile.role}
                       </p>
                     </div>
@@ -141,7 +141,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
       <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
         <header className="grid gap-5 border-b border-white/15 pb-7 sm:grid-cols-[minmax(0,1fr)_minmax(16rem,0.7fr)] sm:items-end">
           <div>
-            <p className="inline-flex rounded-full border border-amber-200/30 bg-amber-200/10 px-4 py-2 uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">
+            <p className="inline-flex rounded-full border border-amber-200/30 bg-amber-200/10 px-4 py-2 uppercase text-amber-200 text-sm font-semibold tracking-wide leading-5">
               {content.whySectionBadge}
             </p>
             <h2 className="mt-4 max-w-2xl text-white text-3xl sm:text-4xl font-semibold tracking-tight! leading-tight">
@@ -159,7 +159,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
               <p className="text-amber-200 text-xl sm:text-2xl font-semibold tracking-normal leading-snug tabular-nums">
                 <DigitalNumber value={stat.value} />
               </p>
-              <p className="mt-2 uppercase text-white/65 text-xs font-semibold tracking-wide leading-5">{stat.label}</p>
+              <p className="mt-2 uppercase text-white/65 text-sm font-semibold tracking-wide leading-5">{stat.label}</p>
             </div>
           ))}
         </div>
@@ -192,7 +192,7 @@ export function AboutCompanyStrengthsSection({ t }: { t: Translations }) {
         <div className="mt-7 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {content.reasons.map((reason) => (
             <article key={reason.title} className="border-t border-amber-200/40 pt-4">
-              <p className="uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">{reason.title}</p>
+              <p className="uppercase text-amber-200 text-sm font-semibold tracking-wide leading-5">{reason.title}</p>
               <p className="mt-2 text-white/75 text-sm leading-6">{reason.text}</p>
             </article>
           ))}

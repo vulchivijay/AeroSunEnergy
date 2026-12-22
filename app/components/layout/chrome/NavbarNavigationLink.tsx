@@ -81,7 +81,7 @@ export function NavbarNavigationLink({
               'aria-hidden': true,
             })}
             {disabled && (
-              <span className="absolute left-[50%] -top-1 translate-[-50%] z-10 whitespace-nowrap rounded-t-xl rounded-br-xl border border-slate-200 bg-[#e5e7eb] px-1.5 py-0.5 cursor-default uppercase text-[#333333] shadow-sm text-xs font-semibold tracking-wide leading-5">
+              <span className="absolute left-[50%] -top-1 translate-[-50%] z-10 whitespace-nowrap rounded-t-xl rounded-br-xl border border-slate-200 bg-[#e5e7eb] px-1.5 py-0.5 cursor-default uppercase text-[#333333] shadow-sm text-sm font-semibold tracking-wide leading-5">
                 {comingSoonLabel}
               </span>
             )}
@@ -97,7 +97,7 @@ export function NavbarNavigationLink({
         </div>
       )}
       {disabled && (
-        <span className={`${mobile ? 'inline-flex' : 'hidden'} items-center gap-1.5 rounded-full border border-slate-200 bg-[#e5e7eb] px-2 py-1 uppercase text-[#333333] text-xs font-semibold tracking-wide leading-5`}>
+        <span className={`${mobile ? 'inline-flex' : 'hidden'} items-center gap-1.5 rounded-full border border-slate-200 bg-[#e5e7eb] px-2 py-1 uppercase text-[#333333] text-sm font-semibold tracking-wide leading-5`}>
           <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
           {comingSoonLabel}
         </span>

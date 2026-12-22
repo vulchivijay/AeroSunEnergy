@@ -83,10 +83,10 @@ export function HomepageSubsidyEligibilityForm({
       <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-bold leading-snug text-[#ffd42a]">
         {content.title}
       </h3>
-      <p className="mt-1 text-xs leading-5 text-blue-50">{content.description}</p>
+      <p className="mt-1 text-sm leading-5 text-blue-50">{content.description}</p>
 
       <form onSubmit={handleSubmit} className="mt-4 grid gap-3 sm:grid-cols-2">
-        <label htmlFor={nameInputId} className="block text-xs font-semibold text-white">
+        <label htmlFor={nameInputId} className="block text-sm font-semibold text-white">
           <span className="flex items-center gap-1.5">
             <UserRound className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.fullName}
@@ -103,7 +103,7 @@ export function HomepageSubsidyEligibilityForm({
             className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
-        <label htmlFor={phoneInputId} className="block text-xs font-semibold text-white">
+        <label htmlFor={phoneInputId} className="block text-sm font-semibold text-white">
           <span className="flex items-center gap-1.5">
             <Phone className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.whatsAppNumber}
@@ -121,7 +121,7 @@ export function HomepageSubsidyEligibilityForm({
             className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
-        <label htmlFor={cityInputId} className="block text-xs font-semibold text-white">
+        <label htmlFor={cityInputId} className="block text-sm font-semibold text-white">
           <span className="flex items-center gap-1.5">
             <MapPin className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.city}
@@ -138,7 +138,7 @@ export function HomepageSubsidyEligibilityForm({
             className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
-        <label htmlFor={pinCodeInputId} className="block text-xs font-semibold text-white">
+        <label htmlFor={pinCodeInputId} className="block text-sm font-semibold text-white">
           <span className="flex items-center gap-1.5">
             <MapPin className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.pinCode}

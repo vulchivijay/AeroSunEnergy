@@ -41,7 +41,7 @@ export function ContentHighlightsBlock({
         <div className="absolute left-4 right-4 top-5 flex items-center justify-center gap-3 rounded-full border border-white/80 bg-white/90 px-3 py-3 text-[#10235a] shadow-lg shadow-slate-900/10 backdrop-blur-sm sm:left-6 sm:right-6 sm:gap-4 sm:px-5">
           <BadgeIcon className={`h-7 w-7 shrink-0 ${badgeIconClassName}`} strokeWidth={1.7} aria-hidden="true" />
           <span className="h-8 w-px shrink-0 bg-slate-300" aria-hidden="true" />
-          <span className="min-w-0 text-center text-xs font-bold uppercase tracking-[0.16em] sm:text-sm sm:tracking-[0.2em]">
+          <span className="min-w-0 text-center text-sm font-bold uppercase tracking-[0.16em] sm:text-sm sm:tracking-[0.2em]">
             {eyebrow}
           </span>
         </div>

@@ -105,10 +105,10 @@ export function CompanyAge() {
       <span className="text-sm" style={digitalFontStyle}>{formattedStartDate}</span>
     </span>
     {units && (
-    <span className="inline-flex items-baseline gap-1.5 text-xs font-semibold tracking-wide leading-5" style={digitalFontStyle}>
+    <span className="inline-flex items-baseline gap-1.5 text-sm font-semibold tracking-wide leading-5" style={digitalFontStyle}>
       {units.map(({ value, label }) => (
         <span key={`${label}-${value}`} className="whitespace-nowrap">
-          <span className="text-amber-200 text-xs font-semibold tracking-wide leading-5">
+          <span className="text-amber-200 text-sm font-semibold tracking-wide leading-5">
             {String(value).padStart(2, '0')}
           </span>{' '}
           {label}

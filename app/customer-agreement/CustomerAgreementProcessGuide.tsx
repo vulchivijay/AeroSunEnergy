@@ -14,7 +14,7 @@ export function CustomerAgreementProcessGuide({
           <div className="flex items-start gap-4">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-100 text-lg text-indigo-800">i</span>
             <div>
-              <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">{content.overview.title}</p>
+              <p className="uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">{content.overview.title}</p>
               <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {content.overview.description}
               </p>
@@ -80,7 +80,7 @@ export function CustomerAgreementProcessGuide({
       <aside className="space-y-5">
         <nav aria-label={content.navigation.ariaLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <div className="border-b border-slate-200 px-5 py-4">
-            <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">{content.navigation.findTopic}</p>
+            <p className="uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">{content.navigation.findTopic}</p>
             <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.navigation.projectProcess}</p>
           </div>
           <ol className="max-h-[55vh] space-y-1 overflow-y-auto p-3 lg:max-h-[calc(100vh-15rem)]">
@@ -101,7 +101,7 @@ export function CustomerAgreementProcessGuide({
           </ol>
         </nav>
         <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? "bg-linear-to-br from-[#f1f2f6] to-white" : "bg-linear-to-br from-white to-[#f1f2f6]"}`}>
-          <p className="uppercase text-indigo-800 text-xs font-semibold tracking-wide leading-5">{content.beforeAccepting.title}</p>
+          <p className="uppercase text-indigo-800 text-sm font-semibold tracking-wide leading-5">{content.beforeAccepting.title}</p>
           <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
             {content.beforeAccepting.items.map((item) => <li key={item}>{item}</li>)}
           </ul>

@@ -14,7 +14,7 @@ function SubsidyCard({
 }) {
   return (
     <div className="border-t border-emerald-200 py-5">
-      <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{label}</p>
+      <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">{label}</p>
       <div className="mt-3 text-3xl font-bold tracking-tight text-slate-900">{value}</div>
       <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{note}</p>
     </div>
@@ -31,7 +31,7 @@ async function CapacityTable() {
         aria-label={`${ui.averageMonthlyUsage}, ${ui.suitableRooftopCapacity}, ${ui.bestFit}`}
         className="w-full min-w-[620px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3"
       >
-        <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+        <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
           <tr>
             <th scope="col">{ui.averageMonthlyUsage}</th>
             <th scope="col">{ui.suitableRooftopCapacity}</th>

@@ -41,10 +41,10 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
               <article key={service.title} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
                 <div className="mb-6 flex items-center justify-between gap-3">
                   <>
-                    <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.servicePrefix} {index + 1}</p>
+                    <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">{hybridPage.labels.servicePrefix} {index + 1}</p>
                     <h3 className="mt-2 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{service.title}</h3>
                   </>
-                  <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 hidden rounded-full border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs uppercase text-emerald-700 sm:block text-xs font-semibold tracking-wide leading-5">
+                  <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 hidden rounded-full border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm uppercase text-emerald-700 sm:block text-sm font-semibold tracking-wide leading-5">
                     {hybridPage.labels.systemBadge}
                   </div>
                 </div>
@@ -57,7 +57,7 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
                     <div className="mt-6 grid gap-4 md:grid-cols-3">
                       {service.applications.map((item) => (
                         <div key={item.title} className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-                          <p className="uppercase text-slate-600 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.application}</p>
+                          <p className="uppercase text-slate-600 text-sm font-semibold tracking-wide leading-5">{hybridPage.labels.application}</p>
                           <h5 className="mt-3 text-slate-900 text-base font-semibold tracking-normal leading-snug">{item.title}</h5>
                           <p className="mt-2 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.description}</p>
                         </div>
@@ -66,11 +66,11 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
                   </>
 
                   <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
-                    <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.benefits}</p>
+                    <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">{hybridPage.labels.benefits}</p>
                     <ul className="mt-4 space-y-3 text-base leading-7 text-slate-700">
                       {service.benefits.map((benefit) => (
                         <li key={benefit} className="flex items-start gap-3 rounded-xl bg-white/70 p-3">
-                          <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-700 text-xs font-bold text-white tracking-normal">✓</span>
+                          <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-700 text-sm font-bold text-white tracking-normal">✓</span>
                           <span>{benefit}</span>
                         </li>
                             ))}
@@ -80,7 +80,7 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
 
                 <div className="mt-8 grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
                   <div className="rounded-xl border border-sky-200 bg-[linear-gradient(135deg,#eff6ff_0%,#ffffff_100%)] p-5">
-                    <p className="uppercase text-sky-700 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.exampleCalculation}</p>
+                    <p className="uppercase text-sky-700 text-sm font-semibold tracking-wide leading-5">{hybridPage.labels.exampleCalculation}</p>
                     <h4 className="mt-3 text-slate-900 text-lg font-semibold tracking-normal leading-snug">{service.calculation.label}</h4>
                     <p className="mt-3 font-mono text-slate-800 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">{service.calculation.formula}</p>
                     <div className="mt-4 rounded-xl bg-slate-900 p-3 text-base font-semibold text-white tracking-normal">{service.calculation.result}</div>
@@ -88,7 +88,7 @@ export function HybridEnergySolutionsAndServicesSections({ t }: { t: Translation
                   </div>
 
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-                    <p className="uppercase text-slate-600 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.faqs}</p>
+                    <p className="uppercase text-slate-600 text-sm font-semibold tracking-wide leading-5">{hybridPage.labels.faqs}</p>
                     <div className="mt-4 space-y-4">
                       {service.faqs.map((item) => (
                         <div key={item.question} className="rounded-xl border border-slate-200 bg-white p-3.5">

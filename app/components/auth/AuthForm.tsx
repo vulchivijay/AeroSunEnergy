@@ -78,7 +78,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
       <section className="w-full max-w-md rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
         <div className="mb-8">
-          <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{auth.brand}</p>
+          <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">{auth.brand}</p>
           <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
             {isSignup ? auth.signupHeading : auth.loginHeading}
           </h1>
@@ -89,7 +89,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
         <form className="space-y-5" onSubmit={handleSubmit}>
           {isSignup && (
-            <label className="block text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="block text-slate-800 text-sm font-semibold tracking-normal leading-5">
               {auth.fullName}
               <input
                 autoComplete="name"
@@ -103,7 +103,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             </label>
           )}
 
-          <label className="block text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-800 text-sm font-semibold tracking-normal leading-5">
             {auth.emailAddress}
             <input
               autoComplete="email"
@@ -116,7 +116,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             />
           </label>
 
-          <label className="block text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-800 text-sm font-semibold tracking-normal leading-5">
             {auth.password}
             <input
               autoComplete={isSignup ? 'new-password' : 'current-password'}
@@ -131,7 +131,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
           </label>
 
           {isSignup && (
-            <label className="block text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="block text-slate-800 text-sm font-semibold tracking-normal leading-5">
               {auth.confirmPassword}
               <input
                 autoComplete="new-password"

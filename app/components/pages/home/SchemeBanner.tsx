@@ -142,7 +142,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               <span className="h-9 w-px bg-white/25" aria-hidden="true" />
               <span>
                 <span className="block text-sm font-semibold leading-5 tracking-wider text-white">{banner.badge}</span>
-                <span className="block text-xs leading-5 text-blue-100/80">{banner.badgeSubtitle}</span>
+                <span className="block text-sm leading-5 text-blue-100/80">{banner.badgeSubtitle}</span>
               </span>
             </div>
             <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-3 py-4 shadow-xl backdrop-blur-md sm:px-5">
@@ -181,7 +181,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                       <MetricIcon className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={2.2} aria-hidden="true" />
                     </span>
                     <span className="relative z-10 min-w-0 text-left">
-                      <span className="block text-xs font-extrabold leading-4 tracking-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:text-sm xl:text-base">
+                      <span className="block text-sm font-extrabold leading-4 tracking-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:text-sm xl:text-base">
                         <DigitalNumber value={metric.value} />
                       </span>
                       <span className="mt-1 block text-[10px] font-medium leading-4 text-white/95 sm:text-[11px]">{metric.label}</span>
@@ -283,7 +283,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
             <div className="min-w-0">
               <p className="text-xs font-semibold uppercase leading-5 tracking-wide text-amber-200">{banner.offerLabel}</p>
               <p className="mt-1 text-sm leading-5 text-white sm:text-base"><DigitalNumber value={banner.offerText} /></p>
-              <p className="mt-2 text-xs font-semibold text-emerald-200"><DigitalNumber value={banner.badgeSuffix} /></p>
+              <p className="mt-2 text-sm font-semibold text-emerald-200"><DigitalNumber value={banner.badgeSuffix} /></p>
             </div>
             <div className="shrink-0 rounded-xl border border-white/15 bg-white/6 px-4 py-3 text-center">
               <span className="block text-3xl font-bold leading-none tabular-nums text-cyan-200" style={digitalFontStyle}>
@@ -316,7 +316,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               <table className="w-full min-w-[620px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
                 <caption className="sr-only">{t.ui.suitableRooftopCapacity}</caption>
                 <thead className="bg-amber-700 font-bold text-white tracking-normal">
-                  <tr className="uppercase text-xs font-semibold tracking-wide leading-5">
+                  <tr className="uppercase text-sm font-semibold tracking-wide leading-5">
                     <th scope="col" className="px-5 py-5 sm:px-6">
                       {t.ui.averageMonthlyUsage}
                     </th>

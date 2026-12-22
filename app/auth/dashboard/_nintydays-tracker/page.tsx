@@ -40,7 +40,7 @@ export default function NinetyDayTrackerPage() {
             transition={{ duration: 0.45 }}
             className="max-w-3xl"
           >
-            <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 text-xs uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 text-sm uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
               {trackerPage.hero.badge}
             </div>
@@ -50,7 +50,7 @@ export default function NinetyDayTrackerPage() {
               <span className="mt-2 block text-amber-800">{trackerPage.hero.title}</span>
             </h1>
 
-            <p className="mt-5 uppercase text-amber-900 text-xs font-semibold tracking-wide leading-5">
+            <p className="mt-5 uppercase text-amber-900 text-sm font-semibold tracking-wide leading-5">
               {trackerPage.hero.planTitle}
             </p>
 
@@ -86,7 +86,7 @@ export default function NinetyDayTrackerPage() {
             <div className="relative overflow-hidden rounded-xl border border-slate-700 bg-white/[0.07] p-4 shadow-sm backdrop-blur-sm">
               <div className="relative overflow-hidden rounded-xl bg-[linear-gradient(155deg,#37466b_0%,#202c49_55%,#3b3557_100%)] p-6">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="uppercase text-[#d7deee] text-xs font-semibold tracking-wide leading-5">
+                  <p className="uppercase text-[#d7deee] text-sm font-semibold tracking-wide leading-5">
                     {trackerPage.overview.title}
                   </p>
                   <BarChart3
@@ -98,7 +98,7 @@ export default function NinetyDayTrackerPage() {
                 <div className="mt-6 rounded-xl border border-slate-700 bg-white/5 p-4">
                   <div className="flex items-end justify-between gap-3">
                     <div>
-                      <p className="uppercase text-[#d7deee] text-xs font-semibold tracking-wide leading-5">
+                      <p className="uppercase text-[#d7deee] text-sm font-semibold tracking-wide leading-5">
                         {trackerPage.overview.capitalLabel}
                       </p>
                       <p className="mt-2 text-white text-lg font-semibold tracking-normal leading-snug">
@@ -133,7 +133,7 @@ export default function NinetyDayTrackerPage() {
 
       <DashboardCollapsibleSection
         title={trackerPage.plan.summary}
-        eyebrow={<p className="uppercase text-[#9b4b42] text-xs font-semibold tracking-wide leading-5">{trackerPage.plan.eyebrow}</p>}
+        eyebrow={<p className="uppercase text-[#9b4b42] text-sm font-semibold tracking-wide leading-5">{trackerPage.plan.eyebrow}</p>}
         titleClassName="max-w-3xl text-[#202b43]"
         contentClassName="mt-10"
         className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:py-20 lg:px-10"
@@ -147,7 +147,7 @@ export default function NinetyDayTrackerPage() {
       <section className="mx-auto max-w-7xl bg-linear-to-br from-white to-[#f1f2f6] px-5 pt-14 pb-14 sm:px-8 sm:pt-20 sm:pb-20 lg:px-10">
         <div className="grid grid-cols-1 gap-10 lg:gap-16">
           <div>
-            <p className="uppercase text-[#9b4b42] text-xs font-semibold tracking-wide leading-5">
+            <p className="uppercase text-[#9b4b42] text-sm font-semibold tracking-wide leading-5">
               {trackerPage.workbook.eyebrow}
             </p>
             <h2 className="mt-4 max-w-md text-[#202b43] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -161,10 +161,10 @@ export default function NinetyDayTrackerPage() {
               <table className="min-w-full text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
                 <thead className="bg-amber-700 font-bold text-white tracking-normal">
                   <tr>
-                    <th className="uppercase text-xs font-semibold tracking-wide leading-5">
+                    <th className="uppercase text-sm font-semibold tracking-wide leading-5">
                       {trackerPage.workbook.sheetColumn}
                     </th>
-                    <th className="uppercase text-xs font-semibold tracking-wide leading-5">
+                    <th className="uppercase text-sm font-semibold tracking-wide leading-5">
                       {trackerPage.workbook.purposeColumn}
                     </th>
                   </tr>
@@ -178,7 +178,7 @@ export default function NinetyDayTrackerPage() {
 
       <section className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:pb-20 lg:px-10">
         <div className="mx-auto max-w-7xl rounded-xl border border-[#e5b997] bg-[#f7e3d3] p-7 shadow-sm">
-          <p className="uppercase text-[#9b4b42] text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-[#9b4b42] text-sm font-semibold tracking-wide leading-5">
             {trackerPage.assumptionsTitle}
           </p>
           <ul className="mt-6 space-y-3 text-lg leading-8 text-[#3d3442]">
@@ -198,7 +198,7 @@ export default function NinetyDayTrackerPage() {
       <section className="bg-linear-to-br from-white to-[#f1f2f6] px-5 py-14 sm:px-8 sm:pb-20 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8">
-            <p className="uppercase text-[#a34f41] text-xs font-semibold tracking-wide leading-5">
+            <p className="uppercase text-[#a34f41] text-sm font-semibold tracking-wide leading-5">
               {trackerPage.plan.phasesEyebrow}
             </p>
             <h2 className="mt-4 max-w-3xl text-[#202b43] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -215,14 +215,14 @@ export default function NinetyDayTrackerPage() {
 
       <section className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 text-slate-900 sm:px-8 sm:pb-20 lg:px-10">
         <div className="mx-auto max-w-7xl rounded-xl border border-slate-700 bg-[#263451] p-7 shadow-sm">
-          <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">
             {trackerPage.recommendation.eyebrow}
           </p>
           <p className="mt-5 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {trackerPage.recommendation.description}
           </p>
           <div className="mt-6 rounded-xl border border-[#ed7357]/40 bg-[#ed7357]/10 p-5">
-            <p className="uppercase text-rose-800 text-xs font-semibold tracking-wide leading-5">
+            <p className="uppercase text-rose-800 text-sm font-semibold tracking-wide leading-5">
               {trackerPage.recommendation.personalEyebrow}
             </p>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">

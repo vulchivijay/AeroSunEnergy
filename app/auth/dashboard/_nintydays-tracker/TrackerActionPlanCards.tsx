@@ -61,7 +61,7 @@ export function TrackerPhaseCards({
               {index + 1}
             </span>
             <div>
-              <p className="uppercase text-[#cbd6e5] text-xs font-semibold tracking-wide leading-5">
+              <p className="uppercase text-[#cbd6e5] text-sm font-semibold tracking-wide leading-5">
                 {phase.period}
               </p>
               <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{phase.title}</h3>
@@ -91,7 +91,7 @@ export function TrackerPhaseCards({
             )}
             {"outcome" in phase && (
               <div className="mt-5 rounded-xl border border-slate-200 bg-[#e5efed] p-4">
-                <p className="uppercase text-[#356c68] text-xs font-semibold tracking-wide leading-5">
+                <p className="uppercase text-[#356c68] text-sm font-semibold tracking-wide leading-5">
                   {expectedResultLabel}
                 </p>
                 <p className="mt-1 text-[#293e4b] text-base font-normal tracking-normal leading-6 sm:leading-7">

@@ -29,14 +29,14 @@ export default async function ProductsPage() {
 
         <div className="mx-auto flex min-h-[620px] max-w-7xl flex-col justify-between px-4 py-10 sm:min-h-[680px] sm:px-6 sm:py-14 lg:px-10">
           <div>
-            <span className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-white/90 backdrop-blur-md">
+            <span className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-white/90 backdrop-blur-md">
               <PackageCheck className="h-4 w-4" aria-hidden="true" />
               {catalogue.hero.badge}
             </span>
           </div>
 
           <div className="max-w-4xl py-16 lg:py-20">
-            <p className="inline-flex w-fit rounded-full border border-amber-300/25 bg-white/10 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-amber-200">
+            <p className="inline-flex w-fit rounded-full border border-amber-300/25 bg-white/10 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-amber-200">
               {catalogue.hero.tagline}
             </p>
             <h1 className="mt-5 text-3xl font-bold leading-tight tracking-tight! text-white sm:text-4xl lg:text-5xl">

@@ -79,7 +79,7 @@ export function DashboardRecordsTable({
     <>
       <div className="mt-6 overflow-x-auto overscroll-x-contain rounded-xl border border-slate-200" tabIndex={0} aria-label={`${collectionLabel} records table`}>
         <table className="min-w-max w-full text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
-          <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+          <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
             <tr>
               {columns.map((column) => (
                 <th key={column} className="whitespace-nowrap px-4 py-3 font-bold tracking-normal">
@@ -110,7 +110,7 @@ export function DashboardRecordsTable({
                                 <button
                                   type="button"
                                   onClick={() => onSetReviewStatus(id, "approved")}
-                                  className="min-h-9 rounded-full bg-indigo-800 px-3 text-xs font-bold text-white hover:bg-indigo-900 tracking-normal"
+                                  className="min-h-9 rounded-full bg-indigo-800 px-3 text-sm font-bold text-white hover:bg-indigo-900 tracking-normal"
                                 >
                                   Approve
                                 </button>
@@ -119,7 +119,7 @@ export function DashboardRecordsTable({
                                 <button
                                   type="button"
                                   onClick={() => onSetReviewStatus(id, "rejected")}
-                                  className="min-h-9 rounded-full border border-rose-200 px-3 text-xs font-bold text-rose-700 hover:bg-rose-50 tracking-normal"
+                                  className="min-h-9 rounded-full border border-rose-200 px-3 text-sm font-bold text-rose-700 hover:bg-rose-50 tracking-normal"
                                 >
                                   Reject
                                 </button>
@@ -166,7 +166,7 @@ export function DashboardRecordsTable({
                     <tr className={`${rowTint} transition-colors`}>
                       <td colSpan={columns.length + Number(showActions)} className="p-4">
                         <form onSubmit={(event) => onSaveRecord(event, "update", id)} className="max-w-4xl">
-                          <label className="grid gap-2 text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                          <label className="grid gap-2 text-slate-800 text-sm font-semibold tracking-normal leading-5">
                             Update record (JSON)
                             <textarea
                               value={editJson}
@@ -174,7 +174,7 @@ export function DashboardRecordsTable({
                               rows={8}
                               spellCheck={false}
                               placeholder="Enter the updated JSON object."
-                              className="w-full rounded-lg border border-slate-300 bg-white p-3 font-mono text-xs text-slate-800 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 tabular-nums"
+                              className="w-full rounded-lg border border-slate-300 bg-white p-3 font-mono text-sm text-slate-800 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 tabular-nums"
                             />
                           </label>
                           <button type="submit" disabled={savingRecord} className="mt-3 min-h-10 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 disabled:opacity-50 tracking-normal">

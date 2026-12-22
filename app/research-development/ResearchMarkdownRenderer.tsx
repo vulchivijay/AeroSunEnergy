@@ -220,7 +220,7 @@ export function MarkdownBlockView({ block }: { block: ContentBlock }) {
     return (
       <div className="my-7 overflow-hidden rounded-xl border border-slate-700 bg-[#10251f] shadow-sm">
         {block.language && (
-          <p className="border-b border-slate-700 px-4 py-2 font-mono uppercase text-emerald-200/70 tabular-nums text-xs font-semibold tracking-wide leading-5">
+          <p className="border-b border-slate-700 px-4 py-2 font-mono uppercase text-emerald-200/70 tabular-nums text-sm font-semibold tracking-wide leading-5">
             {block.language}
           </p>
         )}

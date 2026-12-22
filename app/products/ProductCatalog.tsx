@@ -65,7 +65,7 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
         />
         <div className="relative grid gap-5 md:grid-cols-[minmax(0,1.35fr)_minmax(16rem,0.85fr)] md:items-end">
           <div>
-            <label htmlFor="product-search" className="mb-2 block text-xs font-bold uppercase tracking-[0.12em] text-slate-600">
+            <label htmlFor="product-search" className="mb-2 block text-sm font-bold uppercase tracking-[0.12em] text-slate-600">
               {labels.searchLabel}
             </label>
             <div className="relative">
@@ -82,7 +82,7 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
           </div>
 
           <div>
-            <label htmlFor="product-category" className="mb-2 block text-xs font-bold uppercase tracking-[0.12em] text-slate-600">
+            <label htmlFor="product-category" className="mb-2 block text-sm font-bold uppercase tracking-[0.12em] text-slate-600">
               {labels.filterLabel}
             </label>
             <div className="relative">
@@ -126,10 +126,10 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                     </span>
                   </div>
                 </div>
-                <span className="font-mono text-xs font-bold tracking-widest text-teal-800">
+                <span className="font-mono text-sm font-bold tracking-widest text-teal-800">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <p className="mt-4 text-xs font-bold uppercase tracking-[0.12em] text-teal-800">
+                <p className="mt-4 text-sm font-bold uppercase tracking-[0.12em] text-teal-800">
                   {categoryLabels.get(product.category)}
                 </p>
                 <h2 className="mt-3 text-lg font-semibold leading-snug text-slate-950">

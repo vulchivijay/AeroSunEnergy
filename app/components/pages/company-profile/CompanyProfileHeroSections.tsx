@@ -17,7 +17,7 @@ function SectionHeading({
   return (
     <div className="mb-8 max-w-3xl">
       <p
-        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-xs font-semibold tracking-[0.18em] leading-5`}
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-sm font-semibold tracking-[0.18em] leading-5`}
       >
         {number} / {eyebrow}
       </p>
@@ -47,7 +47,7 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
         />
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-16 lg:px-10 lg:py-20">
           <div>
-          <p className="inline-flex items-center gap-2 border border-emerald-900/15 bg-white/75 px-4 py-2 uppercase text-emerald-900 text-xs font-semibold tracking-[0.18em] leading-5">
+          <p className="inline-flex items-center gap-2 border border-emerald-900/15 bg-white/75 px-4 py-2 uppercase text-emerald-900 text-sm font-semibold tracking-[0.18em] leading-5">
             <span
               className="shrink-0 h-2 w-2 rounded-full bg-current"
               aria-hidden="true"
@@ -58,7 +58,7 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
             {cp.title}
             <span className="mt-2 block text-[#283f37]"> {cp.subtitle} </span>
           </h1>
-          <p className="mt-5 uppercase text-amber-800 text-xs font-semibold tracking-[0.2em] leading-5">
+          <p className="mt-5 uppercase text-amber-800 text-sm font-semibold tracking-[0.2em] leading-5">
             {cp.motto}
           </p>
           <p className="mt-6 max-w-3xl border-l-2 border-amber-600 pl-5 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -75,7 +75,7 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
             <div className="border border-emerald-900/15 border-t-2 border-t-amber-600 bg-white/80 p-5 sm:p-6">
-              <p className="uppercase text-emerald-900 text-xs font-semibold tracking-[0.16em] leading-5">
+              <p className="uppercase text-emerald-900 text-sm font-semibold tracking-[0.16em] leading-5">
                 {cp.officeLabel}
               </p>
               <p className="mt-3 text-[#283f37] text-base font-normal tracking-normal leading-6 sm:leading-7">
@@ -83,15 +83,15 @@ export function CompanyProfileHeroSections({ t }: { t: Translations }) {
               </p>
             </div>
             <div className="border border-emerald-900/15 border-t-2 border-t-emerald-800 bg-white/80 p-5 sm:p-6">
-              <p className="uppercase text-emerald-900 text-xs font-semibold tracking-[0.16em] leading-5">
+              <p className="uppercase text-emerald-900 text-sm font-semibold tracking-[0.16em] leading-5">
                 {cp.cinLabel}
               </p>
-              <p className="mt-3 font-mono text-emerald-900 tabular-nums text-xs font-semibold tracking-wide leading-5">
+              <p className="mt-3 font-mono text-emerald-900 tabular-nums text-sm font-semibold tracking-wide leading-5">
                 U35106AP2026PTC128748
               </p>
             </div>
             <div className="border border-emerald-900/15 border-t-2 border-t-amber-600 bg-white/80 p-5 sm:col-span-2 sm:p-6">
-              <p className="uppercase text-emerald-900 text-xs font-semibold tracking-[0.16em] leading-5">
+              <p className="uppercase text-emerald-900 text-sm font-semibold tracking-[0.16em] leading-5">
                 {cp.focusLabel}
               </p>
               <div className="mt-3 flex flex-wrap gap-2 text-sm font-semibold text-[#283f37] tracking-normal">

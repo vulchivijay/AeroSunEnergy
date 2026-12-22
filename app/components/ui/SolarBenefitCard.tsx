@@ -12,7 +12,7 @@ function SolarBenefitIllustration({ index }: { index: number }) {
           <div>
             {sun}
             <Cloud className="absolute left-0 top-8 h-14 w-14 fill-[#fffdf6] text-[#76905b]" strokeWidth={2} />
-            <span className="absolute left-5 top-[3.05rem] text-xs font-extrabold text-[#183a27]">CO₂</span>
+            <span className="absolute left-5 top-[3.05rem] text-sm font-extrabold text-[#183a27]">CO₂</span>
             <ArrowDown className="absolute bottom-0 left-10 h-8 w-8 text-[#638347]" strokeWidth={3} />
             <Leaf className={`${leaf} bottom-2 right-0 rotate-[25deg]`} />
           </div>

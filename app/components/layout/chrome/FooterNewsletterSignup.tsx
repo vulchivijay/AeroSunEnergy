@@ -27,7 +27,7 @@ export function FooterNewsletterSignup({
         <p className="mt-2 max-w-xl text-slate-100 text-base font-normal tracking-normal sm:leading-5">{footer.newsletterDescription}</p>
       </div>
       <form onSubmit={onSubmit} className="w-full">
-        <label htmlFor="footer-newsletter-email" className="sr-only text-xs sm:text-sm tracking-normal leading-5">{footer.newsletterEmailLabel}</label>
+        <label htmlFor="footer-newsletter-email" className="sr-only text-sm tracking-normal leading-5">{footer.newsletterEmailLabel}</label>
         <div className="flex flex-col gap-3 sm:flex-row">
           <input
             id="footer-newsletter-email"

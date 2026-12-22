@@ -7,7 +7,7 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
       <CustomerEnquirySectionTitle number="06" title={page.sections[5]} />
       <div className="overflow-x-auto rounded-xl border border-slate-200">
         <table className="w-full min-w-130 border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
-          <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+          <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
             <tr>
               <th className="px-3 py-3">{page.serialNumber}</th>
               <th className="px-3 py-3">{page.descriptionLabel}</th>

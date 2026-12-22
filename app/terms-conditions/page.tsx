@@ -15,7 +15,7 @@ export default function TermsPage() {
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-violet-100/20 bg-white/10 px-4 py-2 uppercase text-violet-100 text-xs font-semibold tracking-wide leading-5">
+              <div className="inline-flex items-center gap-2 rounded-full border border-violet-100/20 bg-white/10 px-4 py-2 uppercase text-violet-100 text-sm font-semibold tracking-wide leading-5">
                 <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
                 {content.badge}
               </div>
@@ -34,7 +34,7 @@ export default function TermsPage() {
               </span>
             </div>
           </div>
-          <div className="mt-10 grid max-w-3xl grid-cols-3 gap-3 border-t border-slate-700 pt-5 text-xs uppercase text-violet-100/80 text-xs font-semibold tracking-wide leading-5">
+          <div className="mt-10 grid max-w-3xl grid-cols-3 gap-3 border-t border-slate-700 pt-5 text-sm uppercase text-violet-100/80 text-sm font-semibold tracking-wide leading-5">
             {content.headerTopics.map((topic) => <span key={topic}>{topic}</span>)}
           </div>
         </div>
@@ -44,7 +44,7 @@ export default function TermsPage() {
         <aside className="space-y-5">
           <nav aria-label={content.navLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
             <div className="border-b border-slate-200 px-5 py-4">
-              <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{content.contentsLabel}</p>
+              <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{content.contentsLabel}</p>
               <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contents}</p>
             </div>
             <ol className="max-h-[55vh] space-y-1 overflow-y-auto p-3 lg:max-h-[calc(100vh-15rem)]">
@@ -62,7 +62,7 @@ export default function TermsPage() {
             </ol>
           </nav>
           <div className="rounded-xl border border-slate-200 bg-[#eaf2e9] p-5">
-            <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{content.reminderTitle}</p>
+            <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{content.reminderTitle}</p>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {content.reminder}
             </p>
@@ -71,7 +71,7 @@ export default function TermsPage() {
 
         <article className="min-w-0">
           <div className="mb-8 rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-            <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{content.readLabel}</p>
+            <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{content.readLabel}</p>
             <p className="mt-3 max-w-4xl text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {content.intro}
             </p>
@@ -96,7 +96,7 @@ export default function TermsPage() {
                     <ul className="mt-5 grid grid-cols-1 gap-2.5">
                       {section.bullets.map((item) => (
                         <li key={item} className="flex items-start gap-3 rounded-xl bg-slate-50 px-3 py-3 text-sm leading-7 text-slate-700">
-                          <span className="mt-1 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-700 text-xs font-bold text-white tracking-normal">
+                          <span className="mt-1 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-700 text-sm font-bold text-white tracking-normal">
                             ✓
                           </span>
                           <span>{item}</span>
@@ -111,14 +111,14 @@ export default function TermsPage() {
 
           <div className="mt-8 grid grid-cols-1 gap-5">
             <section className={`rounded-xl p-6 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
-              <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{content.keyPointsTitle}</p>
+              <p className="uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">{content.keyPointsTitle}</p>
               <h2 className="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.responsibleTitle}</h2>
               <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
                 {content.keyPoints.map((item) => <li key={item}>{item}</li>)}
               </ul>
             </section>
             <section className={`rounded-xl border border-amber-200 p-6 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
-              <p className="uppercase text-amber-800 text-xs font-semibold tracking-wide leading-5">{content.importantTitle}</p>
+              <p className="uppercase text-amber-800 text-sm font-semibold tracking-wide leading-5">{content.importantTitle}</p>
               <h2 className="mt-2 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.projectInfoTitle}</h2>
               <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
                 {content.projectInfo.map((item) => <li key={item}>{item}</li>)}

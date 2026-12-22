@@ -50,9 +50,9 @@ export function UserAccessManager({ row, actorRole, onSaved }: UserAccessManager
 
   return (
     <div className="mt-4 rounded-xl border border-slate-200 bg-emerald-50/50 p-3">
-      <p className="uppercase text-emerald-900 text-xs font-semibold tracking-wide leading-5">Account access</p>
+      <p className="uppercase text-emerald-900 text-sm font-semibold tracking-wide leading-5">Account access</p>
       <div className="mt-2 flex flex-wrap items-center gap-3">
-        <label className="flex items-center gap-2 text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+        <label className="flex items-center gap-2 text-slate-700 text-sm font-semibold tracking-normal leading-5">
           Role
           <select
             value={role}
@@ -67,7 +67,7 @@ export function UserAccessManager({ row, actorRole, onSaved }: UserAccessManager
             {actorRole === "admin" && <option value="admin">Admin</option>}
           </select>
         </label>
-        <label className="flex items-center gap-2 text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+        <label className="flex items-center gap-2 text-slate-700 text-sm font-semibold tracking-normal leading-5">
           <input
             type="checkbox"
             checked={approved}
@@ -81,7 +81,7 @@ export function UserAccessManager({ row, actorRole, onSaved }: UserAccessManager
           type="button"
           disabled={disabled || saving}
           onClick={() => void saveAccess()}
-          className="min-h-9 rounded-full bg-emerald-800 px-4 text-xs font-bold text-white hover:bg-emerald-900 disabled:cursor-not-allowed disabled:opacity-50 tracking-normal"
+          className="min-h-9 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 disabled:cursor-not-allowed disabled:opacity-50 tracking-normal"
         >
           {saving ? "Saving…" : "Save access"}
         </button>

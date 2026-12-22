@@ -22,7 +22,7 @@ export function EnergySavingsReportHeroSections({ t }: { t: Translations }) {
         </nav>
 
         <div className="mt-8 max-w-4xl">
-          <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white/80 px-4 py-2 text-xs font-semibold uppercase leading-5 tracking-wide text-emerald-800">
+          <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white/80 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-emerald-800">
             <span className="h-2 w-2 shrink-0 rounded-full bg-current" aria-hidden="true" />
             {content.eyebrow}
           </p>

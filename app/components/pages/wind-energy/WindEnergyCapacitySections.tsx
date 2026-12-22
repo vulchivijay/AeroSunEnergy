@@ -35,7 +35,7 @@ export function WindEnergyCapacitySections({ t }: { t: Translations }) {
               </div>
 
               <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
-                <p className="uppercase text-emerald-700 text-xs font-semibold tracking-wide leading-5">{windPage.labels.aeroSunView}</p>
+                <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">{windPage.labels.aeroSunView}</p>
                 <div className="mt-4 space-y-3 text-base leading-7 text-slate-700">
                   {windPage.strategy.points.map((point, index) => (
                     <div key={point} className="rounded-xl bg-white p-3">{index + 1}. {point}</div>

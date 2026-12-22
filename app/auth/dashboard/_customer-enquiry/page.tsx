@@ -62,7 +62,7 @@ export default function CustomerEnquiryPage() {
   return (
     <main className="min-h-screen w-full bg-[#f7f7f2] px-4 py-10 sm:px-6 lg:px-8">
       <header className="mx-auto mb-8 max-w-7xl rounded-xl border border-slate-200 bg-linear-to-br from-white/75 via-sky-50/65 to-cyan-100/55 p-6 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/60 sm:p-8">
-        <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+        <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
           {page.eyebrow}
         </p>
         <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
@@ -90,7 +90,7 @@ export default function CustomerEnquiryPage() {
           className="min-w-0 space-y-6 rounded-xl border border-slate-200 bg-white p-3 shadow-sm sm:p-5 lg:p-6"
         >
           <header className="rounded-xl border border-slate-700 bg-linear-to-br from-sky-900/65 via-cyan-800/55 to-slate-900/65 p-5 text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:p-6">
-            <p className="uppercase text-lime-300 text-xs font-semibold tracking-wide leading-5">
+            <p className="uppercase text-lime-300 text-sm font-semibold tracking-wide leading-5">
               {page.companyName}
             </p>
             <h1 className="mt-2 uppercase text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
@@ -99,7 +99,7 @@ export default function CustomerEnquiryPage() {
             <p className="mt-2 text-emerald-100 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.companyTagline}
             </p>
-            <p className="mt-3 uppercase text-emerald-50/80 text-xs font-semibold tracking-wide leading-5">
+            <p className="mt-3 uppercase text-emerald-50/80 text-sm font-semibold tracking-wide leading-5">
               {page.proposalTitle}
             </p>
             <div className="mt-5 grid grid-cols-1 gap-3 lg:grid-cols-4">
@@ -161,7 +161,7 @@ export default function CustomerEnquiryPage() {
           </section>
 
           <div className="flex flex-col gap-3 border-t border-slate-200 pt-5 sm:flex-row sm:items-center sm:justify-between">
-            <label className="flex items-start gap-3 text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="flex items-start gap-3 text-slate-700 text-sm font-semibold tracking-normal leading-5">
               <input
                 type="checkbox"
                 name="accept_terms"

@@ -77,7 +77,7 @@ export default function ReferralForm({
     <div className="min-w-0 rounded-xl bg-[#f8f7f1] p-5 text-slate-900 shadow-sm sm:p-7 lg:p-9">
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <p className="uppercase text-[#087a61] text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-[#087a61] text-sm font-semibold tracking-wide leading-5">
             {content.title}
           </p>
           <h3 className="mt-3 text-[#122b2a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
@@ -94,7 +94,7 @@ export default function ReferralForm({
 
       <form className="mt-6 space-y-5 sm:mt-7" onSubmit={handleSubmit}>
         <div className="grid grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-2 sm:gap-y-5">
-          <label className="block text-slate-600 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.referrerNameLabel}
             <input
               className={inputClassName}
@@ -107,7 +107,7 @@ export default function ReferralForm({
               required
             />
           </label>
-          <label className="block text-slate-600 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.referrerPhoneLabel}
             <input
               className={inputClassName}
@@ -121,7 +121,7 @@ export default function ReferralForm({
               required
             />
           </label>
-          <label className="block text-slate-600 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.referredNameLabel}
             <input
               className={inputClassName}
@@ -133,7 +133,7 @@ export default function ReferralForm({
               required
             />
           </label>
-          <label className="block text-slate-600 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.referredPhoneLabel}
             <input
               className={inputClassName}
@@ -146,7 +146,7 @@ export default function ReferralForm({
               required
             />
           </label>
-          <label className="block text-slate-600 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.postalCodeLabel}
             <input
               className={inputClassName}
@@ -160,7 +160,7 @@ export default function ReferralForm({
               required
             />
           </label>
-          <label className="block text-slate-600 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+          <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.propertyTypeLabel}
             <select
               className={inputClassName}
@@ -180,7 +180,7 @@ export default function ReferralForm({
           </label>
         </div>
 
-        <label className="flex cursor-pointer items-start gap-3 text-slate-500 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+        <label className="flex cursor-pointer items-start gap-3 text-slate-500 text-sm font-semibold tracking-normal leading-5">
           <input
             className="mt-1 h-4 w-4 shrink-0 accent-emerald-800"
             name="consent"

@@ -51,7 +51,7 @@ export default async function FinancePage() {
         <div className="mb-6 grid gap-4 sm:grid-cols-2">
           {page.loanBands.map((band) => (
             <article key={band.title} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
-              <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{band.title}</p>
+              <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{band.title}</p>
               <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums"><DigitalNumber value={band.amount} /></p>
             </article>
           ))}
@@ -162,7 +162,7 @@ async function ConsumerApplicationJourney() {
       className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-white px-4 py-8 shadow-sm sm:px-7 sm:py-10"
     >
       <header className="text-center">
-        <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{journey.eyebrow}</p>
+        <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{journey.eyebrow}</p>
         <h2 id="consumer-application-journey-title" className="mt-2 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
           <span className="text-sky-700">{journey.titleAccent}</span>{' '}{journey.title}
         </h2>

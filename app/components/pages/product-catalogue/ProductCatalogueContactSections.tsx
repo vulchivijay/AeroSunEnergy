@@ -12,7 +12,7 @@ export function ProductCatalogueContactSections({ t }: { t: Translations }) {
             <div className="grid lg:grid-cols-[0.8fr_1.2fr]">
               <div className="relative overflow-hidden bg-[#0b1c2b] p-7 text-white sm:p-10">
                 <div aria-hidden="true" className="absolute -bottom-16 -right-10 h-48 w-48 rounded-full border border-cyan-300/25" />
-                <p className="relative inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-white/6 px-3 py-1.5 uppercase text-cyan-200 text-xs font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">10 / {c.contact.eyebrow}</p>
+                <p className="relative inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-white/6 px-3 py-1.5 uppercase text-cyan-200 text-sm font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">10 / {c.contact.eyebrow}</p>
                 <h2 className="relative mt-5 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{c.contact.title}</h2>
                 <p className="relative mt-4 text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {c.contact.description}

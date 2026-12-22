@@ -16,7 +16,7 @@ export default async function PoliciesPage() {
         </div>
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1fr_auto] lg:px-10">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-sky-100/20 bg-white/10 px-4 py-2 uppercase text-sky-100 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-sky-100/20 bg-white/10 px-4 py-2 uppercase text-sky-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {content.badge}
             </div>
@@ -37,7 +37,7 @@ export default async function PoliciesPage() {
           </div>
         </div>
         <div className="border-t border-slate-700">
-          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-4 py-4 text-xs uppercase text-sky-100/75 sm:px-6 lg:px-10 text-xs font-semibold tracking-wide leading-5">
+          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-4 py-4 text-sm uppercase text-sky-100/75 sm:px-6 lg:px-10 text-sm font-semibold tracking-wide leading-5">
             {content.headerTopics.map((topic) => <span key={topic}>{topic}</span>)}
           </div>
         </div>
@@ -49,7 +49,7 @@ export default async function PoliciesPage() {
             <div className="flex items-start gap-4">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-100 text-lg text-sky-800">i</span>
               <div>
-                <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{content.summaryTitle}</p>
+                <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{content.summaryTitle}</p>
                 <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {content.summary}
                 </p>
@@ -109,7 +109,7 @@ export default async function PoliciesPage() {
         <aside className="space-y-5">
           <nav aria-label={content.navLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
             <div className="border-b border-slate-200 px-5 py-4">
-              <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{content.findTopic}</p>
+              <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{content.findTopic}</p>
               <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contents}</p>
             </div>
             <ol className="max-h-[55vh] space-y-1 overflow-y-auto p-3 lg:max-h-[calc(100vh-15rem)]">
@@ -128,14 +128,14 @@ export default async function PoliciesPage() {
           </nav>
 
           <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
-            <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{content.protectedInfoTitle}</p>
+            <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{content.protectedInfoTitle}</p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
               {content.protectedInfo.map((item) => <li key={item}>{item}</li>)}
             </ul>
           </section>
 
           <section className={`rounded-xl border border-slate-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
-            <p className="uppercase text-[#137c63] text-xs font-semibold tracking-wide leading-5">{content.principlesTitle}</p>
+            <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{content.principlesTitle}</p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
               {content.principles.map((item) => <li key={item}>{item}</li>)}
             </ul>

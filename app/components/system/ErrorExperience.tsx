@@ -64,12 +64,12 @@ function ErrorIllustration({
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_36%,rgba(245,199,106,0.20),transparent_35%),linear-gradient(155deg,rgba(163,217,119,0.08),transparent_55%)]" />
       <div className="absolute inset-5 rounded-xl border border-slate-700" />
-      <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] absolute left-8 top-8 flex items-center gap-2 rounded-full border border-slate-700 bg-[#071b17]/70 px-3 py-2 text-xs uppercase text-white/60 backdrop-blur text-xs font-semibold tracking-wide leading-5">
+      <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] absolute left-8 top-8 flex items-center gap-2 rounded-full border border-slate-700 bg-[#071b17]/70 px-3 py-2 text-sm uppercase text-white/60 backdrop-blur text-sm font-semibold tracking-wide leading-5">
         <span className={`h-1.5 w-1.5 rounded-full ${isLandscape ? 'bg-[#a3d977]' : 'bg-[#f5c76a]'}`} />
         {isLandscape ? t.systemUi.illustration.landscapeStatus : t.systemUi.illustration.systemStatus}
       </div>
 
-      <span className="absolute left-1/2 top-[16%] -translate-x-1/2 select-none text-white/[0.08] [font-size:clamp(7rem,22vw,13rem)] text-xs font-semibold tracking-wide leading-5">
+      <span className="absolute left-1/2 top-[16%] -translate-x-1/2 select-none text-white/[0.08] [font-size:clamp(7rem,22vw,13rem)] text-sm font-semibold tracking-wide leading-5">
         {code}
       </span>
 
@@ -130,11 +130,11 @@ export function ErrorExperience({
 
       <section className="relative mx-auto grid min-h-[min(720px,calc(100svh-10rem))] max-w-7xl items-center gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16 lg:px-10">
         <div className="max-w-xl">
-          <p className="flex items-center gap-3 uppercase text-[#c2df9e] text-xs font-semibold tracking-wide leading-5">
+          <p className="flex items-center gap-3 uppercase text-[#c2df9e] text-sm font-semibold tracking-wide leading-5">
             <span className="h-px w-8 bg-[#f5c76a]" />
             {eyebrow}
           </p>
-          <p className="mt-7 font-mono text-[#f5c76a] tabular-nums text-xs font-semibold tracking-wide leading-5">
+          <p className="mt-7 font-mono text-[#f5c76a] tabular-nums text-sm font-semibold tracking-wide leading-5">
             {code}
           </p>
           <h1 className="mt-4 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
@@ -151,7 +151,7 @@ export function ErrorExperience({
 
           {helpfulLinks.length > 0 && (
             <nav aria-label={t.systemUi.notFound.helpfulLinksAriaLabel} className="mt-9 border-t border-slate-700 pt-5">
-              <p className="uppercase text-white/45 text-xs font-semibold tracking-wide leading-5">{t.systemUi.notFound.helpfulLinksHeading}</p>
+              <p className="uppercase text-white/45 text-sm font-semibold tracking-wide leading-5">{t.systemUi.notFound.helpfulLinksHeading}</p>
               <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
                 {helpfulLinks.map((link) => (
                   <li key={link.href}>

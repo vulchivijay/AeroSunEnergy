@@ -53,7 +53,7 @@ export function ResidentialSolarCostTable() {
     >
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
         <div className="max-w-3xl">
-          <p className="inline-flex border border-amber-200 bg-white px-3 py-1 text-xs font-semibold uppercase leading-5 tracking-[0.18em] text-amber-900">
+          <p className="inline-flex border border-amber-200 bg-white px-3 py-1 text-sm font-semibold uppercase leading-5 tracking-[0.18em] text-amber-900">
             Residential rooftop solar
           </p>
           <h2
@@ -72,7 +72,7 @@ export function ResidentialSolarCostTable() {
             aria-label="Comparison of 3 kW, 5 kW, and 10 kW residential rooftop solar systems"
             className="w-full min-w-[1000px] border-collapse text-left text-sm text-slate-700 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3"
           >
-            <thead className="bg-amber-800 text-xs font-semibold uppercase leading-5 tracking-wide text-white">
+            <thead className="bg-amber-800 text-sm font-semibold uppercase leading-5 tracking-wide text-white">
               <tr>
                 <th scope="col">Feature</th>
                 <th scope="col">3 kW</th>
@@ -97,7 +97,7 @@ export function ResidentialSolarCostTable() {
           </table>
         </div>
 
-        <p className="mt-4 text-xs leading-5 text-slate-500">
+        <p className="mt-4 text-sm leading-5 text-slate-500">
           3 kW and 5 kW package prices are indicative. The 10 kW figures are general planning guidance only; package specifications and tiered prices are not defined. Roof-area and price estimates vary by site, equipment, and structure. Subsidy depends on current scheme eligibility and approval.
         </p>
       </div>

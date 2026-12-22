@@ -50,7 +50,7 @@ export function HybridEnergyApplicationsAndPrioritiesSections({ t }: { t: Transl
                   <div className="absolute inset-0 bg-linear-to-t from-slate-950/80 via-slate-900/30 to-transparent" />
                 </div>
                 <div className="mt-5 rounded-xl border border-emerald-400/20 bg-emerald-500/10 p-4">
-                  <p className="uppercase text-emerald-200 text-xs font-semibold tracking-wide leading-5">{hybridPage.labels.keyInsight}</p>
+                  <p className="uppercase text-emerald-200 text-sm font-semibold tracking-wide leading-5">{hybridPage.labels.keyInsight}</p>
                   <h3 className="mt-2 text-white text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{hybridPage.labels.insightTitle}</h3>
                   <p className="mt-2 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {hybridPage.labels.insightDescription}

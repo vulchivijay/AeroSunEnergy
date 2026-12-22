@@ -80,7 +80,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
         <div className="relative z-10 flex min-w-0 flex-col justify-center lg:-translate-y-12 lg:pl-1">
           <div className="flex max-w-[320px] items-center gap-3">
             <span className="h-px flex-1 bg-amber-300/90" aria-hidden="true" />
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 whitespace-nowrap rounded-full bg-[#dcecff] px-4 py-1 uppercase text-[#17345f] text-xs tracking-wide leading-5">
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 whitespace-nowrap rounded-full bg-[#dcecff] px-4 py-1 uppercase text-[#17345f] text-sm tracking-wide leading-5">
               {t.home.recognitionHeader.badge}
             </p>
             <span className="h-px flex-1 bg-amber-300/90" aria-hidden="true" />
@@ -128,7 +128,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
                 </span>
                 <span className="h-px flex-1 bg-[#fffaf1]/80" aria-hidden="true" />
               </div>
-              <p className={`before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 mt-3 w-fit max-w-full rounded-full px-3 py-1 uppercase text-[#101b54] ${index === 0 ? 'bg-[#cde4ff]' : ' bg-[#ffb52e] '} text-xs font-semibold tracking-wide leading-5`}>
+              <p className={`before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 mt-3 w-fit max-w-full rounded-full px-3 py-1 uppercase text-[#101b54] ${index === 0 ? 'bg-[#cde4ff]' : ' bg-[#ffb52e] '} text-sm font-semibold tracking-wide leading-5`}>
                 {item.subtitle}
               </p>
               <h3 className="mt-2 font-serif text-[#fffaf1] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
@@ -179,7 +179,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
       </div>
       <div className="relative z-10 mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(18rem,0.72fr)_minmax(0,1.6fr)] lg:items-start lg:gap-10">
         <div className="relative flex min-h-[25rem] flex-col justify-center pb-36 sm:min-h-[27rem] sm:pb-40 lg:sticky lg:top-24 lg:min-h-0 lg:justify-start lg:self-start lg:pb-0">
-          <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-violet-500 bg-white/75 px-4 py-2 uppercase text-violet-700 text-xs font-bold tracking-[0.06em] leading-5 shadow-sm">
+          <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-violet-500 bg-white/75 px-4 py-2 uppercase text-violet-700 text-sm font-bold tracking-[0.06em] leading-5 shadow-sm">
             {content.eyebrow}
           </p>
           <h2 id="company-trust-title" className="mt-5 max-w-xl text-slate-950 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight! leading-[1.05]">
@@ -211,7 +211,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
               </span>
               <span className="h-24 w-px shrink-0 bg-slate-200" aria-hidden="true" />
               <span className="min-w-0">
-                <span className="block uppercase text-slate-600 text-xs font-bold tracking-wide leading-5">{content.officeLabel}</span>
+                <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">{content.officeLabel}</span>
                 <span className="mt-1 block text-base leading-6 text-slate-800">{footer.address}</span>
                 <span className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-violet-700 tracking-normal">
                   {content.mapCta}<ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -229,7 +229,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
                 </span>
                 <span className="h-12 w-px shrink-0 bg-slate-200" aria-hidden="true" />
                 <span className="min-w-0">
-                  <span className="block uppercase text-slate-600 text-xs font-bold tracking-wide leading-5">{content.phoneLabel}</span>
+                  <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">{content.phoneLabel}</span>
                   <span className="mt-1 block text-base sm:text-lg font-bold text-slate-900 tabular-nums"><DigitalNumber value={footer.phone} /></span>
                 </span>
               </a>
@@ -239,7 +239,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
                 </span>
                 <span className="h-12 w-px shrink-0 bg-slate-200" aria-hidden="true" />
                 <span className="min-w-0">
-                  <span className="block uppercase text-slate-600 text-xs font-bold tracking-wide leading-5">{content.emailLabel}</span>
+                  <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">{content.emailLabel}</span>
                   <span className="mt-1 block break-all text-base font-bold text-slate-900">{footer.email}</span>
                 </span>
               </div>

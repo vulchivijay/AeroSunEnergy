@@ -170,7 +170,7 @@ export default function Navbar() {
       <div className="absolute -right-12 top-0 h-32 w-32 rounded-full bg-amber-200/20 blur-3xl" />
 
       <div className="relative border-b border-slate-600 bg-white/5 text-white/90 backdrop-blur-xl">
-        <div className="mx-auto hidden lg:flex min-h-8 w-full flex-col items-start gap-1 px-3 py-1 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:gap-3 lg:px-8 text-xs tracking-wide leading-5">
+        <div className="mx-auto hidden lg:flex min-h-8 w-full flex-col items-start gap-1 px-3 py-1 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:gap-3 lg:px-8 text-sm tracking-wide leading-5">
           <span className="flex min-w-0 shrink-0 items-center gap-2 whitespace-nowrap">
             <Building2 className="h-3.5 w-3.5 shrink-0 text-[#d6b45e]" strokeWidth={1.8} aria-hidden="true" />
             {t.navbar.companyRegistration}
@@ -186,7 +186,7 @@ export default function Navbar() {
             </svg>
             {t.navbar.patrioticLine}
           </span>
-          <span className="flex items-center gap-2 whitespace-nowrap uppercase text-white/80 lg:ml-3 text-xs font-semibold tracking-wide leading-5 tabular-nums">
+          <span className="flex items-center gap-2 whitespace-nowrap uppercase text-white/80 lg:ml-3 text-sm font-semibold tracking-wide leading-5 tabular-nums">
             {renderNotificationTrigger()}
             <Phone className="h-3 w-3 text-amber-500" strokeWidth={1.8} aria-hidden="true" />
             <DigitalNumber value={t.navbar.companyMobile} />
@@ -276,7 +276,7 @@ export default function Navbar() {
         className="absolute inset-x-0 top-full max-h-[calc(100dvh-6.5rem)] overflow-y-auto border-t border-slate-700 bg-[linear-gradient(135deg,rgba(23,37,84,1),rgba(49,46,129,1),rgba(15,23,42,1))] px-4 pb-6 pt-3 text-white shadow-md backdrop-blur-2xl sm:px-6 xl:hidden"
       >
         <nav aria-label={t.navbar.mobileNavigationLabel} className="mx-auto max-w-3xl space-y-1">
-          <p className="mb-3 flex items-center gap-2 px-2 uppercase text-sky-200 text-xs font-semibold tracking-wide leading-5">
+          <p className="mb-3 flex items-center gap-2 px-2 uppercase text-sky-200 text-sm font-semibold tracking-wide leading-5">
             <span className="h-px w-5 bg-white/35" />
             {t.navbar.exploreLabel}
           </p>

@@ -224,7 +224,7 @@ export default async function ProjectCategoryPage({
               {labels.projectOverview}
             </Link>
             <span
-              className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-wide ${statusTone}`}
+              className={`inline-flex items-center rounded-full border px-3 py-1 text-sm font-bold uppercase tracking-wide ${statusTone}`}
             >
               {status.label}
             </span>
@@ -363,7 +363,7 @@ export default async function ProjectCategoryPage({
                 {detailLabels.subsidyTitle}
               </h2>
               <span
-                className={`rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-wide ${
+                className={`rounded-full border px-3 py-1 text-sm font-bold uppercase tracking-wide ${
                   details.subsidy.applied
                     ? "border-blue-200 bg-blue-50 text-blue-800"
                     : "border-slate-200 bg-slate-100 text-slate-600"
@@ -390,7 +390,7 @@ export default async function ProjectCategoryPage({
                 {detailLabels.financeTitle}
               </h2>
               <span
-                className={`rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-wide ${
+                className={`rounded-full border px-3 py-1 text-sm font-bold uppercase tracking-wide ${
                   details.finance.applied
                     ? "border-violet-200 bg-violet-50 text-violet-800"
                     : "border-slate-200 bg-slate-100 text-slate-600"
@@ -495,7 +495,7 @@ export default async function ProjectCategoryPage({
                         </span>
                       </div>
                     </div>
-                    <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs leading-5 text-slate-600 sm:justify-end">
+                    <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm leading-5 text-slate-600 sm:justify-end">
                       <span>
                         <span className="font-semibold text-slate-500">{detailLabels.date}: </span>
                         {date}

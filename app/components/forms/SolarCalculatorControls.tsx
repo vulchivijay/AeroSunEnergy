@@ -95,7 +95,7 @@ export function SolarCalculatorControls({
       </div>
 
       <div className="mt-8">
-        <div className="mb-3 uppercase text-emerald-100/80 text-xs font-semibold tracking-wide leading-5">
+        <div className="mb-3 uppercase text-emerald-100/80 text-sm font-semibold tracking-wide leading-5">
           {inputMode === 'bill' ? calculatorText.billAmount : calculatorText.systemSize}
         </div>
         <div className="inline-flex rounded-full bg-white/10 p-1" role="group" aria-label={e.adjustUsage}>
@@ -123,7 +123,7 @@ export function SolarCalculatorControls({
 
         {inputMode === 'bill' ? (
           <div className="mt-4">
-            <label htmlFor={monthlyBillInputId} className="sr-only text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label htmlFor={monthlyBillInputId} className="sr-only text-sm font-semibold tracking-normal leading-5">
               {e.monthlyBillAriaLabel}
             </label>
             <div className="flex items-center rounded-lg border border-slate-700 bg-white/10 px-4 py-3.5 focus-within:ring-2 focus-within:ring-emerald-400">
@@ -142,14 +142,14 @@ export function SolarCalculatorControls({
               />
               <span className="whitespace-nowrap text-sm text-emerald-100/70">{calculatorText.monthSuffix}</span>
             </div>
-            <div className="mt-2 flex justify-between text-xs text-emerald-100/60">
+            <div className="mt-2 flex justify-between text-sm text-emerald-100/60">
               <span><DigitalNumber value={e.monthlyBillMinimum} /></span>
               <span><DigitalNumber value={e.monthlyBillMaximum} /></span>
             </div>
           </div>
               ) : (
                 <div className="mt-4">
-                  <label htmlFor={systemSizeInputId} className="sr-only text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                  <label htmlFor={systemSizeInputId} className="sr-only text-sm font-semibold tracking-normal leading-5">
                     {calculatorText.systemSize}
                   </label>
                   <div className="flex items-center rounded-lg border border-slate-700 bg-white/10 px-4 py-3.5 focus-within:ring-2 focus-within:ring-emerald-400">
@@ -167,7 +167,7 @@ export function SolarCalculatorControls({
                     />
                     <span className="text-sm font-bold text-emerald-100 tracking-normal">{e.capacityUnit}</span>
                   </div>
-                  <div className="mt-2 flex justify-between text-xs text-emerald-100/60">
+                  <div className="mt-2 flex justify-between text-sm text-emerald-100/60">
                     <span><DigitalNumber value={`1 ${e.capacityUnit}`} /></span>
                     <span><DigitalNumber value="100 MW" /></span>
                   </div>

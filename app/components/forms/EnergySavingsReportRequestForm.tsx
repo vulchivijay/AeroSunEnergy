@@ -207,7 +207,7 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             <button
               type="button"
               onClick={requestLocation}
-              className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800 transition hover:bg-emerald-100"
+              className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-sm font-bold text-emerald-800 transition hover:bg-emerald-100"
             >
               Use my location
             </button>
@@ -225,7 +225,7 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
           />
           {locationError && (
-            <span className="mt-1 block text-xs font-normal text-red-700">
+            <span className="mt-1 block text-sm font-normal text-red-700">
               {locationError}
             </span>
           )}
@@ -242,11 +242,11 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             onChange={handleFileChange}
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-normal file:mr-3 file:rounded-md file:border-0 file:bg-emerald-50 file:px-3 file:py-1.5 file:font-semibold file:text-emerald-900"
           />
-          <span className="mt-1 block text-xs font-normal text-slate-500">
+          <span className="mt-1 block text-sm font-normal text-slate-500">
             {content.uploadHint}
           </span>
           {selectedFile && (
-            <span className="mt-1 block break-all text-xs font-normal text-slate-600">
+            <span className="mt-1 block break-all text-sm font-normal text-slate-600">
               {selectedFile}
             </span>
           )}
@@ -263,10 +263,10 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
         </div>
       </form>
 
-      <p className="mt-4 text-xs leading-5 text-slate-600">
+      <p className="mt-4 text-sm leading-5 text-slate-600">
         {content.privacyNotice}
       </p>
-      <p className="mt-3 text-xs leading-5 text-slate-500">
+      <p className="mt-3 text-sm leading-5 text-slate-500">
         {content.noObligation}
       </p>
 

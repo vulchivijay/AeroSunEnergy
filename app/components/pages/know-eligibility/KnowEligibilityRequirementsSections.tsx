@@ -22,7 +22,7 @@ async function ConsumerRegistrationProcess() {
   return (
     <section aria-labelledby="consumer-registration-title" className="mt-5 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
       <header className="mb-5 text-center">
-        <p className="uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5">{process.eyebrow}</p>
+        <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{process.eyebrow}</p>
         <h3 id="consumer-registration-title" className="mt-2 text-slate-950 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
           <span className="text-sky-700">{process.titleAccent}</span>{' '}{process.title}
         </h3>
@@ -43,7 +43,7 @@ async function ConsumerRegistrationProcess() {
                 <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${featured ? 'bg-sky-700 text-white' : 'bg-sky-100 text-sky-800'}`}>
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </span>
-                <span className="font-mono uppercase text-sky-800 text-xs font-semibold tracking-wide leading-5 tabular-nums">
+                <span className="font-mono uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5 tabular-nums">
                   {process.stepLabel} <DigitalNumber value={String(index + 1).padStart(2, '0')} />
                 </span>
               </div>
@@ -137,7 +137,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
             <div className="flex items-start gap-4">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
               <>
-                <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.glanceTitle}</p>
+                <p className="uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.glanceTitle}</p>
                 <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {labels.glanceDescription}
                 </p>
@@ -146,7 +146,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
             <div className="mt-6 grid gap-3 border-t border-slate-200 pt-5 sm:grid-cols-3">
               {labels.glanceItems.map((item, index) => (
                 <div key={item.label} className="flex gap-3 rounded-xl bg-[#f4f8fc] p-3">
-                  <span className="font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums"><DigitalNumber value={`0${index + 1}`} /></span>
+                  <span className="font-mono text-sm font-bold text-emerald-700 tracking-normal tabular-nums"><DigitalNumber value={`0${index + 1}`} /></span>
                   <span className="text-xs leading-5 text-slate-600">
                     <strong className="block text-base text-slate-900">{item.label}</strong>
                     {item.text}
@@ -159,7 +159,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
               {page.eligibilityChecks.map((item, index) => (
                 <div key={item.title} className="rounded-xl border border-slate-200 bg-[#f8fafc] p-4">
                   <div className="flex items-start gap-3">
-                    <span className="font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums"><DigitalNumber value={String(index + 1).padStart(2, '0')} /></span>
+                    <span className="font-mono text-sm font-bold text-emerald-700 tracking-normal tabular-nums"><DigitalNumber value={String(index + 1).padStart(2, '0')} /></span>
                     <>
                       <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{item.title}</h3>
                       <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
@@ -173,7 +173,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
           <div className="space-y-4">
             <section id="subsidy-overview" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="01" /></span>
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="01" /></span>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.subsidyTitle}</h2>
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.subsidyDescription}</p>
@@ -181,7 +181,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {page.subsidyBreakdown.map((item) => (
                       <div key={item.title} className="rounded-xl bg-[#f4f8fc] p-4">
-                        <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{item.title}</p>
+                        <p className="uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{item.title}</p>
                         <p className="mt-2 text-lg sm:text-xl text-slate-950 font-semibold tracking-normal leading-snug tabular-nums"><DigitalNumber value={item.value} /></p>
                         <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.note}</p>
                       </div>
@@ -194,7 +194,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
 
             <section id="scheme-categories" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="02" /></span>
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="02" /></span>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.schemeCategoriesTitle}</h2>
                   <div className="mt-4 grid gap-3">
@@ -209,7 +209,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                   <div className="mt-3 grid gap-3 sm:grid-cols-3">
                     {page.pmKusumComponents.map((item, index) => (
                       <div key={item.title} className="rounded-xl border border-slate-200 bg-sky-50/70 p-4">
-                        <span className="font-mono text-xs font-bold text-sky-800 tracking-normal tabular-nums"><DigitalNumber value={`0${index + 1}`} /></span>
+                        <span className="font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums"><DigitalNumber value={`0${index + 1}`} /></span>
                         <h4 className="mt-2 text-slate-900 text-lg font-semibold tracking-normal leading-snug">{item.title}</h4>
                         <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{item.detail}</p>
                       </div>
@@ -222,13 +222,13 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
 
             <section id="application-process" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="03" /></span>
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="03" /></span>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.processTitle}</h2>
                   <ol className="mt-4 space-y-3">
                     {page.processSteps.map((step, index) => (
                       <li key={step} className="flex items-start gap-3 text-base leading-6 text-slate-600">
-                        <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value={index + 1} /></span>
+                        <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value={index + 1} /></span>
                         <span>{step}</span>
                       </li>
                           ))}
@@ -241,7 +241,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
 
             <section id="verification-and-exclusions" className="scroll-mt-28 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] shadow-sm">
               <div className="flex items-start gap-4 p-5 sm:p-6">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-xs font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="04" /></span>
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-sm font-bold text-emerald-800 tracking-normal tabular-nums"><DigitalNumber value="04" /></span>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.verifyTitle}</h2>
                   <ul className="mt-4 space-y-3">
@@ -277,7 +277,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
         <aside className="space-y-5">
           <nav aria-label={labels.sectionsLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
             <div className="border-b border-slate-200 px-5 py-4">
-              <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.findTopic}</p>
+              <p className="uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.findTopic}</p>
               <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.guideTitle}</p>
             </div>
             <ol className="space-y-1 p-3">
@@ -289,7 +289,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
                       ['verification-and-exclusions', labels.verifyTitle],
                     ].map(([id, label], index) => (
                       <li key={id}>
-                        <a href={`#${id}`} className="flex items-start gap-3 rounded-xl px-3 py-2.5 text-xs leading-5 text-slate-600 transition hover:bg-emerald-50 hover:text-emerald-900">
+                        <a href={`#${id}`} className="flex items-start gap-3 rounded-xl px-3 py-2.5 text-sm leading-5 text-slate-600 transition hover:bg-emerald-50 hover:text-emerald-900">
                           <span className="font-mono font-bold text-emerald-700/70 tracking-normal tabular-nums"><DigitalNumber value={String(index + 1).padStart(2, '0')} /></span>
                           <span>{label}</span>
                         </a>
@@ -299,7 +299,7 @@ export function KnowEligibilityRequirementsSections({ t }: { t: Translations }) 
           </nav>
 
           <section className="rounded-xl bg-linear-to-br from-[#f1f2f6] to-white p-5">
-            <p className="uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.important}</p>
+            <p className="uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.important}</p>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.importantDescription}</p>
             <a href="https://pmsuryaghar.gov.in/" target="_blank" rel="noreferrer" className="mt-4 inline-flex text-base font-bold text-emerald-800 underline decoration-emerald-300/50 underline-offset-4 hover:text-emerald-950 tracking-normal">{labels.portalLink}</a>
           </section>

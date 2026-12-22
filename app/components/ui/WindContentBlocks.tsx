@@ -69,13 +69,13 @@ export function WindFeatureCard({
       </div>
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div>
-          <span className={`uppercase ${contentAccentText[accent]} text-xs font-bold tracking-widest leading-5`}>{ui.windSolution}</span>
+          <span className={`uppercase ${contentAccentText[accent]} text-sm font-bold tracking-widest leading-5`}>{ui.windSolution}</span>
           <div className={`mt-2 h-1 w-12 rounded-full ${contentFeatureCardAccents[accent]}`} aria-hidden="true" />
         </div>
         <h3 className="mt-2 text-slate-900 text-lg font-semibold leading-snug">{title}</h3>
         <p className={`mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 ${descriptionClassName}`}>{description}</p>
         {points.length > 0 && (
-          <ul className="mt-4 divide-y divide-slate-200 text-xs leading-5 font-normal text-slate-700 sm:text-sm">
+          <ul className="mt-4 divide-y divide-slate-200 text-sm leading-5 font-normal text-slate-700 sm:text-sm">
             {points.map((point) => (
               <li key={point} className="flex items-start gap-2.5 py-2.5 first:pt-0 last:pb-0">
                 <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-sm font-bold text-emerald-700 tracking-normal">✓</span>
@@ -202,7 +202,7 @@ export function WindCapacityTable({ rows }: { rows: { label: string; value: stri
         aria-label={`${ui.capacityBand}, ${ui.systemSize}, ${ui.typicalUse}`}
         className="w-full min-w-[680px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3"
       >
-        <thead className="bg-amber-700 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+        <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
           <tr>
             <th scope="col">{ui.capacityBand}</th>
             <th scope="col">{ui.systemSize}</th>

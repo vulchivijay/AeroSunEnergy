@@ -40,13 +40,13 @@ function HomeHeroSlider({ t }: { t: Translations }) {
                     <Link
                       href="/contact"
                       prefetch={false}
-                      className="rounded-full bg-[#0f5f4b] px-4 py-2 uppercase text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#0b493b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f5f4b] text-xs font-semibold tracking-wide leading-5"
+                      className="rounded-full bg-[#0f5f4b] px-4 py-2 uppercase text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#0b493b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f5f4b] text-sm font-semibold tracking-wide leading-5"
                     >
                       {t.hero.buttons.quote}
                     </Link>
                     <Link
                       href="/solar-calculator"
-                      className="rounded-full border border-slate-200 bg-white/70 px-4 py-2 uppercase text-[#102b28] transition hover:-translate-y-0.5 hover:border-[#137c63]/40 hover:bg-white text-xs font-semibold tracking-wide leading-5"
+                      className="rounded-full border border-slate-200 bg-white/70 px-4 py-2 uppercase text-[#102b28] transition hover:-translate-y-0.5 hover:border-[#137c63]/40 hover:bg-white text-sm font-semibold tracking-wide leading-5"
                     >
                       {t.hero.buttons.estimateSavings}
                     </Link>

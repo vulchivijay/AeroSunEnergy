@@ -23,7 +23,7 @@ type ContactFormContent = Translations["contact"]["form"];
 const controlClasses =
   "mt-1.5 min-h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10";
 const selectClasses = `${controlClasses} appearance-none pr-10`;
-const labelClasses = "block min-w-0 text-xs font-bold leading-5 text-slate-900 sm:text-sm";
+const labelClasses = "block min-w-0 text-sm font-bold leading-5 text-slate-900 sm:text-sm";
 
 export default function ContactForm({
   content,
@@ -69,7 +69,7 @@ export default function ContactForm({
     >
       <div className="mb-1 flex items-center gap-3">
         <span className="h-px flex-1 bg-indigo-100" aria-hidden="true" />
-        <span className="inline-flex max-w-full items-center gap-2 rounded-full bg-indigo-50 px-4 py-2 text-center text-xs font-bold leading-5 text-indigo-900 sm:text-sm">
+        <span className="inline-flex max-w-full items-center gap-2 rounded-full bg-indigo-50 px-4 py-2 text-center text-sm font-bold leading-5 text-indigo-900 sm:text-sm">
           <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
           {content.sustainableFuture}
         </span>

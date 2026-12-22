@@ -173,7 +173,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
         <div aria-hidden="true" className="absolute -right-16 -top-20 z-20 h-[28rem] w-[28rem] rounded-full border border-emerald-100/10" />
         <div className="relative z-30 mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[1fr_auto] lg:items-end lg:px-10">
           <div className="max-w-3xl">
-            <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200/30 bg-emerald-950/50 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-emerald-100 backdrop-blur">
+            <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200/30 bg-emerald-950/50 px-4 py-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-100 backdrop-blur">
               <span className="h-2 w-2 rounded-full bg-amber-300" aria-hidden="true" />
               {page.hero.eyebrow}
             </p>
@@ -363,7 +363,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
               ))}
             </ul>
           </div>
-          <p className="mt-5 text-xs leading-5 text-emerald-100/70">{page.priceGuide.disclaimer}</p>
+          <p className="mt-5 text-sm leading-5 text-emerald-100/70">{page.priceGuide.disclaimer}</p>
         </div>
       </section>
 
@@ -394,7 +394,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
           <div className="space-y-6">
             <div className="border border-amber-900/15 bg-[#f9f6ee] p-3 shadow-xl shadow-amber-900/5 sm:p-5">
               <ContentTable headers={page.subsidyGuide.headers} rows={page.subsidyGuide.rows} />
-              <ul className="mt-4 space-y-2 px-2 text-xs leading-5 text-slate-500">
+              <ul className="mt-4 space-y-2 px-2 text-sm leading-5 text-slate-500">
                 {page.subsidyGuide.footerNotes.map((note) => <li key={note}>{note}</li>)}
               </ul>
             </div>
@@ -511,7 +511,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             {page.structureTypes.groups.map((group, groupIndex) => (
               <section key={group.title} aria-label={group.title} className="grid gap-5 lg:grid-cols-[15rem_1fr]">
                 <div className="border-l-2 border-amber-400 pl-5">
-                  <p className="font-mono text-xs font-bold tracking-[0.2em] text-emerald-800">
+                  <p className="font-mono text-sm font-bold tracking-[0.2em] text-emerald-800">
                     {String(groupIndex + 1).padStart(2, '0')}
                   </p>
                   <h3 className="mt-3 text-xl font-bold leading-snug text-slate-950">{group.title}</h3>
@@ -602,7 +602,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             <div className="mt-8 space-y-3">
               {page.materials.items.map((material, index) => (
                 <article key={material.title} className="group flex gap-4 border border-slate-300 bg-white p-5 transition hover:border-emerald-800/50 hover:shadow-md">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center border border-slate-700 bg-slate-800 font-mono text-xs font-bold text-amber-300">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center border border-slate-700 bg-slate-800 font-mono text-sm font-bold text-amber-300">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <div>
@@ -623,7 +623,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
               {page.mountingMethods.items.map((method, index) => (
                 <article key={method.title} className="border border-slate-300 bg-white p-5 shadow-sm">
                   <div className="flex items-center justify-between">
-                    <span className="font-mono text-xs font-bold tracking-widest text-emerald-700">
+                    <span className="font-mono text-sm font-bold tracking-widest text-emerald-700">
                       {String(index + 1).padStart(2, '0')}
                     </span>
                     <Compass className="h-4 w-4 text-emerald-700" aria-hidden="true" />
@@ -648,7 +648,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             <div className="grid gap-3 sm:grid-cols-2">
               {page.recommendations.rows.map((row, index) => (
                 <article key={row.application} className="flex gap-4 border border-slate-200 bg-white p-4 transition-colors hover:border-amber-400">
-                  <span className="font-mono text-xs font-bold text-emerald-700">{String(index + 1).padStart(2, '0')}</span>
+                  <span className="font-mono text-sm font-bold text-emerald-700">{String(index + 1).padStart(2, '0')}</span>
                   <div>
                     <h3 className="text-sm font-bold text-slate-950">{row.application}</h3>
                     <p className="mt-1 text-sm leading-6 text-slate-600">{row.structure}</p>
@@ -671,7 +671,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             <div className="grid gap-3 sm:grid-cols-2">
               {page.serviceCategories.items.map((category, index) => (
                 <div key={category} className="flex items-center gap-4 border border-emerald-900/15 bg-[#f9faf5] p-4">
-                  <span className="font-mono text-xs font-bold text-emerald-700">{String(index + 1).padStart(2, '0')}</span>
+                  <span className="font-mono text-sm font-bold text-emerald-700">{String(index + 1).padStart(2, '0')}</span>
                   <span className="text-sm font-semibold text-emerald-950">{category}</span>
                 </div>
               ))}
@@ -686,7 +686,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
               <ol className="grid gap-3 sm:grid-cols-2">
                 {page.structureServices.items.map((service, index) => (
                   <li key={service} className="flex gap-4 border border-emerald-900/10 bg-[#f9faf5] p-4 shadow-sm">
-                    <span className="font-mono text-xs font-bold text-emerald-700">{String(index + 1).padStart(2, '0')}</span>
+                    <span className="font-mono text-sm font-bold text-emerald-700">{String(index + 1).padStart(2, '0')}</span>
                     <span className="text-sm font-medium leading-6 text-slate-800">{service}</span>
                   </li>
                 ))}

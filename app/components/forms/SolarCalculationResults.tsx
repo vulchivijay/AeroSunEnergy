@@ -40,7 +40,7 @@ export function SolarCalculationResults({
       <div className="grid gap-4 sm:grid-cols-2">
               
         <article className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
             {e.roofRequired}
           </p>
           <p className="mt-2 text-lg sm:text-xl text-slate-950 font-semibold tracking-normal leading-snug tabular-nums">
@@ -49,7 +49,7 @@ export function SolarCalculationResults({
         </article>
               
         <article className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
             {calculatorText.idealSystemSize}
           </p>
           <p className="mt-3 text-sky-700 text-lg font-semibold tracking-normal leading-snug tabular-nums">
@@ -61,7 +61,7 @@ export function SolarCalculationResults({
         </article>
 
         <article className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
             {e.annualGeneration}
           </p>
           <p className="mt-2 text-lg sm:text-xl text-slate-950 font-semibold tracking-normal leading-snug tabular-nums">
@@ -70,7 +70,7 @@ export function SolarCalculationResults({
         </article>
 
         <article className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-          <p className="uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
             {e.annualSavings}
           </p>
           <p className="mt-3 text-indigo-700 text-lg sm:text-xl font-semibold tracking-normal leading-snug tabular-nums">
@@ -124,7 +124,7 @@ export function SolarCalculationResults({
       </div>
 
       <div className="mt-4 hidden rounded-xl border border-slate-200 bg-linear-to-br from-indigo-50 via-violet-50 to-indigo-100 p-5 shadow-sm sm:p-6">
-        <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-slate-200 bg-white/70 px-4 py-2 uppercase text-indigo-900 text-xs font-semibold tracking-wide leading-5">
+        <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-slate-200 bg-white/70 px-4 py-2 uppercase text-indigo-900 text-sm font-semibold tracking-wide leading-5">
           {calculation.netMeteringWaived
                   ? calculatorText.finalEffectiveCost
                   : calculatorText.finalEffectiveCostBeforeMetering}
@@ -144,7 +144,7 @@ export function SolarCalculationResults({
         </div>
 
         <div className="mt-4 overflow-hidden rounded-xl border border-slate-200 bg-white/75">
-          <table className="w-full text-left text-xs text-slate-700">
+          <table className="w-full text-left text-sm text-slate-700">
             <caption className="border-b border-slate-200 px-3 py-2 text-left font-bold text-slate-800 tracking-normal">
               Metering charge schedule
             </caption>
@@ -165,7 +165,7 @@ export function SolarCalculationResults({
         </div>
 
         {calculation.netMeteringWaiverAvailable && (
-        <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+        <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-slate-700 text-sm font-semibold tracking-normal leading-5">
           <input
             type="checkbox"
             checked={assumeNetMeteringWaiver}

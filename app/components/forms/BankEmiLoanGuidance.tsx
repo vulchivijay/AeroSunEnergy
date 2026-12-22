@@ -47,7 +47,7 @@ export function BankEmiLoanGuidance({ labels, loanBand }: { labels: BankEmiLabel
           {labels.contactAction}
           <ArrowUpRight size={17} strokeWidth={2.2} aria-hidden="true" />
         </Link>
-        <p className="text-center text-xs leading-5 text-slate-500">{labels.lenderTerms}</p>
+        <p className="text-center text-sm leading-5 text-slate-500">{labels.lenderTerms}</p>
       </div>
     </div>
   )

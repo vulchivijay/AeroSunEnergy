@@ -62,7 +62,7 @@ export function BankEmiLoanAmountControl({
             <option key={point} value={point} />
                 ))}
         </datalist>
-        <div className="mt-2 flex justify-between text-xs text-slate-500">
+        <div className="mt-2 flex justify-between text-sm text-slate-500">
           <span>{formatCurrency(minLoanAmount)}</span>
           <span>{formatCurrency(maxLoanAmount)}</span>
         </div>

@@ -79,7 +79,7 @@ export default function CustomerAgreementPage() {
         </div>
         <div className="mx-auto my-6 grid grid-cols-1 w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-slate-200 bg-white/20 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:px-10">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100/20 bg-white/5 px-3 py-1.5 text-xs uppercase text-indigo-100 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100/20 bg-white/5 px-3 py-1.5 text-sm uppercase text-indigo-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
               {content.hero.badge}
             </div>
@@ -100,7 +100,7 @@ export default function CustomerAgreementPage() {
           </div>
         </div>
         <div className="border-t border-slate-700">
-          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-xs uppercase text-indigo-100/60 sm:px-8 lg:px-10 text-xs font-semibold tracking-wide leading-5">
+          <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-sm uppercase text-indigo-100/60 sm:px-8 lg:px-10 text-sm font-semibold tracking-wide leading-5">
             {content.hero.topics.map((topic) => <span key={topic}>{topic}</span>)}
           </div>
         </div>
@@ -122,22 +122,22 @@ export default function CustomerAgreementPage() {
                     C
                   </div>
                   <div>
-                    <p className="uppercase text-indigo-100/85 text-xs font-semibold tracking-wide leading-5">{formCopy.agreement}</p>
+                    <p className="uppercase text-indigo-100/85 text-sm font-semibold tracking-wide leading-5">{formCopy.agreement}</p>
                     <h2 className="mt-1 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formCopy.title}</h2>
                   </div>
                 </div>
 
                 <div className="grid gap-2 text-base sm:grid-cols-3 lg:min-w-104">
                   <div className="rounded-xl border border-slate-700 bg-white/5 px-3 py-2">
-                    <p className="uppercase text-indigo-100/75 text-xs font-semibold tracking-wide leading-5">{formCopy.referenceLabel}</p>
+                    <p className="uppercase text-indigo-100/75 text-sm font-semibold tracking-wide leading-5">{formCopy.referenceLabel}</p>
                     <p className="mt-1 text-base font-normal tracking-normal leading-6 sm:leading-7">{formCopy.reference}</p>
                   </div>
                   <div className="rounded-xl border border-slate-700 bg-white/5 px-3 py-2">
-                    <p className="uppercase text-indigo-100/75 text-xs font-semibold tracking-wide leading-5">{formCopy.date}</p>
+                    <p className="uppercase text-indigo-100/75 text-sm font-semibold tracking-wide leading-5">{formCopy.date}</p>
                     <p className="mt-1 text-base font-normal tracking-normal leading-6 sm:leading-7">{formCopy.datePlaceholder}</p>
                   </div>
                   <div className="rounded-xl border border-slate-700 bg-white/5 px-3 py-2">
-                    <p className="uppercase text-indigo-100/75 text-xs font-semibold tracking-wide leading-5">{formCopy.status}</p>
+                    <p className="uppercase text-indigo-100/75 text-sm font-semibold tracking-wide leading-5">{formCopy.status}</p>
                     <p className="mt-1 text-emerald-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{formCopy.pendingSign}</p>
                   </div>
                 </div>
@@ -181,10 +181,10 @@ export default function CustomerAgreementPage() {
 
                   <div className="grid grid-cols-1 gap-4">
                     <fieldset className="md:col-span-2">
-                      <legend className="mb-2 block text-xs uppercase text-slate-700 text-xs font-semibold tracking-wide leading-5">{formCopy.projectType}</legend>
+                      <legend className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-wide leading-5">{formCopy.projectType}</legend>
                       <div className="grid grid-cols-1 gap-2 rounded-xl border border-violet-200 bg-white/80 p-2.5 sm:grid-cols-3">
                         {formCopy.projectTypeOptions.map((option) => (
-                          <label key={option} className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-2 py-2 text-xs text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                          <label key={option} className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-2 py-2 text-sm text-slate-700 text-sm font-semibold tracking-normal leading-5">
                             <input type="radio" value={option} {...register('projectType')} className="h-4 w-4 accent-violet-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700" />
                             <span>{option}</span>
                           </label>
@@ -207,7 +207,7 @@ export default function CustomerAgreementPage() {
                     </div>
 
                     <div className="overflow-hidden rounded-xl border border-amber-200 bg-white/80">
-                      <div className="grid grid-cols-[1.5fr_0.8fr_0.9fr_0.9fr] border-b border-amber-200 bg-amber-50 text-xs uppercase text-slate-700 text-xs font-semibold tracking-wide leading-5">
+                      <div className="grid grid-cols-[1.5fr_0.8fr_0.9fr_0.9fr] border-b border-amber-200 bg-amber-50 text-sm uppercase text-slate-700 text-sm font-semibold tracking-wide leading-5">
                         {formCopy.milestoneHeaders.map((header) => <div key={header} className="px-3 py-3">{header}</div>)}
                       </div>
                       {formCopy.milestones.map((milestone, index) => (
@@ -229,7 +229,7 @@ export default function CustomerAgreementPage() {
 
                     <div className="space-y-2 text-base text-slate-700">
                       {formCopy.scopeItems.map((item) => (
-                        <label key={item} className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                        <label key={item} className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold tracking-normal leading-5">
                           <input type="checkbox" value={item} {...register('scopeItems')} className="h-4 w-4 accent-emerald-600" />
                           <span>{item}</span>
                         </label>
@@ -247,7 +247,7 @@ export default function CustomerAgreementPage() {
                   <ol className="space-y-2 text-base leading-7 text-slate-700">
                     {formCopy.terms.map((item, index) => (
                       <li key={item} className="flex gap-3">
-                        <span className="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-rose-100 text-xs font-bold text-rose-700 tracking-normal">{index + 1}</span>
+                        <span className="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700 tracking-normal">{index + 1}</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -274,7 +274,7 @@ export default function CustomerAgreementPage() {
                     <Field label={formCopy.place} name="acceptancePlace" placeholder={formCopy.placePlaceholder} register={register} compact dark />
                   </div>
 
-                  <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                  <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-sm font-semibold tracking-normal leading-5">
                     <input type="checkbox" {...register('agreed')} aria-invalid={Boolean(errors.agreed)} aria-describedby={errors.agreed ? 'agreed-error' : undefined} className="mt-1 h-4 w-4 rounded-lg border-slate-300 text-indigo-500 focus:ring-indigo-400" />
                     <span>{formCopy.acceptCheckbox}</span>
                   </label>

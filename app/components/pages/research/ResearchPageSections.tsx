@@ -12,7 +12,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
-          <p className="inline-flex items-center gap-2 border border-violet-200/25 bg-white/6 px-4 py-2 uppercase text-violet-200 text-xs font-semibold tracking-[0.18em] leading-5">
+          <p className="inline-flex items-center gap-2 border border-violet-200/25 bg-white/6 px-4 py-2 uppercase text-violet-200 text-sm font-semibold tracking-[0.18em] leading-5">
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.innovationEyebrow}
           </p>
@@ -30,7 +30,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
 
       <section className="bg-[#f2effa]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <p className="inline-flex items-center gap-2 border border-violet-200 bg-white px-3 py-1.5 uppercase text-violet-800 text-xs font-semibold tracking-[0.18em] leading-5">
+          <p className="inline-flex items-center gap-2 border border-violet-200 bg-white px-3 py-1.5 uppercase text-violet-800 text-sm font-semibold tracking-[0.18em] leading-5">
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.innovationEyebrow}
           </p>
@@ -61,7 +61,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
 
       <section className="border-y border-violet-900/10 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
-          <p className="inline-flex items-center gap-2 border border-violet-200 bg-[#f2effa] px-3 py-1.5 uppercase text-violet-800 text-xs font-semibold tracking-[0.18em] leading-5">
+          <p className="inline-flex items-center gap-2 border border-violet-200 bg-[#f2effa] px-3 py-1.5 uppercase text-violet-800 text-sm font-semibold tracking-[0.18em] leading-5">
             <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
             {research.technologyDevelopmentEyebrow}
           </p>
@@ -77,7 +77,7 @@ export function ResearchPageSections({ t }: { t: Translations }) {
                 key={step}
                 className="relative border border-violet-900/10 border-t-2 border-t-violet-600 bg-[#fbfaff] p-5 shadow-sm"
               >
-                <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-violet-700 font-mono text-xs font-bold text-white tracking-normal tabular-nums">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-violet-700 font-mono text-sm font-bold text-white tracking-normal tabular-nums">
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">

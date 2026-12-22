@@ -71,7 +71,7 @@ export default function Footer() {
 		)),
 	]
 	const comingSoonBadge = (
-  <span className="inline-flex items-center gap-1.5 border-l border-amber-200/30 pl-2 uppercase text-amber-200 text-xs font-semibold tracking-wide leading-5">
+  <span className="inline-flex items-center gap-1.5 border-l border-amber-200/30 pl-2 uppercase text-amber-200 text-sm font-semibold tracking-wide leading-5">
     <span className="h-px w-2 bg-amber-200/70" aria-hidden="true" />
     {t.navbar.comingSoon}
   </span>
@@ -120,7 +120,7 @@ export default function Footer() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_88%_45%,rgba(245,199,106,0.18),transparent_35%)]" aria-hidden="true" />
         <div className="relative grid items-center gap-10 lg:grid-cols-[1fr_auto]">
           <div className="max-w-3xl">
-            <p className="flex items-center gap-3 uppercase text-white text-xs tracking-wide leading-5">
+            <p className="flex items-center gap-3 uppercase text-white text-sm tracking-wide leading-5">
               <span className="h-px w-8 bg-white" />
               {t.navbar.brandName}
             </p>
@@ -260,7 +260,7 @@ export default function Footer() {
 
     <div className="border-t border-slate-700 bg-white/5 backdrop-blur">
       <div className="flex w-full flex-col items-center justify-between gap-1 border-t border-slate-700 px-5 py-5 text-center sm:px-8 lg:flex-row lg:px-10">
-        <div className="flex flex-wrap items-center justify-center gap-1 text-xs uppercase text-white/70 tracking-wide leading-5">
+        <div className="flex flex-wrap items-center justify-center gap-1 text-sm uppercase text-white/70 tracking-wide leading-5">
           {footer.legalLinks.map((link: { href: string; label: string }) => (
             <Fragment key={link.href}>
               <Link href={link.href} aria-current={isActive(link.href) ? 'page' : undefined} className={`transition-colors hover:text-amber-100 ${isActive(link.href) ? 'text-amber-200' : ''}`}>
@@ -269,7 +269,7 @@ export default function Footer() {
             </Fragment>
 						))}
         </div>
-        <p className="flex w-full max-w-2xl flex-col items-center justify-center text-center text-white/50 tabular-nums text-xs font-normal tracking-normal leading-6 sm:leading-7 lg:w-auto">
+        <p className="flex w-full max-w-2xl flex-col items-center justify-center text-center text-white/50 tabular-nums text-sm font-normal tracking-normal leading-6 sm:leading-7 lg:w-auto">
           <span className="flex w-full flex-wrap items-center justify-center gap-x-1">
             <span>{footer.attribution.beforeLove}</span>
             <Heart className="h-3.5 w-3.5 mx-1 shrink-0 text-rose-400" aria-hidden="true" />

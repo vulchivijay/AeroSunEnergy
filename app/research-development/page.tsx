@@ -41,11 +41,11 @@ export default function ResearchDevelopmentPage() {
 
         <div className="mx-auto grid grid-cols-1 max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-800/20 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-800/20 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
               {copy.text[0]}
             </div>
-            <p className="mt-8 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+            <p className="mt-8 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
               {sourceTitle?.text ?? copy.text[1]}
             </p>
             <h1 className="mt-4 max-w-3xl text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
@@ -75,7 +75,7 @@ export default function ResearchDevelopmentPage() {
           <aside className="relative mx-auto w-full max-w-md lg:ml-auto">
             <div className="absolute -inset-5 rounded-full bg-emerald-400/15 blur-3xl" />
             <div className="relative rounded-xl border border-slate-700 bg-[#14372f] p-6 shadow-sm backdrop-blur-sm sm:p-8">
-              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-lime-200/20 bg-white/6 px-3 py-1.5 uppercase text-lime-200 text-xs font-semibold tracking-wide leading-5">
+              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-lime-200/20 bg-white/6 px-3 py-1.5 uppercase text-lime-200 text-sm font-semibold tracking-wide leading-5">
                 {copy.text[6]}
               </p>
               <p className="mt-4 text-white text-lg font-semibold tracking-normal leading-snug">
@@ -90,7 +90,7 @@ export default function ResearchDevelopmentPage() {
                     key={item}
                     className="rounded-xl border border-slate-700 bg-white/[0.04] p-3"
                   >
-                    <span className="font-mono text-xs text-lime-200/70 tabular-nums">
+                    <span className="font-mono text-sm text-lime-200/70 tabular-nums">
                       0{index + 1}
                     </span>
                     <p className="mt-1 text-white text-base font-normal tracking-normal leading-6 sm:leading-7">{item}</p>
@@ -137,7 +137,7 @@ export default function ResearchDevelopmentPage() {
                           href={`#${heading.id}`}
                           className="group flex items-start gap-3 rounded-xl px-3 py-2.5 text-slate-700 transition hover:bg-emerald-50 hover:text-emerald-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
                         >
-                          <span className="mt-0.5 font-mono text-xs font-bold text-emerald-700 tracking-normal tabular-nums">
+                          <span className="mt-0.5 font-mono text-sm font-bold text-emerald-700 tracking-normal tabular-nums">
                             {String(index + 1).padStart(2, "0")}
                           </span>
                           <span className="text-sm font-medium leading-5">
@@ -199,7 +199,7 @@ export default function ResearchDevelopmentPage() {
                 className="pointer-events-none absolute -right-16 -top-20 -z-10 h-64 w-64 rounded-full border border-lime-200/10"
                 aria-hidden="true"
               />
-              <p className="before:inline-block before:mr-2 before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit rounded-full border border-lime-200/20 bg-white/6 px-4 py-2 uppercase text-lime-200 text-xs font-semibold tracking-wide leading-5">
+              <p className="before:inline-block before:mr-2 before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit rounded-full border border-lime-200/20 bg-white/6 px-4 py-2 uppercase text-lime-200 text-sm font-semibold tracking-wide leading-5">
                 {copy.text[1]}
               </p>
               <p className="mt-4 max-w-3xl text-lg font-semibold tracking-normal leading-snug text-white sm:text-xl">

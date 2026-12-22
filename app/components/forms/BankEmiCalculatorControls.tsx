@@ -105,7 +105,7 @@ export function BankEmiCalculatorControls({
       <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-amber-200/30 blur-3xl" aria-hidden="true" />
       <div className="relative z-10">
         <div className="mb-5 border-b border-orange-200 pb-4">
-          <p className="uppercase text-[#10234f] text-xs font-bold tracking-widest leading-5">
+          <p className="uppercase text-[#10234f] text-sm font-bold tracking-widest leading-5">
             {labels.loanDetails}
           </p>
           <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.loanDetailsSub}</p>
@@ -188,7 +188,7 @@ export function BankEmiCalculatorControls({
                     <option key={point} value={point} />
                 ))}
                 </datalist>
-                <div className="mt-2 flex justify-between text-xs text-slate-500">
+                <div className="mt-2 flex justify-between text-sm text-slate-500">
                   <span>{formatTenure(minTenureMonths)}</span>
                   <span>{formatTenure(maxTenureMonths)}</span>
                 </div>
@@ -242,7 +242,7 @@ export function BankEmiCalculatorControls({
                     isHomeLoanCustomer={isHomeLoanCustomer}
                     updateHomeLoanCustomer={updateHomeLoanCustomer}
                   />
-                  <label htmlFor="bank-emi-home-loan-rate" className="mt-4 block text-slate-700 text-xs sm:text-sm tracking-normal leading-5">
+                  <label htmlFor="bank-emi-home-loan-rate" className="mt-4 block text-slate-700 text-sm tracking-normal leading-5">
                     {labels.homeLoanRate}
                   </label>
                   <div className="mt-2">
@@ -270,7 +270,7 @@ export function BankEmiCalculatorControls({
                         <option key={point} value={point} />
                       ))}
                     </datalist>
-                    <div className="mt-2 flex justify-between text-xs text-slate-500">
+                    <div className="mt-2 flex justify-between text-sm text-slate-500">
                       <span>{minHomeLoanRate.toFixed(2)}%</span>
                       <span>{maxHomeLoanRate.toFixed(2)}%</span>
                     </div>

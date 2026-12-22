@@ -33,7 +33,7 @@ export default async function ProjectsPage() {
         <div className="relative mx-auto max-w-7xl px-4 py-9 sm:px-6 sm:py-12 lg:px-10 lg:py-14">
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(20rem,0.9fr)]">
             <section className="flex flex-col justify-center rounded-4xl border border-white/80 bg-white/75 p-6 shadow-[0_24px_70px_rgba(15,35,28,0.08)] backdrop-blur sm:p-9 lg:p-11">
-              <div className="inline-flex w-fit items-center gap-2 rounded-full border border-emerald-800/15 bg-emerald-50 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-emerald-900">
+              <div className="inline-flex w-fit items-center gap-2 rounded-full border border-emerald-800/15 bg-emerald-50 px-4 py-2 text-sm font-bold uppercase tracking-[0.16em] text-emerald-900">
                 <span className="h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
                 {labels.badge}
               </div>
@@ -90,7 +90,7 @@ export default async function ProjectsPage() {
             {labels.projectTypes.map((item, index) => (
               <span
                 key={item}
-                className="inline-flex min-h-9 items-center gap-2 rounded-full border border-emerald-950/10 bg-white/70 px-3 text-xs font-semibold text-slate-700"
+                className="inline-flex min-h-9 items-center gap-2 rounded-full border border-emerald-950/10 bg-white/70 px-3 text-sm font-semibold text-slate-700"
               >
                 <span className="font-mono text-[10px] text-emerald-800/70" aria-hidden="true">
                   {String(index + 1).padStart(2, '0')}
@@ -108,7 +108,7 @@ export default async function ProjectsPage() {
             <div className="flex items-start gap-4">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
               <div>
-                <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.approach}</p>
+                <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.approach}</p>
                 <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.approachDescription}</p>
               </div>
             </div>
@@ -142,7 +142,7 @@ export default async function ProjectsPage() {
                       <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{project.description}</p>
                       <ul className="mt-3 flex flex-wrap gap-2">
                         {project.outcomes.map((outcome) => (
-                          <li key={outcome} className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 tracking-normal">{outcome}</li>
+                          <li key={outcome} className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-sm font-semibold text-slate-600 tracking-normal">{outcome}</li>
                         ))}
                       </ul>
                     </Link>
@@ -158,7 +158,7 @@ export default async function ProjectsPage() {
         <aside className="space-y-5">
           <nav aria-label={labels.sectionsLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
             <div className="border-b border-slate-200 px-5 py-4">
-              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.findTopic}</p>
+              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.findTopic}</p>
               <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.projectOverview}</p>
             </div>
             <ol className="space-y-1 p-3">
@@ -177,13 +177,13 @@ export default async function ProjectsPage() {
             </ol>
           </nav>
           <section className="rounded-xl bg-linear-to-br from-[#f1f2f6] to-white p-5">
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.planningPriorities}</p>
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.planningPriorities}</p>
             <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
               {labels.planningSteps.map((step) => <li key={step}>{step}</li>)}
             </ul>
           </section>
           <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/75 px-3 py-1.5 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">{labels.startConversation}</p>
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/75 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.startConversation}</p>
             <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.startConversationDescription}</p>
             <a href="/contact#contact-form-title" className="mt-4 inline-flex rounded-full bg-[#101c32] px-4 py-2.5 text-base font-bold text-white transition hover:bg-emerald-900 tracking-normal">{labels.requestConsultation}</a>
           </section>

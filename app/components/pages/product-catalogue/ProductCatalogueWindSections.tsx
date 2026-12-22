@@ -16,7 +16,7 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-7 max-w-3xl">
-      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-xs font-semibold tracking-[0.18em] leading-5`}>
+      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-sm font-semibold tracking-[0.18em] leading-5`}>
         {number} / {eyebrow}
       </p>
       <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}>
@@ -71,7 +71,7 @@ export function ProductCatalogueWindSections({ t }: { t: Translations }) {
           />
           <div className="mb-6 inline-flex flex-wrap items-center gap-3 border border-sky-900/10 bg-white px-5 py-3 shadow-sm">
             <Wind className="h-5 w-5 text-sky-700" aria-hidden="true" />
-            <span className="text-xs uppercase text-slate-700 text-xs font-semibold tracking-wide leading-5">{c.wind.developmentRangeLabel}</span>
+            <span className="text-xs uppercase text-slate-700 text-sm font-semibold tracking-wide leading-5">{c.wind.developmentRangeLabel}</span>
             <span className="font-mono text-lg font-bold text-sky-900 tracking-normal tabular-nums">100 W – 10 kW</span>
           </div>
           <div className="grid gap-5 lg:grid-cols-2">
@@ -85,7 +85,7 @@ export function ProductCatalogueWindSections({ t }: { t: Translations }) {
             </div>
           </div>
           <div className="mt-5 bg-[#12283a] p-6 text-white sm:p-8">
-            <p className="inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-white/[0.08] px-3 py-1.5 uppercase text-cyan-200 text-xs font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">{c.wind.projectLabel}</p>
+            <p className="inline-flex w-fit items-center gap-2 border border-cyan-200/30 bg-white/[0.08] px-3 py-1.5 uppercase text-cyan-200 text-sm font-semibold tracking-[0.18em] leading-5 before:h-2 before:w-2 before:rounded-full before:bg-current before:content-['']">{c.wind.projectLabel}</p>
             <h3 className="mt-3 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{c.wind.productName}</h3>
             <p className="mt-2 text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{c.wind.configurationLabel}</p>
             <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

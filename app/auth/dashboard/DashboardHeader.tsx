@@ -190,7 +190,7 @@ export default function DashboardHeader({
                     </sup>
                   </span>
                 </div>
-                <div className="max-w-[16rem] whitespace-normal break-keep text-xs font-normal tracking-normal leading-5 text-white">
+                <div className="max-w-[16rem] whitespace-normal break-keep text-sm font-normal tracking-normal leading-5 text-white">
                   - Power from Sun and Wind -
                 </div>
               </div>
@@ -289,7 +289,7 @@ export default function DashboardHeader({
             <div className={`flex items-center gap-2 ${sidebarCollapsed ? 'justify-center' : 'justify-between'}`}>
               <LogoutButton collapsed={sidebarCollapsed} />
               {!sidebarCollapsed && (
-                <span className="shrink-0 text-xs capitalize text-white/75">
+                <span className="shrink-0 text-sm capitalize text-white/75">
                   {user.role} access
                 </span>
               )}
@@ -314,7 +314,7 @@ export default function DashboardHeader({
                 </p>
               </div>
               <span
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/15 text-xs font-semibold tracking-normal text-white ring-1 ring-white/30"
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/15 text-sm font-semibold tracking-normal text-white ring-1 ring-white/30"
                 aria-label={`Signed in as ${displayName}`}
               >
                 {initials || 'U'}

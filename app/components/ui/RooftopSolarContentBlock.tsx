@@ -54,7 +54,7 @@ export function RooftopSolarContentBlock({
             </svg>
           </div>
           <span className="h-8 w-px shrink-0 bg-slate-300" aria-hidden="true" />
-          <span className="min-w-0 text-center text-xs font-bold uppercase tracking-[0.16em] sm:text-sm sm:tracking-[0.2em]">
+          <span className="min-w-0 text-center text-sm font-bold uppercase tracking-[0.16em] sm:text-sm sm:tracking-[0.2em]">
             {eyebrow}
           </span>
         </div>

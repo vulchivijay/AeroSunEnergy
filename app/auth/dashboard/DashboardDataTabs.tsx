@@ -278,7 +278,7 @@ export default function DashboardDataTabs() {
 
         {canCreateRecords && showCreateForm && (
           <form onSubmit={(event) => void submitRecord(event, 'create')} className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50/40 p-4">
-            <label className="grid gap-2 text-slate-800 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+            <label className="grid gap-2 text-slate-800 text-sm font-semibold tracking-normal leading-5">
               New record (JSON)
               <textarea
                 value={createJson}
@@ -286,7 +286,7 @@ export default function DashboardDataTabs() {
                 rows={7}
                 spellCheck={false}
                 placeholder="Enter a JSON object for the new record."
-                className="w-full rounded-lg border border-slate-300 bg-white p-3 font-mono text-xs text-slate-800 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 tabular-nums"
+                className="w-full rounded-lg border border-slate-300 bg-white p-3 font-mono text-sm text-slate-800 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 tabular-nums"
               />
             </label>
             <button type="submit" disabled={savingRecord} className="mt-3 min-h-10 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 disabled:opacity-50 tracking-normal">

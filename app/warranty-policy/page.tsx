@@ -70,12 +70,12 @@ export default function WarrantyPolicyPage() {
                   W
                 </div>
                 <div>
-                  <p className="uppercase text-sky-100/80 text-xs font-semibold tracking-wide leading-5">{labels.badge}</p>
+                  <p className="uppercase text-sky-100/80 text-sm font-semibold tracking-wide leading-5">{labels.badge}</p>
                   <h1 className="mt-1 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">{labels.title}</h1>
                 </div>
               </div>
 
-              <div className="inline-flex items-center gap-2 self-start rounded-full border border-slate-700 bg-white/5 px-3 py-2 text-xs uppercase text-sky-100 text-xs font-semibold tracking-wide leading-5">
+              <div className="inline-flex items-center gap-2 self-start rounded-full border border-slate-700 bg-white/5 px-3 py-2 text-sm uppercase text-sky-100 text-sm font-semibold tracking-wide leading-5">
                 <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
                 {labels.support}
               </div>
@@ -132,7 +132,7 @@ export default function WarrantyPolicyPage() {
               />
 
               <div>
-                <label htmlFor="productLine" className="mb-2 block text-xs uppercase text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                <label htmlFor="productLine" className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-normal leading-5">
                   {labels.fields.productLine.label}
                 </label>
                 <select
@@ -158,7 +158,7 @@ export default function WarrantyPolicyPage() {
               />
 
               <div>
-                <label htmlFor="servicePlan" className="mb-2 block text-xs uppercase text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+                <label htmlFor="servicePlan" className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-normal leading-5">
                   {labels.fields.servicePlan.label}
                 </label>
                 <select
@@ -176,7 +176,7 @@ export default function WarrantyPolicyPage() {
             </div>
 
             <div className="rounded-xl border border-slate-200 bg-linear-to-br from-slate-50 via-white to-sky-50 p-4">
-              <label className="flex items-start gap-3 text-slate-700 text-xs sm:text-sm font-semibold tracking-normal leading-5">
+              <label className="flex items-start gap-3 text-slate-700 text-sm font-semibold tracking-normal leading-5">
                 <input
                   type="checkbox"
                   {...register('acceptTerms')}
@@ -191,7 +191,7 @@ export default function WarrantyPolicyPage() {
 
             <FormDataNotice />
             <div className="flex flex-col gap-3 border-t border-slate-200 pt-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-2 text-xs uppercase text-slate-500 text-xs font-semibold tracking-wide leading-5">
+              <div className="flex items-center gap-2 text-sm uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
                 {labels.serviceConfirmation}
               </div>
@@ -234,9 +234,9 @@ function Field({ label, name, placeholder, type = 'text', register, error, accen
       type={type}
       register={register}
       error={error}
-      labelClassName="mb-2 block text-xs sm:text-sm font-semibold uppercase tracking-wide leading-5 text-slate-700"
+      labelClassName="mb-2 block text-sm font-semibold uppercase tracking-wide leading-5 text-slate-700"
       inputClassName={`h-12 w-full rounded-lg border px-4 text-base font-normal tracking-normal leading-6 text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-600 focus:ring-4 ${accentClasses[accent]}`}
-      errorClassName="mt-2 text-xs sm:text-sm font-normal tracking-normal leading-5 text-rose-600"
+      errorClassName="mt-2 text-sm font-normal tracking-normal leading-5 text-rose-600"
     />
   )
 }

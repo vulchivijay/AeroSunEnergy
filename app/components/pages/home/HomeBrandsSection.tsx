@@ -128,7 +128,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
       <div className="relative z-10 mx-auto max-w-7xl">
         <div className="relative z-10 mb-3 min-h-[19rem] overflow-hidden">
           <div className="relative z-10 max-w-5xl pt-10 pl-2">
-            <p className="inline-flex items-center gap-2 rounded-full bg-[#ffe89a] px-4 py-2 text-[#17472c] text-xs font-semibold uppercase leading-5 shadow-sm tracking-wide">
+            <p className="inline-flex items-center gap-2 rounded-full bg-[#ffe89a] px-4 py-2 text-[#17472c] text-sm font-semibold uppercase leading-5 shadow-sm tracking-wide">
               <span className="h-2 w-2 shrink-0 rounded-full bg-current" aria-hidden="true" />
               {section.eyebrow}
             </p>
@@ -179,7 +179,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                     </h3>
                     <div className="mt-3 h-px w-full lg:mt-4" style={{ backgroundColor: `hsl(${brand.hue} 42% 70%)` }} aria-hidden="true" />
                     <div className="mt-3">
-                      <p className="uppercase text-slate-600 text-xs font-semibold tracking-wide leading-5 lg:text-sm">
+                      <p className="uppercase text-slate-600 text-sm font-semibold tracking-wide leading-5 lg:text-sm">
                         {section.materialTypesLabel}
                       </p>
                       <div className="mt-5 flex min-h-6 flex-wrap items-center gap-1">
@@ -187,7 +187,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                           brand.materialTypes.map((materialType) => (
                             <span
                               key={materialType}
-                              className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-300 bg-white/80 px-2 py-1 text-center text-xs font-semibold text-slate-700 tracking-normal"
+                              className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-300 bg-white/80 px-2 py-1 text-center text-sm font-semibold text-slate-700 tracking-normal"
                             >
                               {section.materialTypes[materialType]}
                             </span>
@@ -201,7 +201,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                     </div>
                     <div className="mt-3 flex min-h-8 flex-wrap items-center justify-start gap-2 lg:-mx-3 lg:mt-5 lg:min-h-10">
                       {index === 0 && maxPrice !== null && (
-                        <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full bg-emerald-800 px-3 py-1.5 text-center text-xs font-semibold tracking-wide leading-5 text-white shadow-sm lg:px-4 lg:py-2.5 lg:text-base">
+                        <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full bg-emerald-800 px-3 py-1.5 text-center text-sm font-semibold tracking-wide leading-5 text-white shadow-sm lg:px-4 lg:py-2.5 lg:text-base">
                           {section.topPriceLabel}
                         </span>
                       )}
@@ -228,11 +228,11 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                         backgroundColor: `hsl(${brand.hue} 78% 94%)`,
                       }}
                     >
-                      <span className="uppercase text-slate-600 text-xs font-semibold tracking-wide leading-5">
+                      <span className="uppercase text-slate-600 text-sm font-semibold tracking-wide leading-5">
                         {section.maxListedLabel}
                       </span>
                       <span className="text-lg font-bold tabular-nums text-slate-950 sm:text-xl tracking-normal">
-                        <DigitalNumber value={`₹${formattedMaxPrice}`} /><span className="ml-1 text-xs font-bold text-slate-600 tracking-normal">/Wp</span>
+                        <DigitalNumber value={`₹${formattedMaxPrice}`} /><span className="ml-1 text-sm font-bold text-slate-600 tracking-normal">/Wp</span>
                       </span>
                     </div>
                   ) : (
@@ -249,7 +249,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
           </ul>
           <p
             aria-hidden="true"
-            className="mt-12 select-none bg-[linear-gradient(145deg,#ff9933_0%,#ff9933_33%,#ffffff_33%,#ffffff_66%,#138808_66%,#138808_100%)] bg-clip-text text-center uppercase text-transparent drop-shadow-sm text-xs font-semibold tracking-wide leading-5"
+            className="mt-12 select-none bg-[linear-gradient(145deg,#ff9933_0%,#ff9933_33%,#ffffff_33%,#ffffff_66%,#138808_66%,#138808_100%)] bg-clip-text text-center uppercase text-transparent drop-shadow-sm text-sm font-semibold tracking-wide leading-5"
           >
             {section.moreBrandsAvailable}
           </p>

@@ -17,7 +17,7 @@ function SectionHeading({
   return (
     <div className="mb-8 max-w-3xl">
       <p
-        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-xs font-semibold tracking-[0.18em] leading-5`}
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? "border-amber-300/20 bg-white/[0.08] text-amber-200" : "border-emerald-900/15 bg-white/75 text-emerald-900"} text-sm font-semibold tracking-[0.18em] leading-5`}
       >
         {number} / {eyebrow}
       </p>
@@ -126,7 +126,7 @@ export function CompanyProfileSolutionsAndProductsSections({ t }: { t: Translati
             title={cp.productSectionTitle}
           />
           <div className="overflow-hidden border border-emerald-900/15 bg-white">
-            <div className="grid grid-cols-1 gap-2 bg-[linear-gradient(145deg,#713f12_0%,#92400e_55%,#a16207_100%)] px-5 py-4 text-xs uppercase text-white sm:grid-cols-[0.8fr_1.2fr] sm:gap-0 sm:px-7 text-xs font-semibold tracking-wide leading-5">
+            <div className="grid grid-cols-1 gap-2 bg-[linear-gradient(145deg,#713f12_0%,#92400e_55%,#a16207_100%)] px-5 py-4 text-sm uppercase text-white sm:grid-cols-[0.8fr_1.2fr] sm:gap-0 sm:px-7 text-sm font-semibold tracking-wide leading-5">
               <span>{cp.productTableCategory}</span>
               <span>{cp.productTableServices}</span>
             </div>

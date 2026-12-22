@@ -175,7 +175,7 @@ export function TrustRibbon({
 
           <div className="relative z-10 grid min-h-[900px] gap-8 px-6 py-9 sm:min-h-[760px] sm:px-10 sm:py-12 md:absolute md:inset-0 md:min-h-0 md:grid-cols-[48.5%_49.5%] md:items-center md:gap-0 md:px-[3.3%] md:py-[2.5%] lg:px-[3.5%]">
           <div className="max-w-[620px] self-center md:-translate-y-6">
-            <div className="inline-flex items-center gap-3 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-xs uppercase text-sky-100 shadow-md backdrop-blur-md text-xs tracking-wide leading-5">
+            <div className="inline-flex items-center gap-3 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-sm uppercase text-sky-100 shadow-md backdrop-blur-md text-sm tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
               {content.eyebrow}
             </div>
@@ -190,7 +190,7 @@ export function TrustRibbon({
               </span>
             </Heading>
 
-            <p className="mt-3 max-w-[590px] text-blue-50/95 md:mt-3 text-xs tracking-wide leading-5">
+            <p className="mt-3 max-w-[590px] text-blue-50/95 md:mt-3 text-sm tracking-wide leading-5">
               {content.description}
             </p>
           </div>
@@ -252,13 +252,13 @@ export function TrustRibbon({
                     index === 3 ? 'md:left-[75%] md:top-[9%]' : '',
                   ].join(' ')}
                 >
-                  <span className="absolute -top-3 left-1/2 z-10 grid h-7 w-7 -translate-x-1/2 place-items-center rounded-full border border-amber-100/70 bg-[#5b3e99] text-xs text-amber-50">
+                  <span className="absolute -top-3 left-1/2 z-10 grid h-7 w-7 -translate-x-1/2 place-items-center rounded-full border border-amber-100/70 bg-[#5b3e99] text-sm text-amber-50">
                     {step.number}
                   </span>
                   <div className="flex flex-1 items-center justify-center pt-2">
                     <StepIcon kind={step.kind} />
                   </div>
-                  <h2 className="mx-auto mt-1 max-w-[10rem] text-center text-xs leading-tight text-white">
+                  <h2 className="mx-auto mt-1 max-w-[10rem] text-center text-sm leading-tight text-white">
                     {content.steps[step.kind]}
                   </h2>
                 </article>

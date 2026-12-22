@@ -61,7 +61,7 @@ export function ElectricityBillAnalyzer() {
     <main className="min-h-[70vh] bg-linear-to-br from-slate-50 via-white to-emerald-50/60 px-4 py-12 text-slate-900 sm:px-6 sm:py-16 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <header className="max-w-3xl">
-          <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-4 py-2 uppercase text-emerald-800 text-xs font-semibold tracking-wide leading-5">
+          <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-4 py-2 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
             <ReceiptText className="h-4 w-4" aria-hidden="true" />
             {content.eyebrow}
           </p>
@@ -88,7 +88,7 @@ export function ElectricityBillAnalyzer() {
               >
                 {content.billAmount}
                 <span className="ml-1 text-red-600" aria-hidden="true">*</span>
-                <span className="mt-1 block text-xs font-normal text-slate-500">
+                <span className="mt-1 block text-sm font-normal text-slate-500">
                   {content.billAmountHint}
                 </span>
                 <span className="mt-2 flex min-h-12 items-center rounded-lg border border-slate-300 bg-white px-4 focus-within:border-emerald-700 focus-within:ring-2 focus-within:ring-emerald-700/15">
@@ -114,7 +114,7 @@ export function ElectricityBillAnalyzer() {
               >
                 {content.unitsConsumed}
                 <span className="ml-1 text-red-600" aria-hidden="true">*</span>
-                <span className="mt-1 block text-xs font-normal text-slate-500">
+                <span className="mt-1 block text-sm font-normal text-slate-500">
                   {content.unitsConsumedHint}
                 </span>
                 <span className="mt-2 flex min-h-12 items-center rounded-lg border border-slate-300 bg-white px-4 focus-within:border-emerald-700 focus-within:ring-2 focus-within:ring-emerald-700/15">
@@ -139,7 +139,7 @@ export function ElectricityBillAnalyzer() {
                 className="block text-sm font-semibold text-slate-800"
               >
                 {content.billingDays}
-                <span className="mt-1 block text-xs font-normal text-slate-500">
+                <span className="mt-1 block text-sm font-normal text-slate-500">
                   {content.billingDaysHint}
                 </span>
                 <span className="mt-2 flex min-h-12 items-center rounded-lg border border-slate-300 bg-white px-4 focus-within:border-emerald-700 focus-within:ring-2 focus-within:ring-emerald-700/15">
@@ -218,7 +218,7 @@ export function ElectricityBillAnalyzer() {
                 {content.resultsPrompt}
               </p>
             )}
-            <p className="mt-5 text-xs leading-5 text-slate-500">{content.disclaimer}</p>
+            <p className="mt-5 text-sm leading-5 text-slate-500">{content.disclaimer}</p>
           </section>
         </div>
 

@@ -268,7 +268,7 @@ export default function DashboardProjectsPage() {
         ) : (
           <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
             <table className="min-w-225 w-full text-left text-sm text-slate-800">
-              <thead className="bg-slate-100 text-xs font-bold uppercase tracking-wide text-slate-600">
+              <thead className="bg-slate-100 text-sm font-bold uppercase tracking-wide text-slate-600">
                 <tr>
                   <th scope="col" className="px-4 py-3">Project</th>
                   <th scope="col" className="px-4 py-3">Location</th>
@@ -291,14 +291,14 @@ export default function DashboardProjectsPage() {
                       <tr className="align-top even:bg-slate-50/60">
                         <td className="max-w-[20rem] px-4 py-4">
                           <p className="font-semibold text-slate-950">{project.title}</p>
-                          <p className="mt-1 text-xs text-slate-500">
+                          <p className="mt-1 text-sm text-slate-500">
                             {project.installationDetails.projectName}
                           </p>
                           <details className="mt-3">
-                            <summary className="cursor-pointer text-xs font-semibold text-emerald-800 underline underline-offset-2">
+                            <summary className="cursor-pointer text-sm font-semibold text-emerald-800 underline underline-offset-2">
                               All project data
                             </summary>
-                            <pre className="mt-2 max-h-96 overflow-auto rounded-lg bg-slate-950 p-3 text-left text-xs leading-5 text-slate-100">
+                            <pre className="mt-2 max-h-96 overflow-auto rounded-lg bg-slate-950 p-3 text-left text-sm leading-5 text-slate-100">
                               {JSON.stringify(project, null, 2)}
                             </pre>
                           </details>
@@ -310,7 +310,7 @@ export default function DashboardProjectsPage() {
                           {project.installationDetails.systemCapacity}
                         </td>
                         <td className="px-4 py-4">
-                          <span className={`inline-flex rounded-full border px-3 py-1 text-xs font-bold ${statusStyle(status)}`}>
+                          <span className={`inline-flex rounded-full border px-3 py-1 text-sm font-bold ${statusStyle(status)}`}>
                             {status}
                           </span>
                         </td>
@@ -327,7 +327,7 @@ export default function DashboardProjectsPage() {
                               onClick={() => isEditing ? cancelEditing() : startEditing(project)}
                               disabled={saving || (editingSlug !== null && !isEditing)}
                               aria-label={`${isEditing ? "Cancel editing" : "Edit"} ${project.title}`}
-                              className="inline-flex min-h-9 items-center gap-2 rounded-full border border-emerald-200 px-3 text-xs font-bold text-emerald-900 transition hover:bg-emerald-50"
+                              className="inline-flex min-h-9 items-center gap-2 rounded-full border border-emerald-200 px-3 text-sm font-bold text-emerald-900 transition hover:bg-emerald-50"
                             >
                               {isEditing ? (
                                 <X className="h-4 w-4" aria-hidden="true" />
@@ -375,7 +375,7 @@ export default function DashboardProjectsPage() {
                                   onChange={(event) => setEditJson(event.target.value)}
                                   rows={18}
                                   spellCheck={false}
-                                  className="w-full rounded-xl border border-slate-300 bg-white p-4 font-mono text-xs leading-5 text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
+                                  className="w-full rounded-xl border border-slate-300 bg-white p-4 font-mono text-sm leading-5 text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
                                   aria-label={`Edit all data for ${project.title}`}
                                 />
                               </label>

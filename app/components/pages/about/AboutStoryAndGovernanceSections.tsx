@@ -51,7 +51,7 @@ export function AboutStorySection({ t }: { t: Translations }) {
             <h2 className="mt-0 max-w-4xl border-l-[3px] border-[#087a61] pl-5 text-[#152b29] text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {pageStrings.storyHeading}
             </h2>
-            <p className="mb-1 inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/75 px-4 py-2 uppercase text-[#137c63] before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] text-xs font-semibold tracking-wide leading-5">{pageStrings.storyBadge}</p>
+            <p className="mb-1 inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/75 px-4 py-2 uppercase text-[#137c63] before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] text-sm font-semibold tracking-wide leading-5">{pageStrings.storyBadge}</p>
             <div className="h-px w-full bg-linear-to-r from-[#137c63]/25 via-amber-500/25 to-transparent sm:col-span-2" />
           </div>
           <div className="grid gap-7 pt-8 text-sm leading-7 text-slate-600 sm:grid-cols-2 sm:text-base sm:leading-8 lg:grid-cols-3 lg:gap-10">
@@ -128,7 +128,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
               </div>
               <div className="relative grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
                 <div className="max-w-[32rem]">
-                  <p className="inline-flex items-center gap-3 uppercase text-emerald-50 text-xs font-semibold tracking-wide leading-5">
+                  <p className="inline-flex items-center gap-3 uppercase text-emerald-50 text-sm font-semibold tracking-wide leading-5">
                     <span className="h-1 w-7 rounded-full bg-amber-400" aria-hidden="true" />
                     {a.governanceBadge}
                     <span className="hidden h-px w-20 bg-sky-300/50 sm:inline-block" aria-hidden="true" />
@@ -148,7 +148,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                     <span className="text-3xl font-bold leading-none text-amber-300 tracking-normal tabular-nums">
                       {String(approvalRowsData.length).padStart(2, '0')}
                     </span>
-                    <span className="max-w-24 border-l border-amber-300/60 pl-3 uppercase text-white text-xs font-semibold tracking-wide leading-5">
+                    <span className="max-w-24 border-l border-amber-300/60 pl-3 uppercase text-white text-sm font-semibold tracking-wide leading-5">
                       {content.companyRecordsLabel}
                     </span>
                   </div>
@@ -168,7 +168,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                       <span className="block text-3xl font-bold leading-none tracking-normal tabular-nums">
                         {String(card.value).padStart(2, '0')}
                       </span>
-                      <span className="mt-1 block whitespace-nowrap text-xs font-medium leading-5 sm:text-sm">
+                      <span className="mt-1 block whitespace-nowrap text-sm font-medium leading-5 sm:text-sm">
                         {card.label}
                       </span>
                     </span>
@@ -186,7 +186,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                     className="flex min-h-[68px] items-center gap-2 overflow-hidden rounded-2xl border border-slate-200 bg-[linear-gradient(120deg,#ffffff_0%,#f8f9fc_100%)] p-2 shadow-[0_5px_16px_rgba(30,41,59,0.08)] transition-shadow hover:shadow-[0_9px_22px_rgba(30,41,59,0.12)] sm:gap-2.5 sm:p-2.5"
                   >
                     <div className="flex h-12 w-9 shrink-0 items-center justify-center bg-linear-to-b from-slate-700 to-indigo-950 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:h-14 sm:w-10">
-                      <span className="pr-1 font-mono text-xs font-bold tracking-normal tabular-nums sm:text-sm">
+                      <span className="pr-1 font-mono text-sm font-bold tracking-normal tabular-nums sm:text-sm">
                         {String(index + 1).padStart(2, '0')}
                       </span>
                     </div>
@@ -195,7 +195,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                     </span>
                     <span className="h-10 w-px shrink-0 bg-amber-400" aria-hidden="true" />
                     <div className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-2 gap-y-1">
-                      <h3 className="min-w-0 flex-1 text-xs font-semibold leading-4 text-[#102b33] sm:text-sm sm:leading-5">
+                      <h3 className="min-w-0 flex-1 text-sm font-semibold leading-4 text-[#102b33] sm:text-sm sm:leading-5">
                         {row.label}
                       </h3>
                       <span className={`inline-flex max-w-full shrink-0 items-center gap-1 rounded-full border px-2 py-1 text-[10px] font-semibold leading-4 sm:gap-1.5 sm:px-2.5 sm:text-xs ${statusStyle.badge}`}>

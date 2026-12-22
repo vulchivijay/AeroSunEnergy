@@ -11,7 +11,7 @@ export default async function CancellationRefundPage() {
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_82%_12%,rgba(251,191,36,0.2),transparent_36%),radial-gradient(ellipse_at_12%_90%,rgba(14,165,233,0.2),transparent_38%)]" />
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-white/10 px-4 py-2 uppercase text-sky-100 text-xs font-semibold tracking-wide leading-5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-white/10 px-4 py-2 uppercase text-sky-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
               {content.badge}
             </div>
@@ -22,7 +22,7 @@ export default async function CancellationRefundPage() {
               {content.description}
             </p>
           </div>
-          <div className="mt-9 flex flex-wrap gap-x-8 gap-y-3 border-t border-slate-700 pt-5 uppercase text-sky-100/80 text-xs font-semibold tracking-wide leading-5">
+          <div className="mt-9 flex flex-wrap gap-x-8 gap-y-3 border-t border-slate-700 pt-5 uppercase text-sky-100/80 text-sm font-semibold tracking-wide leading-5">
             {content.headerTopics.map((topic) => <span key={topic}>{topic}</span>)}
           </div>
         </div>

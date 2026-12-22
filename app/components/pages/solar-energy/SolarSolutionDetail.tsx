@@ -246,7 +246,7 @@ export function SolarSolutionDetail({
           <div className="mx-auto flex min-h-[520px] max-w-7xl flex-col px-4 py-12 sm:min-h-[580px] sm:px-6 sm:py-16 lg:px-10">
             <div className="flex flex-1 items-center">
               <div className="max-w-4xl">
-                <span className={`inline-flex items-center gap-2 border px-4 py-2 uppercase text-xs font-semibold tracking-[0.18em] leading-5 backdrop-blur-md ${theme.heroBadge}`}>
+                <span className={`inline-flex items-center gap-2 border px-4 py-2 uppercase text-sm font-semibold tracking-[0.18em] leading-5 backdrop-blur-md ${theme.heroBadge}`}>
                   <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
                   {content.eyebrow}
                 </span>
@@ -267,7 +267,7 @@ export function SolarSolutionDetail({
           <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-20 h-72 w-72 rounded-full border border-slate-900/5" />
           <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16 lg:px-10 lg:py-24">
             <div className="lg:py-6">
-              <p className={`inline-flex rounded-full border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+              <p className={`inline-flex rounded-full border px-3 py-1 uppercase text-sm font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                 <span className="mr-2 font-mono opacity-60">01</span>
                 {labels.detailEyebrow}
               </p>
@@ -296,7 +296,7 @@ export function SolarSolutionDetail({
                     <span className="flex-1 pt-1 text-sm leading-6 text-amber-50 sm:text-base sm:leading-7">
                       {benefit}
                     </span>
-                    <span aria-hidden="true" className="pt-1 font-mono text-xs tabular-nums text-amber-100/50">
+                    <span aria-hidden="true" className="pt-1 font-mono text-sm tabular-nums text-amber-100/50">
                       {String(index + 1).padStart(2, '0')}
                     </span>
                   </li>
@@ -311,7 +311,7 @@ export function SolarSolutionDetail({
           <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
             <div className="mb-10 grid gap-6 lg:grid-cols-[1fr_0.8fr] lg:items-end lg:gap-12">
               <div>
-                <p className={`inline-flex rounded-full border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                <p className={`inline-flex rounded-full border px-3 py-1 uppercase text-sm font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                 <span className="mr-2 font-mono opacity-60">02</span>
                 {labels.applicationsEyebrow}
                 </p>
@@ -345,7 +345,7 @@ export function SolarSolutionDetail({
           <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
             <div className="mb-10 grid gap-5 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-12">
               <div>
-                <p className={`inline-flex rounded-full border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                <p className={`inline-flex rounded-full border px-3 py-1 uppercase text-sm font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                   <span className="mr-2 font-mono opacity-60">03</span>
                   {labels.planningEyebrow}
                 </p>
@@ -382,7 +382,7 @@ export function SolarSolutionDetail({
             <section className={theme.detailBackground}>
               <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14 lg:px-10 lg:py-16">
                 <div>
-                  <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                  <p className={`inline-flex border px-3 py-1 uppercase text-sm font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                     {labels.detailEyebrow}
                   </p>
                   <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -414,7 +414,7 @@ export function SolarSolutionDetail({
             <section className={`${theme.detailBackground} border-y border-slate-900/5`}>
               <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
                 <div className="mb-7 max-w-3xl">
-                  <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                  <p className={`inline-flex border px-3 py-1 uppercase text-sm font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                     {labels.applicationsEyebrow}
                   </p>
                   <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -427,7 +427,7 @@ export function SolarSolutionDetail({
                 <ul className={theme.applicationLayout}>
                   {applications.map((application, index) => (
                     <li key={application} className={theme.applicationCard}>
-                      <span aria-hidden="true" className={`flex h-9 w-9 shrink-0 items-center justify-center font-mono text-xs font-bold tabular-nums ${theme.applicationMarker}`}>
+                      <span aria-hidden="true" className={`flex h-9 w-9 shrink-0 items-center justify-center font-mono text-sm font-bold tabular-nums ${theme.applicationMarker}`}>
                         {String(index + 1).padStart(2, '0')}
                       </span>
                       <span className={`pt-1 text-base leading-6 sm:leading-7 ${theme.applicationText}`}>
@@ -442,7 +442,7 @@ export function SolarSolutionDetail({
             <section className={theme.detailBackground}>
               <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
                 <div className="mb-7 max-w-3xl">
-                  <p className={`inline-flex border px-3 py-1 uppercase text-xs font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
+                  <p className={`inline-flex border px-3 py-1 uppercase text-sm font-semibold tracking-[0.18em] leading-5 ${theme.detailEyebrow}`}>
                     {labels.planningEyebrow}
                   </p>
                   <h2 className="mt-3 text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
