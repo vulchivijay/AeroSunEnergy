@@ -108,6 +108,9 @@ export function SchemeBanner({ t }: { t: Translations }) {
             <span className="absolute -right-1 -top-1.5 h-3.5 w-3.5 rounded-full bg-white shadow-[0_0_18px_rgba(255,255,255,1)]" />
           </span>
         </div>
+        <div className="absolute right-3 top-3 z-[60] max-w-[calc(100%-1.5rem)] rounded-xl bg-black/60 px-3 py-2 text-center text-sm leading-5 text-white shadow-[0_8px_28px_rgba(0,0,0,0.65)] [text-shadow:0_2px_8px_rgba(0,0,0,0.95),0_1px_2px_rgba(0,0,0,1)] sm:right-6 sm:top-5 sm:max-w-md sm:px-4">
+          PM Surya Ghar (Central goverment subsidy) - Portal is now closed for accepting new Applications. Once the slots are available, portal will be reopen.
+        </div>
         <div
           className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-black/90 drop-shadow-[0_1px_5px_rgba(0,0,0,0.95)] transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl"
         >
