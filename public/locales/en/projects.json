@@ -139,7 +139,117 @@
             "duration": "1",
             "status": "upcoming"
           }
-        ]
+        ],
+        "applicationTracking": {
+          "title": "Tracking application",
+          "stages": [
+            {
+              "title": "Registration",
+              "actor": "Consumer",
+              "status": "Registered",
+              "date": "24-11-2026",
+              "time": "9:42 AM"
+            },
+            {
+              "title": "Application",
+              "actor": "Consumer",
+              "status": "Pending",
+              "date": "24-11-2026",
+              "time": "9:49 AM"
+            },
+            {
+              "title": "Application",
+              "actor": "Consumer",
+              "status": "Submitted",
+              "date": "24-11-2026",
+              "time": "9:49 AM"
+            },
+            {
+              "title": "Feasibility",
+              "actor": "Discom",
+              "status": "Approved",
+              "date": "24-11-2026",
+              "time": "9:49 AM"
+            },
+            {
+              "title": "Vendor Selection",
+              "actor": "Consumer",
+              "status": "Selected",
+              "date": "24-11-2026",
+              "time": "9:49 AM"
+            },
+            {
+              "title": "Vendor Selection",
+              "actor": "Consumer",
+              "status": "Completed",
+              "date": "24-11-2026",
+              "time": "9:49 AM"
+            },
+            {
+              "title": "Upload Agreement",
+              "actor": "Vendor",
+              "status": "Pending",
+              "date": "24-11-2026",
+              "time": "9:49 AM"
+            },
+            {
+              "title": "Upload Agreement",
+              "actor": "Vendor",
+              "status": "Pending",
+              "date": "24-11-2026",
+              "time": "9:53 AM"
+            },
+            {
+              "title": "Upload Agreement",
+              "actor": "Vendor",
+              "status": "Completed",
+              "date": "24-11-2026",
+              "time": "10:10 AM"
+            },
+            {
+              "title": "Installation",
+              "actor": "Vendor",
+              "status": "Pending",
+              "date": "24-11-2026",
+              "time": "10:10 AM"
+            },
+            {
+              "title": "Installation",
+              "actor": "Vendor",
+              "status": "Completed",
+              "date": "21-12-2026",
+              "time": "12:20 PM"
+            },
+            {
+              "title": "Inspection",
+              "actor": "Discom",
+              "status": "Pending",
+              "date": "21-12-2026",
+              "time": "12:20 PM"
+            },
+            {
+              "title": "Project Commissioning",
+              "actor": "Discom",
+              "status": "Pending",
+              "date": null,
+              "time": null
+            },
+            {
+              "title": "Subsidy Request",
+              "actor": "Consumer",
+              "status": "Pending",
+              "date": null,
+              "time": null
+            },
+            {
+              "title": "Subsidy Disbursal",
+              "actor": "REC",
+              "status": "Pending",
+              "date": null,
+              "time": null
+            }
+          ]
+        }
       },
       "seo": {
         "title": "Residential Solar Project Example | AeroSun Energy",

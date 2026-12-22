@@ -139,7 +139,27 @@
             "duration": "1",
             "status": "upcoming"
           }
-        ]
+        ],
+        "applicationTracking": {
+          "title": "आवेदन ट्रैकिंग",
+          "stages": [
+            {"title":"पंजीकरण","actor":"उपभोक्ता","status":"पंजीकृत","date":"24-11-2026","time":"9:42 AM"},
+            {"title":"आवेदन","actor":"उपभोक्ता","status":"लंबित","date":"24-11-2026","time":"9:49 AM"},
+            {"title":"आवेदन","actor":"उपभोक्ता","status":"जमा किया गया","date":"24-11-2026","time":"9:49 AM"},
+            {"title":"व्यवहार्यता","actor":"वितरण कंपनी","status":"स्वीकृत","date":"24-11-2026","time":"9:49 AM"},
+            {"title":"विक्रेता चयन","actor":"उपभोक्ता","status":"चयनित","date":"24-11-2026","time":"9:49 AM"},
+            {"title":"विक्रेता चयन","actor":"उपभोक्ता","status":"पूर्ण","date":"24-11-2026","time":"9:49 AM"},
+            {"title":"समझौता अपलोड","actor":"विक्रेता","status":"लंबित","date":"24-11-2026","time":"9:49 AM"},
+            {"title":"समझौता अपलोड","actor":"विक्रेता","status":"लंबित","date":"24-11-2026","time":"9:53 AM"},
+            {"title":"समझौता अपलोड","actor":"विक्रेता","status":"पूर्ण","date":"24-11-2026","time":"10:10 AM"},
+            {"title":"स्थापना","actor":"विक्रेता","status":"लंबित","date":"24-11-2026","time":"10:10 AM"},
+            {"title":"स्थापना","actor":"विक्रेता","status":"पूर्ण","date":"21-12-2026","time":"12:20 PM"},
+            {"title":"निरीक्षण","actor":"वितरण कंपनी","status":"लंबित","date":"21-12-2026","time":"12:20 PM"},
+            {"title":"परियोजना कमीशनिंग","actor":"वितरण कंपनी","status":"लंबित","date":null,"time":null},
+            {"title":"सब्सिडी अनुरोध","actor":"उपभोक्ता","status":"लंबित","date":null,"time":null},
+            {"title":"सब्सिडी वितरण","actor":"REC","status":"लंबित","date":null,"time":null}
+          ]
+        }
       },
       "seo": {
         "title": "Residential Solar Project Example | AeroSun Energy",

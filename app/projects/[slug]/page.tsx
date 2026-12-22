@@ -5,6 +5,7 @@ import {
   ArrowRight,
   Banknote,
   CalendarDays,
+  CircleCheck,
   Clock3,
   Images,
   MapPin,
@@ -178,6 +179,8 @@ export default async function ProjectCategoryPage({
 
   const details = project.installationDetails;
   const detailLabels = labels.installationDetails;
+  const applicationTracking =
+    "applicationTracking" in details ? details.applicationTracking : null;
   const galleryMedia = await getProjectMedia(details);
   const totalDurationDays = details.timeline.reduce((total, stage) => {
     if (stage.status === "notApplicable") return total;
@@ -332,6 +335,76 @@ export default async function ProjectCategoryPage({
             />
           </dl>
         </section>
+
+        {applicationTracking && (
+          <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">
+            <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
+              {applicationTracking.title}
+            </h2>
+            <div className="mt-7 overflow-x-auto pb-3">
+              <ol
+                className="relative grid w-max grid-cols-[repeat(15,175px)] before:absolute before:left-8 before:right-8 before:top-5 before:h-px before:bg-slate-300"
+                aria-label="Application progress"
+              >
+                {applicationTracking.stages.map((stage, index) => {
+                  const pendingStatuses = [
+                    "Pending",
+                    "लंबित",
+                    "పెండింగ్",
+                    "நிலுவையில்",
+                    "ಬಾಕಿ ಇದೆ",
+                    "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
+                  ];
+                  const completed = !pendingStatuses.includes(stage.status);
+                  const inspectionPending =
+                    pendingStatuses.includes(stage.status) &&
+                    ["Inspection", "निरीक्षण", "తనిఖీ", "ஆய்வு", "ತನಿಖೆ", "ഇൻസ്പെക്ഷൻ"].includes(stage.title);
+                  const isGreenPending =
+                    stage.status === "Pending" && index <= 10;
+
+                  return (
+                    <li key={`${stage.title}-${stage.actor}-${index}`} className="relative min-w-0 px-2 text-center">
+                      <span
+                        className={`relative z-10 mx-auto flex h-10 w-10 items-center justify-center rounded-full border-4 border-white ${
+                          completed
+                            ? "bg-[#21a84b] text-white shadow-[0_4px_12px_rgba(33,168,75,0.28)]"
+                            : inspectionPending
+                              ? "bg-[#54a7d9] text-white shadow-[0_4px_12px_rgba(84,167,217,0.28)]"
+                              : isGreenPending
+                                ? "bg-[#21a84b] text-white shadow-[0_4px_12px_rgba(33,168,75,0.28)]"
+                                : "bg-slate-300 text-slate-600"
+                        }`}
+                        aria-hidden="true"
+                      >
+                        {completed ? (
+                          <CircleCheck className="h-5 w-5" strokeWidth={2.2} />
+                        ) : (
+                          <span className="h-2 w-2 rounded-full bg-current" />
+                        )}
+                      </span>
+                      <div className="mt-3 min-h-28">
+                        <h3 className="text-sm font-bold leading-5 text-slate-950">
+                          {stage.title}
+                        </h3>
+                        <p className="mt-1 text-xs font-medium leading-4 text-slate-500">
+                          ({stage.actor})
+                        </p>
+                        <p className="mt-2 text-xs font-semibold leading-4 text-slate-700">
+                          {stage.status}
+                        </p>
+                        {stage.date && stage.time && (
+                          <p className="mt-1 text-[11px] leading-4 text-slate-500">
+                            {stage.date} {stage.time}
+                          </p>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          </section>
+        )}
 
         <div className="grid gap-6 xl:grid-cols-3">
           <section className="rounded-3xl bg-[#111735] p-5 text-white sm:p-7">
