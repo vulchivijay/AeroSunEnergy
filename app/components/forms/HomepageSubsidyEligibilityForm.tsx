@@ -75,17 +75,20 @@ export function HomepageSubsidyEligibilityForm({
   }
 
   return (
-    <section className="mt-5 rounded-2xl border border-white/20 bg-[#06143f]/90 p-4 text-slate-950 shadow-xl sm:p-5" aria-labelledby="subsidy-eligibility-title">
-      <p className="text-xs font-bold uppercase tracking-wide text-slate-100">{content.eyebrow}</p>
+    <section
+      className="mt-5 rounded-2xl border border-sky-100/35 bg-linear-to-br from-[#06143f]/80 via-[#0c2e69]/70 to-[#06143f]/80 p-4 text-white shadow-[0_20px_48px_rgba(2,12,43,0.5)] ring-1 ring-white/10 backdrop-blur-[1px] sm:p-5"
+      aria-labelledby="subsidy-eligibility-title"
+    >
+      <p className="text-xs font-bold uppercase tracking-wide text-white">{content.eyebrow}</p>
       <h3 id="subsidy-eligibility-title" className="mt-1 text-lg font-bold leading-snug text-[#ffd42a]">
         {content.title}
       </h3>
-      <p className="mt-1 text-xs leading-5 text-slate-200">{content.description}</p>
+      <p className="mt-1 text-xs leading-5 text-blue-50">{content.description}</p>
 
       <form onSubmit={handleSubmit} className="mt-4 grid gap-3 sm:grid-cols-2">
-        <label htmlFor={nameInputId} className="block text-xs font-semibold text-slate-200">
+        <label htmlFor={nameInputId} className="block text-xs font-semibold text-white">
           <span className="flex items-center gap-1.5">
-            <UserRound className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
+            <UserRound className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.fullName}
           </span>
           <input
@@ -97,12 +100,12 @@ export function HomepageSubsidyEligibilityForm({
             maxLength={100}
             required
             placeholder={content.fullNamePlaceholder}
-            className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
+            className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
-        <label htmlFor={phoneInputId} className="block text-xs font-semibold text-slate-200">
+        <label htmlFor={phoneInputId} className="block text-xs font-semibold text-white">
           <span className="flex items-center gap-1.5">
-            <Phone className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
+            <Phone className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.whatsAppNumber}
           </span>
           <input
@@ -115,12 +118,12 @@ export function HomepageSubsidyEligibilityForm({
             maxLength={13}
             required
             placeholder={content.whatsAppPlaceholder}
-            className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
+            className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
-        <label htmlFor={cityInputId} className="block text-xs font-semibold text-slate-200">
+        <label htmlFor={cityInputId} className="block text-xs font-semibold text-white">
           <span className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
+            <MapPin className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.city}
           </span>
           <input
@@ -132,12 +135,12 @@ export function HomepageSubsidyEligibilityForm({
             maxLength={100}
             required
             placeholder={content.cityPlaceholder}
-            className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
+            className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
-        <label htmlFor={pinCodeInputId} className="block text-xs font-semibold text-slate-200">
+        <label htmlFor={pinCodeInputId} className="block text-xs font-semibold text-white">
           <span className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-slate-300" aria-hidden="true" />
+            <MapPin className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
             {content.pinCode}
           </span>
           <input
@@ -150,13 +153,13 @@ export function HomepageSubsidyEligibilityForm({
             maxLength={6}
             required
             placeholder={content.pinCodePlaceholder}
-            className="mt-1.5 min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-950 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/15"
+            className="mt-1.5 min-h-10 w-full rounded-lg border border-white/80 bg-white px-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-500 hover:border-amber-300 focus:border-amber-400 focus:ring-4 focus:ring-amber-300/30"
           />
         </label>
         <button
           type="submit"
           disabled={isSubmitting}
-          className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#ffd42a] px-5 py-3 text-sm font-semibold text-[#06143f] transition hover:bg-[#06143f]/90 hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:cursor-wait disabled:opacity-70 sm:col-span-2"
+          className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#ffd42a] px-5 py-3 text-sm font-bold text-[#06143f] shadow-[0_6px_18px_rgba(255,212,42,0.24)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#ffe36a] hover:shadow-[0_10px_26px_rgba(255,212,42,0.38)] active:translate-y-0 active:bg-[#f5c400] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 disabled:cursor-wait disabled:opacity-70 sm:col-span-2"
         >
           {isSubmitting ? content.submitting : content.submit}
         </button>
