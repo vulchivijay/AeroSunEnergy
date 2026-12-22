@@ -153,13 +153,6 @@ export default async function ProjectsPage() {
             <div className="h-px bg-linear-to-r from-emerald-100 via-sky-100 to-transparent" />
           </section>
 
-          <ProjectStatusFilter content={projectsPage} projects={projectCategoriesData} />
-
-          <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
-            {labels.contactPrompt}{' '}
-            <a href="/contact#contact-form-title" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactEnquiryLink}</a>
-            {' '}{labels.or}{' '}<a href="/services" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactServicesLink}</a>.
-          </p>
         </article>
 
         <aside className="space-y-5">
@@ -195,6 +188,16 @@ export default async function ProjectsPage() {
             <a href="/contact#contact-form-title" className="mt-4 inline-flex rounded-full bg-[#101c32] px-4 py-2.5 text-base font-bold text-white transition hover:bg-emerald-900 tracking-normal">{labels.requestConsultation}</a>
           </section>
         </aside>
+      </div>
+
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
+        <ProjectStatusFilter content={projectsPage} projects={projectCategoriesData} />
+
+        <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+          {labels.contactPrompt}{' '}
+          <a href="/contact#contact-form-title" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactEnquiryLink}</a>
+          {' '}{labels.or}{' '}<a href="/services" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactServicesLink}</a>.
+        </p>
       </div>
     </main>
   )
