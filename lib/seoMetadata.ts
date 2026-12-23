@@ -892,6 +892,35 @@ export const pageSeoMetadata = {
       'solar subsidy eligibility',
     ],
   }),
+  subsidies: createSeoMetadata({
+    canonical: '/subsidy',
+    title: 'Solar Subsidies and Government Assistance in India',
+    description:
+      'Explore residential rooftop solar subsidies, PM Surya Ghar, PM-KUSUM and state or DISCOM assistance. Check official scheme terms and current availability before applying.',
+    keywords: [
+      'solar subsidy India',
+      'PM Surya Ghar subsidy',
+      'PM-KUSUM subsidy',
+      'rooftop solar government assistance',
+      'solar subsidy Andhra Pradesh',
+      'DISCOM solar incentives',
+    ],
+    openGraphImage: '/subsidy/opengraph-image.png',
+  }),
+  pmSuryaGhar: createSeoMetadata({
+    canonical: '/subsidy/pm-surya-ghar',
+    title: 'PM Surya Ghar Timeline Guide for Customers and Vendors',
+    description:
+      'Review customer, vendor, installation and subsidy-processing timelines for PM Surya Ghar. Reported December 2026 changes and deadlines are clearly marked for official verification.',
+    keywords: [
+      'PM Surya Ghar timeline',
+      'PM Surya Ghar vendor deadline',
+      'PM Surya Ghar subsidy processing',
+      'PM Surya Ghar installation timeline',
+      'residential rooftop solar subsidy Andhra Pradesh',
+    ],
+    openGraphImage: '/subsidy/pm-surya-ghar/opengraph-image.png',
+  }),
   policies: createPublicSeoMetadata({
     canonical: '/policies',
     title: 'Company Policies & Customer Guidelines',

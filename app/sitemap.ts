@@ -8,6 +8,7 @@ const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
 const PROJECT_PAGES_LAST_MODIFIED = new Date('2026-12-16')
 const PRODUCT_PAGES_LAST_MODIFIED = new Date('2026-12-19')
 const REVIEW_PAGE_LAST_MODIFIED = new Date('2026-12-14')
+const SUBSIDY_PAGES_LAST_MODIFIED = new Date('2026-12-23')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -48,6 +49,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/review`, lastModified: REVIEW_PAGE_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${SITE_URL}/referral-programme`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/know-eligibility`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/subsidy`, lastModified: SUBSIDY_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/subsidy/pm-surya-ghar`, lastModified: SUBSIDY_PAGES_LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/policies`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${SITE_URL}/cancellation`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${SITE_URL}/customer-agreement`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.5 },

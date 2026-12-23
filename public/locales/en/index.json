@@ -1,5 +1,119 @@
 {
   "subsidyNotice": "Please note: The subsidy is capped at Rs. 78,000 for on-grid rooftop solar systems that are 3 kWp or higher.",
+  "subsidyPages": {
+    "index": {
+      "eyebrow": "Government schemes",
+      "title": "Solar subsidies and assistance in India",
+      "description": "Explore central, state and utility-level support that may apply to rooftop solar and agricultural energy projects. Start with the PM Surya Ghar timeline guide for residential rooftop installations.",
+      "noticeTitle": "Check current rules before making a decision",
+      "notice": "Scheme eligibility, supported system capacity, available funds, application steps and deadlines can change. A subsidy is not guaranteed; confirm the latest conditions on the relevant official portal and with your DISCOM before ordering equipment or signing an agreement.",
+      "typesTitle": "Types of solar subsidy and assistance",
+      "typesIntro": "The program depends on who the system serves and how it is used. These examples are starting points, not confirmation that a customer or project qualifies.",
+      "items": [
+        {
+          "category": "Residential rooftop solar",
+          "title": "PM Surya Ghar",
+          "description": "Central financial assistance may be available for eligible residential rooftop solar systems through the National Portal, subject to current scheme rules and verification.",
+          "note": "The linked guide separates earlier timelines from reported December 2026 changes and highlights what needs official confirmation.",
+          "href": "/subsidy/pm-surya-ghar",
+          "linkText": "Read the scheme timeline"
+        },
+        {
+          "category": "Agriculture and rural energy",
+          "title": "PM-KUSUM",
+          "description": "The PM-KUSUM scheme supports eligible solarisation of agricultural pumps and other approved agricultural energy uses through the applicable state implementing agency.",
+          "note": "Components, vendor requirements, state allocations and application windows differ. Confirm current participation with the state agency.",
+          "href": "https://pmkusum.mnre.gov.in/",
+          "linkText": "Visit the official PM-KUSUM portal"
+        },
+        {
+          "category": "State and utility programs",
+          "title": "State / DISCOM incentives",
+          "description": "A state government, electricity distribution company or other public agency may offer additional support, rebates or facilitation for a specific customer group or project.",
+          "note": "Availability is location- and program-specific. Ask the relevant DISCOM or implementing authority which orders and funds are active.",
+          "href": "/contact",
+          "linkText": "Ask AeroSun Energy"
+        }
+      ],
+      "disclaimer": "This page is general information, not an eligibility decision, subsidy commitment, financial advice or substitute for official scheme documents."
+    },
+    "pmSuryaGhar": {
+      "backLink": "All subsidy guides",
+      "eyebrow": "Residential rooftop solar · Andhra Pradesh",
+      "title": "PM Surya Ghar: vendor and customer timelines",
+      "intro": "A stage-wise reference for residential rooftop solar applications and installations under PM Surya Ghar. The process depends on the National Portal, the customer's DISCOM, complete documentation and the orders in force for the application.",
+      "updated": "Timeline notes supplied for December 2026 · verify before relying on dates",
+      "customerTitle": "1. Customer application and installation timelines",
+      "customerIntro": "The first table reflects earlier timeline descriptions supplied for this guide. Deadlines may have changed; the portal and current orders take precedence.",
+      "reportedTitle": "2. Reported timeline changes in December 2026",
+      "reportedIntro": "Recent reports describe shorter application and installation windows. Treat these as reported measures, not binding requirements, until you verify the effective order and dates on the official portal.",
+      "reportedNotice": "Do not reject an application, promise a completion date or take action against a registered vendor based only on this summary. Check the live portal and the applicable MNRE / DISCOM order.",
+      "complaintsTitle": "3. Vendor complaint response timelines",
+      "complaintsIntro": "The following response and escalation intervals were included in the supplied report. A vendor should follow the actual notice and portal instructions for the specific complaint.",
+      "complaintsNotice": "Show-cause notices, account restrictions and appeals must follow the formal notice and applicable scheme procedure. The intervals below are not a substitute for either.",
+      "paymentTitle": "4. Subsidy payment timeline",
+      "paymentIntro": "A typical customer-side process described for central financial assistance (CFA) is:",
+      "guidelineNotice": "The supplied MNRE operational-guideline reference is a starting point. Confirm that it applies to the installation and check for later amendments or orders before treating the 15-day processing period as a current service guarantee.",
+      "deadlineBadge": "Reported scheme deadline",
+      "deadlineTitle": "5. Reported final completion date: 31 March 2027",
+      "deadlineText": "A November 2026 implementation order is reported to require eligible installations and completion details to be submitted on the portal by 31 March 2027 to qualify for CFA. We could not confirm that order from the supplied official references; verify the order number, scope and effective date on the portal or with MNRE / the DISCOM.",
+      "internalBadge": "AeroSun service targets",
+      "internalTitle": "6. Recommended internal timeline",
+      "internalIntro": "These are suggested company service targets only. They are not government-mandated customer or vendor deadlines.",
+      "sourcesTitle": "Official references",
+      "portalLink": "PM Surya Ghar National Portal",
+      "guidelinesLink": "MNRE operational guidelines (PDF)",
+      "finalNotice": "Portal workflows, DISCOM processing and government orders can change. Confirm the current status for your application directly with the official portal and relevant DISCOM.",
+      "tableHeadings": {
+        "activity": "Activity",
+        "timeline": "Timeline / deadline"
+      },
+      "customerRows": [
+        { "activity": "Submit online application", "timeline": "Day 0" },
+        { "activity": "Select registered vendor", "timeline": "Earlier rule: within 15 days; check the current portal deadline" },
+        { "activity": "Vendor agreement", "timeline": "As required by the applicable portal process" },
+        { "activity": "Complete solar installation", "timeline": "Earlier rule: within 45 days after vendor selection" },
+        { "activity": "Upload installation details", "timeline": "Immediately after installation" },
+        { "activity": "DISCOM inspection and commissioning", "timeline": "Subject to the DISCOM process" },
+        { "activity": "Submit bank details", "timeline": "After the commissioning certificate" },
+        { "activity": "Central subsidy processing", "timeline": "The supplied MNRE-guideline reference describes processing within 15 days after DISCOM approval, subject to complete documents and verification" }
+      ],
+      "reportedRows": [
+        { "activity": "Vendor selection", "timeline": "Reported: within 7 days" },
+        { "activity": "Upload consumer-vendor agreement", "timeline": "Reported: within 7 days after vendor selection" },
+        { "activity": "Installation without a loan", "timeline": "Reported: within 30 days after vendor selection" },
+        { "activity": "Loan application through JanSamarth", "timeline": "Reported: within 7 days" },
+        { "activity": "Bank loan decision", "timeline": "Reported: 15 days" },
+        { "activity": "Installation after first loan disbursement", "timeline": "Reported: within 30 days" }
+      ],
+      "complaintsRows": [
+        { "activity": "Initial complaint clarification", "timeline": "Reported: 8 days" },
+        { "activity": "Reminder period", "timeline": "Reported: an additional 7 days" },
+        { "activity": "Show-cause notice", "timeline": "Reported: after 15 days without a response" },
+        { "activity": "Reply to show-cause notice", "timeline": "Reported: 15 days" },
+        { "activity": "Possible vendor portal deactivation", "timeline": "Reported: after one month" },
+        { "activity": "Appeal against deactivation", "timeline": "Reported: within 30 days" }
+      ],
+      "paymentSteps": [
+        { "title": "Solar installation completed", "detail": "The vendor uploads system details and installation photographs to the portal." },
+        { "title": "DISCOM inspection", "detail": "The DISCOM carries out the applicable physical verification and commissioning process." },
+        { "title": "Customer submits bank details", "detail": "The customer submits the required bank account details and cancelled cheque for verification." },
+        { "title": "CFA processing", "detail": "The supplied MNRE guideline describes processing within 15 days of DISCOM approval, subject to complete documentation and verification." },
+        { "title": "Subsidy credited", "detail": "Approved assistance is transferred to the customer's bank account or applicable loan account under the scheme process." }
+      ],
+      "internalRows": [
+        { "activity": "Customer enquiry response", "timeline": "Within 24 hours" },
+        { "activity": "Site inspection", "timeline": "Within 2 days" },
+        { "activity": "Quotation submission", "timeline": "Within 1 day after the survey" },
+        { "activity": "Customer agreement", "timeline": "Within 1 day" },
+        { "activity": "Material procurement", "timeline": "3–5 days" },
+        { "activity": "Installation", "timeline": "1–3 days" },
+        { "activity": "Documentation upload", "timeline": "Within 24 hours after installation" },
+        { "activity": "DISCOM follow-up", "timeline": "Every 3 days" },
+        { "activity": "Customer subsidy follow-up", "timeline": "Weekly" }
+      ]
+    }
+  },
   "reviewPage": {
     "eyebrow": "Customer review",
     "title": "Share your experience",
@@ -4327,6 +4441,10 @@
       {
         "label": "Know Eligibility",
         "href": "/know-eligibility"
+      },
+      {
+        "label": "Solar Subsidies",
+        "href": "/subsidy"
       },
       {
         "label": "Finance EMI",
