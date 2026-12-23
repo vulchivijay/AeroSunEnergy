@@ -38,8 +38,9 @@ const orbitron = Orbitron({
 const GTM_ID =
   process.env._NEXT_PUBLIC_GTM_ID ||
   process.env._NEXT_PUBLIC_GOOGLE_TAG_MANAGER_ID ||
-  "GTM-MFRLD628";
-const GOOGLE_ADS_ID = process.env._NEXT_PUBLIC_GOOGLE_ADS_ID;
+  "GTM-WG58R78F";
+const GOOGLE_ADS_ID =
+  process.env._NEXT_PUBLIC_GOOGLE_ADS_ID || "AW-18572658321";
 const GA_MEASUREMENT_ID =
   process.env._NEXT_PUBLIC_GOOGLE_ANALYTICS_ID ||
   process.env._NEXT_PUBLIC_GA_MEASUREMENT_ID ||

@@ -15,7 +15,7 @@ import { FormDataNotice } from "@/app/components/forms/FormDataNotice";
 import { useToast } from "@/app/components/ui/ToastContext";
 import { useLocale, type Translations } from "@/lib/LocaleContext";
 import { indianStates, solarNeedOptions } from "@/lib/contactFormOptions";
-import { trackGoogleAdsConversion } from "@/lib/googleAdsConversion";
+import { trackGoogleAdsContactConversion } from "@/lib/googleAdsConversion";
 import { isDuplicateSubmissionError, submitWebsiteForm } from "@/lib/websiteFormSubmission";
 
 type ContactFormContent = Translations["contact"]["form"];
@@ -49,7 +49,7 @@ export default function ContactForm({
         state: String(formData.get("state") ?? "").trim(),
         townCity: String(formData.get("townCity") ?? "").trim(),
       });
-      trackGoogleAdsConversion();
+      trackGoogleAdsContactConversion();
       toast.success(
         `${content.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
       );

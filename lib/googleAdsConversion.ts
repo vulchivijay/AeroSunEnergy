@@ -28,6 +28,25 @@ export function trackGoogleAdsConversion() {
   })
 }
 
+export function trackGoogleAdsContactConversion() {
+  if (typeof window === 'undefined') {
+    return
+  }
+
+  if (window.localStorage.getItem('aerosun_cookie_consent') !== 'accepted') {
+    return
+  }
+
+  window.dataLayer = window.dataLayer || []
+  window.gtag = window.gtag || function gtag() {
+    window.dataLayer?.push(arguments)
+  }
+
+  window.gtag('event', 'conversion', {
+    send_to: 'AW-18572658321/-aQICJbw38IdEJGNkZhF',
+  })
+}
+
 export function trackGoogleAdsQuoteConversion() {
   if (typeof window === 'undefined') {
     return
