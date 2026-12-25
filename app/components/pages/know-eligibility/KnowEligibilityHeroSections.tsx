@@ -15,7 +15,7 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
           <div className="absolute inset-20 rounded-full border border-emerald-100/15" />
           <div className="absolute inset-32 rounded-full border border-emerald-100/15" />
         </div>
-        <div className="relative z-10 mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-white/20 bg-white/10 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
+        <div className="relative z-10 mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-teal-100/25 bg-linear-to-br from-[#112e46]/95 via-[#462b74]/94 to-[#0d7669]/95 px-5 py-14 shadow-[0_24px_70px_rgba(4,14,30,0.34)] backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-100/20 bg-white/5 px-3 py-1.5 text-sm uppercase text-emerald-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
@@ -29,8 +29,8 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
               {labels.heroDescription}
             </p>
           </div>
-          <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/6 px-5 py-4 backdrop-blur">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-300/10 text-xl text-emerald-200">₹</span>
+          <div className="flex w-fit items-center gap-4 rounded-xl border border-teal-100/25 bg-linear-to-br from-[#0a5360]/75 via-[#18385e]/80 to-[#573072]/75 px-5 py-4 shadow-[0_12px_30px_rgba(3,14,30,0.22)] backdrop-blur">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300/15 text-xl text-amber-200">₹</span>
             <span className="text-xs leading-5 text-slate-300">
               {labels.subsidySnapshot}
               <strong className="block text-base font-bold text-white tracking-normal">{labels.subsidyAmount}</strong>
