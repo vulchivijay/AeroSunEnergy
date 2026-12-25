@@ -486,11 +486,11 @@
         "earningsTitle": "आप कितना कमा सकते हैं?",
         "earningsDescription": "रिवॉर्ड लगे हुए सिस्टम की क्षमता के आधार पर तय होते हैं और इंस्टॉलेशन पूरा होने व सत्यापन के बाद दिए जाते हैं। सफल रेफ़रल की कोई सीमा नहीं है।",
         "basicTitle": "बेसिक रेफ़रल",
-        "basicRate": "₹1,500",
+        "basicRate": "₹1,500 तक",
         "perKilowatt": "/kW",
         "basicDescription": "रेफ़रल साझा करें; अतिरिक्त दस्तावेज़ी सहायता की ज़रूरत नहीं है।",
         "guidedTitle": "दस्तावेज़ी सहायता के साथ",
-        "guidedRate": "₹3,000",
+        "guidedRate": "₹1,500",
         "topRateBadge": "उच्चतम रिवॉर्ड",
         "guidedDescription": "अधिक रिवॉर्ड के लिए ग्राहक को साइट और ज़रूरी दस्तावेज़ों की प्रक्रिया में सहायता करें।",
         "guidanceTasks": [
@@ -499,22 +499,22 @@
           "ग्राहक को बैंक लोन की जानकारी लेने में मार्गदर्शन दें",
           "संबंधित बिजली वितरण कार्यालय में दस्तावेज़ जमा करने में मार्गदर्शन दें"
         ],
-        "guidedBonus": "बेसिक रेफ़रल से ₹1,500/kW अधिक",
+        "guidedBonus": "बेसिक रेफ़रल से ₹1,000/kW अधिक",
         "rewardTiers": [
           {
             "systemSize": "3 kW सिस्टम",
-            "basicReward": "₹4,500",
-            "guidedReward": "₹9,000"
+            "basicReward": "₹4,500 तक",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "5 kW सिस्टम",
-            "basicReward": "₹7,500",
-            "guidedReward": "₹15,000"
+            "basicReward": "₹7,500 तक",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "10 kW सिस्टम",
-            "basicReward": "₹15,000",
-            "guidedReward": "₹30,000"
+            "basicReward": "₹15,000 तक",
+            "guidedReward": "₹1,500"
           }
         ],
         "guidanceNoteTitle": "दस्तावेज़ी सहायता में शामिल है:",

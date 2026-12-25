@@ -4931,11 +4931,11 @@
         "earningsTitle": "How much can you earn?",
         "earningsDescription": "Rewards are based on installed capacity and paid after installation is complete and verified. There is no cap on successful referrals.",
         "basicTitle": "Basic referral",
-        "basicRate": "₹1,500",
+        "basicRate": "Upto ₹1,500",
         "perKilowatt": "/kW",
         "basicDescription": "Share a referral; no additional paperwork support is needed.",
         "guidedTitle": "With documentation support",
-        "guidedRate": "₹3,000",
+        "guidedRate": "₹1,500",
         "topRateBadge": "Top rate",
         "guidedDescription": "Help the customer with key site and documentation steps for the higher reward.",
         "guidanceTasks": [
@@ -4944,22 +4944,22 @@
           "Guide the customer through a bank-loan enquiry",
           "Guide document submission to the relevant DISCOM"
         ],
-        "guidedBonus": "₹1,500/kW more than a basic referral",
+        "guidedBonus": "₹1,000/kW more than a basic referral",
         "rewardTiers": [
           {
             "systemSize": "3 kW system",
-            "basicReward": "₹4,500",
-            "guidedReward": "₹9,000"
+            "basicReward": "Upto ₹4,500",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "5 kW system",
-            "basicReward": "₹7,500",
-            "guidedReward": "₹15,000"
+            "basicReward": "Upto ₹7,500",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "10 kW system",
-            "basicReward": "₹15,000",
-            "guidedReward": "₹30,000"
+            "basicReward": "Upto ₹15,000",
+            "guidedReward": "₹1,500"
           }
         ],
         "guidanceNoteTitle": "Documentation support includes:",

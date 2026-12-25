@@ -4715,11 +4715,11 @@
         "earningsTitle": "എത്ര നേടാനാകും?",
         "earningsDescription": "സ്ഥാപിച്ച സംവിധാനത്തിന്റെ ശേഷിയെ അടിസ്ഥാനമാക്കിയാണ് പ്രതിഫലം; സ്ഥാപനം പൂർത്തിയായി പരിശോധിച്ച ശേഷമാണ് നൽകുക. വിജയകരമായ റഫറലുകൾക്ക് പരിധിയില്ല.",
         "basicTitle": "സാധാരണ റഫറൽ",
-        "basicRate": "₹1,500",
+        "basicRate": "₹1,500 വരെ",
         "perKilowatt": "/kW",
         "basicDescription": "റഫറൽ പങ്കിടുക; അധിക രേഖാ സഹായം ആവശ്യമില്ല.",
         "guidedTitle": "രേഖാ സഹായത്തോടെ",
-        "guidedRate": "₹3,000",
+        "guidedRate": "₹1,500",
         "topRateBadge": "മികച്ച നിരക്ക്",
         "guidedDescription": "കൂടുതൽ പ്രതിഫലത്തിനായി സൈറ്റ് സന്ദർശനത്തിലും ആവശ്യമായ രേഖകളിലും ഉപഭോക്താവിനെ സഹായിക്കുക.",
         "guidanceTasks": [
@@ -4728,22 +4728,22 @@
           "ബാങ്ക് വായ്പാ അന്വേഷണത്തിൽ ഉപഭോക്താവിന് മാർഗനിർദേശം നൽകുക",
           "ബന്ധപ്പെട്ട വൈദ്യുതി വിതരണ ഓഫീസിൽ രേഖകൾ സമർപ്പിക്കാൻ മാർഗനിർദേശം നൽകുക"
         ],
-        "guidedBonus": "സാധാരണ റഫറലിനേക്കാൾ ₹1,500/kW അധികം",
+        "guidedBonus": "സാധാരണ റഫറലിനേക്കാൾ ₹1,000/kW അധികം",
         "rewardTiers": [
           {
             "systemSize": "3 kW സംവിധാനം",
-            "basicReward": "₹4,500",
-            "guidedReward": "₹9,000"
+            "basicReward": "₹4,500 വരെ",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "5 kW സംവിധാനം",
-            "basicReward": "₹7,500",
-            "guidedReward": "₹15,000"
+            "basicReward": "₹7,500 വരെ",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "10 kW സംവിധാനം",
-            "basicReward": "₹15,000",
-            "guidedReward": "₹30,000"
+            "basicReward": "₹15,000 വരെ",
+            "guidedReward": "₹1,500"
           }
         ],
         "guidanceNoteTitle": "രേഖാ സഹായത്തിൽ ഉൾപ്പെടുന്നത്:",

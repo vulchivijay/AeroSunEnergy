@@ -4715,11 +4715,11 @@
         "earningsTitle": "ನೀವು ಎಷ್ಟು ಗಳಿಸಬಹುದು?",
         "earningsDescription": "ಬಹುಮಾನವು ಸ್ಥಾಪಿತ ವ್ಯವಸ್ಥೆಯ ಸಾಮರ್ಥ್ಯವನ್ನು ಆಧರಿಸಿದೆ ಮತ್ತು ಸ್ಥಾಪನೆ ಪೂರ್ಣಗೊಂಡು ಪರಿಶೀಲನೆಯಾದ ಬಳಿಕ ಪಾವತಿಸಲಾಗುತ್ತದೆ. ಯಶಸ್ವಿ ರೆಫರಲ್‌ಗಳಿಗೆ ಮಿತಿ ಇಲ್ಲ.",
         "basicTitle": "ಮೂಲ ರೆಫರಲ್",
-        "basicRate": "₹1,500",
+        "basicRate": "₹1,500 ವರೆಗೆ",
         "perKilowatt": "/kW",
         "basicDescription": "ರೆಫರಲ್ ಹಂಚಿಕೊಳ್ಳಿ; ಹೆಚ್ಚುವರಿ ದಾಖಲೆಗಳ ಸಹಾಯ ಅಗತ್ಯವಿಲ್ಲ.",
         "guidedTitle": "ದಾಖಲೆಗಳ ಸಹಾಯದೊಂದಿಗೆ",
-        "guidedRate": "₹3,000",
+        "guidedRate": "₹1,500",
         "topRateBadge": "ಅತ್ಯುತ್ತಮ ದರ",
         "guidedDescription": "ಹೆಚ್ಚಿನ ಬಹುಮಾನಕ್ಕಾಗಿ ಸ್ಥಳ ಪರಿಶೀಲನೆ ಮತ್ತು ಅಗತ್ಯ ದಾಖಲೆಗಳ ಹಂತಗಳಲ್ಲಿ ಗ್ರಾಹಕರಿಗೆ ಸಹಾಯ ಮಾಡಿ.",
         "guidanceTasks": [
@@ -4728,22 +4728,22 @@
           "ಬ್ಯಾಂಕ್ ಸಾಲದ ವಿಚಾರಣೆಯಲ್ಲಿ ಗ್ರಾಹಕರಿಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡಿ",
           "ಸಂಬಂಧಿತ ವಿದ್ಯುತ್ ವಿತರಣಾ ಕಚೇರಿಗೆ ದಾಖಲೆ ಸಲ್ಲಿಸಲು ಮಾರ್ಗದರ್ಶನ ನೀಡಿ"
         ],
-        "guidedBonus": "ಮೂಲ ರೆಫರಲ್‌ಗಿಂತ ₹1,500/kW ಹೆಚ್ಚು",
+        "guidedBonus": "ಮೂಲ ರೆಫರಲ್‌ಗಿಂತ ₹1,000/kW ಹೆಚ್ಚು",
         "rewardTiers": [
           {
             "systemSize": "3 kW ವ್ಯವಸ್ಥೆ",
-            "basicReward": "₹4,500",
-            "guidedReward": "₹9,000"
+            "basicReward": "₹4,500 ವರೆಗೆ",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "5 kW ವ್ಯವಸ್ಥೆ",
-            "basicReward": "₹7,500",
-            "guidedReward": "₹15,000"
+            "basicReward": "₹7,500 ವರೆಗೆ",
+            "guidedReward": "₹1,500"
           },
           {
             "systemSize": "10 kW ವ್ಯವಸ್ಥೆ",
-            "basicReward": "₹15,000",
-            "guidedReward": "₹30,000"
+            "basicReward": "₹15,000 ವರೆಗೆ",
+            "guidedReward": "₹1,500"
           }
         ],
         "guidanceNoteTitle": "ದಾಖಲೆಗಳ ಸಹಾಯದಲ್ಲಿ ಸೇರಿರುವುದು:",
