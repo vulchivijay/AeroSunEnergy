@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import enProducts from '@/public/locales/en/products.json'
+import { createSeoMetadata } from '@/lib/seoMetadata'
 import { getRequestProductsCatalog } from '@/lib/serverLocale'
 import ProductGallery, { type ProductGalleryImage } from '../ProductGallery'
 import ProductRecommendations from './ProductRecommendations'
@@ -55,10 +56,21 @@ export async function generateMetadata({
 
   if (!product) notFound()
 
-  return {
+  return createSeoMetadata({
+    canonical: `/products/${product.id}`,
     title: `${product.name} | AeroSun Energy™`,
     description: product.description ?? `${product.name} from the AeroSun Energy™ solar products range.`,
-  }
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
+    },
+  })
 }
 
 export default async function ProductDetailsPage({
