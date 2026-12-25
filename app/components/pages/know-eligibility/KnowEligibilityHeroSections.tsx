@@ -6,14 +6,16 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
   const labels = page.labels
   return (
     <>
-      <header className="relative isolate overflow-hidden border-b border-slate-700 bg-linear-to-br from-slate-950/75 via-sky-950/65 to-indigo-950/75 text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/10">
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_18%_90%,rgba(16,185,129,0.24),transparent_38%),radial-gradient(ellipse_at_88%_10%,rgba(14,165,233,0.2),transparent_34%)]" />
-        <div className="absolute -right-20 top-[-12rem] -z-10 h-[35rem] w-[35rem] rounded-full border border-emerald-100/10">
-          <div className="absolute inset-10 rounded-full border border-emerald-100/10" />
-          <div className="absolute inset-20 rounded-full border border-emerald-100/10" />
-          <div className="absolute inset-32 rounded-full border border-emerald-100/10" />
+      <header className="relative isolate overflow-hidden border-b border-slate-700 bg-linear-to-br from-[#142f42] via-[#45306e] to-[#075e54] text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/10">
+        <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_18%_90%,rgba(251,191,36,0.28),transparent_38%),radial-gradient(ellipse_at_88%_10%,rgba(45,212,191,0.3),transparent_34%)]" />
+        <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(circle,rgba(255,255,255,0.36)_0.75px,transparent_0.75px)] [background-size:24px_24px] opacity-40 [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+        <div className="pointer-events-none absolute -right-24 -top-36 z-0 h-[38rem] w-[38rem] rounded-full bg-linear-to-br from-amber-300/25 via-fuchsia-400/15 to-teal-300/25 blur-3xl" />
+        <div className="pointer-events-none absolute -right-20 top-[-5rem] z-0 h-[35rem] w-[35rem] rounded-full border border-emerald-100/25">
+          <div className="absolute inset-10 rounded-full border border-emerald-100/15" />
+          <div className="absolute inset-20 rounded-full border border-emerald-100/15" />
+          <div className="absolute inset-32 rounded-full border border-emerald-100/15" />
         </div>
-        <div className="mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-slate-200 bg-white/20 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
+        <div className="relative z-10 mx-auto my-6 grid w-[calc(100%-2rem)] max-w-7xl items-center gap-10 rounded-xl border border-white/20 bg-white/10 px-5 py-14 shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:px-8 sm:py-20 lg:my-8 lg:grid-cols-[1fr_auto] lg:px-10">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-100/20 bg-white/5 px-3 py-1.5 text-sm uppercase text-emerald-100 text-sm font-semibold tracking-wide leading-5">
               <span className="shrink-0 h-2 w-2 rounded-full bg-current shadow-sm" />
@@ -35,7 +37,7 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
             </span>
           </div>
         </div>
-        <div className="border-t border-slate-700">
+        <div className="relative z-10 border-t border-slate-700">
           <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-sm uppercase text-emerald-100/60 sm:px-8 lg:px-10 text-sm font-semibold tracking-wide leading-5">
             {labels.quickLinks.map((item) => <span key={item}>{item}</span>)}
           </div>

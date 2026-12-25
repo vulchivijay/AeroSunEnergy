@@ -85,21 +85,23 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
           <p className="mt-6 max-w-3xl text-slate-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {c.hero.description}
           </p>
-          <a
-            href="/product-catalogue.pdf"
-            download="product-catalogue.pdf"
-            className="mt-6 inline-flex min-h-12 items-center gap-2 bg-cyan-300 px-5 py-3 text-sm font-bold text-[#0b1c2b] transition-colors hover:bg-cyan-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300 tracking-normal"
-          >
-            <Download className="h-4 w-4" aria-hidden="true" />
-            {c.hero.downloadLabel}
-          </a>
-          <Link
-            href="/products"
-            className="mt-3 inline-flex min-h-12 items-center gap-2 border border-cyan-100/30 bg-white/6 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
-          >
-            {productsLinkLabel}
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <a
+              href="/product-catalogue.pdf"
+              download="product-catalogue.pdf"
+              className="inline-flex min-h-12 items-center gap-2 bg-cyan-300 px-5 py-3 text-sm font-bold text-[#0b1c2b] transition-colors hover:bg-cyan-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300 tracking-normal"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              {c.hero.downloadLabel}
+            </a>
+            <Link
+              href="/products"
+              className="inline-flex min-h-12 items-center gap-2 border border-cyan-100/30 bg-white/6 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+            >
+              {productsLinkLabel}
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {c.hero.audiences.map(({ label, description }, index) => {
                     const Icon = [Sun, Building2, Tractor, Zap][index]
