@@ -52,7 +52,6 @@ export default async function ServicesPage() {
 
           <div className="grid items-end gap-10 py-16 lg:grid-cols-[1.25fr_0.75fr] lg:py-20">
             <div className="max-w-4xl">
-              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-amber-300/25 bg-white/10 px-4 py-2 uppercase text-amber-200 text-sm font-semibold tracking-wide leading-5">{labels.portfolio}</p>
               <h1 className="mt-5 text-white text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
                 {labels.title}
               </h1>

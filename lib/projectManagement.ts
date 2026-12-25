@@ -35,7 +35,7 @@ function isJsonValue(value: unknown): boolean {
 }
 
 function matchesProjectShape(value: unknown, template: unknown, fieldName = ""): boolean {
-  if (value === null && /date$/i.test(fieldName)) return true;
+  if (value === null && (/date$/i.test(fieldName) || /^time$/i.test(fieldName))) return true;
   if (template === null) {
     return value === null || typeof value === "string" || typeof value === "number";
   }
@@ -65,9 +65,20 @@ function isIsoDate(value: string): boolean {
   return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
 }
 
+function isDayFirstDate(value: string): boolean {
+  const match = /^(\d{2})-(\d{2})-(\d{4})$/.exec(value);
+  if (!match) return false;
+  const [, day, month, year] = match;
+  const parsed = new Date(`${year}-${month}-${day}T00:00:00.000Z`);
+  return (
+    !Number.isNaN(parsed.getTime()) &&
+    parsed.toISOString().slice(0, 10) === `${year}-${month}-${day}`
+  );
+}
+
 function hasValidDates(value: unknown, fieldName = ""): boolean {
   if (typeof value === "string" && /date$/i.test(fieldName)) {
-    return isIsoDate(value);
+    return isIsoDate(value) || isDayFirstDate(value);
   }
   if (Array.isArray(value)) return value.every((item) => hasValidDates(item, fieldName));
   if (!isRecord(value)) return true;
@@ -77,6 +88,31 @@ function hasValidDates(value: unknown, fieldName = ""): boolean {
       ? true
       : hasValidDates(nestedValue, key),
   );
+}
+
+function mergeWithTemplate(value: unknown, template: unknown): unknown {
+  if (Array.isArray(value) && Array.isArray(template)) {
+    return template.length === 0
+      ? value
+      : value.map((item) => mergeWithTemplate(item, template[0]));
+  }
+  if (!isRecord(value) || !isRecord(template)) return value;
+
+  return Object.fromEntries(
+    Object.entries(template).map(([key, templateValue]) => [
+      key,
+      Object.prototype.hasOwnProperty.call(value, key)
+        ? mergeWithTemplate(value[key], templateValue)
+        : structuredClone(templateValue),
+    ]),
+  );
+}
+
+export function mergeProjectWithTemplate(
+  value: unknown,
+  template: ProjectCategory,
+): unknown {
+  return mergeWithTemplate(value, template);
 }
 
 function hasValidTimeline(value: unknown, template: ProjectCategory): boolean {
@@ -126,9 +162,7 @@ export function isProjectCategoryData(
 }
 
 export function isNewProjectCategory(value: unknown): value is ProjectCategory {
-  const template = getProjectTemplates().find(
-    (project) => project.installationDetails.projectNumber === null,
-  );
+  const template = getNewProjectTemplate();
   return (
     !!template &&
     isProjectCategoryData(value, template) &&
@@ -141,10 +175,14 @@ export function isNewProjectCategory(value: unknown): value is ProjectCategory {
   );
 }
 
-export function createProjectDraft(slug: string): ProjectCategory {
-  const template = getProjectTemplates().find(
+export function getNewProjectTemplate(): ProjectCategory | undefined {
+  return getProjectTemplates().find(
     (project) => project.installationDetails.projectNumber === null,
   );
+}
+
+export function createProjectDraft(slug: string): ProjectCategory {
+  const template = getNewProjectTemplate();
   if (!template) throw new Error("No project template is available.");
 
   const project = structuredClone(template);

@@ -10,6 +10,8 @@ import {
 import {
   getProjectTemplate,
   getProjectTemplates,
+  getNewProjectTemplate,
+  mergeProjectWithTemplate,
   isProjectCategory,
   isNewProjectCategory,
   type ProjectCategory,
@@ -94,23 +96,31 @@ async function getProjects(request: Request): Promise<Response> {
     const collection = (await getDatabase()).collection<StoredProject>(COLLECTIONS.projects);
     const records = await collection.find({}).toArray();
     const recordsBySlug = new Map(records.map((record) => [record.slug, record]));
+    const newProjectTemplate = getNewProjectTemplate();
+    if (!newProjectTemplate) throw new Error("No project template is available.");
     const projects = getProjectTemplates().map((template) => {
       const record = recordsBySlug.get(template.slug);
       if (!record) return template;
-      if (!isProjectCategory(record.data, template)) {
+      const project = mergeProjectWithTemplate(record.data, template);
+      if (!isProjectCategory(project, template)) {
         throw new Error(`Stored project data is invalid for slug: ${template.slug}`);
       }
-      return record.data;
+      return project;
     });
     const knownSlugs = new Set(getProjectTemplates().map((project) => project.slug));
     const customProjects = records
       .filter((record) => !knownSlugs.has(record.slug))
       .sort((left, right) => left.slug.localeCompare(right.slug))
       .map((record) => {
-        if (record.data.slug !== record.slug || !isNewProjectCategory(record.data)) {
+        const project = mergeProjectWithTemplate(record.data, newProjectTemplate);
+        if (
+          !isRecord(project) ||
+          project.slug !== record.slug ||
+          !isNewProjectCategory(project)
+        ) {
           throw new Error(`Stored custom project data is invalid for slug: ${record.slug}`);
         }
-        return record.data;
+        return project;
       });
 
     return jsonResponse({ projects: [...projects, ...customProjects], role: access.role });
