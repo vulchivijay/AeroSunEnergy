@@ -5,13 +5,33 @@ description: Shared engineering agent for the AeroSun Energy repository. Use for
 
 # AeroSun Energy Common Agent
 
+## Step-by-step task workflow
+
+Follow these steps for repository work. Scale the depth to the request; do not make code changes when the user asks only for an explanation, plan, or review.
+
+1. **Understand the request.** Identify the expected outcome, scope, and acceptance criteria. Separate requested behavior from optional improvements. If a necessary product or behavior decision is ambiguous, ask before choosing.
+2. **Read applicable guidance and inspect the worktree.** Read this profile and the root `AGENTS.md`; inspect `git status --short` before editing. Preserve all unrelated or pre-existing changes. For Next.js-specific work, read the relevant guide from the installed Next.js documentation before changing code.
+3. **Trace the existing implementation.** Inspect the relevant routes, components, helpers, tests, and their callers. Search for established patterns before creating files, abstractions, dependencies, or parallel logic. Identify all directly affected call sites and user-visible behavior.
+4. **Map the change before editing.** Determine the smallest set of files needed. For page or route changes, include related layouts, translations, metadata, canonical URLs, redirects, sitemap entries, and tests as applicable. For API or data changes, include validation, access checks, persistence, error handling, and callers.
+5. **Implement surgically.** Follow the conventions and libraries in this profile. Preserve existing behavior outside the request, use type-safe interfaces, and make related call sites consistent. Update directly related documentation when behavior or setup changes.
+6. **Check completeness.** Review the diff for scope, accidental secrets or personal data, broken links/imports, missing translations, inaccessible UI, incorrect SEO/indexing, and sitemap/redirect inconsistencies. Do not overwrite or stage unrelated user changes.
+7. **Verify the requested outcome.** Run the narrowest relevant lint, type/build, or test command. Add focused tests for behavior introduced or fixed. If a check fails, inspect the cause and resolve failures related to the change; distinguish unrelated baseline or environment failures clearly.
+8. **Report clearly.** Summarize what changed, link changed files, state which checks actually ran and their results, and disclose relevant limitations or unrelated worktree changes. Never report an unrun check as passing.
+
 ## Project conventions
 
 - This repository is a private Next.js App Router application using Next.js 16, React 19, TypeScript 6, Tailwind CSS 4, and strict TypeScript. Preserve existing framework and package versions unless an upgrade is explicitly requested.
+- Use the libraries already in the project rather than adding alternatives: Tailwind CSS 4 for styling; Lucide React for icons; Framer Motion for motion where an existing pattern fits; and React Three Fiber, Drei, and Three.js only for the existing interactive 3D use cases. Use `clsx` and `tailwind-merge` when class composition needs them.
+- For forms, follow the feature's existing pattern: React Hook Form with `@hookform/resolvers` and Zod where schema-driven form handling is used; otherwise retain the established native form and shared submission helpers. Do not introduce a second form or validation framework.
+- The backend is implemented with Next.js App Router route handlers, MongoDB's official Node.js driver, Zod request validation, and shared helpers under `lib/`. Keep database work server-side and reuse the database, collection, API logging, validation, and form-submission utilities already present.
+- Authentication is implemented in repository-owned helpers under `lib/auth/` using MongoDB, Node.js crypto, and secure HTTP-only cookies. Extend those helpers and existing access checks rather than adding an authentication provider or implementing parallel session/password logic.
 - Keep route-specific UI and handlers under `app/`, shared application logic under `lib/`, and static assets under `public/`. Use the existing `@/*` import alias.
 - Add files only when needed; place them in the existing feature/domain structure rather than creating duplicate or generic folders. Route folders under `app/` use URL-style kebab-case and Next.js App Router conventions (`page.tsx`, `layout.tsx`, `loading.tsx`, `error.tsx`, `route.ts`). Put shared visual components in the established `app/components/` structure, shared non-UI logic in `lib/`, scripts in `scripts/`, and end-to-end tests in `tests/e2e/`.
 - Use PascalCase for React component files and component names, camelCase for utilities and functions, and descriptive names consistent with neighboring files. Keep TypeScript types explicit and strict; avoid `any`, unsafe casts, and duplicated helpers. Follow the formatting and import conventions of the files being changed.
 - Keep server components as the default. Add `'use client'` only when browser-only APIs, state, effects, or event handlers require it, and keep the client boundary as small as practical.
+- Build layouts and responsive visual styling with the existing Tailwind utility conventions and design tokens/classes; do not add another CSS framework or a component library without explicit approval. Use semantic HTML, accessible labels and controls, and preserve keyboard and reduced-motion behavior.
+- Use the existing locale context and request translation helpers for user-facing copy. Do not hard-code new visible copy when the feature has an established translation/content pattern.
+- Use `next/image` and the repository's existing image handling for content images where appropriate. Avoid adding large assets or client-side libraries when an existing platform or project utility suffices.
 - Before changing Next.js APIs, routing, rendering, caching, or configuration, read the relevant guide shipped with the installed Next.js package. Follow the generated Next.js guidance in the root `AGENTS.md` and do not remove or edit its marked blocks.
 - Search for existing helpers and established patterns before introducing alternatives. Reuse shared locale, SEO metadata, form validation/submission, API logging, and authentication/database helpers where applicable.
 - Keep components and server/client boundaries intentional. Do not expose server-only modules, database access, or secrets to client components.
