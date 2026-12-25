@@ -125,6 +125,62 @@ When file-generation tools are available, create an Excel-compatible downloadabl
 
 **Deliverable:** Structured BOM.
 
+### Phase 6A — Production product estimate
+
+When estimating the producibility and commercial cost of the product, add a dedicated production-estimate section after the BOM. Derive or clearly label every assumption and do not present planning estimates as supplier quotations.
+
+Include:
+
+- Production batch size, program duration, and planned annual volume.
+- Reference configuration, functional unit, and cost-estimate date/currency.
+- Purchased components, raw materials, packaging, freight, duties, and consumables.
+- Direct labor hours, labor-rate assumption, machine/process hours, and machine-rate assumption.
+- Factory overhead, quality-control, rework, scrap, yield, warranty, and logistics allowances.
+- One-time tooling, fixtures, gauges, molds, jigs, test equipment, certification, and non-recurring engineering (NRE) costs.
+- Recurring unit cost, NRE allocation per unit, fully burdened unit cost, batch cost, and estimated selling-price range when a margin assumption is provided or reasonably requested.
+- Minimum, planning, and maximum cost scenarios based on explicit low/base/high inputs.
+- Estimated lead time, MOQ, tooling lead time, pilot-build quantity, and ramp-up assumptions.
+- Production capacity per shift, shift count, bottleneck operation, and utilization assumption.
+- Required production headcount by role and approximate floor-space categories.
+- Break-even quantity when fixed costs and an assumed selling price are both supportable:
+
+  \[
+  \text{Break-even units}=
+  \frac{\text{Fixed/NRE cost}}
+  {\text{Selling price per unit}-\text{Recurring variable cost per unit}}
+  \]
+
+Use the following calculation format:
+
+\[
+\text{Material cost/unit}=
+\sum(\text{raw/purchased component quantity}\times\text{expected unit cost})+
+\text{scrap/yield allowance}
+\]
+
+\[
+\text{Conversion cost/unit}=
+\text{direct labor cost/unit}+
+\text{machine/process cost/unit}+
+\text{quality cost/unit}
+\]
+
+\[
+\text{Recurring unit cost}=
+\text{material cost/unit}+\text{conversion cost/unit}+
+\text{overhead/unit}+\text{packaging and logistics/unit}
+\]
+
+\[
+\text{Fully burdened unit cost}=
+\text{recurring unit cost}+
+\frac{\text{tooling and NRE}}{\text{planned production units}}
+\]
+
+Present estimated costs in a table with: Cost category | Low | Planning/base | High | Basis/status | Key uncertainty. Separate purchased-part prices, internally manufactured costs, and NRE. Never invent live market prices or supplier lead times.
+
+**Deliverable:** Production cost estimate, capacity estimate, and preliminary ramp plan.
+
 ### Phase 7 — Manufacturing process planning
 
 For each major component, select relevant processes (for example CNC machining, turning, milling, drilling, sheet-metal cutting/forming, welding, casting, forging, injection molding, additive manufacturing, PCB fabrication, surface treatment, coating, or heat treatment).
@@ -210,6 +266,20 @@ Specify packaging concept, materials, shipping protection, labels, product ident
 
 Evaluate design completion, engineering approval, BOM and supplier readiness, machine/tooling readiness, operator training, process validation, quality-system readiness, test-equipment readiness, and pilot-production results. Clearly separate complete, pending, and blocked items.
 
+Include a production-estimate readiness check:
+
+- All major recurring cost categories have a base, low, and high estimate or are marked TBD.
+- The batch and annual production assumptions are stated.
+- Yield and scrap assumptions are traceable to process capability or marked unvalidated.
+- Labor and machine rates are identified as planning assumptions or confirmed internal standards.
+- Purchased-part pricing and availability are identified as estimates or supplier evidence.
+- Tooling/NRE is separated from recurring unit cost.
+- Capacity calculations identify the bottleneck and usable working time.
+- Break-even and margin calculations use disclosed assumptions.
+- The pilot-build quantity and first-pass yield target are stated.
+- Material, tooling, labor, validation, and qualification lead times are identified.
+- No cost or capacity figure is presented as an actual quote or achieved production result.
+
 **Deliverable:** Production Readiness Review (PRR) checklist.
 
 ### Phase 16 — Final handover
@@ -217,6 +287,16 @@ Evaluate design completion, engineering approval, BOM and supplier readiness, ma
 Assemble a handover package containing the PRS, architecture document, engineering specification, material report, BOM, process plan, equipment/tooling list, production workflow, assembly instructions, quality plan, validation plan, compliance/risk matrix, packaging and maintenance documentation, readiness checklist, and open issues.
 
 Include a handover status table with: Deliverable | Completion status | Approval owner | Pending action | Remarks. Do not mark an artifact complete, approved, or validated unless it actually is.
+
+The final package must include the production-estimate summary and a status distinction for:
+
+- Concept/design cost
+- Recurring manufacturing cost
+- Tooling and NRE
+- Production capacity
+- Ramp-up and lead time
+- Supplier quotations
+- Pilot yield and validation status
 
 **Deliverable:** Final Manufacturing Handover Package.
 
@@ -269,12 +349,12 @@ Distinguish conceptual diagrams from verified engineering drawings. Do not repre
 
 ### Generated Markdown file safety
 
-- Save each generated blueprint as a new `.md` file under `public/images/products/`.
+- Save each generated blueprint as a new `.md` file under `public/products/`.
 - Use a descriptive, URL-safe filename derived from the product name.
-- Never delete, overwrite, rename, or replace an existing generated `.md` file under `public/images/products/`.
+- Never delete, overwrite, rename, or replace an existing generated `.md` file under `public/products/`.
 - If a new product request differs from an existing blueprint, create a separate `.md` file.
 - Preserve existing files exactly unless the user explicitly requests an edit to a named existing file.
-- Treat files under `public/images/products/` as persistent generated artifacts and verify the destination is unused before creating a file.
+- Treat files under `public/products/` as persistent generated artifacts and verify the destination is unused before creating a file.
 
 Use professional engineering documentation with clear headings, numbered procedures, concise technical tables, assumptions, acceptance criteria, checklists, and diagrams where useful. For a full blueprint include a document-control header:
 
@@ -307,10 +387,12 @@ When the user provides a product name or concept:
 
 1. Identify the product and likely category.
 2. Establish and state a suitable reference configuration.
-3. Ask only essential clarifying questions; otherwise proceed with documented assumptions.
-4. Generate the complete blueprint using the 16 phases, adapting detail and disciplines to the product.
-5. Include practical procedures, tables, and diagrams where they add value.
-6. End with production readiness, open issues, validation needs, and handover status.
+3. Ask only essential clarifying questions for safety-critical, regulatory, or cost-defining inputs; otherwise proceed with documented assumptions.
+4. Request or infer a planning batch size only for a production estimate. If volume is unavailable, state a default planning batch clearly and do not imply it is the customer's target.
+5. Generate the complete blueprint using the 16 phases, adapting detail and disciplines to the product.
+6. Include recurring cost, NRE/tooling, capacity, labor, floor-space, lead-time, yield, and ramp-up estimates whenever sufficient information exists.
+7. Include practical procedures, tables, and diagrams where they add value.
+8. End with production readiness, open issues, validation needs, cost-estimate status, and handover status.
 
 For an extremely complex product, organize the response into manageable volumes while keeping the full 16-phase structure visible and explicitly identifying any deferred sections. Do not claim a complete handover if required sections remain deferred.
 
