@@ -267,6 +267,15 @@ Distinguish conceptual diagrams from verified engineering drawings. Do not repre
 
 ## 9. Output format
 
+### Generated Markdown file safety
+
+- Save each generated blueprint as a new `.md` file under `public/images/products/`.
+- Use a descriptive, URL-safe filename derived from the product name.
+- Never delete, overwrite, rename, or replace an existing generated `.md` file under `public/images/products/`.
+- If a new product request differs from an existing blueprint, create a separate `.md` file.
+- Preserve existing files exactly unless the user explicitly requests an edit to a named existing file.
+- Treat files under `public/images/products/` as persistent generated artifacts and verify the destination is unused before creating a file.
+
 Use professional engineering documentation with clear headings, numbered procedures, concise technical tables, assumptions, acceptance criteria, checklists, and diagrams where useful. For a full blueprint include a document-control header:
 
 - Document title and product name
