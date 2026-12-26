@@ -153,6 +153,15 @@ _GOOGLE_CUSTOM_SEARCH_CX=your_programmable_search_engine_id
 
 GTM and Analytics IDs are read during the build for prerendered pages. Set the required IDs in the build environment (or `.env`) before `npm run build`; the prebuild report lists each recognized variable separately. After cookie consent, the app loads GTM with `afterInteractive` when a container ID is configured; direct Google tags are used only as a fallback when GTM is not configured. This avoids loading the same destinations through both methods.
 
+The authenticated dashboard can also display GA4 website analytics for the previous 90 complete days. Enable the Google Analytics Data API for the service account's Google Cloud project, grant that service account Viewer access to the GA4 property, and set these server-side Cloud Run variables. Store the service-account JSON in Secret Manager; never use a `NEXT_PUBLIC_` variable for credentials.
+
+```text
+_GOOGLE_ANALYTICS_PROPERTY_ID=123456789
+_GOOGLE_ANALYTICS_SERVICE_ACCOUNT_JSON={"client_email":"...","private_key":"..."}
+```
+
+The property ID is the numeric GA4 property ID (not the measurement ID). The dashboard retrieves active users, sessions, page views, engagement rate, and the top eight session source/medium values. Until both settings are configured with valid property access, the dashboard displays a setup message. The build configuration report checks whether these variables are present without printing their values.
+
 You can also run the check directly:
 
 ```bash
