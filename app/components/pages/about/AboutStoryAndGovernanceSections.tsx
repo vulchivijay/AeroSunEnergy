@@ -116,9 +116,9 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
   ]
 
   return (
-      <section id="compliance" aria-labelledby="governance-title" className="border-y border-slate-200 bg-[#f6f7fb]">
+      <section id="compliance" aria-labelledby="governance-title" className="border-y border-slate-200">
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-4 lg:py-12">
-          <div className="overflow-hidden rounded-3xl shadow-[0_18px_50px_rgba(30,41,59,0.09)]">
+          <div className="overflow-hidden rounded-3xl">
             <header className="relative isolate min-h-[188px] overflow-hidden rounded-3xl bg-[#0b1838] px-4 py-4 text-white shadow-sm sm:px-6 sm:py-5 lg:px-8">
               <div className="absolute inset-0 -z-10" aria-hidden="true">
                   <div className="absolute inset-0 bg-[url('/images/projects/1/1.png')] bg-cover bg-center" />
@@ -155,7 +155,7 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 </div>
               </div>
             </header>
-            <div className="hidden gap-3 py-4 sm:grid-cols-3 sm:gap-4 sm:py-5">
+            <div className="grid gap-3 py-4 sm:grid-cols-3 sm:gap-4 sm:py-5">
               {summaryCards.map((card) => {
                 const Icon = card.icon
                 return (
@@ -176,16 +176,16 @@ export function AboutGovernanceSection({ t }: { t: Translations }) {
                 )
               })}
             </div>
-            <div className="hidden gap-3 lg:grid-cols-2">
+            <div className="grid gap-3 lg:grid-cols-2">
               {approvalRowsData.map((row, index) => {
                 const Icon = governanceIcons[index] ?? FileCheck2
                 const statusStyle = getGovernanceStatusStyle(row.statusType)
                 return (
                   <article
                     key={row.label}
-                    className="flex min-h-[68px] items-center gap-2 overflow-hidden rounded-2xl border border-slate-200 bg-[linear-gradient(120deg,#ffffff_0%,#f8f9fc_100%)] p-2 shadow-[0_5px_16px_rgba(30,41,59,0.08)] transition-shadow hover:shadow-[0_9px_22px_rgba(30,41,59,0.12)] sm:gap-2.5 sm:p-2.5"
+                    className="relative flex min-h-[68px] items-center gap-2 rounded-2xl border border-slate-200 bg-[linear-gradient(120deg,#ffffff_0%,#f8f9fc_100%)] p-2 shadow-[0_5px_16px_rgba(30,41,59,0.08)] transition-shadow hover:shadow-[0_9px_22px_rgba(30,41,59,0.12)] sm:gap-2.5 sm:p-2.5 ml-12"
                   >
-                    <div className="flex h-12 w-9 shrink-0 items-center justify-center bg-linear-to-b from-slate-700 to-indigo-950 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:h-14 sm:w-10">
+                    <div className="absolute -left-8 sm:-left-9 top-1 sm:top-1.25 flex h-12 w-9 shrink-0 items-center justify-center bg-linear-to-b from-slate-700 to-indigo-950 text-white [clip-path:polygon(0_0,100%_0,82%_100%,0_100%)] sm:h-14 sm:w-10">
                       <span className="pr-1 font-mono text-sm font-bold tracking-normal tabular-nums sm:text-sm">
                         {String(index + 1).padStart(2, '0')}
                       </span>

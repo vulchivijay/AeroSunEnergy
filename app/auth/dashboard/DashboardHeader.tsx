@@ -157,7 +157,7 @@ export default function DashboardHeader({
           className={`flex h-20 shrink-0 items-center border-b border-white/15 py-2 ${
             sidebarCollapsed
               ? 'justify-center gap-1 px-0'
-              : 'justify-between gap-2 px-3'
+              : 'justify-between gap-1 px-0'
           }`}
         >
           <Link
@@ -185,7 +185,7 @@ export default function DashboardHeader({
                   </span>
                   <span className="relative whitespace-nowrap text-xl font-bold tracking-wider text-[#F59E0B] sm:text-2xl">
                     Energy
-                    <sup className="absolute -right-3 top-0 text-[9px] font-normal text-white">
+                    <sup className="absolute -right-4 top-2 text-[9px] font-normal text-white">
                       TM
                     </sup>
                   </span>

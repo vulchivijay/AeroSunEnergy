@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Activity, ArrowUpRight, FolderKanban, Mail } from "lucide-react";
 import { useToast } from "@/app/components/ui/ToastContext";
 import { COLLECTIONS } from "@/lib/auth/collections";
+import DashboardAnalytics from "./DashboardAnalytics";
 import {
   formatCollectionName,
   formTypeOptions,
@@ -314,6 +315,8 @@ export default function DashboardOverviewPage({
           <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </header>
+
+      <DashboardAnalytics />
 
       {error ? (
         <div className="rounded-xl border border-rose-200 bg-rose-50 p-5 text-sm text-rose-800" role="alert">
