@@ -34,7 +34,7 @@ export async function getDashboardAccess(
     localReadOnlyRequest &&
     isLocalDashboardReadOnlyPreview(localReadOnlyRequest.headers.get("host"))
   ) {
-    return { role: "monitor", userId: "local-readonly" };
+    return { role: "admin", userId: "local-readonly" };
   }
 
   const token = await getSessionToken();

@@ -20,7 +20,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
   return (
     <div className="min-h-screen md:h-screen md:overflow-hidden">
       <DashboardHeader
-        user={user ?? { name: 'Local Development', email: 'local@localhost', role: 'monitor' }}
+        user={user ?? { name: 'Local Development', email: 'local@localhost', role: 'admin' }}
       >
         {children}
       </DashboardHeader>
