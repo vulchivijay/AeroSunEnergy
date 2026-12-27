@@ -31,9 +31,10 @@ function jsonResponse(body: unknown, status: number): Response {
 function getErrorCode(error: unknown): string {
   if (typeof error === 'object' && error !== null) {
     const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code = 'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-      ? String(error.code)
-      : undefined
+    const code =
+      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
+        ? String(error.code)
+        : undefined
     if (name && code) return `${name} (${code})`
     if (name) return name
     if (code) return code
@@ -136,7 +137,11 @@ async function postReport(request: Request): Promise<Response> {
   ) {
     return jsonResponse({ error: 'invalid_form_fields' }, 400)
   }
-  if (uploadedBills.length !== 1 || !(uploadedBills[0] instanceof File) || uploadedBills[0].size === 0) {
+  if (
+    uploadedBills.length !== 1 ||
+    !(uploadedBills[0] instanceof File) ||
+    uploadedBills[0].size === 0
+  ) {
     return jsonResponse({ error: 'bill_required' }, 400)
   }
   const uploadedBill = uploadedBills[0]
@@ -154,11 +159,12 @@ async function postReport(request: Request): Promise<Response> {
     return jsonResponse({ error: 'unsupported_bill_type' }, 415)
   }
 
-  const extension = detectedContentType === 'application/pdf'
-    ? 'pdf'
-    : detectedContentType === 'image/jpeg'
-      ? 'jpg'
-      : 'png'
+  const extension =
+    detectedContentType === 'application/pdf'
+      ? 'pdf'
+      : detectedContentType === 'image/jpeg'
+        ? 'jpg'
+        : 'png'
   const referenceCode = `AESR-${randomBytes(8).toString('hex').toUpperCase()}`
   const uploadedBillId = new ObjectId()
   const receivedAt = new Date()
@@ -191,32 +197,41 @@ async function postReport(request: Request): Promise<Response> {
   try {
     const database = await getDatabase()
     const bucket = new GridFSBucket(database, { bucketName: BILL_BUCKET_NAME })
-    const saved = await saveSubmissionUnlessDuplicate(database, { email, phone, name }, async () => {
-      try {
-        await pipeline(
-          Readable.from([billBytes]),
-          bucket.openUploadStreamWithId(uploadedBillId, `${referenceCode}.${extension}`, {
-            metadata: { referenceCode, contentType: detectedContentType },
-          }),
-        )
-        await database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.energySavingsReportSubmissions).insertOne({
-          _id: new ObjectId(),
-          reference_code: referenceCode,
-          form_type: 'energy_savings_report',
-          payload,
-          status: 'new',
-          created_at: receivedAt,
-          updated_at: receivedAt,
-        })
-      } catch (error) {
+    const saved = await saveSubmissionUnlessDuplicate(
+      database,
+      { email, phone, name },
+      async () => {
         try {
-          await bucket.delete(uploadedBillId)
-        } catch (cleanupError) {
-          console.error('Failed to remove an unlinked energy report bill.', getErrorCode(cleanupError))
+          await pipeline(
+            Readable.from([billBytes]),
+            bucket.openUploadStreamWithId(uploadedBillId, `${referenceCode}.${extension}`, {
+              metadata: { referenceCode, contentType: detectedContentType },
+            }),
+          )
+          await database
+            .collection<WebsiteFormSubmissionDocument>(COLLECTIONS.energySavingsReportSubmissions)
+            .insertOne({
+              _id: new ObjectId(),
+              reference_code: referenceCode,
+              form_type: 'energy_savings_report',
+              payload,
+              status: 'new',
+              created_at: receivedAt,
+              updated_at: receivedAt,
+            })
+        } catch (error) {
+          try {
+            await bucket.delete(uploadedBillId)
+          } catch (cleanupError) {
+            console.error(
+              'Failed to remove an unlinked energy report bill.',
+              getErrorCode(cleanupError),
+            )
+          }
+          throw error
         }
-        throw error
-      }
-    })
+      },
+    )
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)
     }

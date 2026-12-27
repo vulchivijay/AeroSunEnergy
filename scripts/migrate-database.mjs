@@ -29,42 +29,42 @@ const client = new MongoClient(uri, {
 
 async function ensureIndexes(database) {
   await Promise.all([
-    database.collection('users').createIndex(
-      { email: 1 },
-      { unique: true, name: 'uq_auth_users_email' },
-    ),
-    database.collection('sessions').createIndex(
-      { token_hash: 1 },
-      { unique: true, name: 'uq_auth_sessions_token_hash' },
-    ),
-    database.collection('sessions').createIndex(
-      { expires_at: 1 },
-      { name: 'ix_auth_sessions_expires_at' },
-    ),
-    database.collection('referrals').createIndex(
-      { reference_code: 1 },
-      { unique: true, name: 'uq_solar_referrals_reference_code' },
-    ),
-    database.collection('referrals').createIndex(
-      { status: 1, created_at: -1 },
-      { name: 'ix_solar_referrals_status_created_at' },
-    ),
-    database.collection('contact_submissions').createIndex(
-      { reference_code: 1 },
-      { unique: true, name: 'uq_contact_submissions_reference_code' },
-    ),
-    database.collection('contact_submissions').createIndex(
-      { status: 1, created_at: -1 },
-      { name: 'ix_contact_submissions_status_created' },
-    ),
-    database.collection('report_bills.files').createIndex(
-      { filename: 1, uploadDate: 1 },
-      { name: 'filename_1_uploadDate_1' },
-    ),
-    database.collection('report_bills.chunks').createIndex(
-      { files_id: 1, n: 1 },
-      { unique: true, name: 'files_id_1_n_1' },
-    ),
+    database
+      .collection('users')
+      .createIndex({ email: 1 }, { unique: true, name: 'uq_auth_users_email' }),
+    database
+      .collection('sessions')
+      .createIndex({ token_hash: 1 }, { unique: true, name: 'uq_auth_sessions_token_hash' }),
+    database
+      .collection('sessions')
+      .createIndex({ expires_at: 1 }, { name: 'ix_auth_sessions_expires_at' }),
+    database
+      .collection('referrals')
+      .createIndex(
+        { reference_code: 1 },
+        { unique: true, name: 'uq_solar_referrals_reference_code' },
+      ),
+    database
+      .collection('referrals')
+      .createIndex({ status: 1, created_at: -1 }, { name: 'ix_solar_referrals_status_created_at' }),
+    database
+      .collection('contact_submissions')
+      .createIndex(
+        { reference_code: 1 },
+        { unique: true, name: 'uq_contact_submissions_reference_code' },
+      ),
+    database
+      .collection('contact_submissions')
+      .createIndex(
+        { status: 1, created_at: -1 },
+        { name: 'ix_contact_submissions_status_created' },
+      ),
+    database
+      .collection('report_bills.files')
+      .createIndex({ filename: 1, uploadDate: 1 }, { name: 'filename_1_uploadDate_1' }),
+    database
+      .collection('report_bills.chunks')
+      .createIndex({ files_id: 1, n: 1 }, { unique: true, name: 'files_id_1_n_1' }),
   ])
 }
 
@@ -125,10 +125,7 @@ async function migrateCollection(database, sourceName, targetName) {
     source.countDocuments(),
     target.countDocuments(),
   ])
-  if (
-    sourceCountAfter !== sourceCountBefore ||
-    targetCount !== targetCountBefore + copiedCount
-  ) {
+  if (sourceCountAfter !== sourceCountBefore || targetCount !== targetCountBefore + copiedCount) {
     throw new Error(
       `Migration verification failed for ${sourceName} -> ${targetName}: source=${sourceCountAfter}, targetBefore=${targetCountBefore}, copied=${copiedCount}, targetAfter=${targetCount}. Source collection was retained.`,
     )

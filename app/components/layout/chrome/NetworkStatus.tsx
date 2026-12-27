@@ -46,9 +46,7 @@ export default function NetworkStatus() {
       className="relative z-[70] flex flex-wrap items-center justify-center gap-x-3 gap-y-2 border-b border-[#f5c76a]/20 bg-[#ff6900] px-2 py-1 text-center text-sm text-white"
     >
       <WifiOff className="h-4 w-4 shrink-0 text-[#ffffff]" aria-hidden="true" />
-      <p className="text-sm font-normal tracking-normal leading-5">
-        {content.offlineMessage}
-      </p>
+      <p className="text-sm font-normal tracking-normal leading-5">{content.offlineMessage}</p>
       <button
         type="button"
         onClick={retry}
@@ -57,7 +55,11 @@ export default function NetworkStatus() {
         <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
         {content.retry}
       </button>
-      {retryMessage && <span className="sr-only" aria-live="polite">{retryMessage}</span>}
+      {retryMessage && (
+        <span className="sr-only" aria-live="polite">
+          {retryMessage}
+        </span>
+      )}
     </div>
   )
 }

@@ -13,11 +13,16 @@ export function EnergySavingsReportProcessSections({ t }: { t: Translations }) {
         </header>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {content.steps.map((step) => (
-            <article key={step.number} className="rounded-2xl border border-[#b8dcd5] bg-[linear-gradient(135deg,#ffffff_0%,#f8fcfb_70%,#e9f7f3_100%)] p-5 shadow-[0_6px_18px_rgba(7,94,88,0.07)] sm:p-6">
+            <article
+              key={step.number}
+              className="rounded-2xl border border-[#b8dcd5] bg-[linear-gradient(135deg,#ffffff_0%,#f8fcfb_70%,#e9f7f3_100%)] p-5 shadow-[0_6px_18px_rgba(7,94,88,0.07)] sm:p-6"
+            >
               <p className="text-xs font-semibold uppercase leading-5 tracking-wide text-emerald-800">
                 {step.label} {step.number}
               </p>
-              <h3 className="mt-3 text-lg font-semibold leading-snug text-slate-950">{step.title}</h3>
+              <h3 className="mt-3 text-lg font-semibold leading-snug text-slate-950">
+                {step.title}
+              </h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">{step.description}</p>
             </article>
           ))}

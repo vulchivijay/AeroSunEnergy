@@ -136,7 +136,10 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
         </p>
       </header>
 
-      <form onSubmit={(event) => void handleSubmit(event)} className="mt-6 grid gap-4 sm:grid-cols-2">
+      <form
+        onSubmit={(event) => void handleSubmit(event)}
+        className="mt-6 grid gap-4 sm:grid-cols-2"
+      >
         <input type="hidden" name="browserLanguage" value={browserLanguage} />
         {location && (
           <>
@@ -147,7 +150,9 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
         )}
         <label htmlFor={nameId} className="block text-sm font-semibold text-slate-800">
           {content.name}
-          <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+          <span className="ml-1 text-red-600" aria-hidden="true">
+            *
+          </span>
           <input
             id={nameId}
             name="name"
@@ -172,7 +177,9 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
         </label>
         <label htmlFor={phoneId} className="block text-sm font-semibold text-slate-800">
           {content.phone}
-          <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+          <span className="ml-1 text-red-600" aria-hidden="true">
+            *
+          </span>
           <input
             id={phoneId}
             name="phone"
@@ -187,7 +194,9 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
         </label>
         <label htmlFor={emailId} className="block text-sm font-semibold text-slate-800">
           {content.email}
-          <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+          <span className="ml-1 text-red-600" aria-hidden="true">
+            *
+          </span>
           <input
             id={emailId}
             name="email"
@@ -198,11 +207,16 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
           />
         </label>
-        <label htmlFor={locationId} className="block text-sm font-semibold text-slate-800 sm:col-span-2">
+        <label
+          htmlFor={locationId}
+          className="block text-sm font-semibold text-slate-800 sm:col-span-2"
+        >
           <span className="flex items-center justify-between gap-3">
             <span>
               {content.location}
-              <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+              <span className="ml-1 text-red-600" aria-hidden="true">
+                *
+              </span>
             </span>
             <button
               type="button"
@@ -220,19 +234,26 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             minLength={2}
             maxLength={150}
             required
-            value={location ? `${location.latitude.toFixed(5)}, ${location.longitude.toFixed(5)}` : undefined}
+            value={
+              location
+                ? `${location.latitude.toFixed(5)}, ${location.longitude.toFixed(5)}`
+                : undefined
+            }
             readOnly={Boolean(location)}
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
           />
           {locationError && (
-            <span className="mt-1 block text-sm font-normal text-red-700">
-              {locationError}
-            </span>
+            <span className="mt-1 block text-sm font-normal text-red-700">{locationError}</span>
           )}
         </label>
-        <label htmlFor={billId} className="block text-sm font-semibold text-slate-800 sm:col-span-2">
+        <label
+          htmlFor={billId}
+          className="block text-sm font-semibold text-slate-800 sm:col-span-2"
+        >
           {content.uploadBill}
-          <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+          <span className="ml-1 text-red-600" aria-hidden="true">
+            *
+          </span>
           <input
             id={billId}
             name="electricityBill"
@@ -263,12 +284,8 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
         </div>
       </form>
 
-      <p className="mt-4 text-sm leading-5 text-slate-600">
-        {content.privacyNotice}
-      </p>
-      <p className="mt-3 text-sm leading-5 text-slate-500">
-        {content.noObligation}
-      </p>
+      <p className="mt-4 text-sm leading-5 text-slate-600">{content.privacyNotice}</p>
+      <p className="mt-3 text-sm leading-5 text-slate-500">{content.noObligation}</p>
 
       {(message || referenceCode) && (
         <div

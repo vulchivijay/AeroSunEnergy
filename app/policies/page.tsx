@@ -29,16 +29,22 @@ export default async function PoliciesPage() {
             </p>
           </div>
           <div className="flex w-fit items-center gap-4 rounded-xl border border-slate-700 bg-white/[0.08] px-5 py-4">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-300/15 text-xl text-sky-200">◎</span>
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-300/15 text-xl text-sky-200">
+              ◎
+            </span>
             <span className="text-sm leading-5 text-slate-200">
               {content.updatedLabel}
-              <strong className="block text-sm font-bold text-white tracking-normal">{content.effectiveDate}</strong>
+              <strong className="block text-sm font-bold text-white tracking-normal">
+                {content.effectiveDate}
+              </strong>
             </span>
           </div>
         </div>
         <div className="border-t border-slate-700">
           <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-4 py-4 text-sm uppercase text-sky-100/75 sm:px-6 lg:px-10 text-sm font-semibold tracking-wide leading-5">
-            {content.headerTopics.map((topic) => <span key={topic}>{topic}</span>)}
+            {content.headerTopics.map((topic) => (
+              <span key={topic}>{topic}</span>
+            ))}
           </div>
         </div>
       </header>
@@ -47,9 +53,13 @@ export default async function PoliciesPage() {
         <article className="min-w-0">
           <div className="mb-8 rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
             <div className="flex items-start gap-4">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-100 text-lg text-sky-800">i</span>
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-100 text-lg text-sky-800">
+                i
+              </span>
               <div>
-                <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{content.summaryTitle}</p>
+                <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">
+                  {content.summaryTitle}
+                </p>
                 <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {content.summary}
                 </p>
@@ -58,7 +68,9 @@ export default async function PoliciesPage() {
             <div className="mt-6 grid gap-3 border-t border-slate-200 pt-5 sm:grid-cols-3">
               {content.summaryItems.map((item, index) => (
                 <div key={item.label} className="flex gap-3 rounded-xl bg-slate-50 p-3">
-                  <span className="font-mono text-sm font-bold text-sky-700 tracking-normal tabular-nums">0{index + 1}</span>
+                  <span className="font-mono text-sm font-bold text-sky-700 tracking-normal tabular-nums">
+                    0{index + 1}
+                  </span>
                   <span className="text-sm leading-5 text-slate-600">
                     <strong className="block text-sm text-slate-900">{item.label}</strong>
                     {item.text}
@@ -80,11 +92,18 @@ export default async function PoliciesPage() {
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{section.heading}</h2>
-                    <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{section.content}</p>
+                    <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+                      {section.heading}
+                    </h2>
+                    <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                      {section.content}
+                    </p>
                     <ul className="mt-4 space-y-2.5">
                       {section.bullets.map((item) => (
-                        <li key={item} className="flex items-start gap-3 text-sm leading-7 text-slate-600">
+                        <li
+                          key={item}
+                          className="flex items-start gap-3 text-sm leading-7 text-slate-600"
+                        >
                           <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500" />
                           <span>{item}</span>
                         </li>
@@ -99,7 +118,10 @@ export default async function PoliciesPage() {
 
           <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
             {content.clarification}{' '}
-            <Link href="/contact" className="font-bold text-sky-800 underline decoration-sky-300 underline-offset-4 hover:text-indigo-800 tracking-normal">
+            <Link
+              href="/contact"
+              className="font-bold text-sky-800 underline decoration-sky-300 underline-offset-4 hover:text-indigo-800 tracking-normal"
+            >
               {content.contactLink}
             </Link>{' '}
             {content.clarificationEnd}
@@ -107,10 +129,17 @@ export default async function PoliciesPage() {
         </article>
 
         <aside className="space-y-5">
-          <nav aria-label={content.navLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+          <nav
+            aria-label={content.navLabel}
+            className="overflow-hidden rounded-xl border border-slate-200 bg-white"
+          >
             <div className="border-b border-slate-200 px-5 py-4">
-              <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{content.findTopic}</p>
-              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contents}</p>
+              <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">
+                {content.findTopic}
+              </p>
+              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                {content.contents}
+              </p>
             </div>
             <ol className="max-h-[55vh] space-y-1 overflow-y-auto p-3 lg:max-h-[calc(100vh-15rem)]">
               {content.sections.map((section, index) => (
@@ -119,7 +148,9 @@ export default async function PoliciesPage() {
                     href={`#privacy-${index + 1}`}
                     className="flex items-start gap-3 rounded-xl px-3 py-2.5 text-sm leading-5 text-slate-600 transition hover:bg-sky-50 hover:text-sky-900"
                   >
-                    <span className="font-mono font-bold text-sky-700/70 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
+                    <span className="font-mono font-bold text-sky-700/70 tracking-normal tabular-nums">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
                     <span>{section.heading.replace(/^\d+\.\s*/, '')}</span>
                   </a>
                 </li>
@@ -127,17 +158,29 @@ export default async function PoliciesPage() {
             </ol>
           </nav>
 
-          <section className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}>
-            <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">{content.protectedInfoTitle}</p>
+          <section
+            className={`rounded-xl p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-white to-[#f1f2f6]' : 'bg-linear-to-br from-[#f1f2f6] to-white'}`}
+          >
+            <p className="uppercase text-sky-800 text-sm font-semibold tracking-wide leading-5">
+              {content.protectedInfoTitle}
+            </p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
-              {content.protectedInfo.map((item) => <li key={item}>{item}</li>)}
+              {content.protectedInfo.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
             </ul>
           </section>
 
-          <section className={`rounded-xl border border-slate-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}>
-            <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{content.principlesTitle}</p>
+          <section
+            className={`rounded-xl border border-slate-200 p-5 ${content.sections.length % 2 === 0 ? 'bg-linear-to-br from-[#f1f2f6] to-white' : 'bg-linear-to-br from-white to-[#f1f2f6]'}`}
+          >
+            <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
+              {content.principlesTitle}
+            </p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
-              {content.principles.map((item) => <li key={item}>{item}</li>)}
+              {content.principles.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
             </ul>
           </section>
         </aside>

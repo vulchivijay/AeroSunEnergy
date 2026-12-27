@@ -11,8 +11,9 @@ import { createEmailAddressSchema } from '@/lib/validation/contact'
 export const runtime = 'nodejs'
 
 const loginSchema = z.object({
-  email: createEmailAddressSchema(authErrorCodes.emailInvalid)
-    .transform((email) => email.toLowerCase()),
+  email: createEmailAddressSchema(authErrorCodes.emailInvalid).transform((email) =>
+    email.toLowerCase(),
+  ),
   password: z
     .string()
     .min(1, authErrorCodes.passwordRequired)
@@ -26,11 +27,16 @@ async function postLogin(request: Request) {
   const parsed = loginSchema.safeParse(body.data)
   if (!parsed.success) {
     const issueCode = parsed.error.issues[0]?.message
-    return authJson({ error: isAuthErrorCode(issueCode) ? issueCode : authErrorCodes.invalidInput }, 400)
+    return authJson(
+      { error: isAuthErrorCode(issueCode) ? issueCode : authErrorCodes.invalidInput },
+      400,
+    )
   }
 
   try {
-    const user = await (await getDatabase())
+    const user = await (
+      await getDatabase()
+    )
       .collection<AuthUserDocument>(COLLECTIONS.users)
       .findOne({ email: parsed.data.email })
 
@@ -49,7 +55,9 @@ async function postLogin(request: Request) {
 
     const token = await createSession(user._id)
 
-    const response = authJson({ user: { id: user._id.toHexString(), name: user.name, email: user.email } })
+    const response = authJson({
+      user: { id: user._id.toHexString(), name: user.name, email: user.email },
+    })
     setSessionCookie(response, token)
     return response
   } catch (error) {

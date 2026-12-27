@@ -14,10 +14,7 @@ export default async function Contact() {
       )
       return { reviews: [] as const, unavailable: true as const }
     })
-  const [t, reviewResult] = await Promise.all([
-    getRequestTranslations(),
-    reviewResultPromise,
-  ])
+  const [t, reviewResult] = await Promise.all([getRequestTranslations(), reviewResultPromise])
   const c = t.contact
   const footer = t.footer
   const phoneNumber = footer.phoneHref.replace(/\D/g, '')
@@ -57,7 +54,10 @@ export default async function Contact() {
                 <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-amber-200">
                   {c.badge}
                 </p>
-                <h1 id="contact-form-title" className="mt-7 max-w-xl text-3xl font-extrabold tracking-tight! leading-tight sm:text-4xl lg:text-5xl">
+                <h1
+                  id="contact-form-title"
+                  className="mt-7 max-w-xl text-3xl font-extrabold tracking-tight! leading-tight sm:text-4xl lg:text-5xl"
+                >
                   {c.form.title}
                   <span className="mt-1 block text-amber-300">{c.form.titleAccent}</span>
                 </h1>
@@ -113,7 +113,10 @@ export default async function Contact() {
             <p className="inline-flex items-center rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2 text-sm font-semibold uppercase leading-5 tracking-wide text-indigo-800">
               {c.faqHeader}
             </p>
-            <h2 id="contact-faq-title" className="mt-4 max-w-md text-3xl font-semibold tracking-tight! leading-tight text-slate-950 sm:text-4xl">
+            <h2
+              id="contact-faq-title"
+              className="mt-4 max-w-md text-3xl font-semibold tracking-tight! leading-tight text-slate-950 sm:text-4xl"
+            >
               {c.faqTitle}
             </h2>
             <p className="mt-4 max-w-md text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
@@ -129,14 +132,26 @@ export default async function Contact() {
                 className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition-colors open:border-indigo-200 open:bg-indigo-50/30"
               >
                 <summary className="grid cursor-pointer list-none grid-cols-[2.5rem_minmax(0,1fr)_2rem] items-center gap-3 px-4 py-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-indigo-700 [&::-webkit-details-marker]:hidden sm:gap-4 sm:px-6">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-100 font-mono text-sm font-semibold text-amber-900" aria-hidden="true">
+                  <span
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-100 font-mono text-sm font-semibold text-amber-900"
+                    aria-hidden="true"
+                  >
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="text-sm font-semibold leading-6 text-slate-900 sm:text-base">
                     {faq.question}
                   </span>
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 text-indigo-800 transition-transform duration-200 group-open:rotate-45" aria-hidden="true">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <span
+                    className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 text-indigo-800 transition-transform duration-200 group-open:rotate-45"
+                    aria-hidden="true"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      className="h-4 w-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                    >
                       <path strokeLinecap="round" strokeWidth="2" d="M12 5v14M5 12h14" />
                     </svg>
                   </span>

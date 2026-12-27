@@ -11,16 +11,19 @@ import { createBusinessContactSchema } from '@/app/components/forms/businessCont
 import { getFirstFormErrorMessage } from '@/lib/formValidation'
 import { useToast } from '@/app/components/ui/ToastContext'
 
-const createWarrantyPolicySchema = (validation: typeof import('@/public/locales/en/index.json').businessForms.warrantyPolicy.validation) => z.object({
-  ...createBusinessContactSchema(validation).shape,
-  projectName: z.string().trim().min(3, validation.projectName),
-  productLine: z.string().min(1, validation.productLine),
-  warrantyStart: z.string().min(1, validation.warrantyStart),
-  servicePlan: z.string().min(1, validation.servicePlan),
-  acceptTerms: z.boolean().refine((value) => value === true, {
-    message: validation.acceptTerms,
-  }),
-})
+const createWarrantyPolicySchema = (
+  validation: typeof import('@/public/locales/en/index.json').businessForms.warrantyPolicy.validation,
+) =>
+  z.object({
+    ...createBusinessContactSchema(validation).shape,
+    projectName: z.string().trim().min(3, validation.projectName),
+    productLine: z.string().min(1, validation.productLine),
+    warrantyStart: z.string().min(1, validation.warrantyStart),
+    servicePlan: z.string().min(1, validation.servicePlan),
+    acceptTerms: z.boolean().refine((value) => value === true, {
+      message: validation.acceptTerms,
+    }),
+  })
 
 type WarrantyPolicyFormValues = z.infer<ReturnType<typeof createWarrantyPolicySchema>>
 
@@ -47,19 +50,25 @@ export default function WarrantyPolicyPage() {
     try {
       referenceCode = await submitWebsiteForm('warranty_policy', data)
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error)
+      toast.error(
+        isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error,
+      )
       return
     }
 
     reset(defaultValues)
-    toast.success(`${content.feedback.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
+    toast.success(
+      `${content.feedback.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
+    )
   }
 
   return (
     <main className="min-h-screen bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.10),transparent_14%),linear-gradient(180deg,#f8fafc_0%,#edf6ff_34%,#f8fafc_100%)] px-4 py-8 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-5xl">
         <form
-          onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? t.formSubmission.error))}
+          onSubmit={handleSubmit(onSubmit, (formErrors) =>
+            toast.error(getFirstFormErrorMessage(formErrors) ?? t.formSubmission.error),
+          )}
           noValidate
           className="overflow-hidden rounded-xl border border-sky-200 bg-white/90 shadow-sm backdrop-blur-sm"
         >
@@ -70,8 +79,12 @@ export default function WarrantyPolicyPage() {
                   W
                 </div>
                 <div>
-                  <p className="uppercase text-sky-100/80 text-sm font-semibold tracking-wide leading-5">{labels.badge}</p>
-                  <h1 className="mt-1 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">{labels.title}</h1>
+                  <p className="uppercase text-sky-100/80 text-sm font-semibold tracking-wide leading-5">
+                    {labels.badge}
+                  </p>
+                  <h1 className="mt-1 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
+                    {labels.title}
+                  </h1>
                 </div>
               </div>
 
@@ -132,7 +145,10 @@ export default function WarrantyPolicyPage() {
               />
 
               <div>
-                <label htmlFor="productLine" className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-normal leading-5">
+                <label
+                  htmlFor="productLine"
+                  className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-normal leading-5"
+                >
                   {labels.fields.productLine.label}
                 </label>
                 <select
@@ -143,9 +159,20 @@ export default function WarrantyPolicyPage() {
                   className="h-12 w-full rounded-lg border border-sky-200 bg-sky-50/70 px-4 text-base text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-600 focus:border-sky-500 focus:ring-4 focus:ring-sky-100"
                 >
                   <option value="">{labels.fields.productLine.placeholder}</option>
-                  {labels.productOptions.map((option) => <option key={option} value={option}>{option}</option>)}
+                  {labels.productOptions.map((option) => (
+                    <option key={option} value={option}>
+                      {option}
+                    </option>
+                  ))}
                 </select>
-                {errors.productLine && <p id="productLine-error" className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.productLine.message}</p>}
+                {errors.productLine && (
+                  <p
+                    id="productLine-error"
+                    className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7"
+                  >
+                    {errors.productLine.message}
+                  </p>
+                )}
               </div>
 
               <Field
@@ -158,7 +185,10 @@ export default function WarrantyPolicyPage() {
               />
 
               <div>
-                <label htmlFor="servicePlan" className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-normal leading-5">
+                <label
+                  htmlFor="servicePlan"
+                  className="mb-2 block text-sm uppercase text-slate-700 text-sm font-semibold tracking-normal leading-5"
+                >
                   {labels.fields.servicePlan.label}
                 </label>
                 <select
@@ -169,9 +199,20 @@ export default function WarrantyPolicyPage() {
                   className="h-12 w-full rounded-lg border border-emerald-200 bg-emerald-50/70 px-4 text-base text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-600 focus:border-emerald-500 focus:ring-4 focus:ring-emerald-100"
                 >
                   <option value="">{labels.fields.servicePlan.placeholder}</option>
-                  {labels.serviceOptions.map((option) => <option key={option} value={option}>{option}</option>)}
+                  {labels.serviceOptions.map((option) => (
+                    <option key={option} value={option}>
+                      {option}
+                    </option>
+                  ))}
                 </select>
-                {errors.servicePlan && <p id="servicePlan-error" className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.servicePlan.message}</p>}
+                {errors.servicePlan && (
+                  <p
+                    id="servicePlan-error"
+                    className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7"
+                  >
+                    {errors.servicePlan.message}
+                  </p>
+                )}
               </div>
             </div>
 
@@ -182,11 +223,13 @@ export default function WarrantyPolicyPage() {
                   {...register('acceptTerms')}
                   className="mt-1 h-4 w-4 rounded-lg border-slate-300 text-sky-600 focus:ring-sky-500"
                 />
-                <span className="font-medium tracking-normal">
-                  {labels.fields.acceptTerms}
-                </span>
+                <span className="font-medium tracking-normal">{labels.fields.acceptTerms}</span>
               </label>
-              {errors.acceptTerms && <p className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.acceptTerms.message}</p>}
+              {errors.acceptTerms && (
+                <p className="mt-2 text-rose-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  {errors.acceptTerms.message}
+                </p>
+              )}
             </div>
 
             <FormDataNotice />
@@ -203,7 +246,6 @@ export default function WarrantyPolicyPage() {
               >
                 {isSubmitting ? t.formSubmission.saving : labels.submit}
               </button>
-
             </div>
           </div>
         </form>
@@ -222,7 +264,15 @@ type FieldProps = {
   accent?: 'sky' | 'emerald' | 'cyan' | 'blue' | 'indigo'
 }
 
-function Field({ label, name, placeholder, type = 'text', register, error, accent = 'sky' }: FieldProps) {
+function Field({
+  label,
+  name,
+  placeholder,
+  type = 'text',
+  register,
+  error,
+  accent = 'sky',
+}: FieldProps) {
   const { t } = useLocale()
   const accentClasses = t.componentData.warrantyPolicy.fieldAccentClasses
 

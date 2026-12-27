@@ -1,14 +1,14 @@
-"use client";
+'use client'
 
-import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
-import { COLLECTIONS } from "@/lib/auth/collections";
-import { dashboardCopy } from "./dashboardCopy";
+import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import { COLLECTIONS } from '@/lib/auth/collections'
+import { dashboardCopy } from './dashboardCopy'
 import {
   formatCollectionName,
   formTypeOptions,
   type DashboardResponse,
   type DashboardRole,
-} from "./DashboardDataUtils";
+} from './DashboardDataUtils'
 
 export function DashboardCollectionOverview({
   activeCollection,
@@ -21,27 +21,29 @@ export function DashboardCollectionOverview({
   onFormTypeChange,
   onToggleCreateForm,
 }: {
-  activeCollection: string;
-  role: DashboardRole;
-  data: DashboardResponse | null;
-  pageCount: number;
-  formType: string;
-  canCreateRecords: boolean;
-  showCreateForm: boolean;
-  onFormTypeChange: (formType: string) => void;
-  onToggleCreateForm: () => void;
+  activeCollection: string
+  role: DashboardRole
+  data: DashboardResponse | null
+  pageCount: number
+  formType: string
+  canCreateRecords: boolean
+  showCreateForm: boolean
+  onFormTypeChange: (formType: string) => void
+  onToggleCreateForm: () => void
 }) {
   return (
     <>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h2 className="capitalize text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{formatCollectionName(activeCollection || "Collections")}</h2>
+          <h2 className="capitalize text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+            {formatCollectionName(activeCollection || 'Collections')}
+          </h2>
           <p className="mt-1 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
-            {role === "admin"
-              ? "Admin access · manage collection records and account roles."
-              : role === "operator"
-                ? "Operator access · manage business records and approved account roles."
-                : "Monitor access · read-only view of collection records."}
+            {role === 'admin'
+              ? 'Admin access · manage collection records and account roles.'
+              : role === 'operator'
+                ? 'Operator access · manage business records and approved account roles.'
+                : 'Monitor access · read-only view of collection records.'}
           </p>
         </div>
         <div className="flex flex-wrap items-end gap-3">
@@ -55,7 +57,9 @@ export function DashboardCollectionOverview({
               >
                 {formTypeOptions.map(([value, label]) => (
                   <option key={value} value={value}>
-                    {value === "energy_savings_report" ? dashboardCopy.energySavingsReport.dashboardFormType : label}
+                    {value === 'energy_savings_report'
+                      ? dashboardCopy.energySavingsReport.dashboardFormType
+                      : label}
                   </option>
                 ))}
               </select>
@@ -67,7 +71,7 @@ export function DashboardCollectionOverview({
               onClick={onToggleCreateForm}
               className="min-h-10 rounded-full bg-emerald-800 px-4 text-sm font-bold text-white hover:bg-emerald-900 tracking-normal"
             >
-              {showCreateForm ? "Cancel" : "New record"}
+              {showCreateForm ? 'Cancel' : 'New record'}
             </button>
           )}
         </div>
@@ -75,27 +79,39 @@ export function DashboardCollectionOverview({
 
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
         <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">Matching records</p>
-          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
-            <DigitalNumber value={data ? data.total.toLocaleString() : "—"} />
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
+            Matching records
           </p>
-          <p className="mt-1 truncate text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">{formatCollectionName(activeCollection || "Collections")}</p>
+          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
+            <DigitalNumber value={data ? data.total.toLocaleString() : '—'} />
+          </p>
+          <p className="mt-1 truncate text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
+            {formatCollectionName(activeCollection || 'Collections')}
+          </p>
         </article>
         <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">Visible on this page</p>
-          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
-            <DigitalNumber value={data ? data.rows.length : "—"} />
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
+            Visible on this page
           </p>
-          <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">Records currently loaded</p>
+          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
+            <DigitalNumber value={data ? data.rows.length : '—'} />
+          </p>
+          <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
+            Records currently loaded
+          </p>
         </article>
         <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">Page</p>
-          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
-            <DigitalNumber value={data ? `${data.page} / ${pageCount}` : "—"} />
+          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
+            Page
           </p>
-          <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">Pagination position</p>
+          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
+            <DigitalNumber value={data ? `${data.page} / ${pageCount}` : '—'} />
+          </p>
+          <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
+            Pagination position
+          </p>
         </article>
       </div>
     </>
-  );
+  )
 }

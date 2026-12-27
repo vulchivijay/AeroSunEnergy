@@ -1,15 +1,15 @@
-import type { CustomerEnquiryCopy } from "../dashboardCopy";
+import type { CustomerEnquiryCopy } from '../dashboardCopy'
 import {
   CustomerEnquirySectionTitle as SectionTitle,
   CustomerEnquiryTextField as TextField,
-} from "./CustomerEnquiryFormFields";
+} from './CustomerEnquiryFormFields'
 
 export function CustomerEnquiryClosingSections({
   page,
   paymentMilestones,
 }: {
-  page: CustomerEnquiryCopy;
-  paymentMilestones: string[];
+  page: CustomerEnquiryCopy
+  paymentMilestones: string[]
 }) {
   return (
     <>
@@ -90,7 +90,12 @@ export function CustomerEnquiryClosingSections({
           {page.acceptanceCopy}
         </p>
         <div className="grid grid-cols-1 gap-3">
-          <TextField label={page.customerName} name="acceptance_customer_name" required minLength={2} />
+          <TextField
+            label={page.customerName}
+            name="acceptance_customer_name"
+            required
+            minLength={2}
+          />
           <TextField label={page.signatureName} name="customer_signature" required minLength={2} />
           <TextField label={page.date} name="customer_acceptance_date" type="date" required />
           <TextField label={page.place} name="customer_acceptance_place" required />
@@ -103,10 +108,25 @@ export function CustomerEnquiryClosingSections({
           {page.forCompany}
         </p>
         <div className="grid grid-cols-1 gap-3">
-          <TextField label={page.authorisedRepresentative} name="authorised_representative" required minLength={2} />
+          <TextField
+            label={page.authorisedRepresentative}
+            name="authorised_representative"
+            required
+            minLength={2}
+          />
           <TextField label={page.designation} name="authorised_designation" required />
-          <TextField label={page.authorisedSignature} name="authorised_signature" required minLength={2} />
-          <TextField label={page.authorisationDate} name="authorisation_date" type="date" required />
+          <TextField
+            label={page.authorisedSignature}
+            name="authorised_signature"
+            required
+            minLength={2}
+          />
+          <TextField
+            label={page.authorisationDate}
+            name="authorisation_date"
+            type="date"
+            required
+          />
         </div>
         <label className="mt-3 block text-sm font-semibold tracking-normal leading-5">
           <span className="mb-1.5 block text-base font-bold text-slate-700 tracking-normal">
@@ -120,5 +140,5 @@ export function CustomerEnquiryClosingSections({
         </label>
       </section>
     </>
-  );
+  )
 }

@@ -8,12 +8,14 @@ import ProductGallery, { type ProductGalleryImage } from '../ProductGallery'
 import ProductRecommendations from './ProductRecommendations'
 
 function isProductGalleryImage(value: unknown): value is ProductGalleryImage {
-  return typeof value === 'object' &&
+  return (
+    typeof value === 'object' &&
     value !== null &&
     'src' in value &&
     typeof value.src === 'string' &&
     'alt' in value &&
     typeof value.alt === 'string'
+  )
 }
 
 type ProductSpecifications = {
@@ -29,15 +31,18 @@ function getProductSpecifications(product: object): ProductSpecifications {
   if (typeof specifications !== 'object' || specifications === null) return {}
 
   return {
-    materials: 'materials' in specifications && typeof specifications.materials === 'string'
-      ? specifications.materials
-      : undefined,
-    storage: 'storage' in specifications && typeof specifications.storage === 'string'
-      ? specifications.storage
-      : undefined,
-    performance: 'performance' in specifications && typeof specifications.performance === 'string'
-      ? specifications.performance
-      : undefined,
+    materials:
+      'materials' in specifications && typeof specifications.materials === 'string'
+        ? specifications.materials
+        : undefined,
+    storage:
+      'storage' in specifications && typeof specifications.storage === 'string'
+        ? specifications.storage
+        : undefined,
+    performance:
+      'performance' in specifications && typeof specifications.performance === 'string'
+        ? specifications.performance
+        : undefined,
   }
 }
 
@@ -59,7 +64,8 @@ export async function generateMetadata({
   return createSeoMetadata({
     canonical: `/products/${product.id}`,
     title: `${product.name} | AeroSun Energy™`,
-    description: product.description ?? `${product.name} from the AeroSun Energy™ solar products range.`,
+    description:
+      product.description ?? `${product.name} from the AeroSun Energy™ solar products range.`,
     robots: {
       index: true,
       follow: true,
@@ -88,18 +94,20 @@ export default async function ProductDetailsPage({
   if (!category) {
     throw new Error(`Missing product category "${product.category}" for product "${product.id}"`)
   }
-  const features = 'features' in product && Array.isArray(product.features)
-    ? product.features.filter((feature): feature is string => typeof feature === 'string')
-    : []
+  const features =
+    'features' in product && Array.isArray(product.features)
+      ? product.features.filter((feature): feature is string => typeof feature === 'string')
+      : []
   const specifications = getProductSpecifications(product)
   const specificationFields = [
     { label: catalog.materialsLabel, value: specifications.materials },
     { label: catalog.storageLabel, value: specifications.storage },
     { label: catalog.performanceLabel, value: specifications.performance },
   ]
-  const galleryImages = 'images' in product && Array.isArray(product.images)
-    ? product.images.filter(isProductGalleryImage)
-    : []
+  const galleryImages =
+    'images' in product && Array.isArray(product.images)
+      ? product.images.filter(isProductGalleryImage)
+      : []
 
   return (
     <main className="min-h-screen bg-[#f3f6f7] px-4 py-10 text-slate-900 sm:px-6 sm:py-14 lg:px-10">
@@ -166,7 +174,10 @@ export default async function ProductDetailsPage({
             </dl>
 
             <section aria-labelledby="product-specifications-heading" className="mt-8">
-              <h2 id="product-specifications-heading" className="text-xl font-semibold text-slate-950">
+              <h2
+                id="product-specifications-heading"
+                className="text-xl font-semibold text-slate-950"
+              >
                 {catalog.specificationsLabel}
               </h2>
               <dl className="mt-4 grid gap-4 sm:grid-cols-2">
@@ -178,7 +189,9 @@ export default async function ProductDetailsPage({
                       <dt className="text-xs font-bold uppercase tracking-wide text-slate-500">
                         {label}
                       </dt>
-                      <dd className={`mt-2 font-semibold ${specification ? 'text-slate-900' : 'text-slate-400'}`}>
+                      <dd
+                        className={`mt-2 font-semibold ${specification ? 'text-slate-900' : 'text-slate-400'}`}
+                      >
                         {specification || <span aria-label={catalog.detailsPending}>—</span>}
                       </dd>
                     </div>
@@ -194,8 +207,14 @@ export default async function ProductDetailsPage({
               {features.length > 0 ? (
                 <ul className="mt-4 grid gap-3">
                   {features.map((feature) => (
-                    <li key={feature} className="flex gap-3 rounded-xl bg-slate-50 p-4 text-slate-700">
-                      <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-teal-600" aria-hidden="true" />
+                    <li
+                      key={feature}
+                      className="flex gap-3 rounded-xl bg-slate-50 p-4 text-slate-700"
+                    >
+                      <span
+                        className="mt-2 h-2 w-2 shrink-0 rounded-full bg-teal-600"
+                        aria-hidden="true"
+                      />
                       <span className="leading-6">{feature}</span>
                     </li>
                   ))}

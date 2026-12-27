@@ -41,7 +41,10 @@ function renderBlocks(blocks: DocumentaryBlock[]) {
 
     if (block.type === 'paragraph') {
       return (
-        <p key={`paragraph-${index}`} className="mt-4 text-base font-normal tracking-normal leading-6 sm:leading-7">
+        <p
+          key={`paragraph-${index}`}
+          className="mt-4 text-base font-normal tracking-normal leading-6 sm:leading-7"
+        >
           {block.text}
         </p>
       )
@@ -67,7 +70,10 @@ function renderBlocks(blocks: DocumentaryBlock[]) {
 
     if (block.type === 'table') {
       return (
-        <div key={`table-${index}`} className="my-7 overflow-hidden rounded-xl border border-slate-200">
+        <div
+          key={`table-${index}`}
+          className="my-7 overflow-hidden rounded-xl border border-slate-200"
+        >
           <div className="overflow-x-auto">
             <table className="min-w-full divide-y divide-emerald-100 text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
               <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
@@ -81,7 +87,10 @@ function renderBlocks(blocks: DocumentaryBlock[]) {
               </thead>
               <tbody className="divide-y divide-emerald-100 bg-white text-slate-700">
                 {block.rows.map((row, rowIndex) => (
-                  <tr key={rowIndex} className="odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70">
+                  <tr
+                    key={rowIndex}
+                    className="odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70"
+                  >
                     {row.map((cell, cellIndex) => (
                       <td key={cellIndex} className="px-5 py-4 align-top leading-6 tabular-nums">
                         <DigitalNumber value={cell} />
@@ -176,7 +185,9 @@ export default async function SaveEarthPage() {
 
         <div className="border-t border-slate-700">
           <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-4 py-5 text-sm uppercase text-amber-100/80 sm:px-6 lg:px-10 text-sm font-semibold tracking-wide leading-5">
-            {content.highlights.map((highlight) => <span key={highlight}>{highlight}</span>)}
+            {content.highlights.map((highlight) => (
+              <span key={highlight}>{highlight}</span>
+            ))}
           </div>
         </div>
       </header>
@@ -191,7 +202,9 @@ export default async function SaveEarthPage() {
               <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-[#eaf2e9] px-4 py-2 uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
                 {content.navigateGuide}
               </p>
-              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{content.contentsTitle}</p>
+              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                {content.contentsTitle}
+              </p>
             </div>
             <ol className="max-h-[calc(100vh-12rem)] space-y-1 overflow-y-auto p-3">
               {content.documentarySections.map((section, index) => (
@@ -225,7 +238,9 @@ export default async function SaveEarthPage() {
                 {content.documentaryLabel}
               </p>
             </div>
-            <div className="max-w-3xl">{renderBlocks(content.openingContent as DocumentaryBlock[])}</div>
+            <div className="max-w-3xl">
+              {renderBlocks(content.openingContent as DocumentaryBlock[])}
+            </div>
           </section>
 
           {content.documentarySections.map((section, index) => (
@@ -252,7 +267,9 @@ export default async function SaveEarthPage() {
                   {section.heading.text}
                 </h2>
               </div>
-              <div className="px-6 py-7 sm:px-9 sm:py-9">{renderBlocks(section.blocks as DocumentaryBlock[])}</div>
+              <div className="px-6 py-7 sm:px-9 sm:py-9">
+                {renderBlocks(section.blocks as DocumentaryBlock[])}
+              </div>
             </section>
           ))}
 

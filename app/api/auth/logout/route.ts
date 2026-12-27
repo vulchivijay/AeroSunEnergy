@@ -11,13 +11,20 @@ async function postLogout() {
   if (!token) return authJson({ success: true })
 
   try {
-    await (await getDatabase()).collection(COLLECTIONS.sessions).deleteOne({ token_hash: hashSessionToken(token) })
+    await (
+      await getDatabase()
+    )
+      .collection(COLLECTIONS.sessions)
+      .deleteOne({ token_hash: hashSessionToken(token) })
     const response = authJson({ success: true })
     clearSessionCookie(response)
     return response
   } catch (error) {
     console.error('Auth logout failed.', error)
-    const response = authJson({ error: 'Logout is temporarily unavailable. Please try again later.' }, 503)
+    const response = authJson(
+      { error: 'Logout is temporarily unavailable. Please try again later.' },
+      503,
+    )
     clearSessionCookie(response)
     return response
   }

@@ -28,10 +28,7 @@ type HomeSiteSearchModalProps = {
   onClose: () => void
 }
 
-export function HomeSiteSearchModal({
-  open,
-  onClose,
-}: HomeSiteSearchModalProps) {
+export function HomeSiteSearchModal({ open, onClose }: HomeSiteSearchModalProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)
   const searchInputRef = useRef<HTMLInputElement>(null)
   const searchRequestRef = useRef<AbortController | null>(null)
@@ -136,10 +133,7 @@ export function HomeSiteSearchModal({
         className="fixed inset-0 z-[10001] m-0 h-dvh w-screen max-h-none max-w-none overflow-y-auto border-0 bg-white p-4 shadow-2xl backdrop:bg-slate-950/55 md:inset-auto md:left-1/2 md:top-1/2 md:h-auto md:max-h-[calc(100dvh-3rem)] md:w-[min(42rem,calc(100vw-2rem))] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-2xl md:border md:border-slate-200 md:p-5"
       >
         <div className="mb-4 flex items-center justify-between gap-4">
-          <h2
-            id="home-site-search-heading"
-            className="text-xl font-semibold text-slate-950"
-          >
+          <h2 id="home-site-search-heading" className="text-xl font-semibold text-slate-950">
             Search AeroSun Energy
           </h2>
           <button
@@ -152,33 +146,35 @@ export function HomeSiteSearchModal({
           </button>
         </div>
         <form onSubmit={handleSearch} className="flex items-center gap-2">
-            <label htmlFor="home-site-search-query" className="sr-only">
-              Search AeroSun Energy
-            </label>
-            <input
-              ref={searchInputRef}
-              id="home-site-search-query"
-              type="search"
-              required
-              maxLength={120}
-              placeholder="Search AeroSun Energy"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              className="min-h-12 min-w-0 flex-1 rounded-lg border border-slate-300 px-4 text-base text-slate-900 outline-none placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
-            />
-            <button
-              type="submit"
-              aria-label="Search Google"
-              disabled={searchState === 'loading'}
-              className="inline-flex min-h-12 shrink-0 items-center gap-2 rounded-lg bg-emerald-700 px-4 font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
-            >
-              <Search className="h-4 w-4" aria-hidden="true" />
-              <span className="hidden sm:inline">Search</span>
-            </button>
+          <label htmlFor="home-site-search-query" className="sr-only">
+            Search AeroSun Energy
+          </label>
+          <input
+            ref={searchInputRef}
+            id="home-site-search-query"
+            type="search"
+            required
+            maxLength={120}
+            placeholder="Search AeroSun Energy"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            className="min-h-12 min-w-0 flex-1 rounded-lg border border-slate-300 px-4 text-base text-slate-900 outline-none placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20"
+          />
+          <button
+            type="submit"
+            aria-label="Search Google"
+            disabled={searchState === 'loading'}
+            className="inline-flex min-h-12 shrink-0 items-center gap-2 rounded-lg bg-emerald-700 px-4 font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+          >
+            <Search className="h-4 w-4" aria-hidden="true" />
+            <span className="hidden sm:inline">Search</span>
+          </button>
         </form>
         <div className="mt-4">
           {searchState === 'loading' && (
-            <p role="status" className="text-sm text-slate-600">Searching…</p>
+            <p role="status" className="text-sm text-slate-600">
+              Searching…
+            </p>
           )}
           {searchState === 'error' && (
             <p role="alert" className="text-sm text-red-700">
@@ -204,9 +200,7 @@ export function HomeSiteSearchModal({
                     {result.title}
                   </a>
                   {result.snippet && (
-                    <p className="mt-1 text-sm leading-6 text-slate-600">
-                      {result.snippet}
-                    </p>
+                    <p className="mt-1 text-sm leading-6 text-slate-600">{result.snippet}</p>
                   )}
                 </li>
               ))}

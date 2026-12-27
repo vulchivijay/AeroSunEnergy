@@ -1,4 +1,4 @@
-type SectionTitleProps = { number: string; title: string };
+type SectionTitleProps = { number: string; title: string }
 
 export function CustomerEnquirySectionTitle({ number, title }: SectionTitleProps) {
   return (
@@ -13,29 +13,29 @@ export function CustomerEnquirySectionTitle({ number, title }: SectionTitleProps
         {title}
       </h2>
     </div>
-  );
+  )
 }
 
 type TextFieldProps = {
-  label: string;
-  name: string;
-  type?: "text" | "email" | "tel" | "date" | "number";
-  required?: boolean;
-  placeholder?: string;
-  min?: number;
-  max?: number;
-  maxLength?: number;
-  minLength?: number;
-  step?: number | "any";
-  pattern?: string;
-  className?: string;
-  labelTextClassName?: string;
-};
+  label: string
+  name: string
+  type?: 'text' | 'email' | 'tel' | 'date' | 'number'
+  required?: boolean
+  placeholder?: string
+  min?: number
+  max?: number
+  maxLength?: number
+  minLength?: number
+  step?: number | 'any'
+  pattern?: string
+  className?: string
+  labelTextClassName?: string
+}
 
 export function CustomerEnquiryTextField({
   label,
   name,
-  type = "text",
+  type = 'text',
   required = false,
   placeholder,
   min,
@@ -44,8 +44,8 @@ export function CustomerEnquiryTextField({
   minLength,
   step,
   pattern,
-  className = "",
-  labelTextClassName = "text-slate-700",
+  className = '',
+  labelTextClassName = 'text-slate-700',
 }: TextFieldProps) {
   return (
     <label className={`block min-w-0 ${className} text-sm font-semibold tracking-normal leading-5`}>
@@ -57,7 +57,7 @@ export function CustomerEnquiryTextField({
         name={name}
         type={type}
         required={required}
-        placeholder={placeholder ?? (type === "date" ? undefined : label)}
+        placeholder={placeholder ?? (type === 'date' ? undefined : label)}
         min={min}
         max={max}
         maxLength={maxLength}
@@ -67,16 +67,16 @@ export function CustomerEnquiryTextField({
         className="min-h-10 w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
       />
     </label>
-  );
+  )
 }
 
 type SelectFieldProps = {
-  label: string;
-  name: string;
-  options: string[];
-  required?: boolean;
-  placeholder: string;
-};
+  label: string
+  name: string
+  options: string[]
+  required?: boolean
+  placeholder: string
+}
 
 export function CustomerEnquirySelectField({
   label,
@@ -107,38 +107,32 @@ export function CustomerEnquirySelectField({
         ))}
       </select>
     </label>
-  );
+  )
 }
 
 type EditableTableProps = {
-  rowHeader: string;
-  headers: string[];
+  rowHeader: string
+  headers: string[]
   rows: {
-    label: string;
-    unit?: string;
+    label: string
+    unit?: string
     fields: {
-      label: string;
-      name: string;
-      type?: "text" | "number";
-      min?: number;
-      step?: number | "any";
-    }[];
-  }[];
-};
+      label: string
+      name: string
+      type?: 'text' | 'number'
+      min?: number
+      step?: number | 'any'
+    }[]
+  }[]
+}
 
-export function CustomerEnquiryEditableTable({
-  rowHeader,
-  headers,
-  rows,
-}: EditableTableProps) {
+export function CustomerEnquiryEditableTable({ rowHeader, headers, rows }: EditableTableProps) {
   return (
     <div className="overflow-x-auto rounded-xl border border-slate-200">
       <table className="w-full min-w-[640px] border-collapse text-left text-sm text-slate-800 [&_th]:border-b [&_th]:border-slate-200 [&_td]:border-b [&_td]:border-slate-200 [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
         <thead className="bg-amber-700 uppercase text-white text-sm font-semibold tracking-wide leading-5">
           <tr>
-            <th className="border-b border-r border-slate-200 px-3 py-2.5">
-              {rowHeader}
-            </th>
+            <th className="border-b border-r border-slate-200 px-3 py-2.5">{rowHeader}</th>
             {headers.map((header) => (
               <th
                 key={header}
@@ -151,7 +145,10 @@ export function CustomerEnquiryEditableTable({
         </thead>
         <tbody className="divide-y divide-emerald-100">
           {rows.map((row) => (
-            <tr key={row.label} className="odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70">
+            <tr
+              key={row.label}
+              className="odd:bg-white even:bg-emerald-50/70 transition-colors hover:bg-emerald-100/70"
+            >
               <th
                 scope="row"
                 className="min-w-52 border-b border-r border-slate-200 px-3 py-2 text-left font-semibold text-slate-700 tracking-normal"
@@ -165,7 +162,7 @@ export function CustomerEnquiryEditableTable({
                 >
                   <input
                     name={field.name}
-                    type={field.type ?? "text"}
+                    type={field.type ?? 'text'}
                     min={field.min}
                     step={field.step}
                     placeholder={field.label}
@@ -175,24 +172,22 @@ export function CustomerEnquiryEditableTable({
                 </td>
               ))}
               {row.unit !== undefined && (
-                <td className="border-b border-slate-200 px-3 py-2.5 text-slate-600">
-                  {row.unit}
-                </td>
+                <td className="border-b border-slate-200 px-3 py-2.5 text-slate-600">{row.unit}</td>
               )}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-  );
+  )
 }
 
 type ChoiceGroupProps = {
-  legend: string;
-  name: string;
-  options: string[];
-  required?: boolean;
-};
+  legend: string
+  name: string
+  options: string[]
+  required?: boolean
+}
 
 export function CustomerEnquiryChoiceGroup({
   legend,
@@ -224,5 +219,5 @@ export function CustomerEnquiryChoiceGroup({
         ))}
       </div>
     </fieldset>
-  );
+  )
 }

@@ -1,9 +1,20 @@
-import Image from "next/image";
-import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
-import WindTurbineIllustration from "@/app/components/ui/WindTurbineIllustration";
-import { ArrowUpRight, BadgeCheck, BriefcaseBusiness, CalendarDays, Mail, MapPin, Phone, Rocket, Sun, Zap } from "lucide-react";
-import Link from "next/link";
-import type { Translations } from '@/lib/LocaleContext';
+import Image from 'next/image'
+import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import WindTurbineIllustration from '@/app/components/ui/WindTurbineIllustration'
+import {
+  ArrowUpRight,
+  BadgeCheck,
+  BriefcaseBusiness,
+  CalendarDays,
+  Mail,
+  MapPin,
+  Phone,
+  Rocket,
+  Sun,
+  Zap,
+} from 'lucide-react'
+import Link from 'next/link'
+import type { Translations } from '@/lib/LocaleContext'
 
 function RecognitionHighlight({ t }: { t: Translations }) {
   const recognitions = t.home.recognition
@@ -38,12 +49,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
             </clipPath>
           </defs>
           <g transform="translate(0 25)">
-            <circle
-              cx="320"
-              cy="150"
-              r="112"
-              fill="url(#credentials-sun-glow)"
-            />
+            <circle cx="320" cy="150" r="112" fill="url(#credentials-sun-glow)" />
             <circle cx="320" cy="150" r="49" fill="#ffd46a" />
           </g>
           <path
@@ -66,12 +72,40 @@ function RecognitionHighlight({ t }: { t: Translations }) {
               repeatCount="indefinite"
             />
           </path>
-          <path transform="translate(0 25)" d="M0 157c122-26 214-14 310 2 96 16 145-23 238-8 95 15 157 55 264 34 131-26 224-31 330-14 139 22 269-27 458-42v131H0z" fill="#453073" fillOpacity=".55" />
-          <path d="M0 191c135-24 247-33 366-10 118 24 209 39 331 21 105-16 193-26 300-14 143 17 264 9 398-15 76-13 142-18 205-17v104H0z" fill="#10205c" fillOpacity=".8" />
-          <path d="M0 215c190-17 300-33 426-7 130 27 223 42 356 22 151-23 239-25 371-11 149 16 291 13 447-16v77H0z" fill="#071642" fillOpacity=".88" />
-          <path d="M0 185c165-17 270 21 381 26 129 7 191-36 321-13 182 32 263 49 439 22 156-24 287-33 459-45" stroke="url(#credentials-horizon-glow)" strokeWidth="4" />
-          <path d="M0 150 338 190 478 260H0z" fill="#102568" stroke="#c3e4ff" strokeOpacity=".78" strokeWidth="2" />
-          <g clipPath="url(#credentials-panel-clip)" stroke="#b7ddff" strokeOpacity=".78" strokeWidth="2">
+          <path
+            transform="translate(0 25)"
+            d="M0 157c122-26 214-14 310 2 96 16 145-23 238-8 95 15 157 55 264 34 131-26 224-31 330-14 139 22 269-27 458-42v131H0z"
+            fill="#453073"
+            fillOpacity=".55"
+          />
+          <path
+            d="M0 191c135-24 247-33 366-10 118 24 209 39 331 21 105-16 193-26 300-14 143 17 264 9 398-15 76-13 142-18 205-17v104H0z"
+            fill="#10205c"
+            fillOpacity=".8"
+          />
+          <path
+            d="M0 215c190-17 300-33 426-7 130 27 223 42 356 22 151-23 239-25 371-11 149 16 291 13 447-16v77H0z"
+            fill="#071642"
+            fillOpacity=".88"
+          />
+          <path
+            d="M0 185c165-17 270 21 381 26 129 7 191-36 321-13 182 32 263 49 439 22 156-24 287-33 459-45"
+            stroke="url(#credentials-horizon-glow)"
+            strokeWidth="4"
+          />
+          <path
+            d="M0 150 338 190 478 260H0z"
+            fill="#102568"
+            stroke="#c3e4ff"
+            strokeOpacity=".78"
+            strokeWidth="2"
+          />
+          <g
+            clipPath="url(#credentials-panel-clip)"
+            stroke="#b7ddff"
+            strokeOpacity=".78"
+            strokeWidth="2"
+          >
             <path d="M68 158 96 260M136 166 191 260M203 174 287 260M270 182 382 260M0 178 373 208M0 205 408 225M0 232 443 243" />
           </g>
           <WindTurbineIllustration x={400} y={38} width={200} height={222} />
@@ -99,8 +133,7 @@ function RecognitionHighlight({ t }: { t: Translations }) {
               key={item.title}
               className="relative flex min-h-[238px] min-w-0 flex-col justify-center bg-[#101c69]/25 px-4 py-5 backdrop-blur-[2px] sm:min-h-[250px] sm:px-5 sm:py-5 lg:min-h-[264px] lg:px-4 lg:py-4 xl:min-h-0 xl:h-full xl:px-5"
               style={{
-                clipPath:
-                  'polygon(0 0, 96% 0, 100% 6%, 100% 94%, 96% 100%, 4% 100%, 0 94%)',
+                clipPath: 'polygon(0 0, 96% 0, 100% 6%, 100% 94%, 96% 100%, 4% 100%, 0 94%)',
               }}
             >
               <svg
@@ -128,7 +161,9 @@ function RecognitionHighlight({ t }: { t: Translations }) {
                 </span>
                 <span className="h-px flex-1 bg-[#fffaf1]/80" aria-hidden="true" />
               </div>
-              <p className={`before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 mt-3 w-fit max-w-full rounded-full px-3 py-1 uppercase text-[#101b54] ${index === 0 ? 'bg-[#cde4ff]' : ' bg-[#ffb52e] '} text-sm font-semibold tracking-wide leading-5`}>
+              <p
+                className={`before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 mt-3 w-fit max-w-full rounded-full px-3 py-1 uppercase text-[#101b54] ${index === 0 ? 'bg-[#cde4ff]' : ' bg-[#ffb52e] '} text-sm font-semibold tracking-wide leading-5`}
+              >
                 {item.subtitle}
               </p>
               <h3 className="mt-2 font-serif text-[#fffaf1] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
@@ -165,8 +200,14 @@ function CompanyTrustSection({ t }: { t: Translations }) {
       className="relative isolate overflow-clip bg-linear-to-br from-[#fbf9ff] via-[#f5f4ff] to-[#eaf2ff] px-4 py-12 text-slate-900 sm:px-6 sm:py-14 lg:px-10 lg:py-16"
       aria-labelledby="company-trust-title"
     >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_14%_14%,rgba(255,255,255,0.92),transparent_38%),radial-gradient(ellipse_at_88%_22%,rgba(196,181,253,0.25),transparent_36%),radial-gradient(ellipse_at_75%_100%,rgba(147,197,253,0.22),transparent_40%)]" aria-hidden="true" />
-      <div className="pointer-events-none absolute bottom-0 left-0 z-0 h-56 w-[78%] sm:h-64 lg:h-[47%] lg:w-[43%]" aria-hidden="true">
+      <div
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_14%_14%,rgba(255,255,255,0.92),transparent_38%),radial-gradient(ellipse_at_88%_22%,rgba(196,181,253,0.25),transparent_36%),radial-gradient(ellipse_at_75%_100%,rgba(147,197,253,0.22),transparent_40%)]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute bottom-0 left-0 z-0 h-56 w-[78%] sm:h-64 lg:h-[47%] lg:w-[43%]"
+        aria-hidden="true"
+      >
         <Image
           src="/images/slider/slider-1.webp"
           alt=""
@@ -182,7 +223,10 @@ function CompanyTrustSection({ t }: { t: Translations }) {
           <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full border border-violet-500 bg-white/75 px-4 py-2 uppercase text-violet-700 text-sm font-bold tracking-[0.06em] leading-5 shadow-sm">
             {content.eyebrow}
           </p>
-          <h2 id="company-trust-title" className="mt-5 max-w-xl text-slate-950 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight! leading-[1.05]">
+          <h2
+            id="company-trust-title"
+            className="mt-5 max-w-xl text-slate-950 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight! leading-[1.05]"
+          >
             {content.title}
           </h2>
           <div className="mt-3 h-2 w-36 -rotate-2 rounded-full bg-emerald-600" aria-hidden="true" />
@@ -194,7 +238,8 @@ function CompanyTrustSection({ t }: { t: Translations }) {
             prefetch={false}
             className="mt-7 inline-flex min-h-14 w-fit items-center gap-2 rounded-2xl bg-emerald-700 px-6 py-3 text-base font-bold text-white shadow-[0_12px_24px_-12px_rgba(5,150,105,0.75)] transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 tracking-normal"
           >
-            {content.contactCta}<ArrowUpRight className="h-5 w-5" aria-hidden="true" />
+            {content.contactCta}
+            <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
           </Link>
         </div>
 
@@ -211,10 +256,15 @@ function CompanyTrustSection({ t }: { t: Translations }) {
               </span>
               <span className="h-24 w-px shrink-0 bg-slate-200" aria-hidden="true" />
               <span className="min-w-0">
-                <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">{content.officeLabel}</span>
-                <span className="mt-1 block text-base leading-6 text-slate-800">{footer.address}</span>
+                <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">
+                  {content.officeLabel}
+                </span>
+                <span className="mt-1 block text-base leading-6 text-slate-800">
+                  {footer.address}
+                </span>
                 <span className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-violet-700 tracking-normal">
-                  {content.mapCta}<ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  {content.mapCta}
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </span>
               </span>
             </a>
@@ -229,8 +279,12 @@ function CompanyTrustSection({ t }: { t: Translations }) {
                 </span>
                 <span className="h-12 w-px shrink-0 bg-slate-200" aria-hidden="true" />
                 <span className="min-w-0">
-                  <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">{content.phoneLabel}</span>
-                  <span className="mt-1 block text-base sm:text-lg font-bold text-slate-900 tabular-nums"><DigitalNumber value={footer.phone} /></span>
+                  <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">
+                    {content.phoneLabel}
+                  </span>
+                  <span className="mt-1 block text-base sm:text-lg font-bold text-slate-900 tabular-nums">
+                    <DigitalNumber value={footer.phone} />
+                  </span>
                 </span>
               </a>
               <div className="flex min-h-[5.5rem] items-center gap-4 rounded-[1.35rem] border border-white/80 bg-white/75 p-4 shadow-[0_16px_34px_-24px_rgba(30,41,59,0.4)] backdrop-blur-md sm:px-5">
@@ -239,8 +293,12 @@ function CompanyTrustSection({ t }: { t: Translations }) {
                 </span>
                 <span className="h-12 w-px shrink-0 bg-slate-200" aria-hidden="true" />
                 <span className="min-w-0">
-                  <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">{content.emailLabel}</span>
-                  <span className="mt-1 block break-all text-base font-bold text-slate-900">{footer.email}</span>
+                  <span className="block uppercase text-slate-600 text-sm font-bold tracking-wide leading-5">
+                    {content.emailLabel}
+                  </span>
+                  <span className="mt-1 block break-all text-base font-bold text-slate-900">
+                    {footer.email}
+                  </span>
                 </span>
               </div>
             </div>
@@ -253,10 +311,14 @@ function CompanyTrustSection({ t }: { t: Translations }) {
             <div className="mt-5 grid grid-cols-2 gap-3 min-[1100px]:grid-cols-4">
               {content.serviceFacts.map((fact, index) => {
                 const Icon = serviceFactIcons[index] ?? BadgeCheck
-                const style = serviceFactStyles[index] ?? 'border-slate-200 bg-slate-50 text-slate-700'
+                const style =
+                  serviceFactStyles[index] ?? 'border-slate-200 bg-slate-50 text-slate-700'
 
                 return (
-                  <div key={fact.label} className={`flex min-w-0 items-center gap-3 rounded-2xl border p-3 sm:p-3.5 ${style}`}>
+                  <div
+                    key={fact.label}
+                    className={`flex min-w-0 items-center gap-3 rounded-2xl border p-3 sm:p-3.5 ${style}`}
+                  >
                     <Icon className="h-6 w-6 shrink-0" aria-hidden="true" />
                     <span className="min-w-0">
                       <span className="block uppercase text-[0.65rem] font-bold tracking-wide leading-4">
@@ -278,7 +340,6 @@ function CompanyTrustSection({ t }: { t: Translations }) {
 }
 
 export function HomeTrustAndRecognitionSections({ t }: { t: Translations }) {
-
   return (
     <>
       <RecognitionHighlight t={t} />

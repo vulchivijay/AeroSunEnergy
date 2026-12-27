@@ -15,7 +15,9 @@ type MotionAnimationProps = {
   layout?: unknown
 }
 
-type MotionLikeProps = React.PropsWithChildren<React.HTMLAttributes<HTMLElement> & MotionAnimationProps>
+type MotionLikeProps = React.PropsWithChildren<
+  React.HTMLAttributes<HTMLElement> & MotionAnimationProps
+>
 
 const componentCache = new Map<string, React.ComponentType<MotionLikeProps>>()
 

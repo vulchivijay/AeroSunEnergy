@@ -67,7 +67,9 @@ export function CustomSolarProposalGenerator({
       })
       trackGoogleAdsQuoteConversion()
       setCustomerDetails(details)
-      toast.success(`${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
+      toast.success(
+        `${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
+      )
       form.reset()
     } catch (error) {
       if (isDuplicateSubmissionError(error)) {

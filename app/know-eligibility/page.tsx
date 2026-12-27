@@ -1,6 +1,6 @@
-import { getRequestTranslations } from '@/lib/serverLocale';
-import { KnowEligibilityHeroSections } from '@/app/components/pages/know-eligibility/KnowEligibilityHeroSections';
-import { KnowEligibilityRequirementsSections } from '@/app/components/pages/know-eligibility/KnowEligibilityRequirementsSections';
+import { getRequestTranslations } from '@/lib/serverLocale'
+import { KnowEligibilityHeroSections } from '@/app/components/pages/know-eligibility/KnowEligibilityHeroSections'
+import { KnowEligibilityRequirementsSections } from '@/app/components/pages/know-eligibility/KnowEligibilityRequirementsSections'
 
 export default async function KnowEligibilityPage() {
   const t = await getRequestTranslations()

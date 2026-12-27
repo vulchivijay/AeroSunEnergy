@@ -5,10 +5,7 @@ import { getRequestProductsCatalog, getRequestTranslations } from '@/lib/serverL
 import ProductCatalog from './ProductCatalog'
 
 export default async function ProductsPage() {
-  const [t, consumer] = await Promise.all([
-    getRequestTranslations(),
-    getRequestProductsCatalog(),
-  ])
+  const [t, consumer] = await Promise.all([getRequestTranslations(), getRequestProductsCatalog()])
   const catalogue = t.productCataloguePage
 
   return (
@@ -35,7 +32,7 @@ export default async function ProductsPage() {
             </span>
           </div>
 
-          <div className="max-w-4xl py-16 lg:py-20">            
+          <div className="max-w-4xl py-16 lg:py-20">
             <h1 className="mt-5 text-3xl font-bold leading-tight tracking-tight! text-white sm:text-4xl lg:text-5xl">
               {catalogue.hero.title}
               <span className="block text-cyan-200">{catalogue.hero.titleAccent}</span>
@@ -72,7 +69,6 @@ export default async function ProductsPage() {
             comingSoon: consumer.comingSoon,
           }}
         />
-
       </section>
     </main>
   )

@@ -18,14 +18,20 @@ function TimelineTable({
       <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
         <thead className="bg-slate-100 text-slate-900">
           <tr>
-            <th scope="col" className="px-4 py-3 font-semibold">{headings.activity}</th>
-            <th scope="col" className="px-4 py-3 font-semibold">{headings.timeline}</th>
+            <th scope="col" className="px-4 py-3 font-semibold">
+              {headings.activity}
+            </th>
+            <th scope="col" className="px-4 py-3 font-semibold">
+              {headings.timeline}
+            </th>
           </tr>
         </thead>
         <tbody className="divide-y divide-slate-200 bg-white">
           {rows.map((row) => (
             <tr key={row.activity}>
-              <th scope="row" className="px-4 py-3 font-medium text-slate-800">{row.activity}</th>
+              <th scope="row" className="px-4 py-3 font-medium text-slate-800">
+                {row.activity}
+              </th>
               <td className="px-4 py-3 leading-6 text-slate-600">{row.timeline}</td>
             </tr>
           ))}
@@ -43,7 +49,10 @@ export default async function PmSuryaGharPage() {
     <main className="min-h-screen bg-[#f7f7f2] text-slate-900">
       <header className="bg-[#102a43] text-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <Link href="/subsidy" className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-100 hover:text-white">
+          <Link
+            href="/subsidy"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-100 hover:text-white"
+          >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             {page.backLink}
           </Link>
@@ -67,20 +76,26 @@ export default async function PmSuryaGharPage() {
 
       <div className="mx-auto max-w-7xl space-y-10 px-4 py-10 sm:px-6 sm:py-14 lg:px-10">
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{page.customerTitle}</h2>
+          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+            {page.customerTitle}
+          </h2>
           <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-600">{page.customerIntro}</p>
           <TimelineTable headings={page.tableHeadings} rows={page.customerRows} />
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <h2 className="border-l-4 border-emerald-700 pl-4 text-2xl font-semibold tracking-tight text-emerald-900 sm:text-3xl">{page.reportedTitle}</h2>
+          <h2 className="border-l-4 border-emerald-700 pl-4 text-2xl font-semibold tracking-tight text-emerald-900 sm:text-3xl">
+            {page.reportedTitle}
+          </h2>
           <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-600">{page.reportedIntro}</p>
           <TimelineTable headings={page.tableHeadings} rows={page.reportedRows} />
           <p className="mt-4 text-sm font-medium leading-6 text-slate-700">{page.reportedNotice}</p>
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
-          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{page.complaintsTitle}</h2>
+          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+            {page.complaintsTitle}
+          </h2>
           <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-600">{page.complaintsIntro}</p>
           <TimelineTable headings={page.tableHeadings} rows={page.complaintsRows} />
           <p className="mt-4 text-sm leading-6 text-slate-600">{page.complaintsNotice}</p>
@@ -103,13 +118,21 @@ export default async function PmSuryaGharPage() {
 
         <section className="grid gap-5 lg:grid-cols-2">
           <article className="rounded-2xl border border-indigo-200 bg-indigo-50 p-5 sm:p-8">
-            <p className="text-sm font-bold uppercase tracking-wide text-indigo-800">{page.deadlineBadge}</p>
-            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-950">{page.deadlineTitle}</h2>
+            <p className="text-sm font-bold uppercase tracking-wide text-indigo-800">
+              {page.deadlineBadge}
+            </p>
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-950">
+              {page.deadlineTitle}
+            </h2>
             <p className="mt-3 text-sm leading-6 text-slate-700">{page.deadlineText}</p>
           </article>
           <article className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:p-8">
-            <p className="text-sm font-bold uppercase tracking-wide text-emerald-800">{page.internalBadge}</p>
-            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-950">{page.internalTitle}</h2>
+            <p className="text-sm font-bold uppercase tracking-wide text-emerald-800">
+              {page.internalBadge}
+            </p>
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-950">
+              {page.internalTitle}
+            </h2>
             <p className="mt-3 text-sm leading-6 text-slate-700">{page.internalIntro}</p>
           </article>
         </section>

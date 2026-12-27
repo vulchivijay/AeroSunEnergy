@@ -1,4 +1,4 @@
-import type { Translations } from '@/lib/LocaleContext';
+import type { Translations } from '@/lib/LocaleContext'
 
 export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
   const page = t.knowEligibilityPage
@@ -30,16 +30,22 @@ export function KnowEligibilityHeroSections({ t }: { t: Translations }) {
             </p>
           </div>
           <div className="flex w-fit items-center gap-4 rounded-xl border border-teal-100/25 bg-linear-to-br from-[#0a5360]/75 via-[#18385e]/80 to-[#573072]/75 px-5 py-4 shadow-[0_12px_30px_rgba(3,14,30,0.22)] backdrop-blur">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300/15 text-xl text-amber-200">₹</span>
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300/15 text-xl text-amber-200">
+              ₹
+            </span>
             <span className="text-xs leading-5 text-slate-300">
               {labels.subsidySnapshot}
-              <strong className="block text-base font-bold text-white tracking-normal">{labels.subsidyAmount}</strong>
+              <strong className="block text-base font-bold text-white tracking-normal">
+                {labels.subsidyAmount}
+              </strong>
             </span>
           </div>
         </div>
         <div className="relative z-10 border-t border-slate-700">
           <div className="mx-auto flex max-w-7xl flex-wrap gap-x-8 gap-y-3 px-5 py-4 text-sm uppercase text-emerald-100/60 sm:px-8 lg:px-10 text-sm font-semibold tracking-wide leading-5">
-            {labels.quickLinks.map((item) => <span key={item}>{item}</span>)}
+            {labels.quickLinks.map((item) => (
+              <span key={item}>{item}</span>
+            ))}
           </div>
         </div>
       </header>

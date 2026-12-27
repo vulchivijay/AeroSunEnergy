@@ -1,5 +1,5 @@
-import type { CustomerEnquiryCopy } from "../dashboardCopy";
-import { CustomerEnquirySectionTitle, CustomerEnquiryTextField } from "./CustomerEnquiryFormFields";
+import type { CustomerEnquiryCopy } from '../dashboardCopy'
+import { CustomerEnquirySectionTitle, CustomerEnquiryTextField } from './CustomerEnquiryFormFields'
 
 export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryCopy }) {
   return (
@@ -36,10 +36,10 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
               </tr>
             ))}
             {[
-              [page.subtotal, "price_subtotal"],
-              [page.gst, "price_gst"],
-              [page.otherApplicableCharges, "price_other_charges"],
-              [page.totalProjectCost, "price_total"],
+              [page.subtotal, 'price_subtotal'],
+              [page.gst, 'price_gst'],
+              [page.otherApplicableCharges, 'price_other_charges'],
+              [page.totalProjectCost, 'price_total'],
             ].map(([label, name]) => (
               <tr
                 key={name}
@@ -54,7 +54,7 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
                     type="number"
                     min={0}
                     step="0.01"
-                    required={name === "price_total"}
+                    required={name === 'price_total'}
                     placeholder="0.00"
                     aria-label={`${label} ${page.amountInRupees}`}
                     className="min-h-9 w-full rounded-lg border border-slate-200 px-2"
@@ -82,5 +82,5 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
         {page.gstNote}
       </p>
     </section>
-  );
+  )
 }

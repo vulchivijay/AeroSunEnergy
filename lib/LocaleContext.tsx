@@ -1,6 +1,15 @@
 'use client'
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore, ReactNode } from 'react'
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  useSyncExternalStore,
+  ReactNode,
+} from 'react'
 import { useRouter } from 'next/navigation'
 import en from '@/public/locales/en/index.json'
 import { mergeLocaleData } from '@/lib/localeData'
@@ -40,17 +49,29 @@ const localeLoaders: Record<Exclude<Locale, 'en'>, () => Promise<unknown>> = {
 }
 
 const conceptLocaleLoaders: Record<Locale, () => Promise<LocaleConceptFile>> = {
-  en: () => import('@/public/locales/en/basic-electrical-concepts.json').then((module) => module.default),
-  hi: () => import('@/public/locales/hi/basic-electrical-concepts.json').then((module) => module.default),
-  te: () => import('@/public/locales/te/basic-electrical-concepts.json').then((module) => module.default),
-  ta: () => import('@/public/locales/ta/basic-electrical-concepts.json').then((module) => module.default),
-  kn: () => import('@/public/locales/kn/basic-electrical-concepts.json').then((module) => module.default),
-  ml: () => import('@/public/locales/ml/basic-electrical-concepts.json').then((module) => module.default),
+  en: () =>
+    import('@/public/locales/en/basic-electrical-concepts.json').then((module) => module.default),
+  hi: () =>
+    import('@/public/locales/hi/basic-electrical-concepts.json').then((module) => module.default),
+  te: () =>
+    import('@/public/locales/te/basic-electrical-concepts.json').then((module) => module.default),
+  ta: () =>
+    import('@/public/locales/ta/basic-electrical-concepts.json').then((module) => module.default),
+  kn: () =>
+    import('@/public/locales/kn/basic-electrical-concepts.json').then((module) => module.default),
+  ml: () =>
+    import('@/public/locales/ml/basic-electrical-concepts.json').then((module) => module.default),
 }
 
 export function isLocale(value: string): value is Locale {
-  return value === 'en' || value === 'hi' || value === 'te' ||
-    value === 'ta' || value === 'kn' || value === 'ml'
+  return (
+    value === 'en' ||
+    value === 'hi' ||
+    value === 'te' ||
+    value === 'ta' ||
+    value === 'kn' ||
+    value === 'ml'
+  )
 }
 
 function getLocalStorageLocale(): Locale | undefined {
@@ -95,8 +116,7 @@ export type BrowserLocation = {
 
 function saveLocaleCookie(locale: Locale) {
   const secure = window.location.protocol === 'https:' ? '; Secure' : ''
-  document.cookie =
-    `${LOCALE_STORAGE_KEY}=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`
+  document.cookie = `${LOCALE_STORAGE_KEY}=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`
 }
 
 function subscribeToLocale(callback: () => void) {
@@ -152,9 +172,7 @@ export type Translations = typeof en & {
 
 export async function getBasicElectricalConceptData(locale: Locale): Promise<ConceptCollection> {
   const localeFile = await conceptLocaleLoaders[locale]()
-  let collection =
-    localeFile.basic_electrical_concepts ??
-    localeFile.electrical_concepts
+  let collection = localeFile.basic_electrical_concepts ?? localeFile.electrical_concepts
 
   if (!collection && locale !== 'en') {
     const fallbackFile = await conceptLocaleLoaders.en()
@@ -162,7 +180,9 @@ export async function getBasicElectricalConceptData(locale: Locale): Promise<Con
   }
 
   if (!collection) {
-    throw new Error(`Missing basic electrical concepts data for locale "${locale}" and English fallback`)
+    throw new Error(
+      `Missing basic electrical concepts data for locale "${locale}" and English fallback`,
+    )
   }
 
   return collection
@@ -190,11 +210,7 @@ const LocaleContext = createContext<LocaleContextValue>({
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const router = useRouter()
-  const locale = useSyncExternalStore<Locale>(
-    subscribeToLocale,
-    getStoredLocale,
-    () => 'en',
-  )
+  const locale = useSyncExternalStore<Locale>(subscribeToLocale, getStoredLocale, () => 'en')
   const [localizedTranslations, setLocalizedTranslations] = useState<{
     locale: Locale
     translations: Translations
@@ -257,16 +273,19 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     }
   }, [locale])
 
-  const setLocale = useCallback((l: Locale) => {
-    try {
-      window.localStorage.setItem(LOCALE_STORAGE_KEY, l)
-    } catch {
-      console.error(`Unable to save locale preference "${l}".`)
-    }
-    saveLocaleCookie(l)
-    window.dispatchEvent(new Event(LOCALE_CHANGE_EVENT))
-    router.refresh()
-  }, [router])
+  const setLocale = useCallback(
+    (l: Locale) => {
+      try {
+        window.localStorage.setItem(LOCALE_STORAGE_KEY, l)
+      } catch {
+        console.error(`Unable to save locale preference "${l}".`)
+      }
+      saveLocaleCookie(l)
+      window.dispatchEvent(new Event(LOCALE_CHANGE_EVENT))
+      router.refresh()
+    },
+    [router],
+  )
 
   const requestLocation = useCallback(() => {
     setLocationError(null)
@@ -294,11 +313,12 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     )
   }, [])
 
-  const translations = locale === 'en'
-    ? en
-    : localizedTranslations?.locale === locale
-      ? localizedTranslations.translations
-      : en
+  const translations =
+    locale === 'en'
+      ? en
+      : localizedTranslations?.locale === locale
+        ? localizedTranslations.translations
+        : en
 
   const contextValue = useMemo(
     () => ({
@@ -313,11 +333,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     [locale, setLocale, browserLanguage, location, locationError, requestLocation, translations],
   )
 
-  return (
-    <LocaleContext.Provider value={contextValue}>
-      {children}
-    </LocaleContext.Provider>
-  )
+  return <LocaleContext.Provider value={contextValue}>{children}</LocaleContext.Provider>
 }
 
 export function useLocale() {

@@ -45,7 +45,9 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await expect(notices.nth(0)).toContainText(
     'Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of 1 Crore applications for the financial year 2026–2027. As per the current information, this application limit has already been reached.',
   )
-  await expect(notices.nth(0).locator('strong')).toHaveText('1 Crore applications for the financial year 2026–2027')
+  await expect(notices.nth(0).locator('strong')).toHaveText(
+    '1 Crore applications for the financial year 2026–2027',
+  )
   await expect(notices.nth(1)).toContainText(
     'Furthermore, applications for which solar installations are not completed within 45 days may be cancelled, and the allocated opportunity may be reassigned to other eligible applicants, subject to the applicable scheme guidelines.',
   )
@@ -56,10 +58,7 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
   await collapseButton.click()
   const expandButton = noticeRegion.getByRole('button', { name: 'Expand notice' })
-  await expect(expandButton).toHaveAttribute(
-    'aria-expanded',
-    'false',
-  )
+  await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
   await expect(notices.nth(0).locator('p')).not.toBeVisible()
   await expect(notices.nth(1).locator('p')).not.toBeVisible()
   await expandButton.click()
@@ -68,7 +67,10 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await dialog.getByRole('button', { name: 'Hide notification' }).click()
 })
 
-test('submits homepage eligibility details and opens WhatsApp with a prefilled message', async ({ page, context }) => {
+test('submits homepage eligibility details and opens WhatsApp with a prefilled message', async ({
+  page,
+  context,
+}) => {
   await openHome(page)
   await page.route('**/api/contact-submissions', (route) =>
     route.fulfill({
@@ -86,8 +88,8 @@ test('submits homepage eligibility details and opens WhatsApp with a prefilled m
   await page.getByLabel('City').fill('Tirupati')
   await page.getByLabel('PIN code').fill('517501')
 
-  const submissionPromise = page.waitForRequest((request) =>
-    request.url().endsWith('/api/contact-submissions') && request.method() === 'POST',
+  const submissionPromise = page.waitForRequest(
+    (request) => request.url().endsWith('/api/contact-submissions') && request.method() === 'POST',
   )
   const popupPromise = page.waitForEvent('popup')
   await page.getByRole('button', { name: 'Request eligibility check' }).click()
@@ -116,7 +118,9 @@ test('opens and closes the updates dialog from the desktop and mobile navbar', a
   await updatesButton.click()
   const dialog = page.getByRole('dialog', { name: 'Updates' })
   await expect(dialog).toBeVisible()
-  await expect(dialog.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })).toBeVisible()
+  await expect(
+    dialog.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' }),
+  ).toBeVisible()
   await dialog.getByRole('button', { name: 'Hide notification' }).click()
   await expect(dialog).not.toBeVisible()
   await expect(updatesButton).toHaveAttribute('aria-expanded', 'false')
@@ -136,13 +140,16 @@ test('hero carousel advances and returns with its accessible controls', async ({
   await carousel.hover()
   await expect(carousel).toHaveAttribute('aria-live', 'polite')
   const track = carousel.locator(':scope > div').first()
-  const waitForCenteredTrack = () => expect.poll(() =>
-    track.evaluate((element) => {
-      const containerWidth = element.parentElement?.clientWidth ?? 0
-      const translation = new DOMMatrixReadOnly(getComputedStyle(element).transform).m41
-      return Math.abs(translation + containerWidth) < 1
-    }),
-  ).toBe(true)
+  const waitForCenteredTrack = () =>
+    expect
+      .poll(() =>
+        track.evaluate((element) => {
+          const containerWidth = element.parentElement?.clientWidth ?? 0
+          const translation = new DOMMatrixReadOnly(getComputedStyle(element).transform).m41
+          return Math.abs(translation + containerWidth) < 1
+        }),
+      )
+      .toBe(true)
   await waitForCenteredTrack()
 
   const activeSlide = carousel.locator('[role="group"][aria-hidden="false"]')
@@ -154,7 +161,7 @@ test('hero carousel advances and returns with its accessible controls', async ({
   expect(totalSlides).toBeGreaterThan(1)
 
   await carousel.getByRole('button', { name: 'Next slide' }).click()
-  const nextPosition = initialPosition % totalSlides + 1
+  const nextPosition = (initialPosition % totalSlides) + 1
   await expect(activeSlide).toHaveAttribute('aria-label', `${nextPosition} of ${totalSlides}`)
   await waitForCenteredTrack()
   await carousel.getByRole('button', { name: 'Previous slide' }).click()

@@ -1,17 +1,17 @@
-import { getAccentOrDefault } from "@/lib/utils/utils";
-import { EnergyDevelopmentNotice } from "@/app/components/ui/EnergyDevelopmentNotice";
+import { getAccentOrDefault } from '@/lib/utils/utils'
+import { EnergyDevelopmentNotice } from '@/app/components/ui/EnergyDevelopmentNotice'
 import {
   HybridContentBlock,
   HybridFeatureCard,
   HybridInfoPanel,
   HybridSectionEyebrow,
   HybridTable,
-} from "@/app/components/ui";
-import { hybridSolutionImages } from "@/app/components/ui/EnergyContentImages";
-import type { Translations } from "@/lib/LocaleContext";
+} from '@/app/components/ui'
+import { hybridSolutionImages } from '@/app/components/ui/EnergyContentImages'
+import type { Translations } from '@/lib/LocaleContext'
 
 export function HomeHybridEnergySection({ t }: { t: Translations }) {
-  const hybrid = t.home.hybrid;
+  const hybrid = t.home.hybrid
 
   return (
     <section className="bg-linear-to-br from-[#f1f2f6] to-white px-4 py-12 sm:px-6 lg:px-10 sm:py-14 lg:py-16">
@@ -34,8 +34,8 @@ export function HomeHybridEnergySection({ t }: { t: Translations }) {
                 points={[]}
                 accent={getAccentOrDefault(
                   card.accent,
-                  ["sky", "violet", "amber"] as const,
-                  "emerald",
+                  ['sky', 'violet', 'amber'] as const,
+                  'emerald',
                 )}
                 imageSrc={hybridSolutionImages[index]}
               />
@@ -56,11 +56,7 @@ export function HomeHybridEnergySection({ t }: { t: Translations }) {
                 key={panel.title}
                 title={panel.title}
                 index={index}
-                accent={getAccentOrDefault(
-                  panel.accent,
-                  ["sky", "violet"] as const,
-                  "emerald",
-                )}
+                accent={getAccentOrDefault(panel.accent, ['sky', 'violet'] as const, 'emerald')}
                 content={panel.content}
               />
             ))}
@@ -71,5 +67,5 @@ export function HomeHybridEnergySection({ t }: { t: Translations }) {
         </div>
       </div>
     </section>
-  );
+  )
 }

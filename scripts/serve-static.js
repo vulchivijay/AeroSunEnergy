@@ -32,7 +32,12 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) {
 
 function isWithinOutputDirectory(filePath) {
   const relativePath = path.relative(outputDirectory, filePath)
-  return relativePath === '' || (!relativePath.startsWith(`..${path.sep}`) && relativePath !== '..' && !path.isAbsolute(relativePath))
+  return (
+    relativePath === '' ||
+    (!relativePath.startsWith(`..${path.sep}`) &&
+      relativePath !== '..' &&
+      !path.isAbsolute(relativePath))
+  )
 }
 
 async function findFile(candidates) {
@@ -96,7 +101,8 @@ async function handleRequest(request, response) {
 
   response.writeHead(200, {
     'Content-Length': file.fileStat.size,
-    'Content-Type': contentTypes[path.extname(file.filePath).toLowerCase()] || 'application/octet-stream',
+    'Content-Type':
+      contentTypes[path.extname(file.filePath).toLowerCase()] || 'application/octet-stream',
     'X-Content-Type-Options': 'nosniff',
   })
 

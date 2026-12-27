@@ -83,10 +83,14 @@ export default function ProductRecommendations({
 
   useEffect(() => {
     const knownProductIds = new Set(items.map((item) => item.id))
-    const previousIds = [...new Set(recentlyViewedIds.filter(
-      (id): id is string =>
-        typeof id === 'string' && id !== currentProductId && knownProductIds.has(id),
-    ))]
+    const previousIds = [
+      ...new Set(
+        recentlyViewedIds.filter(
+          (id): id is string =>
+            typeof id === 'string' && id !== currentProductId && knownProductIds.has(id),
+        ),
+      ),
+    ]
 
     try {
       window.localStorage.setItem(
@@ -140,7 +144,10 @@ export default function ProductRecommendations({
 
       {recentlyViewedProducts.length > 0 && (
         <section aria-labelledby="recently-viewed-products-heading">
-          <h2 id="recently-viewed-products-heading" className="mb-5 text-2xl font-bold text-slate-950">
+          <h2
+            id="recently-viewed-products-heading"
+            className="mb-5 text-2xl font-bold text-slate-950"
+          >
             {labels.recentlyViewedProducts}
           </h2>
           {renderProducts(recentlyViewedProducts)}

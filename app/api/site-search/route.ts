@@ -100,18 +100,14 @@ async function postSiteSearch(request: Request): Promise<Response> {
     return jsonResponse({ error: 'invalid_request_body' }, 400)
   }
 
-  const query = isRecord(body) && typeof body.query === 'string'
-    ? body.query.trim()
-    : ''
+  const query = isRecord(body) && typeof body.query === 'string' ? body.query.trim() : ''
   if (query.length === 0 || query.length > MAX_QUERY_LENGTH) {
     return jsonResponse({ error: 'invalid_query' }, 400)
   }
   if (isRateLimited(request)) {
-    return jsonResponse(
-      { error: 'rate_limited' },
-      429,
-      { 'Retry-After': String(RATE_LIMIT_WINDOW_MS / 1000) },
-    )
+    return jsonResponse({ error: 'rate_limited' }, 429, {
+      'Retry-After': String(RATE_LIMIT_WINDOW_MS / 1000),
+    })
   }
 
   const apiKey = process.env._GOOGLE_CUSTOM_SEARCH_API_KEY?.trim()

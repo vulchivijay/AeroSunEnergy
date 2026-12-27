@@ -31,7 +31,8 @@ export async function hashPassword(password: string): Promise<string> {
 }
 
 export async function verifyPassword(password: string, encodedHash: string): Promise<boolean> {
-  const [algorithm, cost, blockSize, parallelization, encodedSalt, encodedKey] = encodedHash.split('$')
+  const [algorithm, cost, blockSize, parallelization, encodedSalt, encodedKey] =
+    encodedHash.split('$')
   if (
     algorithm !== 'scrypt' ||
     cost !== String(COST) ||

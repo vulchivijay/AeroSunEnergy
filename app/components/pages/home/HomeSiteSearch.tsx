@@ -24,10 +24,7 @@ export function HomeSiteSearch() {
         )}
         {isOpen ? 'Close search' : 'Search site'}
       </button>
-      <HomeSiteSearchModal
-        open={isOpen}
-        onClose={() => setIsOpen(false)}
-      />
+      <HomeSiteSearchModal open={isOpen} onClose={() => setIsOpen(false)} />
     </>
   )
 }

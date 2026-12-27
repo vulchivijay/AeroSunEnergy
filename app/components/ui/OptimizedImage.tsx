@@ -1,4 +1,4 @@
-"use client"
+'use client'
 
 import Image, { ImageProps } from 'next/image'
 import { useEffect, useRef, useState } from 'react'
@@ -39,7 +39,7 @@ export default function OptimizedImage({
   useEffect(() => {
     if (imageRef.current?.complete) {
       setSettledSrc(src)
-      setSpinnerSrc((current) => current === src ? null : current)
+      setSpinnerSrc((current) => (current === src ? null : current))
     }
   }, [src])
 
@@ -48,7 +48,9 @@ export default function OptimizedImage({
 
   const computedBlurDataURL =
     blurDataURL ??
-    (src.startsWith('/images/') ? generateImagePlaceholder(18, 10, '#eaf7ee', '#f4fbf6') : undefined)
+    (src.startsWith('/images/')
+      ? generateImagePlaceholder(18, 10, '#eaf7ee', '#f4fbf6')
+      : undefined)
 
   return (
     <div
@@ -65,7 +67,11 @@ export default function OptimizedImage({
         />
       )}
       {showSpinner && (
-        <div className="absolute inset-0 flex items-center justify-center" role="status" aria-label={t.ui.loadingImage}>
+        <div
+          className="absolute inset-0 flex items-center justify-center"
+          role="status"
+          aria-label={t.ui.loadingImage}
+        >
           <span
             className="h-9 w-9 animate-spin rounded-full border-4 border-slate-400/40 border-t-slate-700 motion-reduce:animate-none"
             aria-hidden="true"
@@ -85,12 +91,12 @@ export default function OptimizedImage({
         sizes={rest.sizes}
         onLoad={(event) => {
           setSettledSrc(src)
-          setSpinnerSrc((current) => current === src ? null : current)
+          setSpinnerSrc((current) => (current === src ? null : current))
           onLoad?.(event)
         }}
         onError={(event) => {
           setSettledSrc(src)
-          setSpinnerSrc((current) => current === src ? null : current)
+          setSpinnerSrc((current) => (current === src ? null : current))
           onError?.(event)
         }}
         {...rest}

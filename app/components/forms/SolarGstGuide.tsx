@@ -35,27 +35,43 @@ export function SolarGstGuide({
 
         <div className="mt-6 grid gap-4 lg:grid-cols-3">
           <article className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-            <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{guide.componentsTitle}</h3>
+            <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+              {guide.componentsTitle}
+            </h3>
             <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-600">
-              {guide.components.map((point) => <li key={point}>{point}</li>)}
+              {guide.components.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
             </ul>
           </article>
           <article className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-            <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{guide.billingTitle}</h3>
-            <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{guide.billing}</p>
+            <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+              {guide.billingTitle}
+            </h3>
+            <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+              {guide.billing}
+            </p>
           </article>
           <article className="rounded-xl border border-slate-200 bg-slate-50 p-5">
-            <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{guide.itcTitle}</h3>
-            <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{guide.itc}</p>
+            <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+              {guide.itcTitle}
+            </h3>
+            <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+              {guide.itc}
+            </p>
           </article>
         </div>
 
         <p className="mt-5 rounded-xl bg-emerald-50 p-4 text-emerald-950 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {guide.quoteTip}
         </p>
-        <p className="mt-4 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">{guide.disclaimer}</p>
+        <p className="mt-4 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
+          {guide.disclaimer}
+        </p>
         <div className="mt-5 border-t border-slate-200 pt-4">
-          <h3 className="text-slate-800 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{guide.sourcesTitle}</h3>
+          <h3 className="text-slate-800 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+            {guide.sourcesTitle}
+          </h3>
           <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {guide.sources.map((source) => (
               <li key={source.url}>

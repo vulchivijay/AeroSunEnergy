@@ -1,13 +1,29 @@
-import Image from "next/image";
-import { ArrowUpRight, BadgeCheck, BadgeIndianRupee, ClipboardCheck, FileText, HardHat, House, Leaf, MessageCircle, PanelsTopLeft, Sun, Zap } from "lucide-react";
-import Link from "next/link";
-import { Info } from "lucide-react";
-import type { Translations } from '@/lib/LocaleContext';
+import Image from 'next/image'
+import {
+  ArrowUpRight,
+  BadgeCheck,
+  BadgeIndianRupee,
+  ClipboardCheck,
+  FileText,
+  HardHat,
+  House,
+  Leaf,
+  MessageCircle,
+  PanelsTopLeft,
+  Sun,
+  Zap,
+} from 'lucide-react'
+import Link from 'next/link'
+import { Info } from 'lucide-react'
+import type { Translations } from '@/lib/LocaleContext'
 
 function SolarReviewIllustration({ index }: { index: number }) {
   if (index === 0) {
     return (
-      <div className="relative flex h-40 items-center justify-center overflow-hidden" aria-hidden="true">
+      <div
+        className="relative flex h-40 items-center justify-center overflow-hidden"
+        aria-hidden="true"
+      >
         <span className="absolute h-28 w-52 rounded-full bg-sky-100/80" />
         <Sun className="absolute right-[18%] top-1 h-14 w-14 text-amber-500" strokeWidth={1.7} />
         <div className="relative z-10 w-32 -rotate-6 rounded-xl border-2 border-[#173c7a] bg-white p-3 shadow-md">
@@ -32,14 +48,20 @@ function SolarReviewIllustration({ index }: { index: number }) {
 
   if (index === 1) {
     return (
-      <div className="relative flex h-40 items-center justify-center overflow-hidden" aria-hidden="true">
+      <div
+        className="relative flex h-40 items-center justify-center overflow-hidden"
+        aria-hidden="true"
+      >
         <span className="absolute bottom-0 h-28 w-56 rounded-full bg-sky-100/80" />
         <Sun className="absolute right-[17%] top-1 h-12 w-12 text-amber-500" strokeWidth={1.7} />
         <House className="relative z-10 h-24 w-24 text-[#b86c37]" strokeWidth={1.8} />
         <span className="absolute bottom-5 left-1/2 z-20 -translate-x-1/2 -translate-y-5">
           <PanelsTopLeft className="h-10 w-14 -rotate-6 text-blue-700" strokeWidth={2.2} />
         </span>
-        <BadgeIndianRupee className="absolute right-[22%] top-8 z-20 h-11 w-11 rounded-full bg-amber-300 p-1.5 text-amber-900 shadow-sm" strokeWidth={1.8} />
+        <BadgeIndianRupee
+          className="absolute right-[22%] top-8 z-20 h-11 w-11 rounded-full bg-amber-300 p-1.5 text-amber-900 shadow-sm"
+          strokeWidth={1.8}
+        />
         <Leaf className="absolute bottom-1 left-[15%] h-9 w-9 -rotate-45 fill-lime-600 text-lime-700" />
         <Leaf className="absolute bottom-1 right-[14%] h-9 w-9 rotate-45 fill-lime-600 text-lime-700" />
       </div>
@@ -47,10 +69,19 @@ function SolarReviewIllustration({ index }: { index: number }) {
   }
 
   return (
-    <div className="relative flex h-40 items-center justify-center overflow-hidden" aria-hidden="true">
+    <div
+      className="relative flex h-40 items-center justify-center overflow-hidden"
+      aria-hidden="true"
+    >
       <span className="absolute h-28 w-56 rounded-full bg-orange-100/80" />
-      <ClipboardCheck className="relative z-10 h-28 w-24 rounded-xl bg-white p-2 text-[#1450e8] drop-shadow-md" strokeWidth={1.8} />
-      <BadgeCheck className="absolute bottom-2 right-[23%] z-20 h-12 w-12 rounded-full bg-white text-lime-600 drop-shadow-sm" strokeWidth={2.3} />
+      <ClipboardCheck
+        className="relative z-10 h-28 w-24 rounded-xl bg-white p-2 text-[#1450e8] drop-shadow-md"
+        strokeWidth={1.8}
+      />
+      <BadgeCheck
+        className="absolute bottom-2 right-[23%] z-20 h-12 w-12 rounded-full bg-white text-lime-600 drop-shadow-sm"
+        strokeWidth={2.3}
+      />
       <Sun className="absolute right-[20%] top-1 h-10 w-10 text-amber-500" strokeWidth={1.7} />
       <Leaf className="absolute bottom-1 left-[15%] h-9 w-9 -rotate-45 fill-lime-600 text-lime-700" />
     </div>
@@ -70,7 +101,10 @@ function WhySolarSection({ t }: { t: Translations }) {
       className="relative isolate overflow-hidden bg-[#fff1df] px-4 py-12 text-[#10204b] sm:px-6 sm:py-14 lg:px-10 lg:py-16"
       aria-labelledby="why-solar-title"
     >
-      <div className="pointer-events-none absolute right-0 top-0 hidden h-64 w-full max-w-3xl overflow-hidden sm:block lg:h-72" aria-hidden="true">
+      <div
+        className="pointer-events-none absolute right-0 top-0 hidden h-64 w-full max-w-3xl overflow-hidden sm:block lg:h-72"
+        aria-hidden="true"
+      >
         <Image
           src="/images/slider/slider-1.webp"
           alt=""
@@ -80,15 +114,24 @@ function WhySolarSection({ t }: { t: Translations }) {
         />
         <div className="absolute inset-0 bg-linear-to-b from-transparent via-[#fff1df]/20 to-[#fff1df]" />
       </div>
-      <Leaf className="pointer-events-none absolute -bottom-8 -left-7 hidden h-28 w-28 -rotate-45 fill-lime-600/50 text-lime-700/40 sm:block" aria-hidden="true" />
-      <Leaf className="pointer-events-none absolute -bottom-12 left-12 hidden h-24 w-24 rotate-45 fill-lime-600/40 text-lime-700/30 sm:block" aria-hidden="true" />
+      <Leaf
+        className="pointer-events-none absolute -bottom-8 -left-7 hidden h-28 w-28 -rotate-45 fill-lime-600/50 text-lime-700/40 sm:block"
+        aria-hidden="true"
+      />
+      <Leaf
+        className="pointer-events-none absolute -bottom-12 left-12 hidden h-24 w-24 rotate-45 fill-lime-600/40 text-lime-700/30 sm:block"
+        aria-hidden="true"
+      />
 
       <div className="relative mx-auto max-w-7xl">
         <div className="max-w-3xl">
           <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] inline-flex w-fit items-center gap-2 rounded-full bg-[#1450e8] px-4 py-2 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-sm">
             {content.eyebrow}
           </p>
-          <h2 id="why-solar-title" className="mt-4 max-w-3xl font-serif text-3xl font-bold leading-[1.08] tracking-tight! text-[#10204b] sm:text-4xl lg:text-5xl">
+          <h2
+            id="why-solar-title"
+            className="mt-4 max-w-3xl font-serif text-3xl font-bold leading-[1.08] tracking-tight! text-[#10204b] sm:text-4xl lg:text-5xl"
+          >
             {content.title}
           </h2>
           <span className="mt-4 block h-1.5 w-20 rounded-full bg-orange-500" aria-hidden="true" />
@@ -103,10 +146,16 @@ function WhySolarSection({ t }: { t: Translations }) {
                 key={card.title}
                 className={`flex h-full flex-col overflow-hidden rounded-2xl border border-orange-100 border-t-[5px] ${accent.border} bg-[#fffdf8] px-5 pb-6 pt-4 shadow-[0_10px_20px_-14px_rgba(74,49,22,0.5)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_16px_24px_-14px_rgba(74,49,22,0.35)] sm:px-6`}
               >
-                <span className={`text-4xl font-extrabold leading-none tracking-tight! ${accent.number}`} aria-label={`Review item ${String(index + 1).padStart(2, '0')}`}>
+                <span
+                  className={`text-4xl font-extrabold leading-none tracking-tight! ${accent.number}`}
+                  aria-label={`Review item ${String(index + 1).padStart(2, '0')}`}
+                >
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <span className={`mt-2 h-1.5 w-10 -rotate-12 rounded-full ${accent.stroke}`} aria-hidden="true" />
+                <span
+                  className={`mt-2 h-1.5 w-10 -rotate-12 rounded-full ${accent.stroke}`}
+                  aria-hidden="true"
+                />
                 <SolarReviewIllustration index={index} />
                 <h3 className="mt-1 font-serif text-xl font-bold leading-tight tracking-tight! text-[#10204b] sm:text-2xl">
                   {card.title}
@@ -139,14 +188,15 @@ function SolarJourneySection({ t }: { t: Translations }) {
     >
       <div className="relative mx-auto max-w-7xl">
         <div className="grid gap-8 lg:grid-cols-[minmax(17rem,0.78fr)_minmax(0,1.22fr)] lg:items-stretch lg:gap-8">
-          <div
-            className="relative isolate flex min-h-[25rem] flex-col justify-start sm:min-h-[27rem] lg:min-h-[43rem]"
-          >
+          <div className="relative isolate flex min-h-[25rem] flex-col justify-start sm:min-h-[27rem] lg:min-h-[43rem]">
             <div className="relative z-10 w-full rounded-2xl border border-white/20 bg-[#06111d]/45 p-5 shadow-[0_24px_70px_rgba(0,0,0,0.34)] backdrop-blur-xl sm:p-6 lg:sticky lg:top-36 lg:self-start">
               <p className="inline-flex w-fit items-center rounded-md border border-amber-500 px-3 py-1 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-amber-400 sm:text-xs">
                 {content.eyebrow}
               </p>
-              <h2 id="solar-journey-title" className="mt-5 max-w-lg text-4xl font-bold leading-[0.98] tracking-tight! text-white sm:text-5xl lg:text-6xl">
+              <h2
+                id="solar-journey-title"
+                className="mt-5 max-w-lg text-4xl font-bold leading-[0.98] tracking-tight! text-white sm:text-5xl lg:text-6xl"
+              >
                 From bill
                 <br />
                 to build.
@@ -154,7 +204,10 @@ function SolarJourneySection({ t }: { t: Translations }) {
               <p className="mt-4 max-w-sm text-xl font-medium leading-snug text-slate-100 sm:text-2xl">
                 {content.title}
               </p>
-              <span className="mt-5 block h-1 w-14 rounded-full bg-lime-400 shadow-[0_0_16px_rgba(163,255,0,0.6)]" aria-hidden="true" />
+              <span
+                className="mt-5 block h-1 w-14 rounded-full bg-lime-400 shadow-[0_0_16px_rgba(163,255,0,0.6)]"
+                aria-hidden="true"
+              />
               <p className="mt-4 max-w-md text-sm leading-6 text-slate-300 sm:text-base sm:leading-7">
                 {content.description}
               </p>
@@ -202,7 +255,10 @@ function SolarJourneySection({ t }: { t: Translations }) {
                         {String(index + 1).padStart(2, '0')}
                       </span>
                       <span className="grid h-12 place-items-center border-l border-slate-400/60 pl-3 text-slate-100 sm:h-14 sm:pl-4">
-                        <StepIcon className="h-8 w-8 stroke-[1.7] sm:h-9 sm:w-9" aria-hidden="true" />
+                        <StepIcon
+                          className="h-8 w-8 stroke-[1.7] sm:h-9 sm:w-9"
+                          aria-hidden="true"
+                        />
                       </span>
                       <div className="min-w-0">
                         <h3 className="text-base font-semibold leading-snug tracking-tight! text-white sm:text-lg">
@@ -243,7 +299,6 @@ function SolarJourneySection({ t }: { t: Translations }) {
 }
 
 export function HomeSolarStorySections({ t }: { t: Translations }) {
-
   return (
     <>
       <WhySolarSection t={t} />

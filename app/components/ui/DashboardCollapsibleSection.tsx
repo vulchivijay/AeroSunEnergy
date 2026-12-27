@@ -35,9 +35,7 @@ export function DashboardCollapsibleSection({
           {title && <Heading className={`${headingClasses} ${titleClassName}`}>{title}</Heading>}
         </div>
       </div>
-      <div className={contentClassName}>
-        {children}
-      </div>
+      <div className={contentClassName}>{children}</div>
     </section>
   )
 }

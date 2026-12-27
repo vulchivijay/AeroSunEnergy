@@ -5,7 +5,13 @@ import type { LoanBand } from './BankEmiCalculatorControls'
 
 type BankEmiLabels = ReturnType<typeof useLocale>['t']['bankEmi']
 
-export function BankEmiLoanGuidance({ labels, loanBand }: { labels: BankEmiLabels; loanBand: LoanBand }) {
+export function BankEmiLoanGuidance({
+  labels,
+  loanBand,
+}: {
+  labels: BankEmiLabels
+  loanBand: LoanBand
+}) {
   return (
     <div className="mt-5 grid gap-4 border-t border-orange-200 pt-5 sm:grid-cols-2">
       <section className="rounded-2xl border border-orange-100 bg-white/80 p-4">

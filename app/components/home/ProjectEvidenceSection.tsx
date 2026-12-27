@@ -1,21 +1,21 @@
-"use client";
+'use client'
 
-import { useState } from "react";
-import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, Quote } from "lucide-react";
-import Link from "next/link";
-import type { ApprovedCustomerReview } from "@/lib/customerReviews";
-import type { Translations } from "@/lib/LocaleContext";
+import { useState } from 'react'
+import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, Quote } from 'lucide-react'
+import Link from 'next/link'
+import type { ApprovedCustomerReview } from '@/lib/customerReviews'
+import type { Translations } from '@/lib/LocaleContext'
 
-type EvidenceContent = Translations["home"]["trustSections"]["evidence"];
+type EvidenceContent = Translations['home']['trustSections']['evidence']
 
 export default function ProjectEvidenceSection({
   content,
   reviews,
   reviewUnavailable,
 }: {
-  content: EvidenceContent;
-  reviews: ApprovedCustomerReview[];
-  reviewUnavailable: boolean;
+  content: EvidenceContent
+  reviews: ApprovedCustomerReview[]
+  reviewUnavailable: boolean
 }) {
   const [startIndex, setStartIndex] = useState(0)
   const hasCarousel = reviews.length > 3
@@ -55,7 +55,10 @@ export default function ProjectEvidenceSection({
         </div>
 
         {hasCarousel ? (
-          <div className="mt-5 flex items-center justify-center gap-3" aria-label="Testimonial navigation">
+          <div
+            className="mt-5 flex items-center justify-center gap-3"
+            aria-label="Testimonial navigation"
+          >
             <button
               type="button"
               onClick={showPrevious}
@@ -82,45 +85,55 @@ export default function ProjectEvidenceSection({
                 key={`${card.name}-${index}`}
                 className={`relative isolate flex min-h-80 w-full flex-col items-center overflow-hidden rounded-[1.75rem] border px-6 py-8 text-center shadow-[0_18px_50px_-32px_rgba(15,23,42,0.45)] transition-transform duration-300 hover:-translate-y-1 sm:px-7 md:w-[calc((100%-2.5rem)/3)] md:max-w-[26rem] ${
                   index === 1
-                    ? "border-violet-300 bg-[#171b3d] text-white md:-translate-y-3 md:hover:-translate-y-4"
-                    : "border-slate-200 bg-white text-slate-950"
+                    ? 'border-violet-300 bg-[#171b3d] text-white md:-translate-y-3 md:hover:-translate-y-4'
+                    : 'border-slate-200 bg-white text-slate-950'
                 }`}
               >
                 <div
                   aria-hidden="true"
                   className={`pointer-events-none absolute -right-12 -top-12 h-32 w-32 rounded-full blur-2xl ${
-                    index === 1 ? "bg-violet-400/25" : "bg-amber-300/25"
+                    index === 1 ? 'bg-violet-400/25' : 'bg-amber-300/25'
                   }`}
                 />
-                <div className={`relative flex h-12 w-12 items-center justify-center rounded-full ${
-                  index === 1 ? "bg-amber-300 text-slate-950" : "bg-violet-100 text-violet-800"
-                }`}>
+                <div
+                  className={`relative flex h-12 w-12 items-center justify-center rounded-full ${
+                    index === 1 ? 'bg-amber-300 text-slate-950' : 'bg-violet-100 text-violet-800'
+                  }`}
+                >
                   <Quote className="h-5 w-5" aria-hidden="true" />
                 </div>
 
-                <p className={`mt-5 rounded-full px-3 py-1 text-[11px] font-bold uppercase leading-5 tracking-wide ${
-                  index === 1
-                    ? "bg-white/10 text-amber-200"
-                    : "bg-violet-50 text-violet-800"
-                }`}>
+                <p
+                  className={`mt-5 rounded-full px-3 py-1 text-[11px] font-bold uppercase leading-5 tracking-wide ${
+                    index === 1 ? 'bg-white/10 text-amber-200' : 'bg-violet-50 text-violet-800'
+                  }`}
+                >
                   Approved customer
                 </p>
 
-                <blockquote className={`mt-5 flex-1 text-base leading-7 sm:leading-8 ${
-                  index === 1 ? "text-white" : "text-slate-800"
-                }`}>
+                <blockquote
+                  className={`mt-5 flex-1 text-base leading-7 sm:leading-8 ${
+                    index === 1 ? 'text-white' : 'text-slate-800'
+                  }`}
+                >
                   “{card.quote}”
                 </blockquote>
 
-                <div className={`mt-7 w-full border-t pt-5 ${
-                  index === 1 ? "border-white/15" : "border-slate-200"
-                }`}>
-                  <p className={`text-base font-bold ${index === 1 ? "text-amber-200" : "text-slate-950"}`}>
+                <div
+                  className={`mt-7 w-full border-t pt-5 ${
+                    index === 1 ? 'border-white/15' : 'border-slate-200'
+                  }`}
+                >
+                  <p
+                    className={`text-base font-bold ${index === 1 ? 'text-amber-200' : 'text-slate-950'}`}
+                  >
                     {card.name}
                   </p>
-                  <p className={`mt-1 inline-flex items-center gap-1 text-sm ${
-                    index === 1 ? "text-slate-300" : "text-slate-600"
-                  }`}>
+                  <p
+                    className={`mt-1 inline-flex items-center gap-1 text-sm ${
+                      index === 1 ? 'text-slate-300' : 'text-slate-600'
+                    }`}
+                  >
                     <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                     {card.location}
                   </p>
@@ -145,5 +158,5 @@ export default function ProjectEvidenceSection({
         </div>
       </div>
     </section>
-  );
+  )
 }

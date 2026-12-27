@@ -1,13 +1,9 @@
-import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
-import type { NinetyDayTrackerCopy } from "../dashboardCopy";
+import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import type { NinetyDayTrackerCopy } from '../dashboardCopy'
 
-type ActionPlanStage = NinetyDayTrackerCopy["actionPlan"][number];
+type ActionPlanStage = NinetyDayTrackerCopy['actionPlan'][number]
 
-export function TrackerActionPlanCards({
-  stages,
-}: {
-  stages: NinetyDayTrackerCopy["actionPlan"];
-}) {
+export function TrackerActionPlanCards({ stages }: { stages: NinetyDayTrackerCopy['actionPlan'] }) {
   return (
     <div className="grid grid-cols-1 gap-5 xl:grid-cols-3">
       {stages.map((stage: ActionPlanStage, index) => (
@@ -37,17 +33,17 @@ export function TrackerActionPlanCards({
         </div>
       ))}
     </div>
-  );
+  )
 }
 
-type TrackerPhase = NinetyDayTrackerCopy["phases"][number];
+type TrackerPhase = NinetyDayTrackerCopy['phases'][number]
 
 export function TrackerPhaseCards({
   phases,
   expectedResultLabel,
 }: {
-  phases: NinetyDayTrackerCopy["phases"];
-  expectedResultLabel: string;
+  phases: NinetyDayTrackerCopy['phases']
+  expectedResultLabel: string
 }) {
   return (
     <div className="grid grid-cols-1 gap-5">
@@ -64,7 +60,9 @@ export function TrackerPhaseCards({
               <p className="uppercase text-[#cbd6e5] text-sm font-semibold tracking-wide leading-5">
                 {phase.period}
               </p>
-              <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{phase.title}</h3>
+              <h3 className="text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+                {phase.title}
+              </h3>
             </div>
           </div>
           <div className="p-5">
@@ -79,7 +77,7 @@ export function TrackerPhaseCards({
                 </li>
               ))}
             </ul>
-            {"target" in phase && (
+            {'target' in phase && (
               <div className="mt-5 rounded-xl border border-[#e5b997] bg-[#f7e3d3] p-4">
                 <p className="text-[#723f3d] text-base font-normal tracking-normal leading-6 sm:leading-7">
                   {phase.target}
@@ -89,7 +87,7 @@ export function TrackerPhaseCards({
                 </p>
               </div>
             )}
-            {"outcome" in phase && (
+            {'outcome' in phase && (
               <div className="mt-5 rounded-xl border border-slate-200 bg-[#e5efed] p-4">
                 <p className="uppercase text-[#356c68] text-sm font-semibold tracking-wide leading-5">
                   {expectedResultLabel}
@@ -103,14 +101,10 @@ export function TrackerPhaseCards({
         </article>
       ))}
     </div>
-  );
+  )
 }
 
-export function TrackerWorkbookRows({
-  rows,
-}: {
-  rows: NinetyDayTrackerCopy["sheetRows"];
-}) {
+export function TrackerWorkbookRows({ rows }: { rows: NinetyDayTrackerCopy['sheetRows'] }) {
   return (
     <tbody className="divide-y divide-emerald-100">
       {rows.map(([sheet, purpose]) => (
@@ -121,9 +115,11 @@ export function TrackerWorkbookRows({
           <td className="font-bold text-slate-900 tracking-normal tabular-nums">
             <DigitalNumber value={sheet} />
           </td>
-          <td className="px-5 py-4 tabular-nums"><DigitalNumber value={purpose} /></td>
+          <td className="px-5 py-4 tabular-nums">
+            <DigitalNumber value={purpose} />
+          </td>
         </tr>
       ))}
     </tbody>
-  );
+  )
 }

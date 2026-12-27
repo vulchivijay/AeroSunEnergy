@@ -93,13 +93,15 @@ function encodeBase64Url(value: string): string {
 function createSignedAssertion(serviceAccount: ServiceAccount): string {
   const now = Math.floor(Date.now() / 1000)
   const header = encodeBase64Url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }))
-  const claims = encodeBase64Url(JSON.stringify({
-    iss: serviceAccount.client_email,
-    scope: ANALYTICS_SCOPE,
-    aud: TOKEN_ENDPOINT,
-    iat: now,
-    exp: now + 3600,
-  }))
+  const claims = encodeBase64Url(
+    JSON.stringify({
+      iss: serviceAccount.client_email,
+      scope: ANALYTICS_SCOPE,
+      aud: TOKEN_ENDPOINT,
+      iat: now,
+      exp: now + 3600,
+    }),
+  )
   const unsignedAssertion = `${header}.${claims}`
 
   try {
@@ -200,42 +202,39 @@ function readReportTotal(report: unknown): Omit<GoogleAnalyticsDailyRow, 'date'>
 export async function getGoogleAnalyticsReport(): Promise<GoogleAnalyticsReport> {
   const { propertyId, serviceAccount } = readServiceAccount()
   const accessToken = await getAccessToken(serviceAccount)
-  const response = await fetch(
-    `${ANALYTICS_ENDPOINT}/properties/${propertyId}:batchRunReports`,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${accessToken}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        requests: [
-          {
-            dateRanges: [{ startDate: `${REPORT_PERIOD_DAYS}daysAgo`, endDate: 'yesterday' }],
-            dimensions: [{ name: 'date' }],
-            metrics: [
-              { name: 'activeUsers' },
-              { name: 'sessions' },
-              { name: 'screenPageViews' },
-              { name: 'engagementRate' },
-            ],
-            metricAggregations: ['TOTAL'],
-            orderBys: [{ dimension: { dimensionName: 'date' } }],
-            limit: '100',
-          },
-          {
-            dateRanges: [{ startDate: `${REPORT_PERIOD_DAYS}daysAgo`, endDate: 'yesterday' }],
-            dimensions: [{ name: 'sessionSourceMedium' }],
-            metrics: [{ name: 'sessions' }],
-            orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
-            limit: '8',
-          },
-        ],
-      }),
-      cache: 'no-store',
-      signal: AbortSignal.timeout(15_000),
+  const response = await fetch(`${ANALYTICS_ENDPOINT}/properties/${propertyId}:batchRunReports`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+      'Content-Type': 'application/json',
     },
-  )
+    body: JSON.stringify({
+      requests: [
+        {
+          dateRanges: [{ startDate: `${REPORT_PERIOD_DAYS}daysAgo`, endDate: 'yesterday' }],
+          dimensions: [{ name: 'date' }],
+          metrics: [
+            { name: 'activeUsers' },
+            { name: 'sessions' },
+            { name: 'screenPageViews' },
+            { name: 'engagementRate' },
+          ],
+          metricAggregations: ['TOTAL'],
+          orderBys: [{ dimension: { dimensionName: 'date' } }],
+          limit: '100',
+        },
+        {
+          dateRanges: [{ startDate: `${REPORT_PERIOD_DAYS}daysAgo`, endDate: 'yesterday' }],
+          dimensions: [{ name: 'sessionSourceMedium' }],
+          metrics: [{ name: 'sessions' }],
+          orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
+          limit: '8',
+        },
+      ],
+    }),
+    cache: 'no-store',
+    signal: AbortSignal.timeout(15_000),
+  })
 
   if (!response.ok) throw new GoogleAnalyticsError('analytics_report_failed')
   const payload: unknown = await response.json()

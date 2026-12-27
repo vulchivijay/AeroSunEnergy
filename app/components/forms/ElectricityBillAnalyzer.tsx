@@ -82,17 +82,18 @@ export function ElectricityBillAnalyzer() {
               {content.billDetailsTitle}
             </h2>
             <div className="mt-6 grid gap-5">
-              <label
-                htmlFor={billAmountId}
-                className="block text-sm font-semibold text-slate-800"
-              >
+              <label htmlFor={billAmountId} className="block text-sm font-semibold text-slate-800">
                 {content.billAmount}
-                <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+                <span className="ml-1 text-red-600" aria-hidden="true">
+                  *
+                </span>
                 <span className="mt-1 block text-sm font-normal text-slate-500">
                   {content.billAmountHint}
                 </span>
                 <span className="mt-2 flex min-h-12 items-center rounded-lg border border-slate-300 bg-white px-4 focus-within:border-emerald-700 focus-within:ring-2 focus-within:ring-emerald-700/15">
-                  <span className="mr-2 text-slate-500" aria-hidden="true">₹</span>
+                  <span className="mr-2 text-slate-500" aria-hidden="true">
+                    ₹
+                  </span>
                   <input
                     id={billAmountId}
                     type="number"
@@ -113,7 +114,9 @@ export function ElectricityBillAnalyzer() {
                 className="block text-sm font-semibold text-slate-800"
               >
                 {content.unitsConsumed}
-                <span className="ml-1 text-red-600" aria-hidden="true">*</span>
+                <span className="ml-1 text-red-600" aria-hidden="true">
+                  *
+                </span>
                 <span className="mt-1 block text-sm font-normal text-slate-500">
                   {content.unitsConsumedHint}
                 </span>
@@ -134,10 +137,7 @@ export function ElectricityBillAnalyzer() {
                 </span>
               </label>
 
-              <label
-                htmlFor={billingDaysId}
-                className="block text-sm font-semibold text-slate-800"
-              >
+              <label htmlFor={billingDaysId} className="block text-sm font-semibold text-slate-800">
                 {content.billingDays}
                 <span className="mt-1 block text-sm font-normal text-slate-500">
                   {content.billingDaysHint}
@@ -171,10 +171,7 @@ export function ElectricityBillAnalyzer() {
               {content.resultsTitle}
             </h2>
             {analysis ? (
-              <dl
-                aria-live="polite"
-                className="mt-6 grid gap-3 sm:grid-cols-2"
-              >
+              <dl aria-live="polite" className="mt-6 grid gap-3 sm:grid-cols-2">
                 <div className="rounded-xl border border-emerald-200 bg-white p-4">
                   <dt className="text-sm text-slate-600">{content.effectiveCostPerUnit}</dt>
                   <dd className="mt-2 text-2xl font-bold text-emerald-800">
@@ -186,21 +183,27 @@ export function ElectricityBillAnalyzer() {
                   <dt className="text-sm text-slate-600">{content.dailyUsage}</dt>
                   <dd className="mt-2 text-2xl font-bold text-slate-950">
                     {numberFormatter.format(analysis.dailyUsage)}
-                    <span className="ml-1 text-sm font-medium text-slate-600">{content.unitsSuffix}</span>
+                    <span className="ml-1 text-sm font-medium text-slate-600">
+                      {content.unitsSuffix}
+                    </span>
                   </dd>
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-white p-4">
                   <dt className="text-sm text-slate-600">{content.monthlyUsage}</dt>
                   <dd className="mt-2 text-2xl font-bold text-slate-950">
                     {numberFormatter.format(analysis.monthlyUsage)}
-                    <span className="ml-1 text-sm font-medium text-slate-600">{content.unitsSuffix}</span>
+                    <span className="ml-1 text-sm font-medium text-slate-600">
+                      {content.unitsSuffix}
+                    </span>
                   </dd>
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-white p-4">
                   <dt className="text-sm text-slate-600">{content.annualUsage}</dt>
                   <dd className="mt-2 text-2xl font-bold text-slate-950">
                     {numberFormatter.format(analysis.annualUsage)}
-                    <span className="ml-1 text-sm font-medium text-slate-600">{content.unitsSuffix}</span>
+                    <span className="ml-1 text-sm font-medium text-slate-600">
+                      {content.unitsSuffix}
+                    </span>
                   </dd>
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-white p-4 sm:col-span-2">

@@ -54,27 +54,27 @@ export function AboutSubpagesNavigation({
             {links.map(({ key, href, title }, index) => {
               const isActive = key === currentPage
               return (
-              <Link
-                key={key}
-                href={href}
-                aria-current={isActive ? 'page' : undefined}
-                className={`group flex min-h-12 items-center gap-3 border-l-2 px-4 py-3 shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 ${
-                  isActive
-                    ? 'border-indigo-700 bg-indigo-100 text-indigo-950 shadow-inner'
-                    : 'border-indigo-200 bg-white/75 hover:border-indigo-600 hover:bg-white hover:shadow-md'
-                }`}
-              >
-                <span className={`font-mono text-sm font-semibold tracking-[0.2em] tabular-nums ${isActive ? 'text-indigo-900' : 'text-indigo-700'}`}>
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <span className="flex-1 text-sm font-semibold leading-snug">
-                  {title}
-                </span>
-                <ArrowUpRight
-                  className={`h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isActive ? 'text-indigo-900' : 'text-indigo-700'}`}
-                  aria-hidden="true"
-                />
-              </Link>
+                <Link
+                  key={key}
+                  href={href}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`group flex min-h-12 items-center gap-3 border-l-2 px-4 py-3 shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 ${
+                    isActive
+                      ? 'border-indigo-700 bg-indigo-100 text-indigo-950 shadow-inner'
+                      : 'border-indigo-200 bg-white/75 hover:border-indigo-600 hover:bg-white hover:shadow-md'
+                  }`}
+                >
+                  <span
+                    className={`font-mono text-sm font-semibold tracking-[0.2em] tabular-nums ${isActive ? 'text-indigo-900' : 'text-indigo-700'}`}
+                  >
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="flex-1 text-sm font-semibold leading-snug">{title}</span>
+                  <ArrowUpRight
+                    className={`h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isActive ? 'text-indigo-900' : 'text-indigo-700'}`}
+                    aria-hidden="true"
+                  />
+                </Link>
               )
             })}
           </nav>
@@ -85,7 +85,10 @@ export function AboutSubpagesNavigation({
 
   return (
     <section className="relative isolate overflow-hidden border-b border-indigo-100 bg-[#f5f5f5]">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-indigo-900/10 sm:-right-8">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-indigo-900/10 sm:-right-8"
+      >
         <div className="absolute inset-8 rounded-full border border-indigo-900/10" />
         <div className="absolute inset-16 rounded-full border border-indigo-900/10" />
       </div>

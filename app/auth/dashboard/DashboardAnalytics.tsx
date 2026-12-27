@@ -119,8 +119,18 @@ function AnalyticsTrend({ days }: { days: DailyAnalytics[] }) {
                 </g>
               )
             })}
-            <polyline points={pointString('activeUsers')} fill="none" stroke="#047857" strokeWidth="2.5" />
-            <polyline points={pointString('sessions')} fill="none" stroke="#3b82f6" strokeWidth="2.5" />
+            <polyline
+              points={pointString('activeUsers')}
+              fill="none"
+              stroke="#047857"
+              strokeWidth="2.5"
+            />
+            <polyline
+              points={pointString('sessions')}
+              fill="none"
+              stroke="#3b82f6"
+              strokeWidth="2.5"
+            />
             {[0, Math.floor((days.length - 1) / 2), days.length - 1].map((index) => {
               const day = days[index]
               return day ? (
@@ -182,9 +192,10 @@ export default function DashboardAnalytics() {
         })
         const payload: unknown = await response.json()
         if (!response.ok) {
-          const code = isRecord(payload) && typeof payload.error === 'string'
-            ? payload.error
-            : 'analytics_unavailable'
+          const code =
+            isRecord(payload) && typeof payload.error === 'string'
+              ? payload.error
+              : 'analytics_unavailable'
           throw new Error(code)
         }
         if (!isAnalyticsReport(payload)) throw new Error('analytics_response_invalid')
@@ -203,8 +214,16 @@ export default function DashboardAnalytics() {
 
   const metrics = report
     ? [
-        { label: 'Active users', value: formatNumber(report.summary.activeUsers), icon: UsersRound },
-        { label: 'Sessions', value: formatNumber(report.summary.sessions), icon: MousePointerClick },
+        {
+          label: 'Active users',
+          value: formatNumber(report.summary.activeUsers),
+          icon: UsersRound,
+        },
+        {
+          label: 'Sessions',
+          value: formatNumber(report.summary.sessions),
+          icon: MousePointerClick,
+        },
         { label: 'Page views', value: formatNumber(report.summary.screenPageViews), icon: Eye },
         {
           label: 'Engagement rate',
@@ -215,7 +234,10 @@ export default function DashboardAnalytics() {
     : []
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm" aria-busy={loading}>
+    <section
+      className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+      aria-busy={loading}
+    >
       <header className="flex flex-wrap items-end justify-between gap-3 border-b border-slate-100 px-4 py-4 sm:px-5">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-emerald-800">
@@ -226,14 +248,19 @@ export default function DashboardAnalytics() {
         </div>
         {report && (
           <span className="text-xs text-slate-500">
-            {report.daily.length ? `${report.daily.length} days reported` : 'No traffic in this period'}
+            {report.daily.length
+              ? `${report.daily.length} days reported`
+              : 'No traffic in this period'}
           </span>
         )}
       </header>
 
       <div className="space-y-5 p-4 sm:p-5">
         {error ? (
-          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950" role="alert">
+          <div
+            className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950"
+            role="alert"
+          >
             <p>{errorMessage(error)}</p>
             <button
               type="button"
@@ -244,7 +271,11 @@ export default function DashboardAnalytics() {
             </button>
           </div>
         ) : loading && !report ? (
-          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4" role="status" aria-label="Loading Google Analytics">
+          <div
+            className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4"
+            role="status"
+            aria-label="Loading Google Analytics"
+          >
             {Array.from({ length: 4 }, (_, index) => (
               <div key={index} className="h-24 animate-pulse rounded-xl bg-slate-100" />
             ))}
@@ -253,7 +284,10 @@ export default function DashboardAnalytics() {
           <>
             <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
               {metrics.map(({ label, value, icon: Icon }) => (
-                <article key={label} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+                <article
+                  key={label}
+                  className="rounded-xl border border-slate-200 bg-slate-50/70 p-4"
+                >
                   <div className="flex items-center justify-between gap-2">
                     <p className="text-sm font-medium text-slate-600">{label}</p>
                     <Icon className="h-4 w-4 text-emerald-800" aria-hidden="true" />
@@ -267,14 +301,24 @@ export default function DashboardAnalytics() {
               <div className="min-w-0 rounded-xl border border-slate-100 p-4">
                 <AnalyticsTrend days={report.daily} />
               </div>
-              <section className="min-w-0 rounded-xl border border-slate-100 p-4" aria-labelledby="analytics-sources-title">
-                <h4 id="analytics-sources-title" className="font-semibold text-slate-950">Top traffic sources</h4>
+              <section
+                className="min-w-0 rounded-xl border border-slate-100 p-4"
+                aria-labelledby="analytics-sources-title"
+              >
+                <h4 id="analytics-sources-title" className="font-semibold text-slate-950">
+                  Top traffic sources
+                </h4>
                 <p className="mt-1 text-sm text-slate-500">Sessions by source / medium</p>
                 {report.sources.length ? (
                   <ul className="mt-4 divide-y divide-slate-100">
                     {report.sources.map((source) => (
-                      <li key={source.sourceMedium} className="flex items-center justify-between gap-3 py-2.5 text-sm">
-                        <span className="min-w-0 break-words text-slate-700">{source.sourceMedium}</span>
+                      <li
+                        key={source.sourceMedium}
+                        className="flex items-center justify-between gap-3 py-2.5 text-sm"
+                      >
+                        <span className="min-w-0 break-words text-slate-700">
+                          {source.sourceMedium}
+                        </span>
                         <span className="shrink-0 font-semibold tabular-nums text-slate-950">
                           {formatNumber(source.sessions)}
                         </span>

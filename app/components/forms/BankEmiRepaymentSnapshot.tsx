@@ -30,7 +30,9 @@ export function BankEmiRepaymentSnapshot({
           <Calculator size={30} className="shrink-0 text-amber-400" aria-hidden="true" />
           <div>
             <p className="text-sm uppercase tracking-wide">{labels.repaymentSnapshot}</p>
-            <p className="mt-1 text-sm uppercase tracking-wide text-amber-300">{labels.liveEstimate}</p>
+            <p className="mt-1 text-sm uppercase tracking-wide text-amber-300">
+              {labels.liveEstimate}
+            </p>
           </div>
         </div>
         <dl className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
@@ -47,26 +49,38 @@ export function BankEmiRepaymentSnapshot({
             </dd>
           </div>
           <div className="border-b border-white/15 px-3 pb-3 pt-5 text-center sm:border-r">
-            <dt className="text-xs uppercase tracking-wide text-blue-100">{labels.borrowerContribution}</dt>
+            <dt className="text-xs uppercase tracking-wide text-blue-100">
+              {labels.borrowerContribution}
+            </dt>
             <dd className="mt-1 text-sm tabular-nums sm:text-base">
               <DigitalNumber value={formatCurrency(borrowerContribution)} />
             </dd>
           </div>
           <div className="border-b border-white/15 px-3 pb-3 pt-5 text-center sm:border-r">
-            <dt className="text-xs uppercase tracking-wide text-blue-100">{labels.totalInterest}</dt>
+            <dt className="text-xs uppercase tracking-wide text-blue-100">
+              {labels.totalInterest}
+            </dt>
             <dd className="mt-1 text-sm tabular-nums sm:text-base">
-              <DigitalNumber value={calculation ? formatCurrency(calculation.totalInterest) : '—'} />
+              <DigitalNumber
+                value={calculation ? formatCurrency(calculation.totalInterest) : '—'}
+              />
             </dd>
           </div>
           <div className="border-b border-white/15 px-3 pb-3 pt-5 text-center sm:border-r">
-            <dt className="text-xs uppercase tracking-wide text-blue-100">{labels.totalRepayment}</dt>
+            <dt className="text-xs uppercase tracking-wide text-blue-100">
+              {labels.totalRepayment}
+            </dt>
             <dd className="mt-1 text-sm tabular-nums sm:text-base">
-              <DigitalNumber value={calculation ? formatCurrency(calculation.totalAmountPayable) : '—'} />
+              <DigitalNumber
+                value={calculation ? formatCurrency(calculation.totalAmountPayable) : '—'}
+              />
             </dd>
           </div>
           {calculation && (
             <div className="px-3 pb-3 pt-5 text-center">
-              <dt className="text-xs uppercase tracking-wide text-blue-100">{labels.repaymentMonths}</dt>
+              <dt className="text-xs uppercase tracking-wide text-blue-100">
+                {labels.repaymentMonths}
+              </dt>
               <dd className="mt-1 text-sm tabular-nums sm:text-base">
                 <DigitalNumber value={calculation.repaymentMonths} /> {labels.tenureMonths}
               </dd>

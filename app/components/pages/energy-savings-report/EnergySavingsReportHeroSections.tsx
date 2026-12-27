@@ -10,7 +10,10 @@ export function EnergySavingsReportHeroSections({ t }: { t: Translations }) {
         <nav aria-label={content.breadcrumbLabel} className="text-sm text-slate-600">
           <ol className="flex flex-wrap items-center gap-2">
             <li>
-              <Link href="/" className="underline decoration-slate-300 underline-offset-4 hover:text-emerald-800">
+              <Link
+                href="/"
+                className="underline decoration-slate-300 underline-offset-4 hover:text-emerald-800"
+              >
                 {content.breadcrumbHome}
               </Link>
             </li>

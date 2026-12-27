@@ -12,9 +12,14 @@ export const runtime = 'nodejs'
 
 const signupSchema = z
   .object({
-    name: z.string().trim().min(2, authErrorCodes.nameRequired).max(100, authErrorCodes.nameTooLong),
-    email: createEmailAddressSchema(authErrorCodes.emailInvalid)
-      .transform((email) => email.toLowerCase()),
+    name: z
+      .string()
+      .trim()
+      .min(2, authErrorCodes.nameRequired)
+      .max(100, authErrorCodes.nameTooLong),
+    email: createEmailAddressSchema(authErrorCodes.emailInvalid).transform((email) =>
+      email.toLowerCase(),
+    ),
     password: z
       .string()
       .min(12, authErrorCodes.passwordTooShort)
@@ -27,11 +32,7 @@ const signupSchema = z
   })
 
 function isDuplicateEmailError(error: unknown): boolean {
-  return (
-    error instanceof MongoServerError &&
-    error.code === 11000 &&
-    error.keyPattern?.email === 1
-  )
+  return error instanceof MongoServerError && error.code === 11000 && error.keyPattern?.email === 1
 }
 
 async function postSignup(request: Request) {
@@ -41,7 +42,10 @@ async function postSignup(request: Request) {
   const parsed = signupSchema.safeParse(body.data)
   if (!parsed.success) {
     const issueCode = parsed.error.issues[0]?.message
-    return authJson({ error: isAuthErrorCode(issueCode) ? issueCode : authErrorCodes.invalidInput }, 400)
+    return authJson(
+      { error: isAuthErrorCode(issueCode) ? issueCode : authErrorCodes.invalidInput },
+      400,
+    )
   }
 
   try {

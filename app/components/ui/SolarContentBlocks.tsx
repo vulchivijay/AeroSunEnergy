@@ -38,7 +38,14 @@ export const solarSystemAccents: AccentTone[] = ['emerald', 'amber', 'violet']
 
 const renderSolarIcon = (colorClass: string) => {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`h-4 w-4 ${colorClass}`} aria-hidden="true">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      className={`h-4 w-4 ${colorClass}`}
+      aria-hidden="true"
+    >
       <circle cx="12" cy="12" r="4" />
       <path d="M12 1.5v2.3M12 20.2v2.3M4.93 4.93l1.63 1.63M17.44 17.44l1.63 1.63M1.5 12h2.3M20.2 12h2.3M4.93 19.07l1.63-1.63M17.44 6.56l1.63-1.63" />
     </svg>
@@ -139,11 +146,5 @@ export function SuitableForInfoPanel({
   title: string
   content: Array<string | { title: string; description: string }>
 }) {
-  return (
-    <SuitableForPanel
-      title={title}
-      content={content}
-      titleClassName="text-slate-900"
-    />
-  )
+  return <SuitableForPanel title={title} content={content} titleClassName="text-slate-900" />
 }

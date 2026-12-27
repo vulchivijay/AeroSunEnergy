@@ -1,62 +1,60 @@
-"use client";
+'use client'
 
-import { useState, type FormEvent } from "react";
-import { DashboardFormDataNotice } from "../DashboardFormDataNotice";
-import { isDuplicateSubmissionError, submitWebsiteForm } from "@/lib/websiteFormSubmission";
-import { useToast } from "@/app/components/ui/ToastContext";
-import { dashboardCopy } from "../dashboardCopy";
-import {
-  CustomerEnquiryTextField as TextField,
-} from "./CustomerEnquiryFormFields";
-import { CustomerEnquiryPricingSection } from "./CustomerEnquiryPricingSection";
-import { CustomerEnquiryClosingSections } from "./CustomerEnquiryClosingSections";
-import { CustomerEnquiryProjectSections } from "./CustomerEnquiryProjectSections";
-import { CustomerEnquiryTechnicalSections } from "./CustomerEnquiryTechnicalSections";
+import { useState, type FormEvent } from 'react'
+import { DashboardFormDataNotice } from '../DashboardFormDataNotice'
+import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
+import { useToast } from '@/app/components/ui/ToastContext'
+import { dashboardCopy } from '../dashboardCopy'
+import { CustomerEnquiryTextField as TextField } from './CustomerEnquiryFormFields'
+import { CustomerEnquiryPricingSection } from './CustomerEnquiryPricingSection'
+import { CustomerEnquiryClosingSections } from './CustomerEnquiryClosingSections'
+import { CustomerEnquiryProjectSections } from './CustomerEnquiryProjectSections'
+import { CustomerEnquiryTechnicalSections } from './CustomerEnquiryTechnicalSections'
 
 export default function CustomerEnquiryPage() {
-  const toast = useToast();
-  const page = dashboardCopy.customerEnquiryPage;
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const paymentMilestones = page.paymentMilestones;
+  const toast = useToast()
+  const page = dashboardCopy.customerEnquiryPage
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const paymentMilestones = page.paymentMilestones
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const formData = new FormData(form);
+    event.preventDefault()
+    const form = event.currentTarget
+    const formData = new FormData(form)
     const percentages = paymentMilestones.map((_, index) =>
       Number(formData.get(`payment_percentage_${index + 1}`)),
-    );
-    const totalPercentage = percentages.reduce(
-      (total, percentage) => total + percentage,
-      0,
-    );
+    )
+    const totalPercentage = percentages.reduce((total, percentage) => total + percentage, 0)
     const lastPercentageInput = form.elements.namedItem(
       `payment_percentage_${paymentMilestones.length}`,
-    );
+    )
 
     if (lastPercentageInput instanceof HTMLInputElement) {
       lastPercentageInput.setCustomValidity(
-        Math.abs(totalPercentage - 100) < 0.001
-          ? ""
-          : page.paymentPercentageValidation,
-      );
-      if (!form.reportValidity()) return;
+        Math.abs(totalPercentage - 100) < 0.001 ? '' : page.paymentPercentageValidation,
+      )
+      if (!form.reportValidity()) return
     }
 
-    setIsSubmitting(true);
+    setIsSubmitting(true)
     try {
       const submissionData = Object.fromEntries(
         Array.from(formData.entries()).map(([key, value]) => [key, String(value)]),
-      );
-      const referenceCode = await submitWebsiteForm("customer_enquiry", submissionData);
+      )
+      const referenceCode = await submitWebsiteForm('customer_enquiry', submissionData)
 
-      toast.success(`${page.feedback} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`);
+      toast.success(
+        `${page.feedback} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`,
+      )
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? dashboardCopy.formSubmission.duplicate : dashboardCopy.formSubmission.error);
+      toast.error(
+        isDuplicateSubmissionError(error)
+          ? dashboardCopy.formSubmission.duplicate
+          : dashboardCopy.formSubmission.error,
+      )
     } finally {
-      setIsSubmitting(false);
+      setIsSubmitting(false)
     }
-
   }
 
   return (
@@ -68,23 +66,24 @@ export default function CustomerEnquiryPage() {
         <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
           {page.title}
         </h1>
-        <p className="mt-3 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.description}</p>
+        <p className="mt-3 max-w-3xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+          {page.description}
+        </p>
       </header>
       <div className="mx-auto grid grid-cols-1 max-w-7xl items-start gap-8">
         <form
           onSubmit={handleSubmit}
           onInput={(event) => {
-            const target = event.target;
+            const target = event.target
             if (
               target instanceof HTMLInputElement &&
-              target.name.startsWith("payment_percentage_")
+              target.name.startsWith('payment_percentage_')
             ) {
-              const lastPercentageInput =
-                event.currentTarget.elements.namedItem(
-                  `payment_percentage_${paymentMilestones.length}`,
-                );
+              const lastPercentageInput = event.currentTarget.elements.namedItem(
+                `payment_percentage_${paymentMilestones.length}`,
+              )
               if (lastPercentageInput instanceof HTMLInputElement)
-                lastPercentageInput.setCustomValidity("");
+                lastPercentageInput.setCustomValidity('')
             }
           }}
           className="min-w-0 space-y-6 rounded-xl border border-slate-200 bg-white p-3 shadow-sm sm:p-5 lg:p-6"
@@ -147,13 +146,14 @@ export default function CustomerEnquiryPage() {
             <h2 className="uppercase text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
               {page.thankYou}
             </h2>
-            <p className="mt-2 text-base font-normal tracking-normal leading-6 sm:leading-7">{page.companyName}</p>
+            <p className="mt-2 text-base font-normal tracking-normal leading-6 sm:leading-7">
+              {page.companyName}
+            </p>
             <p className="mt-1 text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.companyTagline}
             </p>
             <p className="mt-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {page.company.websiteValue} · {page.contactEmail} ·{" "}
-              {page.phoneValue}
+              {page.company.websiteValue} · {page.contactEmail} · {page.phoneValue}
             </p>
             <p className="mt-2 font-mono text-emerald-800 tabular-nums text-base font-normal tracking-normal leading-6 sm:leading-7">
               {page.documentReference}
@@ -183,7 +183,14 @@ export default function CustomerEnquiryPage() {
             {page.requiredFieldsNote}
           </p>
           <DashboardFormDataNotice />
-          {isSubmitting && <p className="text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7" role="status">{dashboardCopy.formSubmission.saving}</p>}
+          {isSubmitting && (
+            <p
+              className="text-emerald-800 text-base font-normal tracking-normal leading-6 sm:leading-7"
+              role="status"
+            >
+              {dashboardCopy.formSubmission.saving}
+            </p>
+          )}
         </form>
         <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <h2 className="mb-4 uppercase text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
@@ -192,7 +199,7 @@ export default function CustomerEnquiryPage() {
           <nav aria-label={page.quotationSectionsAriaLabel}>
             <ol className="space-y-2">
               {page.sections.map((section, index) => {
-                const number = String(index + 1).padStart(2, "0");
+                const number = String(index + 1).padStart(2, '0')
                 return (
                   <li key={number}>
                     <a
@@ -205,12 +212,12 @@ export default function CustomerEnquiryPage() {
                       <span>{section}</span>
                     </a>
                   </li>
-                );
+                )
               })}
             </ol>
           </nav>
         </aside>
       </div>
     </main>
-  );
+  )
 }

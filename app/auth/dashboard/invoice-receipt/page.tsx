@@ -13,18 +13,19 @@ import { useToast } from '@/app/components/ui/ToastContext'
 import { DashboardCollapsibleSection } from '@/app/components/ui/DashboardCollapsibleSection'
 import { dashboardCopy } from '../dashboardCopy'
 
-const createInvoiceSchema = (validation: typeof dashboardCopy.invoiceReceipt.validation) => z.object({
-  ...createBusinessContactSchema(validation).shape,
-  invoiceNumber: z.string().trim().min(2, validation.invoiceNumber),
-  projectName: z.string().trim().min(3, validation.projectName),
-  invoiceDate: z.string().min(1, validation.invoiceDate),
-  amount: z.string().trim().min(1, validation.amount),
-  paymentMode: z.string().min(1, validation.paymentMode),
-  receiptNote: z.string().trim().min(10, validation.receiptNote),
-  paymentReceived: z.boolean().refine((value) => value === true, {
-    message: validation.paymentReceived,
-  }),
-})
+const createInvoiceSchema = (validation: typeof dashboardCopy.invoiceReceipt.validation) =>
+  z.object({
+    ...createBusinessContactSchema(validation).shape,
+    invoiceNumber: z.string().trim().min(2, validation.invoiceNumber),
+    projectName: z.string().trim().min(3, validation.projectName),
+    invoiceDate: z.string().min(1, validation.invoiceDate),
+    amount: z.string().trim().min(1, validation.amount),
+    paymentMode: z.string().min(1, validation.paymentMode),
+    receiptNote: z.string().trim().min(10, validation.receiptNote),
+    paymentReceived: z.boolean().refine((value) => value === true, {
+      message: validation.paymentReceived,
+    }),
+  })
 
 type InvoiceFormValues = z.infer<ReturnType<typeof createInvoiceSchema>>
 
@@ -50,12 +51,18 @@ export default function InvoiceReceiptPage() {
     try {
       referenceCode = await submitWebsiteForm('invoice_receipt', data)
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? dashboardCopy.formSubmission.duplicate : dashboardCopy.formSubmission.error)
+      toast.error(
+        isDuplicateSubmissionError(error)
+          ? dashboardCopy.formSubmission.duplicate
+          : dashboardCopy.formSubmission.error,
+      )
       return
     }
 
     reset(defaultValues)
-    toast.success(`${content.feedback.success} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`)
+    toast.success(
+      `${content.feedback.success} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`,
+    )
   }
 
   return (
@@ -91,7 +98,14 @@ export default function InvoiceReceiptPage() {
                   className="bg-linear-to-br from-[#f1f2f6] to-white"
                 >
                   <div className="mt-3 space-y-3 text-base leading-7 text-slate-600">
-                    {labels.sections.paymentBreakdown.items.map((item) => <p key={item.label}><span className="font-semibold text-slate-800 tracking-normal">{item.label}</span> {item.text}</p>)}
+                    {labels.sections.paymentBreakdown.items.map((item) => (
+                      <p key={item.label}>
+                        <span className="font-semibold text-slate-800 tracking-normal">
+                          {item.label}
+                        </span>{' '}
+                        {item.text}
+                      </p>
+                    ))}
                   </div>
                 </DashboardCollapsibleSection>
 
@@ -118,11 +132,19 @@ export default function InvoiceReceiptPage() {
 
           <Card className="overflow-hidden border border-slate-700 bg-linear-to-br from-slate-950 via-slate-900 to-orange-950 text-white shadow-sm">
             <CardContent className="p-5 sm:p-7">
-              <p className="uppercase text-orange-200 text-sm font-semibold tracking-wide leading-5">{labels.formTitle}</p>
-              <h2 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.formHeading}</h2>
+              <p className="uppercase text-orange-200 text-sm font-semibold tracking-wide leading-5">
+                {labels.formTitle}
+              </p>
+              <h2 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+                {labels.formHeading}
+              </h2>
 
               <form
-                onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? dashboardCopy.formSubmission.error))}
+                onSubmit={handleSubmit(onSubmit, (formErrors) =>
+                  toast.error(
+                    getFirstFormErrorMessage(formErrors) ?? dashboardCopy.formSubmission.error,
+                  ),
+                )}
                 noValidate
                 className="mt-6 space-y-4"
               >
@@ -193,7 +215,10 @@ export default function InvoiceReceiptPage() {
                 />
 
                 <div>
-                  <label htmlFor="paymentMode" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">
+                  <label
+                    htmlFor="paymentMode"
+                    className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5"
+                  >
                     {labels.fields.paymentMode.label}
                   </label>
                   <select
@@ -203,14 +228,30 @@ export default function InvoiceReceiptPage() {
                     aria-describedby={errors.paymentMode ? 'paymentMode-error' : undefined}
                     className="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-base text-white outline-none transition-all duration-200 focus:border-orange-400 focus:ring-4 focus:ring-orange-500/30"
                   >
-                    <option value="" className="text-slate-900">{labels.fields.paymentMode.placeholder}</option>
-                    {labels.paymentOptions.map((option) => <option key={option} value={option} className="text-slate-900">{option}</option>)}
+                    <option value="" className="text-slate-900">
+                      {labels.fields.paymentMode.placeholder}
+                    </option>
+                    {labels.paymentOptions.map((option) => (
+                      <option key={option} value={option} className="text-slate-900">
+                        {option}
+                      </option>
+                    ))}
                   </select>
-                  {errors.paymentMode && <p id="paymentMode-error" className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.paymentMode.message}</p>}
+                  {errors.paymentMode && (
+                    <p
+                      id="paymentMode-error"
+                      className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7"
+                    >
+                      {errors.paymentMode.message}
+                    </p>
+                  )}
                 </div>
 
                 <div>
-                  <label htmlFor="receiptNote" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">
+                  <label
+                    htmlFor="receiptNote"
+                    className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5"
+                  >
                     {labels.fields.receiptNote.label}
                   </label>
                   <textarea
@@ -222,7 +263,14 @@ export default function InvoiceReceiptPage() {
                     aria-describedby={errors.receiptNote ? 'receiptNote-error' : undefined}
                     className="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-base text-white outline-none transition-all duration-200 placeholder:text-slate-400 focus:border-orange-400 focus:ring-4 focus:ring-orange-500/30"
                   />
-                  {errors.receiptNote && <p id="receiptNote-error" className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.receiptNote.message}</p>}
+                  {errors.receiptNote && (
+                    <p
+                      id="receiptNote-error"
+                      className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7"
+                    >
+                      {errors.receiptNote.message}
+                    </p>
+                  )}
                 </div>
 
                 <label className="flex items-start gap-3 rounded-xl border border-slate-700 bg-white/5 p-3 text-slate-200 text-sm font-semibold tracking-normal leading-5">
@@ -231,11 +279,13 @@ export default function InvoiceReceiptPage() {
                     {...register('paymentReceived')}
                     className="mt-1 h-4 w-4 rounded-lg border-slate-300 text-orange-500 focus:ring-orange-400"
                   />
-                  <span>
-                    {labels.fields.paymentReceived}
-                  </span>
+                  <span>{labels.fields.paymentReceived}</span>
                 </label>
-                {errors.paymentReceived && <p className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.paymentReceived.message}</p>}
+                {errors.paymentReceived && (
+                  <p className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                    {errors.paymentReceived.message}
+                  </p>
+                )}
 
                 <DashboardFormDataNotice className="text-slate-300" />
                 <button
@@ -245,7 +295,6 @@ export default function InvoiceReceiptPage() {
                 >
                   {isSubmitting ? dashboardCopy.formSubmission.saving : labels.submit}
                 </button>
-
               </form>
             </CardContent>
           </Card>

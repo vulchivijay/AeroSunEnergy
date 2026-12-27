@@ -1,46 +1,46 @@
-"use client";
+'use client'
 
-import { ArrowUpRight, Leaf } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import { useState } from "react";
-import type { Translations } from "@/lib/LocaleContext";
-import projectData from "@/public/locales/en/projects.json";
+import { ArrowUpRight, Leaf } from 'lucide-react'
+import Image from 'next/image'
+import Link from 'next/link'
+import { useState } from 'react'
+import type { Translations } from '@/lib/LocaleContext'
+import projectData from '@/public/locales/en/projects.json'
 
-type ProjectsPageContent = Translations["projectsPage"];
-type ProjectStatus = keyof ProjectsPageContent["statusMeta"];
+type ProjectsPageContent = Translations['projectsPage']
+type ProjectStatus = keyof ProjectsPageContent['statusMeta']
 type ProjectCategory = Pick<
-  typeof projectData.projectCategories[number],
-  "title" | "slug" | "statusKey" | "description" | "outcomes"
->;
+  (typeof projectData.projectCategories)[number],
+  'title' | 'slug' | 'statusKey' | 'description' | 'outcomes'
+>
 
 export default function ProjectStatusFilter({
   content,
   projects,
 }: {
-  content: Pick<ProjectsPageContent, "labels" | "statusMeta" | "statusTabs">;
-  projects: ProjectCategory[];
+  content: Pick<ProjectsPageContent, 'labels' | 'statusMeta' | 'statusTabs'>
+  projects: ProjectCategory[]
 }) {
-  const [activeTab, setActiveTab] = useState<ProjectStatus>("In Progress");
-  const statusMeta = content.statusMeta;
+  const [activeTab, setActiveTab] = useState<ProjectStatus>('In Progress')
+  const statusMeta = content.statusMeta
   const statusTabs = Object.keys(statusMeta).filter(
-    (status) => status !== "Draft",
-  ) as ProjectStatus[];
+    (status) => status !== 'Draft',
+  ) as ProjectStatus[]
   const getStatusTabLabel = (status: ProjectStatus) => {
-    const index = statusTabs.indexOf(status);
-    return content.statusTabs[index] ?? statusMeta[status].label;
-  };
-  const filteredProjects = projects.filter(
-    (project) => project.statusKey === activeTab,
-  );
+    const index = statusTabs.indexOf(status)
+    return content.statusTabs[index] ?? statusMeta[status].label
+  }
+  const filteredProjects = projects.filter((project) => project.statusKey === activeTab)
 
   return (
     <section id="project-pipeline">
-      <div role="group" aria-label={content.labels.statusFilterLabel}
+      <div
+        role="group"
+        aria-label={content.labels.statusFilterLabel}
         className="flex gap-3 flex-wrap sm:gap-4"
       >
         {statusTabs.map((tab) => {
-          const isActive = activeTab === tab;
+          const isActive = activeTab === tab
 
           return (
             <button
@@ -50,8 +50,8 @@ export default function ProjectStatusFilter({
               aria-pressed={isActive}
               className={`relative flex items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-full py-2 px-6 text-md transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600 sm:px-8 ${
                 isActive
-                  ? "border border-indigo-300/80 bg-[#03003f] text-white shadow-[0_12px_26px_rgba(22,31,82,0.24),0_0_20px_rgba(102,105,255,0.28)]"
-                  : "border border-[#e1e8fa] bg-white text-[#405779] shadow-[0_8px_20px_rgba(74,91,130,0.12)] hover:-translate-y-0.5 hover:border-blue-200"
+                  ? 'border border-indigo-300/80 bg-[#03003f] text-white shadow-[0_12px_26px_rgba(22,31,82,0.24),0_0_20px_rgba(102,105,255,0.28)]'
+                  : 'border border-[#e1e8fa] bg-white text-[#405779] shadow-[0_8px_20px_rgba(74,91,130,0.12)] hover:-translate-y-0.5 hover:border-blue-200'
               }`}
             >
               {isActive && (
@@ -62,15 +62,13 @@ export default function ProjectStatusFilter({
               )}
               <span
                 className={`relative h-1.5 w-1.5 shrink-0 rounded-full sm:h-2 sm:w-2 ${
-                  isActive
-                    ? "bg-[#ffc21c] shadow-[0_0_14px_rgba(255,194,28,0.72)]"
-                    : "bg-[#91a4c8]"
+                  isActive ? 'bg-[#ffc21c] shadow-[0_0_14px_rgba(255,194,28,0.72)]' : 'bg-[#91a4c8]'
                 }`}
                 aria-hidden="true"
               />
               <span className="relative">{getStatusTabLabel(tab)}</span>
             </button>
-          );
+          )
         })}
       </div>
 
@@ -80,10 +78,7 @@ export default function ProjectStatusFilter({
         {filteredProjects.length === 0 ? (
           <div className="min-h-80 rounded-xl border border-slate-100 bg-white px-6 py-16 text-center shadow-[0_16px_40px_rgba(58,76,118,0.10)]">
             <h2 className="text-md text-[#111b43]">
-              {content.labels.emptyProjectsTitle.replace(
-                "{status}",
-                getStatusTabLabel(activeTab),
-              )}
+              {content.labels.emptyProjectsTitle.replace('{status}', getStatusTabLabel(activeTab))}
             </h2>
             <p className="mx-auto mt-3 max-w-lg text-slate-600">
               {content.labels.emptyProjectsDescription}
@@ -94,7 +89,8 @@ export default function ProjectStatusFilter({
             {filteredProjects.map((project) => (
               <article
                 key={project.slug}
-                className="relative min-h-[280px] overflow-hidden rounded-xl border border-slate-200/90 bg-white shadow-[0_16px_40px_rgba(58,76,118,0.12)]">
+                className="relative min-h-[280px] overflow-hidden rounded-xl border border-slate-200/90 bg-white shadow-[0_16px_40px_rgba(58,76,118,0.12)]"
+              >
                 <div className="absolute inset-y-0 right-0 w-full md:w-[54%]">
                   <Image
                     src="/images/slider/slider-3.webp"
@@ -113,20 +109,13 @@ export default function ProjectStatusFilter({
                   aria-label={`Open ${project.title}`}
                   className="absolute right-5 top-5 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#3168cf] shadow-[0_8px_24px_rgba(75,92,130,0.14)] transition hover:-translate-y-1 hover:text-[#172a66] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
                 >
-                  <ArrowUpRight
-                    className="h-3 w-3"
-                    strokeWidth={2.4}
-                    aria-hidden="true"
-                  />
+                  <ArrowUpRight className="h-3 w-3" strokeWidth={2.4} aria-hidden="true" />
                 </Link>
 
                 <div className="relative z-10 flex min-h-[280px] max-w-[68%] flex-col justify-end px-4 pb-4 pt-4 sm:px-6 sm:pb-6">
                   <span className="flex min-h-12 items-center gap-1 px-4 text-md font-semibold text-[#2866e8] shadow-[0_6px_18px_rgba(78,111,170,0.08)] sm:px-6 mb-2">
                     <span className="flex h-2 w-2 items-center justify-center rounded-full bg-sky-100">
-                      <span
-                        className="h-1.5 w-1.5 rounded-full bg-[#53aef7]"
-                        aria-hidden="true"
-                      />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#53aef7]" aria-hidden="true" />
                     </span>
                     {statusMeta[activeTab].label}
                   </span>
@@ -160,5 +149,5 @@ export default function ProjectStatusFilter({
         )}
       </div>
     </section>
-  );
+  )
 }

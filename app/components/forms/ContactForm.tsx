@@ -1,63 +1,50 @@
-"use client";
+'use client'
 
-import { useState, type FormEvent } from "react";
-import {
-  ChevronDown,
-  Mail,
-  MapPin,
-  Phone,
-  Send,
-  ShieldCheck,
-  Sun,
-  UserRound,
-} from "lucide-react";
-import { FormDataNotice } from "@/app/components/forms/FormDataNotice";
-import { useToast } from "@/app/components/ui/ToastContext";
-import { useLocale, type Translations } from "@/lib/LocaleContext";
-import { indianStates, solarNeedOptions } from "@/lib/contactFormOptions";
-import { trackGoogleAdsContactConversion } from "@/lib/googleAdsConversion";
-import { isDuplicateSubmissionError, submitWebsiteForm } from "@/lib/websiteFormSubmission";
+import { useState, type FormEvent } from 'react'
+import { ChevronDown, Mail, MapPin, Phone, Send, ShieldCheck, Sun, UserRound } from 'lucide-react'
+import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
+import { useToast } from '@/app/components/ui/ToastContext'
+import { useLocale, type Translations } from '@/lib/LocaleContext'
+import { indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
+import { trackGoogleAdsContactConversion } from '@/lib/googleAdsConversion'
+import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
 
-type ContactFormContent = Translations["contact"]["form"];
+type ContactFormContent = Translations['contact']['form']
 
 const controlClasses =
-  "mt-1.5 min-h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10";
-const selectClasses = `${controlClasses} appearance-none pr-10`;
-const labelClasses = "block min-w-0 text-sm font-bold leading-5 text-slate-900 sm:text-sm";
+  'mt-1.5 min-h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10'
+const selectClasses = `${controlClasses} appearance-none pr-10`
+const labelClasses = 'block min-w-0 text-sm font-bold leading-5 text-slate-900 sm:text-sm'
 
-export default function ContactForm({
-  content,
-}: {
-  content: ContactFormContent;
-}) {
-  const { t } = useLocale();
-  const toast = useToast();
-  const [isSubmitting, setIsSubmitting] = useState(false);
+export default function ContactForm({ content }: { content: ContactFormContent }) {
+  const { t } = useLocale()
+  const toast = useToast()
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const formData = new FormData(form);
-    setIsSubmitting(true);
+    event.preventDefault()
+    const form = event.currentTarget
+    const formData = new FormData(form)
+    setIsSubmitting(true)
 
     try {
-      const referenceCode = await submitWebsiteForm("contact", {
-        fullName: String(formData.get("fullName") ?? "").trim(),
-        email: String(formData.get("email") ?? "").trim(),
-        phone: String(formData.get("phone") ?? "").trim(),
-        solarNeed: String(formData.get("solarNeed") ?? "").trim(),
-        state: String(formData.get("state") ?? "").trim(),
-        townCity: String(formData.get("townCity") ?? "").trim(),
-      });
-      trackGoogleAdsContactConversion();
-      toast.success(
-        `${content.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
-      );
-      form.reset();
+      const referenceCode = await submitWebsiteForm('contact', {
+        fullName: String(formData.get('fullName') ?? '').trim(),
+        email: String(formData.get('email') ?? '').trim(),
+        phone: String(formData.get('phone') ?? '').trim(),
+        solarNeed: String(formData.get('solarNeed') ?? '').trim(),
+        state: String(formData.get('state') ?? '').trim(),
+        townCity: String(formData.get('townCity') ?? '').trim(),
+      })
+      trackGoogleAdsContactConversion()
+      toast.success(`${content.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
+      form.reset()
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error);
+      toast.error(
+        isDuplicateSubmissionError(error) ? t.formSubmission.duplicate : t.formSubmission.error,
+      )
     } finally {
-      setIsSubmitting(false);
+      setIsSubmitting(false)
     }
   }
 
@@ -80,7 +67,9 @@ export default function ContactForm({
         <span className="flex items-center gap-2">
           <UserRound className="h-4 w-4 shrink-0 text-indigo-700" aria-hidden="true" />
           {content.fullName}
-          <span className="text-red-600" aria-hidden="true">*</span>
+          <span className="text-red-600" aria-hidden="true">
+            *
+          </span>
         </span>
         <input
           className={controlClasses}
@@ -98,7 +87,9 @@ export default function ContactForm({
         <span className="flex items-center gap-2">
           <Phone className="h-4 w-4 shrink-0 text-indigo-700" aria-hidden="true" />
           {content.phone}
-          <span className="text-red-600" aria-hidden="true">*</span>
+          <span className="text-red-600" aria-hidden="true">
+            *
+          </span>
         </span>
         <input
           className={controlClasses}
@@ -118,7 +109,9 @@ export default function ContactForm({
           <span className="flex items-center gap-2">
             <MapPin className="h-4 w-4 shrink-0 text-indigo-700" aria-hidden="true" />
             {content.townCity}
-            <span className="text-red-600" aria-hidden="true">*</span>
+            <span className="text-red-600" aria-hidden="true">
+              *
+            </span>
           </span>
           <input
             className={controlClasses}
@@ -136,15 +129,12 @@ export default function ContactForm({
           <span className="flex items-center gap-2">
             <MapPin className="h-4 w-4 shrink-0 text-indigo-700" aria-hidden="true" />
             {content.state}
-            <span className="text-red-600" aria-hidden="true">*</span>
+            <span className="text-red-600" aria-hidden="true">
+              *
+            </span>
           </span>
           <span className="relative block">
-            <select
-              className={selectClasses}
-              name="state"
-              required
-              defaultValue=""
-            >
+            <select className={selectClasses} name="state" required defaultValue="">
               <option value="" disabled>
                 {content.statePlaceholder}
               </option>
@@ -154,7 +144,10 @@ export default function ContactForm({
                 </option>
               ))}
             </select>
-            <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-700" aria-hidden="true" />
+            <ChevronDown
+              className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-700"
+              aria-hidden="true"
+            />
           </span>
         </label>
       </div>
@@ -165,21 +158,18 @@ export default function ContactForm({
           {content.solarNeed}
         </span>
         <span className="relative block">
-          <select
-            className={selectClasses}
-            name="solarNeed"
-            defaultValue=""
-          >
-            <option value="">
-              {content.solarNeedPlaceholder}
-            </option>
+          <select className={selectClasses} name="solarNeed" defaultValue="">
+            <option value="">{content.solarNeedPlaceholder}</option>
             {solarNeedOptions.map((option, index) => (
               <option key={option.value} value={option.value}>
                 {content.solarNeedOptions[index]}
               </option>
             ))}
           </select>
-          <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-700" aria-hidden="true" />
+          <ChevronDown
+            className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-700"
+            aria-hidden="true"
+          />
         </span>
       </label>
 
@@ -212,5 +202,5 @@ export default function ContactForm({
         </button>
       </div>
     </form>
-  );
+  )
 }

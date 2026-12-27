@@ -3,7 +3,8 @@ import { CircleAlert, TriangleAlert } from 'lucide-react'
 
 const noticeStyles = {
   warning: {
-    container: 'border-amber-300 bg-[linear-gradient(115deg,#fff1bc_0%,#fff9e6_72%,#fff0b6_100%)] text-slate-950 shadow-[0_6px_16px_rgba(217,119,6,0.12)]',
+    container:
+      'border-amber-300 bg-[linear-gradient(115deg,#fff1bc_0%,#fff9e6_72%,#fff0b6_100%)] text-slate-950 shadow-[0_6px_16px_rgba(217,119,6,0.12)]',
     accent: 'bg-[#ffb900]',
     decoration: 'border-amber-300/50 bg-amber-200/30',
     iconFrame: 'text-[#10245f]',
@@ -11,7 +12,8 @@ const noticeStyles = {
     Icon: TriangleAlert,
   },
   danger: {
-    container: 'border-pink-300 bg-[linear-gradient(115deg,#ffe5ef_0%,#fff0f6_72%,#ffd9e8_100%)] text-slate-950 shadow-[0_6px_16px_rgba(190,24,93,0.12)]',
+    container:
+      'border-pink-300 bg-[linear-gradient(115deg,#ffe5ef_0%,#fff0f6_72%,#ffd9e8_100%)] text-slate-950 shadow-[0_6px_16px_rgba(190,24,93,0.12)]',
     accent: 'bg-[#f4143c]',
     decoration: 'border-pink-300/50 bg-pink-200/30',
     iconFrame: 'text-white',

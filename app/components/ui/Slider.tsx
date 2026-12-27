@@ -1,4 +1,4 @@
-"use client"
+'use client'
 
 import React, { useEffect, useRef, useState } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
@@ -103,7 +103,12 @@ export default function Slider({
   }
 
   const onTransitionEnd = (event: React.TransitionEvent<HTMLDivElement>) => {
-    if (event.target !== event.currentTarget || event.propertyName !== 'transform' || position === 1) return
+    if (
+      event.target !== event.currentTarget ||
+      event.propertyName !== 'transform' ||
+      position === 1
+    )
+      return
     setWithTransition(false)
     setActiveIndex((index) => (index + (position === 2 ? 1 : -1) + count) % count)
     setPosition(1)
@@ -112,7 +117,8 @@ export default function Slider({
 
   useEffect(() => {
     if (!autoplay) return
-    if (isHovered || isDocumentHidden || prefersReducedMotion || isDragging || position !== 1) return
+    if (isHovered || isDocumentHidden || prefersReducedMotion || isDragging || position !== 1)
+      return
 
     const id = window.setInterval(() => {
       setPosition(2)
@@ -123,7 +129,8 @@ export default function Slider({
   }, [autoplay, interval, isHovered, isDocumentHidden, prefersReducedMotion, isDragging, position])
 
   const onPointerDown = (e: React.PointerEvent) => {
-    if (e.target instanceof Element && e.target.closest('button, a, input, select, textarea')) return
+    if (e.target instanceof Element && e.target.closest('button, a, input, select, textarea'))
+      return
     if (position !== 1) return
     dragStartX.current = e.clientX
     dragging.current = true
@@ -142,7 +149,14 @@ export default function Slider({
 
     dragging.current = false
     setIsDragging(false)
-    const threshold = Math.max(50, slideWidth > 0 ? slideWidth * 0.15 : (viewportRef.current ? viewportRef.current.clientWidth * 0.15 : 50))
+    const threshold = Math.max(
+      50,
+      slideWidth > 0
+        ? slideWidth * 0.15
+        : viewportRef.current
+          ? viewportRef.current.clientWidth * 0.15
+          : 50,
+    )
 
     if (dragX > threshold) {
       prev()
@@ -185,7 +199,11 @@ export default function Slider({
 
   if (count === 1) {
     return (
-      <div role="region" aria-label={regionLabel} className={`relative w-full ${viewportHeightClass} overflow-hidden ${className}`}>
+      <div
+        role="region"
+        aria-label={regionLabel}
+        className={`relative w-full ${viewportHeightClass} overflow-hidden ${className}`}
+      >
         <div className={`w-full ${slideHeightClass}`}>{slidesArray[0]}</div>
       </div>
     )
@@ -210,7 +228,10 @@ export default function Slider({
     >
       <div
         className={`flex ${slideHeightClass} ${withTransition ? 'transition-transform duration-500 ease-in-out motion-reduce:transition-none' : ''}`}
-        style={{ width: slideWidth > 0 ? `${totalWidth}px` : `${visibleIndices.length * 100}%`, transform: translate }}
+        style={{
+          width: slideWidth > 0 ? `${totalWidth}px` : `${visibleIndices.length * 100}%`,
+          transform: translate,
+        }}
         onTransitionEnd={onTransitionEnd}
       >
         {visibleIndices.map((slideIndex, i) => (
@@ -220,11 +241,15 @@ export default function Slider({
             style={{ width: slideWidth > 0 ? `${slideWidth}px` : `${percentPerSlide}%` }}
             role="group"
             aria-roledescription={carousel.slideRoleDescription}
-            aria-label={carousel.slidePosition.replace('{current}', String(slideIndex + 1)).replace('{total}', String(count))}
+            aria-label={carousel.slidePosition
+              .replace('{current}', String(slideIndex + 1))
+              .replace('{total}', String(count))}
             aria-hidden={i !== position}
             inert={i !== position}
           >
-            <div className={`flex w-full flex-col ${slideHeightClass}`}>{slidesArray[slideIndex]}</div>
+            <div className={`flex w-full flex-col ${slideHeightClass}`}>
+              {slidesArray[slideIndex]}
+            </div>
           </div>
         ))}
       </div>

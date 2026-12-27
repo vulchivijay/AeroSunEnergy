@@ -2,30 +2,44 @@ import { randomBytes } from 'node:crypto'
 import { ObjectId } from 'mongodb'
 import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
-import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
+import {
+  getDatabase,
+  type WebsiteFormSubmissionDocument,
+  type WebsiteFormSubmissionValue,
+} from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
 import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
-import { electricityBillOptions, financingOptions, indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
+import {
+  electricityBillOptions,
+  financingOptions,
+  indianStates,
+  solarNeedOptions,
+} from '@/lib/contactFormOptions'
 
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 64 * 1024
 
-const contactSchema = z.object({
-  fullName: z.string().trim().min(2).max(100),
-  email: z.string().trim().max(254).optional(),
-  phone: z.string().trim().min(10).max(13),
-  pinCode: z.string().regex(/^[1-9]\d{5}$/).optional(),
-  solarNeed: z.string().trim().optional(),
-  state: z.string().trim().min(1).max(100),
-  townCity: z.string().trim().min(2).max(100),
-  monthlyAverageElectricityBill: z.string().trim().optional(),
-  interestedInFinancing: z.string().trim().optional(),
-  projectType: z.string().trim().optional(),
-  usage: z.string().trim().optional(),
-  message: z.string().trim().optional(),
-}).strict()
+const contactSchema = z
+  .object({
+    fullName: z.string().trim().min(2).max(100),
+    email: z.string().trim().max(254).optional(),
+    phone: z.string().trim().min(10).max(13),
+    pinCode: z
+      .string()
+      .regex(/^[1-9]\d{5}$/)
+      .optional(),
+    solarNeed: z.string().trim().optional(),
+    state: z.string().trim().min(1).max(100),
+    townCity: z.string().trim().min(2).max(100),
+    monthlyAverageElectricityBill: z.string().trim().optional(),
+    interestedInFinancing: z.string().trim().optional(),
+    projectType: z.string().trim().optional(),
+    usage: z.string().trim().optional(),
+    message: z.string().trim().optional(),
+  })
+  .strict()
 
 function jsonResponse(body: unknown, status: number): Response {
   return Response.json(body, {
@@ -37,9 +51,10 @@ function jsonResponse(body: unknown, status: number): Response {
 function getErrorCode(error: unknown): string {
   if (typeof error === 'object' && error !== null) {
     const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code = 'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-      ? String(error.code)
-      : undefined
+    const code =
+      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
+        ? String(error.code)
+        : undefined
     if (name && code) return `${name} (${code})`
     if (name) return name
     if (code) return code
@@ -74,7 +89,9 @@ async function postContact(request: Request): Promise<Response> {
     !indianStates.some((state) => state === data.state) ||
     (data.solarNeed && !solarNeedOptions.some((option) => option.value === data.solarNeed)) ||
     (data.monthlyAverageElectricityBill &&
-      !electricityBillOptions.some((option) => option.value === data.monthlyAverageElectricityBill)) ||
+      !electricityBillOptions.some(
+        (option) => option.value === data.monthlyAverageElectricityBill,
+      )) ||
     (data.interestedInFinancing &&
       !financingOptions.some((option) => option.value === data.interestedInFinancing))
   ) {
@@ -98,7 +115,8 @@ async function postContact(request: Request): Promise<Response> {
       key === 'townCity' ||
       key === 'state' ||
       !value
-    ) continue
+    )
+      continue
     payload[key] = value
   }
 
@@ -107,20 +125,25 @@ async function postContact(request: Request): Promise<Response> {
 
   try {
     const database = await getDatabase()
-    const saved = await saveSubmissionUnlessDuplicate(database, {
-      email: payload.email,
-      phone,
-      name: payload.fullName,
-    }, () =>
-      database.collection<WebsiteFormSubmissionDocument>(COLLECTIONS.contactSubmissions).insertOne({
-        _id: new ObjectId(),
-        reference_code: referenceCode,
-        form_type: 'contact',
-        payload,
-        status: 'new',
-        created_at: now,
-        updated_at: now,
-      }),
+    const saved = await saveSubmissionUnlessDuplicate(
+      database,
+      {
+        email: payload.email,
+        phone,
+        name: payload.fullName,
+      },
+      () =>
+        database
+          .collection<WebsiteFormSubmissionDocument>(COLLECTIONS.contactSubmissions)
+          .insertOne({
+            _id: new ObjectId(),
+            reference_code: referenceCode,
+            form_type: 'contact',
+            payload,
+            status: 'new',
+            created_at: now,
+            updated_at: now,
+          }),
     )
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)

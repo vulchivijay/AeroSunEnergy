@@ -1,4 +1,4 @@
-import type { Translations } from '@/lib/LocaleContext';
+import type { Translations } from '@/lib/LocaleContext'
 
 function SectionHeading({
   number,
@@ -15,14 +15,22 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-7 max-w-3xl">
-      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-sm font-semibold tracking-[0.18em] leading-5`}>
+      <p
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-sm font-semibold tracking-[0.18em] leading-5`}
+      >
         {number} / {eyebrow}
       </p>
-      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}>
+      <h2
+        className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}
+      >
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
+        <p
+          className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}
+        >
+          {description}
+        </p>
       )}
     </div>
   )
@@ -41,16 +49,12 @@ function BulletList({ items }: { items: string[] }) {
   )
 }
 
-function DetailCard({
-  title,
-  children,
-}: {
-  title: string
-  children: React.ReactNode
-}) {
+function DetailCard({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="border border-sky-900/10 border-l-4 border-l-sky-600 bg-white p-5 shadow-sm sm:p-6">
-      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{title}</h3>
+      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+        {title}
+      </h3>
       {children}
     </div>
   )
@@ -69,10 +73,16 @@ export function ProductCatalogueOffGridSections({ t }: { t: Translations }) {
             description={c.offGrid.description}
           />
           <div className="grid gap-5 lg:grid-cols-3">
-            <DetailCard title={c.offGrid.suitableForLabel}><BulletList items={c.offGrid.suitableFor} /></DetailCard>
-            <DetailCard title={c.offGrid.componentsLabel}><BulletList items={c.offGrid.components} /></DetailCard>
+            <DetailCard title={c.offGrid.suitableForLabel}>
+              <BulletList items={c.offGrid.suitableFor} />
+            </DetailCard>
+            <DetailCard title={c.offGrid.componentsLabel}>
+              <BulletList items={c.offGrid.components} />
+            </DetailCard>
             <DetailCard title={c.offGrid.designLabel}>
-              <p className="mb-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{c.offGrid.sizingIntro}</p>
+              <p className="mb-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                {c.offGrid.sizingIntro}
+              </p>
               <BulletList items={c.offGrid.designFactors} />
             </DetailCard>
           </div>
@@ -95,7 +105,9 @@ export function ProductCatalogueOffGridSections({ t }: { t: Translations }) {
             description={c.battery.description}
           />
           <div className="grid gap-5 lg:grid-cols-3">
-            <DetailCard title={c.battery.applicationsLabel}><BulletList items={c.battery.applications} /></DetailCard>
+            <DetailCard title={c.battery.applicationsLabel}>
+              <BulletList items={c.battery.applications} />
+            </DetailCard>
             <DetailCard title={c.battery.optionsLabel}>
               <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {c.battery.options}
@@ -109,11 +121,16 @@ export function ProductCatalogueOffGridSections({ t }: { t: Translations }) {
             <DetailCard title={c.battery.selectionLabel}>
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {c.battery.selection.map((item, index) => (
-                  <p key={item} className="flex gap-3 border border-sky-900/10 bg-sky-50 p-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
-                    <span className="font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
+                  <p
+                    key={item}
+                    className="flex gap-3 border border-sky-900/10 bg-sky-50 p-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7"
+                  >
+                    <span className="font-mono text-sm font-bold text-sky-800 tracking-normal tabular-nums">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
                     {item}
                   </p>
-                      ))}
+                ))}
               </div>
             </DetailCard>
           </div>

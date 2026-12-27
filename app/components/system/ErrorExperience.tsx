@@ -1,20 +1,10 @@
 'use client'
 
 import Link from 'next/link'
-import {
-  ArrowRight,
-  ArrowUpRight,
-  CircleAlert,
-  PanelsTopLeft,
-  Sun,
-  Wind,
-  Zap,
-} from 'lucide-react'
+import { ArrowRight, ArrowUpRight, CircleAlert, PanelsTopLeft, Sun, Wind, Zap } from 'lucide-react'
 import { useLocale } from '@/lib/LocaleContext'
 
-type ErrorAction =
-  | { label: string; href: string }
-  | { label: string; onClick: () => void }
+type ErrorAction = { label: string; href: string } | { label: string; onClick: () => void }
 
 type ErrorExperienceProps = {
   code: string
@@ -31,21 +21,28 @@ function Action({ action, primary }: { action: ErrorAction; primary: boolean }) 
   const className = primary
     ? 'group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#d6e8b9] px-6 py-3 text-base font-bold text-[#10251f] transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d6e8b9]'
     : 'group inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-slate-700 bg-white/[0.04] px-6 py-3 text-base font-semibold text-white transition hover:border-white/40 hover:bg-white/[0.08] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white'
-  const icon = primary
-    ? <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-    : <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+  const icon = primary ? (
+    <ArrowRight
+      className="h-4 w-4 transition-transform group-hover:translate-x-1"
+      aria-hidden="true"
+    />
+  ) : (
+    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+  )
 
   if ('onClick' in action) {
     return (
       <button type="button" onClick={action.onClick} className={className}>
-        {action.label}{icon}
+        {action.label}
+        {icon}
       </button>
     )
   }
 
   return (
     <Link href={action.href} className={className}>
-      {action.label}{icon}
+      {action.label}
+      {icon}
     </Link>
   )
 }
@@ -65,8 +62,12 @@ function ErrorIllustration({
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_36%,rgba(245,199,106,0.20),transparent_35%),linear-gradient(155deg,rgba(163,217,119,0.08),transparent_55%)]" />
       <div className="absolute inset-5 rounded-xl border border-slate-700" />
       <div className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] absolute left-8 top-8 flex items-center gap-2 rounded-full border border-slate-700 bg-[#071b17]/70 px-3 py-2 text-sm uppercase text-white/60 backdrop-blur text-sm font-semibold tracking-wide leading-5">
-        <span className={`h-1.5 w-1.5 rounded-full ${isLandscape ? 'bg-[#a3d977]' : 'bg-[#f5c76a]'}`} />
-        {isLandscape ? t.systemUi.illustration.landscapeStatus : t.systemUi.illustration.systemStatus}
+        <span
+          className={`h-1.5 w-1.5 rounded-full ${isLandscape ? 'bg-[#a3d977]' : 'bg-[#f5c76a]'}`}
+        />
+        {isLandscape
+          ? t.systemUi.illustration.landscapeStatus
+          : t.systemUi.illustration.systemStatus}
       </div>
 
       <span className="absolute left-1/2 top-[16%] -translate-x-1/2 select-none text-white/[0.08] [font-size:clamp(7rem,22vw,13rem)] text-sm font-semibold tracking-wide leading-5">
@@ -76,7 +77,10 @@ function ErrorIllustration({
       {isLandscape ? (
         <div>
           <div className="absolute right-[19%] top-[28%] h-16 w-16 rounded-full bg-[#f5c76a]/20 blur-2xl" />
-          <Sun className="absolute right-[21%] top-[27%] h-10 w-10 text-[#f5c76a]" strokeWidth={1.2} />
+          <Sun
+            className="absolute right-[21%] top-[27%] h-10 w-10 text-[#f5c76a]"
+            strokeWidth={1.2}
+          />
           <div className="absolute bottom-[13%] left-[-10%] h-[43%] w-[82%] rotate-[-12deg] rounded-full bg-[#123e31]" />
           <div className="absolute bottom-[5%] right-[-12%] h-[37%] w-[84%] rotate-[10deg] rounded-full bg-[#0b3529]" />
           <div className="absolute bottom-[16%] left-[12%] h-[17%] w-[31%] -rotate-[12deg] overflow-hidden rounded-xl border border-[#a3d977]/40 bg-[#153e38] shadow-sm">
@@ -90,7 +94,10 @@ function ErrorIllustration({
             <span className="absolute bottom-1 right-1 h-5 w-1 origin-bottom -rotate-[120deg] rounded-full bg-[#dcecc7]" />
           </div>
           <div className="absolute bottom-[15%] left-[44%] h-[1px] w-[26%] rotate-[10deg] border-t border-dashed border-[#d6e8b9]/60" />
-          <Wind className="absolute bottom-[11%] right-[12%] h-5 w-5 text-[#d6e8b9]/75" strokeWidth={1.3} />
+          <Wind
+            className="absolute bottom-[11%] right-[12%] h-5 w-5 text-[#d6e8b9]/75"
+            strokeWidth={1.3}
+          />
         </div>
       ) : (
         <div>
@@ -150,12 +157,20 @@ export function ErrorExperience({
           </div>
 
           {helpfulLinks.length > 0 && (
-            <nav aria-label={t.systemUi.notFound.helpfulLinksAriaLabel} className="mt-9 border-t border-slate-700 pt-5">
-              <p className="uppercase text-white/45 text-sm font-semibold tracking-wide leading-5">{t.systemUi.notFound.helpfulLinksHeading}</p>
+            <nav
+              aria-label={t.systemUi.notFound.helpfulLinksAriaLabel}
+              className="mt-9 border-t border-slate-700 pt-5"
+            >
+              <p className="uppercase text-white/45 text-sm font-semibold tracking-wide leading-5">
+                {t.systemUi.notFound.helpfulLinksHeading}
+              </p>
               <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
                 {helpfulLinks.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="text-base text-white/70 underline decoration-white/20 underline-offset-4 transition hover:text-[#d6e8b9] hover:decoration-[#d6e8b9] focus-visible:rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d6e8b9]">
+                    <Link
+                      href={link.href}
+                      className="text-base text-white/70 underline decoration-white/20 underline-offset-4 transition hover:text-[#d6e8b9] hover:decoration-[#d6e8b9] focus-visible:rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d6e8b9]"
+                    >
                       {link.label}
                     </Link>
                   </li>

@@ -1,15 +1,11 @@
-"use client";
+'use client'
 
-import { dashboardCopy } from "./dashboardCopy";
+import { dashboardCopy } from './dashboardCopy'
 
-export function DashboardFormDataNotice({
-  className = "text-slate-500",
-}: {
-  className?: string;
-}) {
+export function DashboardFormDataNotice({ className = 'text-slate-500' }: { className?: string }) {
   return (
     <p className={`${className} font-normal tracking-normal sm:leading-5`}>
       {dashboardCopy.formDataNotice}
     </p>
-  );
+  )
 }

@@ -43,11 +43,7 @@ function subscribeToCookieConsent(callback: () => void) {
 function CookieConsent() {
   const { t } = useLocale()
   const labels = t.cookieConsent
-  const consent = useSyncExternalStore(
-    subscribeToCookieConsent,
-    getCookieConsent,
-    () => 'loading',
-  )
+  const consent = useSyncExternalStore(subscribeToCookieConsent, getCookieConsent, () => 'loading')
 
   const saveConsent = (choice: ConsentChoice) => {
     sessionConsent = choice
@@ -61,7 +57,7 @@ function CookieConsent() {
       window.dispatchEvent(
         new CustomEvent(CONSENT_EVENT, {
           detail: { choice },
-        })
+        }),
       )
     }
   }
@@ -143,8 +139,7 @@ function Lord() {
       if (existing) {
         const parsed = JSON.parse(existing) as { ts?: unknown }
         const timestamp = typeof parsed.ts === 'number' ? parsed.ts : Number.NaN
-        shouldShow =
-          !Number.isFinite(timestamp) || Date.now() - timestamp >= MODAL_TTL_MS
+        shouldShow = !Number.isFinite(timestamp) || Date.now() - timestamp >= MODAL_TTL_MS
       }
     } catch {
       shouldShow = true
@@ -185,8 +180,8 @@ function Lord() {
 
       const focusableElements = Array.from(
         dialogRef.current.querySelectorAll<HTMLElement>(
-          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
-        )
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        ),
       ).filter((element) => element.getClientRects().length > 0)
       const firstElement = focusableElements[0]
       const lastElement = focusableElements[focusableElements.length - 1]
@@ -249,8 +244,16 @@ function Lord() {
             />
           </div>
 
-          <h2 id="lord-blessing-title" className="mb-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{blessing.title}</h2>
-          <p id="lord-blessing-description" className="max-w-md text-gray-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
+          <h2
+            id="lord-blessing-title"
+            className="mb-2 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug"
+          >
+            {blessing.title}
+          </h2>
+          <p
+            id="lord-blessing-description"
+            className="max-w-md text-gray-900 text-base font-normal tracking-normal leading-6 sm:leading-7"
+          >
             {blessing.body}
           </p>
         </div>

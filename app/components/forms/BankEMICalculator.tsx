@@ -1,4 +1,4 @@
-"use client"
+'use client'
 
 import { useMemo, useState } from 'react'
 import { useLocale } from '@/lib/LocaleContext'
@@ -83,7 +83,16 @@ export function BankEMICalculator() {
       interestRate,
       repaymentMonths: months,
     }
-  }, [homeLoanRateInput, homeLoanRateMarkup, loanAmount, loanBand, maxHomeLoanRate, minHomeLoanRate, repoRate, tenureMonths])
+  }, [
+    homeLoanRateInput,
+    homeLoanRateMarkup,
+    loanAmount,
+    loanBand,
+    maxHomeLoanRate,
+    minHomeLoanRate,
+    repoRate,
+    tenureMonths,
+  ])
 
   const formattedEmi = calculation ? formatCurrency(calculation.emi) : ''
   const emiTextSize = formattedEmi.length > 8 ? 'text-2xl sm:text-3xl' : 'text-4xl sm:text-5xl'
@@ -117,11 +126,7 @@ export function BankEMICalculator() {
       const currentRate = Number(current)
       if (!Number.isFinite(currentRate)) return current
 
-      const clampedRate = clamp(
-        currentRate,
-        minimumRate,
-        MAX_LOAN_INTEREST_RATE - rateMarkup,
-      )
+      const clampedRate = clamp(currentRate, minimumRate, MAX_LOAN_INTEREST_RATE - rateMarkup)
 
       return clampedRate === currentRate ? current : String(clampedRate)
     })
@@ -144,13 +149,7 @@ export function BankEMICalculator() {
       const currentRate = Number(current)
       if (!Number.isFinite(currentRate)) return current
 
-      return String(
-        clamp(
-          currentRate,
-          minimumRate,
-          MAX_LOAN_INTEREST_RATE - rateMarkup,
-        ),
-      )
+      return String(clamp(currentRate, minimumRate, MAX_LOAN_INTEREST_RATE - rateMarkup))
     })
   }
 
@@ -166,9 +165,7 @@ export function BankEMICalculator() {
           <span className="text-indigo-700"> {labels.titleAccent}</span>
         </h2>
       </div>
-      <div
-        className="relative mx-auto grid max-w-7xl overflow-hidden rounded-4xl border border-orange-100 bg-[#fffaf2] shadow-xl shadow-slate-900/10 lg:grid-cols-[minmax(19rem,0.82fr)_minmax(0,1.18fr)]"
-      >
+      <div className="relative mx-auto grid max-w-7xl overflow-hidden rounded-4xl border border-orange-100 bg-[#fffaf2] shadow-xl shadow-slate-900/10 lg:grid-cols-[minmax(19rem,0.82fr)_minmax(0,1.18fr)]">
         <BankEmiSummary
           labels={labels}
           calculation={calculation}

@@ -13,6 +13,8 @@
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",
+    "format": "prettier --write \"**/*.{js,mjs,cjs,jsx,ts,tsx,css,json,md,html,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{js,mjs,cjs,jsx,ts,tsx,css,json,md,html,yml,yaml}\"",
     "prebuild": "npm run clean:cache && node scripts/report-google-integrations.mjs",
     "build": "next build",
     "clean:cache": "node -e \"require('node:fs').rmSync('.next', { recursive: true, force: true }); require('node:fs').rmSync('tsconfig.tsbuildinfo', { force: true })\"",
@@ -52,6 +54,7 @@
     "framer-motion": "^15.0.1",
     "lucide-react": "^1.88.0",
     "postcss": "^8",
+    "prettier": "^3.10.3",
     "tailwind-merge": "^3.7.3",
     "three": "^0.187.0",
     "typescript": "^6.0.3"

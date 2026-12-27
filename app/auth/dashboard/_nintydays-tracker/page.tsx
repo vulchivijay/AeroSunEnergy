@@ -1,24 +1,18 @@
-"use client";
+'use client'
 
-import Link from "next/link";
-import { motion } from "@/lib/motion";
-import {
-  ArrowRight,
-  BarChart3,
-  Download,
-  Sheet,
-  WalletCards,
-} from "lucide-react";
-import { DashboardCollapsibleSection } from "@/app/components/ui/DashboardCollapsibleSection";
-import { dashboardCopy } from "../dashboardCopy";
+import Link from 'next/link'
+import { motion } from '@/lib/motion'
+import { ArrowRight, BarChart3, Download, Sheet, WalletCards } from 'lucide-react'
+import { DashboardCollapsibleSection } from '@/app/components/ui/DashboardCollapsibleSection'
+import { dashboardCopy } from '../dashboardCopy'
 import {
   TrackerActionPlanCards,
   TrackerPhaseCards,
   TrackerWorkbookRows,
-} from "./TrackerActionPlanCards";
+} from './TrackerActionPlanCards'
 
 export default function NinetyDayTrackerPage() {
-  const trackerPage = dashboardCopy.ninetyDayTrackerPage;
+  const trackerPage = dashboardCopy.ninetyDayTrackerPage
 
   return (
     <main className="overflow-hidden bg-[#f5f0e7] text-[#202b43]">
@@ -89,10 +83,7 @@ export default function NinetyDayTrackerPage() {
                   <p className="uppercase text-[#d7deee] text-sm font-semibold tracking-wide leading-5">
                     {trackerPage.overview.title}
                   </p>
-                  <BarChart3
-                    className="h-6 w-6 text-[#f2b84b]"
-                    aria-hidden="true"
-                  />
+                  <BarChart3 className="h-6 w-6 text-[#f2b84b]" aria-hidden="true" />
                 </div>
 
                 <div className="mt-6 rounded-xl border border-slate-700 bg-white/5 p-4">
@@ -105,10 +96,7 @@ export default function NinetyDayTrackerPage() {
                         ₹1,00,000
                       </p>
                     </div>
-                    <WalletCards
-                      className="h-10 w-10 text-[#f2b84b]"
-                      aria-hidden="true"
-                    />
+                    <WalletCards className="h-10 w-10 text-[#f2b84b]" aria-hidden="true" />
                   </div>
                 </div>
 
@@ -133,13 +121,16 @@ export default function NinetyDayTrackerPage() {
 
       <DashboardCollapsibleSection
         title={trackerPage.plan.summary}
-        eyebrow={<p className="uppercase text-[#9b4b42] text-sm font-semibold tracking-wide leading-5">{trackerPage.plan.eyebrow}</p>}
+        eyebrow={
+          <p className="uppercase text-[#9b4b42] text-sm font-semibold tracking-wide leading-5">
+            {trackerPage.plan.eyebrow}
+          </p>
+        }
         titleClassName="max-w-3xl text-[#202b43]"
         contentClassName="mt-10"
         className="bg-linear-to-br from-[#f1f2f6] to-white px-5 py-14 sm:px-8 sm:py-20 lg:px-10"
       >
         <div className="mx-auto max-w-7xl">
-
           <TrackerActionPlanCards stages={trackerPage.actionPlan} />
         </div>
       </DashboardCollapsibleSection>
@@ -232,5 +223,5 @@ export default function NinetyDayTrackerPage() {
         </div>
       </section>
     </main>
-  );
+  )
 }

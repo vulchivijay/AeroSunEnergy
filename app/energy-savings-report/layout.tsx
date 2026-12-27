@@ -5,10 +5,6 @@ export async function generateMetadata(): Promise<Metadata> {
   return generateEnergySavingsReportMetadata()
 }
 
-export default function EnergySavingsReportLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function EnergySavingsReportLayout({ children }: { children: React.ReactNode }) {
   return <>{children}</>
 }

@@ -1,8 +1,8 @@
-import type { Config } from 'tailwindcss';
-import colors from 'tailwindcss/colors';
+import type { Config } from 'tailwindcss'
+import colors from 'tailwindcss/colors'
 
 interface ExtendedConfig extends Config {
-  safelist?: string[];
+  safelist?: string[]
 }
 
 const config: ExtendedConfig = {
@@ -53,6 +53,6 @@ const config: ExtendedConfig = {
     },
   },
   plugins: [],
-};
+}
 
-export default config;
+export default config

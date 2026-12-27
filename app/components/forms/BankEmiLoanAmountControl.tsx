@@ -38,8 +38,14 @@ export function BankEmiLoanAmountControl({
       </span>
       <div className="min-w-0">
         <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-          <label htmlFor="bank-emi-loan" className="text-sm font-bold text-[#10234f]">{labels.loanAmount}</label>
-          <output htmlFor="bank-emi-loan" style={digitalFontStyle} className="ml-auto whitespace-nowrap rounded-full bg-orange-200/80 px-3 py-1.5 text-right text-sm font-bold text-[#10234f] sm:px-4">
+          <label htmlFor="bank-emi-loan" className="text-sm font-bold text-[#10234f]">
+            {labels.loanAmount}
+          </label>
+          <output
+            htmlFor="bank-emi-loan"
+            style={digitalFontStyle}
+            className="ml-auto whitespace-nowrap rounded-full bg-orange-200/80 px-3 py-1.5 text-right text-sm font-bold text-[#10234f] sm:px-4"
+          >
             {formatCurrency(loanAmount)}
           </output>
         </div>
@@ -52,15 +58,15 @@ export function BankEmiLoanAmountControl({
           list="bank-emi-loan-points"
           value={loanAmount}
           onChange={(event) =>
-                  setLoanAmount(clamp(Number(event.target.value), minLoanAmount, maxLoanAmount))
-                }
+            setLoanAmount(clamp(Number(event.target.value), minLoanAmount, maxLoanAmount))
+          }
           className={rangeInputClassName}
           aria-label={labels.loanAmountAriaLabel}
         />
         <datalist id="bank-emi-loan-points">
           {getRangePoints(minLoanAmount, maxLoanAmount, 1000).map((point) => (
             <option key={point} value={point} />
-                ))}
+          ))}
         </datalist>
         <div className="mt-2 flex justify-between text-sm text-slate-500">
           <span>{formatCurrency(minLoanAmount)}</span>

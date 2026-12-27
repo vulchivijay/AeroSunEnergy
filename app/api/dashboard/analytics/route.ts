@@ -19,9 +19,7 @@ async function getAnalytics(request: Request): Promise<Response> {
   try {
     return jsonResponse(await getGoogleAnalyticsReport())
   } catch (error) {
-    const code = error instanceof GoogleAnalyticsError
-      ? error.code
-      : 'analytics_unavailable'
+    const code = error instanceof GoogleAnalyticsError ? error.code : 'analytics_unavailable'
     console.error('Dashboard Google Analytics report failed.', { code })
     return jsonResponse({ error: code }, 503)
   }

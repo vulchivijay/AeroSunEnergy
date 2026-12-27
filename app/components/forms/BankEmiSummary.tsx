@@ -18,8 +18,14 @@ export function BankEmiSummary({
 }) {
   return (
     <aside className="relative order-first flex min-w-0 flex-col overflow-hidden bg-[#071a49] p-5 text-white sm:p-7 lg:col-start-1 lg:row-start-1 lg:p-8">
-      <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-blue-300/20" aria-hidden="true" />
-      <div className="pointer-events-none absolute -right-10 -top-10 h-52 w-52 rounded-full border border-amber-300/20" aria-hidden="true" />
+      <div
+        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-blue-300/20"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -right-10 -top-10 h-52 w-52 rounded-full border border-amber-300/20"
+        aria-hidden="true"
+      />
       <div className="relative z-10">
         <p className="mt-3 max-w-xl text-sm leading-6 text-blue-100 sm:text-base sm:leading-7">
           {labels.description}
@@ -27,16 +33,27 @@ export function BankEmiSummary({
       </div>
       <div className="relative mx-auto mt-8 w-full max-w-[19rem]">
         <div className="relative aspect-square">
-          <div className="absolute inset-1 rounded-full border border-amber-300/35" aria-hidden="true" />
-          <div className="absolute inset-[5%] rounded-full border-[0.55rem] border-amber-400 shadow-[0_0_30px_rgba(251,191,36,0.3)]" aria-hidden="true" />
-          <div className="absolute inset-[12%] rounded-full border border-blue-200/20" aria-hidden="true" />
+          <div
+            className="absolute inset-1 rounded-full border border-amber-300/35"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-[5%] rounded-full border-[0.55rem] border-amber-400 shadow-[0_0_30px_rgba(251,191,36,0.3)]"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-[12%] rounded-full border border-blue-200/20"
+            aria-hidden="true"
+          />
           <div className="absolute inset-[16%] z-10 flex min-w-0 flex-col items-center justify-center px-2 text-center">
             <p className="max-w-full text-[0.65rem] uppercase tracking-widest text-blue-100 sm:text-xs">
               {labels.monthlyEmi}
             </p>
             {calculation ? (
               <div>
-                <span className={`mt-2 block max-w-full whitespace-nowrap ${emiTextSize} font-bold leading-none tracking-tight text-amber-400`}>
+                <span
+                  className={`mt-2 block max-w-full whitespace-nowrap ${emiTextSize} font-bold leading-none tracking-tight text-amber-400`}
+                >
                   <DigitalNumber value={formattedEmi} />
                 </span>
                 <span className="mt-2 text-sm text-blue-100 sm:text-base">{labels.month}</span>

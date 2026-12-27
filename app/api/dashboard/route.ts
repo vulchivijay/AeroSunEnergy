@@ -58,9 +58,10 @@ function jsonResponse(body: unknown, status: number): Response {
 function getErrorCode(error: unknown): string {
   if (typeof error === 'object' && error !== null) {
     const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code = 'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-      ? String(error.code)
-      : undefined
+    const code =
+      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
+        ? String(error.code)
+        : undefined
     if (name && code) return `${name} (${code})`
     if (name) return name
     if (code) return code
@@ -95,17 +96,20 @@ function collectionIsWritable(role: DashboardRole, collection: string): boolean 
 }
 
 function collectionNameIsValid(name: string): boolean {
-  return name.length > 0 &&
+  return (
+    name.length > 0 &&
     !name.startsWith('system.') &&
     name !== 'local' &&
     !internalCollections.has(name)
+  )
 }
 
 function hasProtectedFields(value: unknown): boolean {
   if (Array.isArray(value)) return value.some(hasProtectedFields)
   if (typeof value !== 'object' || value === null) return false
-  return Object.entries(value).some(([key, nestedValue]) =>
-    key === '_id' || sensitiveField.test(key) || hasProtectedFields(nestedValue),
+  return Object.entries(value).some(
+    ([key, nestedValue]) =>
+      key === '_id' || sensitiveField.test(key) || hasProtectedFields(nestedValue),
   )
 }
 
@@ -122,7 +126,11 @@ function mergeEditableValue(
     const parsedDate = new Date(updated)
     if (!Number.isNaN(parsedDate.getTime())) return parsedDate
   }
-  if (existing instanceof ObjectId && typeof updated === 'string' && /^[a-f\d]{24}$/i.test(updated)) {
+  if (
+    existing instanceof ObjectId &&
+    typeof updated === 'string' &&
+    /^[a-f\d]{24}$/i.test(updated)
+  ) {
     return new ObjectId(updated)
   }
   if (Array.isArray(existing) && Array.isArray(updated)) {
@@ -172,7 +180,9 @@ async function readJsonBody(request: Request): Promise<ParsedBody> {
     : { response: jsonResponse({ error: 'invalid_request_body' }, 400) }
 }
 
-async function getAvailableCollectionNames(database: Awaited<ReturnType<typeof getDatabase>>): Promise<string[]> {
+async function getAvailableCollectionNames(
+  database: Awaited<ReturnType<typeof getDatabase>>,
+): Promise<string[]> {
   const collections = await database.listCollections({}, { nameOnly: true }).toArray()
   return [...new Set(collections.map((collection) => collection.name))]
     .filter((name) => collectionNameIsValid(name) && !internalCollections.has(name))
@@ -280,15 +290,18 @@ async function getDashboard(request: Request): Promise<Response> {
         return { date: dateKey, count: activityByDate.get(dateKey) ?? 0 }
       })
 
-      return jsonResponse({
-        activity,
-        recentSubmissions: (overview?.recent ?? []).map((submission) => ({
-          collection: submission.collection,
-          createdAt: toOverviewIsoDate(submission.created_at),
-          status: typeof submission.status === 'string' ? submission.status : null,
-          formType: typeof submission.form_type === 'string' ? submission.form_type : null,
-        })),
-      }, 200)
+      return jsonResponse(
+        {
+          activity,
+          recentSubmissions: (overview?.recent ?? []).map((submission) => ({
+            collection: submission.collection,
+            createdAt: toOverviewIsoDate(submission.created_at),
+            status: typeof submission.status === 'string' ? submission.status : null,
+            formType: typeof submission.form_type === 'string' ? submission.form_type : null,
+          })),
+        },
+        200,
+      )
     }
 
     if (searchParams.get('list') === 'collections') {
@@ -302,21 +315,24 @@ async function getDashboard(request: Request): Promise<Response> {
         ...collectionNames
           .filter((name) => !defaultCollections.includes(name))
           .sort((left, right) => left.localeCompare(right)),
-      ].filter((name) =>
-        name !== COLLECTIONS.sessions &&
-        (name !== COLLECTIONS.customerReviews || access.role === 'admin'),
+      ].filter(
+        (name) =>
+          name !== COLLECTIONS.sessions &&
+          (name !== COLLECTIONS.customerReviews || access.role === 'admin'),
       )
-      const counts = Object.fromEntries(await Promise.all(
-        collections.map(async (name) => [
-          name,
-          await database.collection(name).countDocuments(),
-        ]),
-      ))
-      return jsonResponse({
-        collections,
-        counts,
-        role: access.role,
-      }, 200)
+      const counts = Object.fromEntries(
+        await Promise.all(
+          collections.map(async (name) => [name, await database.collection(name).countDocuments()]),
+        ),
+      )
+      return jsonResponse(
+        {
+          collections,
+          counts,
+          role: access.role,
+        },
+        200,
+      )
     }
 
     const collectionName = searchParams.get('collection')
@@ -336,11 +352,16 @@ async function getDashboard(request: Request): Promise<Response> {
     }
 
     const formType = searchParams.get('formType')
-    if (formType && (collectionName !== COLLECTIONS.contactSubmissions || !formTypes.some((type) => type === formType))) {
+    if (
+      formType &&
+      (collectionName !== COLLECTIONS.contactSubmissions ||
+        !formTypes.some((type) => type === formType))
+    ) {
       return jsonResponse({ error: 'invalid_form_type' }, 400)
     }
 
-    const filter = collectionName === COLLECTIONS.contactSubmissions && formType ? { form_type: formType } : {}
+    const filter =
+      collectionName === COLLECTIONS.contactSubmissions && formType ? { form_type: formType } : {}
     const collection = database.collection<Document>(collectionName)
     const total = await collection.countDocuments(filter)
     const pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE))
@@ -352,21 +373,27 @@ async function getDashboard(request: Request): Promise<Response> {
       .limit(PAGE_SIZE)
       .toArray()
 
-    return jsonResponse({
-      collection: collectionName,
-      page,
-      pageSize: PAGE_SIZE,
-      total,
-      role: access.role,
-      rows: documents.map(dashboardRow),
-    }, 200)
+    return jsonResponse(
+      {
+        collection: collectionName,
+        page,
+        pageSize: PAGE_SIZE,
+        total,
+        role: access.role,
+        rows: documents.map(dashboardRow),
+      },
+      200,
+    )
   } catch (error) {
     const code = getErrorCode(error)
     console.error('Dashboard data query failed.', { code })
-    return jsonResponse({
-      error: 'service_unavailable',
-      message: `Dashboard data query failed (${code}).`,
-    }, 503)
+    return jsonResponse(
+      {
+        error: 'service_unavailable',
+        message: `Dashboard data query failed (${code}).`,
+      },
+      503,
+    )
   }
 }
 
@@ -380,7 +407,11 @@ async function createDashboardRecord(request: Request): Promise<Response> {
   const parsed = await readJsonBody(request)
   if ('response' in parsed) return parsed.response
   const { collection: collectionName, document } = parsed.value
-  if (typeof collectionName !== 'string' || !collectionNameIsValid(collectionName) || !isRecord(document)) {
+  if (
+    typeof collectionName !== 'string' ||
+    !collectionNameIsValid(collectionName) ||
+    !isRecord(document)
+  ) {
     return jsonResponse({ error: 'invalid_request_body' }, 400)
   }
   if (accountCollections.has(collectionName)) {
@@ -399,11 +430,15 @@ async function createDashboardRecord(request: Request): Promise<Response> {
   try {
     const database = await getDatabase()
     const collections = await getAvailableCollectionNames(database)
-    if (!collections.includes(collectionName)) return jsonResponse({ error: 'collection_not_found' }, 404)
+    if (!collections.includes(collectionName))
+      return jsonResponse({ error: 'collection_not_found' }, 404)
     const result = await database.collection(collectionName).insertOne(document)
     return jsonResponse({ id: result.insertedId.toString() }, 201)
   } catch (error) {
-    console.error('Dashboard record creation failed.', { collection: collectionName, code: getErrorCode(error) })
+    console.error('Dashboard record creation failed.', {
+      collection: collectionName,
+      code: getErrorCode(error),
+    })
     return jsonResponse({ error: 'service_unavailable' }, 503)
   }
 }
@@ -422,10 +457,7 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
 
   if (action === 'moderate_review') {
     const status = parsed.value.status
-    if (
-      access.role !== 'admin' ||
-      collectionName !== COLLECTIONS.customerReviews
-    ) {
+    if (access.role !== 'admin' || collectionName !== COLLECTIONS.customerReviews) {
       return jsonResponse({ error: 'forbidden' }, 403)
     }
     if (
@@ -439,10 +471,12 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
     try {
       const database = await getDatabase()
       const now = new Date()
-      const result = await database.collection(COLLECTIONS.customerReviews).updateOne(
-        { _id: new ObjectId(id) },
-        { $set: { status, reviewed_at: now, reviewed_by: access.userId, updated_at: now } },
-      )
+      const result = await database
+        .collection(COLLECTIONS.customerReviews)
+        .updateOne(
+          { _id: new ObjectId(id) },
+          { $set: { status, reviewed_at: now, reviewed_by: access.userId, updated_at: now } },
+        )
       if (!result.matchedCount) return jsonResponse({ error: 'record_not_found' }, 404)
       return jsonResponse({ success: true }, 200)
     } catch (error) {
@@ -497,7 +531,8 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
   if (collectionName === COLLECTIONS.customerReviews) {
     return jsonResponse({ error: 'review_moderation_required' }, 403)
   }
-  const preservedUserFields = collectionName === COLLECTIONS.users ? new Set(['role', 'approved']) : new Set<string>()
+  const preservedUserFields =
+    collectionName === COLLECTIONS.users ? new Set(['role', 'approved']) : new Set<string>()
   if (collectionName === COLLECTIONS.users) {
     const userFields = { ...document }
     delete userFields.role
@@ -517,7 +552,8 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
   try {
     const database = await getDatabase()
     const collections = await getAvailableCollectionNames(database)
-    if (!collections.includes(collectionName)) return jsonResponse({ error: 'collection_not_found' }, 404)
+    if (!collections.includes(collectionName))
+      return jsonResponse({ error: 'collection_not_found' }, 404)
     const collection = database.collection<Document>(collectionName)
     const recordId = new ObjectId(id)
     const existing = await collection.findOne({ _id: recordId })
@@ -528,7 +564,10 @@ async function updateDashboardRecord(request: Request): Promise<Response> {
     await collection.replaceOne({ _id: recordId }, updated)
     return jsonResponse({ success: true }, 200)
   } catch (error) {
-    console.error('Dashboard record update failed.', { collection: collectionName, code: getErrorCode(error) })
+    console.error('Dashboard record update failed.', {
+      collection: collectionName,
+      code: getErrorCode(error),
+    })
     return jsonResponse({ error: 'service_unavailable' }, 503)
   }
 }
@@ -561,7 +600,8 @@ async function deleteDashboardRecord(request: Request): Promise<Response> {
   try {
     const database = await getDatabase()
     const collections = await getAvailableCollectionNames(database)
-    if (!collections.includes(collectionName)) return jsonResponse({ error: 'collection_not_found' }, 404)
+    if (!collections.includes(collectionName))
+      return jsonResponse({ error: 'collection_not_found' }, 404)
     const objectId = new ObjectId(id)
     const result = await database.collection(collectionName).deleteOne({ _id: objectId })
     if (!result.deletedCount) return jsonResponse({ error: 'record_not_found' }, 404)
@@ -570,7 +610,10 @@ async function deleteDashboardRecord(request: Request): Promise<Response> {
     }
     return jsonResponse({ success: true }, 200)
   } catch (error) {
-    console.error('Dashboard record deletion failed.', { collection: collectionName, code: getErrorCode(error) })
+    console.error('Dashboard record deletion failed.', {
+      collection: collectionName,
+      code: getErrorCode(error),
+    })
     return jsonResponse({ error: 'service_unavailable' }, 503)
   }
 }

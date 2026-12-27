@@ -13,21 +13,22 @@ import { useToast } from '@/app/components/ui/ToastContext'
 import { DashboardCollapsibleSection } from '@/app/components/ui/DashboardCollapsibleSection'
 import { dashboardCopy } from '../dashboardCopy'
 
-const createPurchaseOrderSchema = (validation: typeof dashboardCopy.purchaseOrder.validation) => z.object({
-  ...createBusinessContactSchema(validation).shape,
-  poNumber: z.string().trim().min(2, validation.poNumber),
-  projectTitle: z.string().trim().min(3, validation.projectTitle),
-  supplierName: z.string().trim().min(2, validation.supplierName),
-  productLine: z.string().min(1, validation.productLine),
-  quantity: z.string().trim().min(1, validation.quantity),
-  unitPrice: z.string().trim().min(1, validation.unitPrice),
-  totalValue: z.string().trim().min(1, validation.totalValue),
-  deliverySchedule: z.string().trim().min(3, validation.deliverySchedule),
-  warranty: z.string().trim().min(3, validation.warranty),
-  termsAccepted: z.boolean().refine((value) => value === true, {
-    message: validation.termsAccepted,
-  }),
-})
+const createPurchaseOrderSchema = (validation: typeof dashboardCopy.purchaseOrder.validation) =>
+  z.object({
+    ...createBusinessContactSchema(validation).shape,
+    poNumber: z.string().trim().min(2, validation.poNumber),
+    projectTitle: z.string().trim().min(3, validation.projectTitle),
+    supplierName: z.string().trim().min(2, validation.supplierName),
+    productLine: z.string().min(1, validation.productLine),
+    quantity: z.string().trim().min(1, validation.quantity),
+    unitPrice: z.string().trim().min(1, validation.unitPrice),
+    totalValue: z.string().trim().min(1, validation.totalValue),
+    deliverySchedule: z.string().trim().min(3, validation.deliverySchedule),
+    warranty: z.string().trim().min(3, validation.warranty),
+    termsAccepted: z.boolean().refine((value) => value === true, {
+      message: validation.termsAccepted,
+    }),
+  })
 
 type PurchaseOrderFormValues = z.infer<ReturnType<typeof createPurchaseOrderSchema>>
 
@@ -53,12 +54,18 @@ export default function PurchaseOrderPage() {
     try {
       referenceCode = await submitWebsiteForm('purchase_order', data)
     } catch (error) {
-      toast.error(isDuplicateSubmissionError(error) ? dashboardCopy.formSubmission.duplicate : dashboardCopy.formSubmission.error)
+      toast.error(
+        isDuplicateSubmissionError(error)
+          ? dashboardCopy.formSubmission.duplicate
+          : dashboardCopy.formSubmission.error,
+      )
       return
     }
 
     reset(defaultValues)
-    toast.success(`${content.feedback.success} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`)
+    toast.success(
+      `${content.feedback.success} ${dashboardCopy.formSubmission.referenceLabel}: ${referenceCode}`,
+    )
   }
 
   return (
@@ -80,31 +87,53 @@ export default function PurchaseOrderPage() {
           <Card className="overflow-hidden border border-slate-200 bg-white/85 shadow-sm backdrop-blur-md">
             <CardContent className="p-5 sm:p-7 lg:p-8">
               <div className="space-y-6">
-                <DashboardCollapsibleSection title={labels.sections.summary.title} className="bg-linear-to-br from-white to-[#f1f2f6]">
+                <DashboardCollapsibleSection
+                  title={labels.sections.summary.title}
+                  className="bg-linear-to-br from-white to-[#f1f2f6]"
+                >
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.summary.text}
                   </p>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.commercialTerms.title} className="bg-linear-to-br from-[#f1f2f6] to-white">
+                <DashboardCollapsibleSection
+                  title={labels.sections.commercialTerms.title}
+                  className="bg-linear-to-br from-[#f1f2f6] to-white"
+                >
                   <div className="mt-3 space-y-3 text-base leading-7 text-slate-600">
-                    {labels.sections.commercialTerms.items.map((item) => <p key={item.label}><span className="font-semibold text-slate-800 tracking-normal">{item.label}</span> {item.text}</p>)}
+                    {labels.sections.commercialTerms.items.map((item) => (
+                      <p key={item.label}>
+                        <span className="font-semibold text-slate-800 tracking-normal">
+                          {item.label}
+                        </span>{' '}
+                        {item.text}
+                      </p>
+                    ))}
                   </div>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.delivery.title} className="bg-linear-to-br from-white to-[#f1f2f6]">
+                <DashboardCollapsibleSection
+                  title={labels.sections.delivery.title}
+                  className="bg-linear-to-br from-white to-[#f1f2f6]"
+                >
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.delivery.text}
                   </p>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.warranty.title} className="bg-linear-to-br from-[#f1f2f6] to-white">
+                <DashboardCollapsibleSection
+                  title={labels.sections.warranty.title}
+                  className="bg-linear-to-br from-[#f1f2f6] to-white"
+                >
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.warranty.text}
                   </p>
                 </DashboardCollapsibleSection>
 
-                <DashboardCollapsibleSection title={labels.sections.riskCompliance.title} className="bg-linear-to-br from-white to-[#f1f2f6]">
+                <DashboardCollapsibleSection
+                  title={labels.sections.riskCompliance.title}
+                  className="bg-linear-to-br from-white to-[#f1f2f6]"
+                >
                   <p className="mt-3 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {labels.sections.riskCompliance.text}
                   </p>
@@ -115,11 +144,19 @@ export default function PurchaseOrderPage() {
 
           <Card className="overflow-hidden border border-slate-200 bg-linear-to-br from-slate-950 via-slate-900 to-emerald-950 text-white shadow-sm">
             <CardContent className="p-5 sm:p-7">
-              <p className="uppercase text-emerald-200 text-sm font-semibold tracking-wide leading-5">{labels.formTitle}</p>
-              <h2 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.formHeading}</h2>
+              <p className="uppercase text-emerald-200 text-sm font-semibold tracking-wide leading-5">
+                {labels.formTitle}
+              </p>
+              <h2 className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+                {labels.formHeading}
+              </h2>
 
               <form
-                onSubmit={handleSubmit(onSubmit, (formErrors) => toast.error(getFirstFormErrorMessage(formErrors) ?? dashboardCopy.formSubmission.error))}
+                onSubmit={handleSubmit(onSubmit, (formErrors) =>
+                  toast.error(
+                    getFirstFormErrorMessage(formErrors) ?? dashboardCopy.formSubmission.error,
+                  ),
+                )}
                 noValidate
                 className="mt-6 space-y-4"
               >
@@ -182,7 +219,10 @@ export default function PurchaseOrderPage() {
                 />
 
                 <div>
-                  <label htmlFor="productLine" className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5">
+                  <label
+                    htmlFor="productLine"
+                    className="mb-2 block text-slate-100 text-sm font-semibold tracking-normal leading-5"
+                  >
                     {labels.fields.productLine.label}
                   </label>
                   <select
@@ -192,10 +232,23 @@ export default function PurchaseOrderPage() {
                     aria-describedby={errors.productLine ? 'productLine-error' : undefined}
                     className="w-full rounded-lg border border-slate-700 bg-white/5 px-4 py-3 text-base text-white outline-none transition-all duration-200 focus:border-emerald-400 focus:ring-4 focus:ring-emerald-600/30"
                   >
-                    <option value="" className="text-slate-900">{labels.fields.productLine.placeholder}</option>
-                    {labels.productOptions.map((option) => <option key={option} value={option} className="text-slate-900">{option}</option>)}
+                    <option value="" className="text-slate-900">
+                      {labels.fields.productLine.placeholder}
+                    </option>
+                    {labels.productOptions.map((option) => (
+                      <option key={option} value={option} className="text-slate-900">
+                        {option}
+                      </option>
+                    ))}
                   </select>
-                  {errors.productLine && <p id="productLine-error" className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.productLine.message}</p>}
+                  {errors.productLine && (
+                    <p
+                      id="productLine-error"
+                      className="mt-2 text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7"
+                    >
+                      {errors.productLine.message}
+                    </p>
+                  )}
                 </div>
 
                 <Field
@@ -244,11 +297,13 @@ export default function PurchaseOrderPage() {
                     {...register('termsAccepted')}
                     className="mt-1 h-4 w-4 rounded-lg border-slate-300 text-emerald-500 focus:ring-emerald-400"
                   />
-                  <span>
-                    {labels.fields.termsAccepted}
-                  </span>
+                  <span>{labels.fields.termsAccepted}</span>
                 </label>
-                {errors.termsAccepted && <p className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">{errors.termsAccepted.message}</p>}
+                {errors.termsAccepted && (
+                  <p className="text-rose-300 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                    {errors.termsAccepted.message}
+                  </p>
+                )}
 
                 <DashboardFormDataNotice className="text-slate-300" />
                 <button
@@ -258,7 +313,6 @@ export default function PurchaseOrderPage() {
                 >
                   {isSubmitting ? dashboardCopy.formSubmission.saving : labels.submit}
                 </button>
-
               </form>
             </CardContent>
           </Card>

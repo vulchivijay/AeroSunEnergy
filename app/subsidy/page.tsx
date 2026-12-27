@@ -38,34 +38,37 @@ export default async function SubsidiesPage() {
         <div className="mt-7 grid gap-5 lg:grid-cols-3">
           {page.items.map((item, index) => {
             const Icon = programIcons[index] ?? Sun
-            const link = item.href.startsWith('http')
-              ? (
-                <a
-                  href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-2 font-semibold text-emerald-800 underline-offset-4 hover:underline"
-                >
-                  {item.linkText}
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-              )
-              : (
-                <Link
-                  href={item.href}
-                  className="mt-5 inline-flex items-center gap-2 font-semibold text-emerald-800 underline-offset-4 hover:underline"
-                >
-                  {item.linkText}
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              )
+            const link = item.href.startsWith('http') ? (
+              <a
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center gap-2 font-semibold text-emerald-800 underline-offset-4 hover:underline"
+              >
+                {item.linkText}
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            ) : (
+              <Link
+                href={item.href}
+                className="mt-5 inline-flex items-center gap-2 font-semibold text-emerald-800 underline-offset-4 hover:underline"
+              >
+                {item.linkText}
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            )
 
             return (
-              <article key={item.title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <article
+                key={item.title}
+                className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+              >
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-800">
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </span>
-                <p className="mt-5 text-sm font-semibold uppercase tracking-wide text-emerald-800">{item.category}</p>
+                <p className="mt-5 text-sm font-semibold uppercase tracking-wide text-emerald-800">
+                  {item.category}
+                </p>
                 <h3 className="mt-2 text-xl font-semibold">{item.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">{item.description}</p>
                 <p className="mt-3 text-sm leading-6 text-slate-700">{item.note}</p>

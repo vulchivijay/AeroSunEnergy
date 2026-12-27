@@ -1,4 +1,6 @@
-export function withEaseOutCardTransition<T extends { visible: { transition: object } }>(variants: T) {
+export function withEaseOutCardTransition<T extends { visible: { transition: object } }>(
+  variants: T,
+) {
   return {
     ...variants,
     visible: {

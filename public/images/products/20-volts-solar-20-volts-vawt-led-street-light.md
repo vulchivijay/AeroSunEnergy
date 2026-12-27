@@ -12,16 +12,16 @@
 
 ### Reference configuration
 
-| Parameter | Reference assumption |
-|---|---:|
-| Solar source | 20 V nominal, 80 W maximum |
-| VAWT source | 20 V nominal, 100 W nameplate maximum |
-| LED load | 30 W |
-| System voltage | 24 V nominal DC |
-| Battery | 24 V, 40 Ah LiFePO4 |
-| Battery nominal energy | 960 Wh |
-| Night operation | 12 hours |
-| Product type | Pole-mounted hybrid solar/wind street light |
+| Parameter              |                        Reference assumption |
+| ---------------------- | ------------------------------------------: |
+| Solar source           |                  20 V nominal, 80 W maximum |
+| VAWT source            |       20 V nominal, 100 W nameplate maximum |
+| LED load               |                                        30 W |
+| System voltage         |                             24 V nominal DC |
+| Battery                |                         24 V, 40 Ah LiFePO4 |
+| Battery nominal energy |                                      960 Wh |
+| Night operation        |                                    12 hours |
+| Product type           | Pole-mounted hybrid solar/wind street light |
 
 The term “20 V” may refer to open-circuit voltage, rated operating voltage, or battery charging voltage. The solar module and VAWT generator datasheets must confirm whether these values are compatible with the intended 24 V battery bus.
 
@@ -35,16 +35,16 @@ The term “20 V” may refer to open-circuit voltage, rated operating voltage, 
 
 ### Preliminary acceptance criteria
 
-| Requirement | Preliminary criterion |
-|---|---|
-| Charging | Solar and wind controllers enter charging independently |
-| Dusk operation | The LED switches on at a defined ambient-light threshold |
-| Night runtime | 12 hours at the reference load, subject to weather and autonomy requirements |
-| Overspeed control | The turbine is disconnected or mechanically/electronically limited at overspeed |
-| Battery protection | The controller disconnects loads before unsafe voltage |
-| Electrical isolation | Accessible battery and DC isolators are visibly labelled |
-| Environmental protection | Outdoor equipment meets an approved ingress and corrosion specification |
-| Structural safety | Pole, bracket, foundation, blades, bearings, and fasteners withstand applicable wind loads |
+| Requirement              | Preliminary criterion                                                                      |
+| ------------------------ | ------------------------------------------------------------------------------------------ |
+| Charging                 | Solar and wind controllers enter charging independently                                    |
+| Dusk operation           | The LED switches on at a defined ambient-light threshold                                   |
+| Night runtime            | 12 hours at the reference load, subject to weather and autonomy requirements               |
+| Overspeed control        | The turbine is disconnected or mechanically/electronically limited at overspeed            |
+| Battery protection       | The controller disconnects loads before unsafe voltage                                     |
+| Electrical isolation     | Accessible battery and DC isolators are visibly labelled                                   |
+| Environmental protection | Outdoor equipment meets an approved ingress and corrosion specification                    |
+| Structural safety        | Pole, bracket, foundation, blades, bearings, and fasteners withstand applicable wind loads |
 
 ## Phase 2 — Product Architecture
 
@@ -135,55 +135,55 @@ This is a planning estimate, not a release calculation. Final autonomy depends o
 
 ## Phase 5 — Material Selection
 
-| Component | Reference material | Reason | Alternative |
-|---|---|---|---|
-| Pole | Galvanized structural steel to an applicable standard | Strength and outdoor durability | Supplier-approved aluminium pole |
-| Solar frame | Manufacturer aluminium frame | Low weight and corrosion resistance | Supplier-approved equivalent |
-| VAWT blades | UV-stable composite or aluminium, supplier confirmed | Low weight and fatigue resistance | Qualified moulded polymer |
-| Hub and shaft | Heat-treated alloy steel | Strength and machinability | Supplier-certified equivalent |
-| Bearings | Sealed corrosion-resistant bearings | Reduced contamination | Marine-rated sealed bearings |
-| Battery enclosure | Powder-coated aluminium or flame-retardant polymer | Mechanical and thermal protection | Certified outdoor battery cabinet |
-| Fasteners | Hot-dip galvanized or 316 stainless steel, compatibility reviewed | Outdoor corrosion resistance | Qualified coated alloy fasteners |
-| Cable | UV- and water-resistant DC cable | Outdoor electrical service | Manufacturer-approved equivalent |
-| LED housing | Die-cast aluminium with ingress-protected cover | Heat dissipation and environmental sealing | Approved outdoor luminaire |
+| Component         | Reference material                                                | Reason                                     | Alternative                       |
+| ----------------- | ----------------------------------------------------------------- | ------------------------------------------ | --------------------------------- |
+| Pole              | Galvanized structural steel to an applicable standard             | Strength and outdoor durability            | Supplier-approved aluminium pole  |
+| Solar frame       | Manufacturer aluminium frame                                      | Low weight and corrosion resistance        | Supplier-approved equivalent      |
+| VAWT blades       | UV-stable composite or aluminium, supplier confirmed              | Low weight and fatigue resistance          | Qualified moulded polymer         |
+| Hub and shaft     | Heat-treated alloy steel                                          | Strength and machinability                 | Supplier-certified equivalent     |
+| Bearings          | Sealed corrosion-resistant bearings                               | Reduced contamination                      | Marine-rated sealed bearings      |
+| Battery enclosure | Powder-coated aluminium or flame-retardant polymer                | Mechanical and thermal protection          | Certified outdoor battery cabinet |
+| Fasteners         | Hot-dip galvanized or 316 stainless steel, compatibility reviewed | Outdoor corrosion resistance               | Qualified coated alloy fasteners  |
+| Cable             | UV- and water-resistant DC cable                                  | Outdoor electrical service                 | Manufacturer-approved equivalent  |
+| LED housing       | Die-cast aluminium with ingress-protected cover                   | Heat dissipation and environmental sealing | Approved outdoor luminaire        |
 
 Final grades require supplier datasheets and qualified structural, electrical, and corrosion review.
 
 ## Phase 6 — Bill of Materials
 
-| Item | Provisional part number | Component | Quantity | Status | Manufacturing or purchase method |
-|---:|---|---|---:|---|---|
-| 1 | ASE-HSL-PV-001 | 20 V nominal solar panel | 1 | Purchased | Certified PV module |
-| 2 | ASE-HSL-SC-001 | Solar MPPT controller | 1 | Purchased | Rated for confirmed panel and battery voltage |
-| 3 | ASE-HSL-WT-001 | VAWT rotor assembly | 1 | Purchased/fabricated | Supplier drawing and balancing required |
-| 4 | ASE-HSL-GN-001 | Wind generator | 1 | Purchased | Rated for controlled 24 V charging |
-| 5 | ASE-HSL-WC-001 | Rectifier and wind-charge controller | 1 | Purchased | Confirmed generator compatibility |
-| 6 | ASE-HSL-BT-001 | 24 V LiFePO4 battery, 40 Ah reference | 1 | Purchased | Integrated BMS required |
-| 7 | ASE-HSL-BMS-001 | BMS and battery isolator | 1 set | Purchased | Matched to battery and operating temperature |
-| 8 | ASE-HSL-LD-001 | 30 W LED luminaire and driver | 1 | Purchased | 24 V-compatible, dimming-ready |
-| 9 | ASE-HSL-LS-001 | Dusk sensor/controller | 1 | Purchased | Outdoor ingress rating confirmed |
-| 10 | ASE-HSL-DC-001 | Outdoor charge and protection enclosure | 1 | Purchased/fabricated | Ingress and fire rating confirmed |
-| 11 | ASE-HSL-PD-001 | Fuses, isolators, SPD, terminals | 1 set | Purchased | Rated for system voltage and fault current |
-| 12 | ASE-HSL-PO-001 | Pole, flange, and foundation hardware | 1 set | Fabricated/purchased | Structural design required |
-| 13 | ASE-HSL-MT-001 | Solar and turbine mounting brackets | 1 set | Fabricated | Interfaces verified |
-| 14 | ASE-HSL-CB-001 | DC cable and glands | 1 set | Purchased | Current, voltage, UV, and temperature rated |
-| 15 | ASE-HSL-ER-001 | Grounding and lightning components | 1 set | Purchased | Site soil and lightning risk reviewed |
-| 16 | ASE-HSL-LB-001 | Labels, fasteners, and packaging | 1 set | Mixed | Weather-resistant marking |
+| Item | Provisional part number | Component                               | Quantity | Status               | Manufacturing or purchase method              |
+| ---: | ----------------------- | --------------------------------------- | -------: | -------------------- | --------------------------------------------- |
+|    1 | ASE-HSL-PV-001          | 20 V nominal solar panel                |        1 | Purchased            | Certified PV module                           |
+|    2 | ASE-HSL-SC-001          | Solar MPPT controller                   |        1 | Purchased            | Rated for confirmed panel and battery voltage |
+|    3 | ASE-HSL-WT-001          | VAWT rotor assembly                     |        1 | Purchased/fabricated | Supplier drawing and balancing required       |
+|    4 | ASE-HSL-GN-001          | Wind generator                          |        1 | Purchased            | Rated for controlled 24 V charging            |
+|    5 | ASE-HSL-WC-001          | Rectifier and wind-charge controller    |        1 | Purchased            | Confirmed generator compatibility             |
+|    6 | ASE-HSL-BT-001          | 24 V LiFePO4 battery, 40 Ah reference   |        1 | Purchased            | Integrated BMS required                       |
+|    7 | ASE-HSL-BMS-001         | BMS and battery isolator                |    1 set | Purchased            | Matched to battery and operating temperature  |
+|    8 | ASE-HSL-LD-001          | 30 W LED luminaire and driver           |        1 | Purchased            | 24 V-compatible, dimming-ready                |
+|    9 | ASE-HSL-LS-001          | Dusk sensor/controller                  |        1 | Purchased            | Outdoor ingress rating confirmed              |
+|   10 | ASE-HSL-DC-001          | Outdoor charge and protection enclosure |        1 | Purchased/fabricated | Ingress and fire rating confirmed             |
+|   11 | ASE-HSL-PD-001          | Fuses, isolators, SPD, terminals        |    1 set | Purchased            | Rated for system voltage and fault current    |
+|   12 | ASE-HSL-PO-001          | Pole, flange, and foundation hardware   |    1 set | Fabricated/purchased | Structural design required                    |
+|   13 | ASE-HSL-MT-001          | Solar and turbine mounting brackets     |    1 set | Fabricated           | Interfaces verified                           |
+|   14 | ASE-HSL-CB-001          | DC cable and glands                     |    1 set | Purchased            | Current, voltage, UV, and temperature rated   |
+|   15 | ASE-HSL-ER-001          | Grounding and lightning components      |    1 set | Purchased            | Site soil and lightning risk reviewed         |
+|   16 | ASE-HSL-LB-001          | Labels, fasteners, and packaging        |    1 set | Mixed                | Weather-resistant marking                     |
 
 Costs, supplier quotations, scrap allowances, tooling, and batch quantities require confirmation. No supplier price or availability is asserted.
 
 ## Phase 7 — Manufacturing Process Planning
 
-| Assembly | Process | Critical controls |
-|---|---|---|
-| Pole | Cutting, drilling, welding, forming, surface preparation, galvanizing/coating | Dimensions, weld procedure, coating thickness, straightness |
-| Mounting brackets | Cutting, bending, drilling, surface treatment | Interface dimensions, load-bearing holes |
-| Rotor blades | Supplier moulding or fabrication | Airfoil/profile, thickness, crack control, UV resistance |
-| Hub and shaft | Machining, drilling, keyway formation | Runout, shaft alignment, bearing fit |
-| Generator | Supplier winding and final assembly | Phase output, insulation, bearing condition |
-| Protection enclosure | Cutouts, gasket fitting, terminal installation | Creepage, ingress seal, strain relief |
-| Battery system | Qualified battery assembly or purchased module integration | BMS compatibility, cell matching, thermal control |
-| Final assembly | Positioning, fastening, wiring, alignment | Polarity, torque, grounding, cable routing |
+| Assembly             | Process                                                                       | Critical controls                                           |
+| -------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Pole                 | Cutting, drilling, welding, forming, surface preparation, galvanizing/coating | Dimensions, weld procedure, coating thickness, straightness |
+| Mounting brackets    | Cutting, bending, drilling, surface treatment                                 | Interface dimensions, load-bearing holes                    |
+| Rotor blades         | Supplier moulding or fabrication                                              | Airfoil/profile, thickness, crack control, UV resistance    |
+| Hub and shaft        | Machining, drilling, keyway formation                                         | Runout, shaft alignment, bearing fit                        |
+| Generator            | Supplier winding and final assembly                                           | Phase output, insulation, bearing condition                 |
+| Protection enclosure | Cutouts, gasket fitting, terminal installation                                | Creepage, ingress seal, strain relief                       |
+| Battery system       | Qualified battery assembly or purchased module integration                    | BMS compatibility, cell matching, thermal control           |
+| Final assembly       | Positioning, fastening, wiring, alignment                                     | Polarity, torque, grounding, cable routing                  |
 
 Preliminary process parameters must be replaced by approved work instructions and supplier process capability data.
 
@@ -256,38 +256,38 @@ Torque values, cable sizes, fuse ratings, pole embedment depth, foundation dimen
 
 ## Phase 11 — Quality Control and Inspection
 
-| Check | Acceptance criteria | Method | Frequency | Record |
-|---|---|---|---|---|
-| Incoming PV module | Correct model, no damage, confirmed electrical rating | Datasheet and visual inspection | 100% | Incoming inspection record |
-| Incoming battery | Correct chemistry, voltage, BMS, no damage | Datasheet and functional check | 100% | Battery inspection record |
-| Rotor and blades | No cracks, correct balance, matching parts | Visual and supplier balance evidence | 100% | Rotor inspection record |
-| Welded structure | No uncontrolled cracks or unacceptable deformation | Approved visual/weld procedure | 100% | Weld inspection record |
-| Coating | Continuous coating within approved thickness range | Approved coating test | 100% | Coating record |
-| Wiring | Correct polarity, labelling, strain relief, termination | Visual and continuity test | 100% | Electrical checklist |
-| Grounding | Continuity and resistance within approved design limit | Ground-bond tester | 100% | Grounding test record |
-| Controller protection | Charging and load disconnect operate at approved limits | Controlled functional test | 100% | Functional test record |
-| Final rotation | No rubbing, abnormal noise, or unsafe movement | Slow-turn inspection | 100% | Assembly checklist |
-| Battery isolation | Accessible and clearly labelled | Visual and functional check | 100% | Final inspection record |
+| Check                 | Acceptance criteria                                     | Method                               | Frequency | Record                     |
+| --------------------- | ------------------------------------------------------- | ------------------------------------ | --------- | -------------------------- |
+| Incoming PV module    | Correct model, no damage, confirmed electrical rating   | Datasheet and visual inspection      | 100%      | Incoming inspection record |
+| Incoming battery      | Correct chemistry, voltage, BMS, no damage              | Datasheet and functional check       | 100%      | Battery inspection record  |
+| Rotor and blades      | No cracks, correct balance, matching parts              | Visual and supplier balance evidence | 100%      | Rotor inspection record    |
+| Welded structure      | No uncontrolled cracks or unacceptable deformation      | Approved visual/weld procedure       | 100%      | Weld inspection record     |
+| Coating               | Continuous coating within approved thickness range      | Approved coating test                | 100%      | Coating record             |
+| Wiring                | Correct polarity, labelling, strain relief, termination | Visual and continuity test           | 100%      | Electrical checklist       |
+| Grounding             | Continuity and resistance within approved design limit  | Ground-bond tester                   | 100%      | Grounding test record      |
+| Controller protection | Charging and load disconnect operate at approved limits | Controlled functional test           | 100%      | Functional test record     |
+| Final rotation        | No rubbing, abnormal noise, or unsafe movement          | Slow-turn inspection                 | 100%      | Assembly checklist         |
+| Battery isolation     | Accessible and clearly labelled                         | Visual and functional check          | 100%      | Final inspection record    |
 
 Failure response must include defect quarantine, cause analysis, approved repair or replacement, and reinspection.
 
 ## Phase 12 — Testing and Validation
 
-| Test | Objective | Acceptance basis | Status |
-|---|---|---|---|
-| Solar charging | Verify MPPT output and battery charging | Within controller and battery limits | Planned |
-| Wind charging | Verify rectification and safe battery connection | Stable charging without reverse current | Planned |
-| Combined charging | Verify simultaneous sources | No cross-source instability or overvoltage | Planned |
-| LED runtime | Verify 12-hour operation | Final battery and dimming profile | Planned |
-| Dusk switching | Verify automatic operation | Defined threshold and repeatability | Planned |
-| Battery protection | Verify low/high voltage and overcurrent response | BMS and controller datasheets | Planned |
-| Insulation and grounding | Verify electrical safety | Applicable IEC or national requirement | Planned |
-| Surge protection | Verify SPD operation and coordination | Risk-assessed design | Planned |
-| IP protection | Verify enclosure sealing | Applicable enclosure standard | Planned |
-| Structural wind test | Verify pole and rotor system | Approved analysis and test evidence | Planned |
-| Rotor fatigue | Verify blades, hub, shaft, bearings, and fasteners | Prototype durability programme | Planned |
-| Blade containment | Verify unsafe failure risk is mitigated | Hazard analysis and specialist review | Planned |
-| Photometry | Verify road illumination and glare | Lighting design and applicable standard | Planned |
+| Test                     | Objective                                          | Acceptance basis                           | Status  |
+| ------------------------ | -------------------------------------------------- | ------------------------------------------ | ------- |
+| Solar charging           | Verify MPPT output and battery charging            | Within controller and battery limits       | Planned |
+| Wind charging            | Verify rectification and safe battery connection   | Stable charging without reverse current    | Planned |
+| Combined charging        | Verify simultaneous sources                        | No cross-source instability or overvoltage | Planned |
+| LED runtime              | Verify 12-hour operation                           | Final battery and dimming profile          | Planned |
+| Dusk switching           | Verify automatic operation                         | Defined threshold and repeatability        | Planned |
+| Battery protection       | Verify low/high voltage and overcurrent response   | BMS and controller datasheets              | Planned |
+| Insulation and grounding | Verify electrical safety                           | Applicable IEC or national requirement     | Planned |
+| Surge protection         | Verify SPD operation and coordination              | Risk-assessed design                       | Planned |
+| IP protection            | Verify enclosure sealing                           | Applicable enclosure standard              | Planned |
+| Structural wind test     | Verify pole and rotor system                       | Approved analysis and test evidence        | Planned |
+| Rotor fatigue            | Verify blades, hub, shaft, bearings, and fasteners | Prototype durability programme             | Planned |
+| Blade containment        | Verify unsafe failure risk is mitigated            | Hazard analysis and specialist review      | Planned |
+| Photometry               | Verify road illumination and glare                 | Lighting design and applicable standard    | Planned |
 
 No test has been performed in preparing this blueprint. Test reports, test equipment calibration, and witnessed acceptance are required.
 
@@ -306,16 +306,16 @@ Potentially applicable standards include:
 
 Applicability must be confirmed for the target country and local authority.
 
-| Hazard | Control | Residual risk |
-|---|---|---|
-| Blade separation or overspeed | Certified rotor, overspeed control, exclusion zone, structural analysis | Requires specialist validation |
-| Electrical shock | Isolation, fuses, SPD, labelling, qualified installation | Requires commissioning verification |
-| Battery fire or thermal runaway | Certified LiFePO4 pack, BMS, ventilation, thermal isolation | Requires battery-specific test evidence |
-| Pole structural failure | Structural analysis, foundation design, corrosion protection | Requires signed structural design |
-| Lightning surge | Coordinated grounding and surge protection | Requires site risk assessment |
-| Maintenance fall hazard | Lockout, safe access, exclusion zone | Requires installation procedure |
-| Glare | Optical control and validated aiming | Requires photometric assessment |
-| Cable damage or movement | Strain relief, glands, UV-rated routing | Requires installation inspection |
+| Hazard                          | Control                                                                 | Residual risk                           |
+| ------------------------------- | ----------------------------------------------------------------------- | --------------------------------------- |
+| Blade separation or overspeed   | Certified rotor, overspeed control, exclusion zone, structural analysis | Requires specialist validation          |
+| Electrical shock                | Isolation, fuses, SPD, labelling, qualified installation                | Requires commissioning verification     |
+| Battery fire or thermal runaway | Certified LiFePO4 pack, BMS, ventilation, thermal isolation             | Requires battery-specific test evidence |
+| Pole structural failure         | Structural analysis, foundation design, corrosion protection            | Requires signed structural design       |
+| Lightning surge                 | Coordinated grounding and surge protection                              | Requires site risk assessment           |
+| Maintenance fall hazard         | Lockout, safe access, exclusion zone                                    | Requires installation procedure         |
+| Glare                           | Optical control and validated aiming                                    | Requires photometric assessment         |
+| Cable damage or movement        | Strain relief, glands, UV-rated routing                                 | Requires installation inspection        |
 
 ## Phase 14 — Packaging and Final Documentation
 
@@ -344,35 +344,35 @@ Applicability must be confirmed for the target country and local authority.
 
 ## Phase 15 — Production Readiness
 
-| Area | Status | Open action |
-|---|---|---|
-| Concept | Preliminary complete | Confirm configuration |
-| PRS | Draft complete | Approve operating environment and runtime |
-| Source ratings | Blocked | Obtain verified PV and VAWT datasheets |
-| Controller architecture | Pending | Match controllers to the battery and sources |
-| Pole and foundation | Blocked | Complete structural engineering |
-| VAWT | Blocked | Select, certify, balance, and overspeed-protect |
-| Photometric design | Blocked | Complete luminaire layout |
-| BOM pricing | Pending | Obtain supplier specifications and quotations |
-| Prototype | Not produced | Build controlled prototype |
-| Testing | Not performed | Execute and report validation programme |
-| Production approval | Blocked | Close PRR actions |
+| Area                    | Status               | Open action                                     |
+| ----------------------- | -------------------- | ----------------------------------------------- |
+| Concept                 | Preliminary complete | Confirm configuration                           |
+| PRS                     | Draft complete       | Approve operating environment and runtime       |
+| Source ratings          | Blocked              | Obtain verified PV and VAWT datasheets          |
+| Controller architecture | Pending              | Match controllers to the battery and sources    |
+| Pole and foundation     | Blocked              | Complete structural engineering                 |
+| VAWT                    | Blocked              | Select, certify, balance, and overspeed-protect |
+| Photometric design      | Blocked              | Complete luminaire layout                       |
+| BOM pricing             | Pending              | Obtain supplier specifications and quotations   |
+| Prototype               | Not produced         | Build controlled prototype                      |
+| Testing                 | Not performed        | Execute and report validation programme         |
+| Production approval     | Blocked              | Close PRR actions                               |
 
 ## Phase 16 — Final Handover
 
-| Deliverable | Completion status | Approval owner | Pending action |
-|---|---|---|---|
-| PRS | Draft | Product owner | Confirm runtime, environment, and volume |
-| Architecture | Preliminary | Electrical lead | Confirm controller topology |
-| Engineering drawings | Not started | Mechanical/electrical engineering | Generate released drawings |
-| Mechanical analysis | Not started | Structural engineer | Calculate pole, foundation, and wind loads |
-| Rotor design | Not started | Wind-turbine engineer | Select, certify, and balance rotor |
-| BOM | Preliminary | Manufacturing | Obtain specifications and quotes |
-| Assembly instruction | Draft | Manufacturing engineering | Validate on prototype |
-| Quality plan | Draft | Quality lead | Approve sampling and instruments |
-| Validation plan | Draft | Test engineer | Execute and document tests |
-| Compliance matrix | Draft | Compliance lead | Confirm applicable standards |
-| Packaging specification | Preliminary | Logistics | Approve transport and battery packaging |
-| Production readiness | Not complete | PRR committee | Close blocked items |
+| Deliverable             | Completion status | Approval owner                    | Pending action                             |
+| ----------------------- | ----------------- | --------------------------------- | ------------------------------------------ |
+| PRS                     | Draft             | Product owner                     | Confirm runtime, environment, and volume   |
+| Architecture            | Preliminary       | Electrical lead                   | Confirm controller topology                |
+| Engineering drawings    | Not started       | Mechanical/electrical engineering | Generate released drawings                 |
+| Mechanical analysis     | Not started       | Structural engineer               | Calculate pole, foundation, and wind loads |
+| Rotor design            | Not started       | Wind-turbine engineer             | Select, certify, and balance rotor         |
+| BOM                     | Preliminary       | Manufacturing                     | Obtain specifications and quotes           |
+| Assembly instruction    | Draft             | Manufacturing engineering         | Validate on prototype                      |
+| Quality plan            | Draft             | Quality lead                      | Approve sampling and instruments           |
+| Validation plan         | Draft             | Test engineer                     | Execute and document tests                 |
+| Compliance matrix       | Draft             | Compliance lead                   | Confirm applicable standards               |
+| Packaging specification | Preliminary       | Logistics                         | Approve transport and battery packaging    |
+| Production readiness    | Not complete      | PRR committee                     | Close blocked items                        |
 
 No CAD model, manufacturing drawing, supplier-certified BOM, prototype test report, or regulatory approval has been produced or claimed.

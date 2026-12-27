@@ -1,34 +1,37 @@
-import { OptimizedImage } from "@/app/components/ui";
-import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
-import type { Translations } from '@/lib/LocaleContext';
+import { OptimizedImage } from '@/app/components/ui'
+import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import type { Translations } from '@/lib/LocaleContext'
 
 export function AboutHeroSections({ t }: { t: Translations }) {
   const a = t.about
   const content = a.pageContent
   const companyStatsData = a.companyStats
   const pageStrings = {
-      badge: a.heroBadge,
-      companyTitleA: a.heroTitleA,
-      companyTitleB: a.heroTitleB,
-      legalLabel: a.legalLabel,
-      pitch: a.heroPitch,
-      promiseLabel: a.promiseLabel,
-      promiseText: a.promiseText,
-      intro: a.heroDescription,
-      explore: a.ctaExplore,
-      leadership: a.ctaLeadership,
-      storyBadge: a.storyBadge,
-      storyHeading: a.storyHeading,
-      governanceBadge: a.governanceBadge,
-      governanceHeading: a.governanceHeading,
-      governanceDescription: a.governanceDescription,
-      leadershipBadge: a.leadershipBadge,
-      leadershipHeading: a.leadershipHeading,
-      leadershipIntro: a.leadershipIntro,
-    }
+    badge: a.heroBadge,
+    companyTitleA: a.heroTitleA,
+    companyTitleB: a.heroTitleB,
+    legalLabel: a.legalLabel,
+    pitch: a.heroPitch,
+    promiseLabel: a.promiseLabel,
+    promiseText: a.promiseText,
+    intro: a.heroDescription,
+    explore: a.ctaExplore,
+    leadership: a.ctaLeadership,
+    storyBadge: a.storyBadge,
+    storyHeading: a.storyHeading,
+    governanceBadge: a.governanceBadge,
+    governanceHeading: a.governanceHeading,
+    governanceDescription: a.governanceDescription,
+    leadershipBadge: a.leadershipBadge,
+    leadershipHeading: a.leadershipHeading,
+    leadershipIntro: a.leadershipIntro,
+  }
   return (
     <>
-      <section id="story" className="relative isolate overflow-hidden bg-linear-to-br from-white to-[#f1f2f6] text-[#152b29]">
+      <section
+        id="story"
+        className="relative isolate overflow-hidden bg-linear-to-br from-white to-[#f1f2f6] text-[#152b29]"
+      >
         <div className="pointer-events-none absolute inset-0 -z-10" />
         <div className="absolute -right-36 top-20 -z-10 h-[34rem] w-[34rem] rounded-full border border-teal-900/[0.08] sm:right-[-8rem]">
           <div className="absolute inset-10 rounded-full border border-teal-900/[0.08]" />
@@ -58,17 +61,27 @@ export function AboutHeroSections({ t }: { t: Translations }) {
               ))}
             </p>
             <div className="mt-8 border-l-2 border-[#087a61] pl-5">
-              <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{pageStrings.promiseLabel}</p>
-              <p className="mt-2 italic text-[#112c2a] text-lg font-semibold tracking-normal leading-snug">&ldquo;{pageStrings.promiseText}&rdquo;</p>
+              <p className="uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
+                {pageStrings.promiseLabel}
+              </p>
+              <p className="mt-2 italic text-[#112c2a] text-lg font-semibold tracking-normal leading-snug">
+                &ldquo;{pageStrings.promiseText}&rdquo;
+              </p>
             </div>
             <p className="mt-8 max-w-2xl text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
               {pageStrings.intro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#capabilities" className="rounded-full bg-amber-700 px-5 py-3 text-sm text-white transition-colors hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700 tracking-normal">
+              <a
+                href="#capabilities"
+                className="rounded-full bg-amber-700 px-5 py-3 text-sm text-white transition-colors hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700 tracking-normal"
+              >
                 {pageStrings.explore}
               </a>
-              <a href="#leadership" className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal">
+              <a
+                href="#leadership"
+                className="rounded-full border border-[#137c63]/30 bg-white/50 px-5 py-3 text-sm text-[#075e4b] transition hover:bg-white/80 tracking-normal"
+              >
                 {pageStrings.leadership}
               </a>
             </div>
@@ -87,8 +100,12 @@ export function AboutHeroSections({ t }: { t: Translations }) {
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-slate-950/95 via-slate-950/10 to-transparent" />
                 <div className="absolute inset-x-0 bg-black/24 bottom-0 px-6 py-4">
-                  <p className="uppercase text-amber-300 text-sm font-semibold tracking-wide leading-5">{content.founderRole}</p>
-                  <h2 className="mt-2 text-white text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{content.founderName}</h2>
+                  <p className="uppercase text-amber-300 text-sm font-semibold tracking-wide leading-5">
+                    {content.founderRole}
+                  </p>
+                  <h2 className="mt-2 text-white text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+                    {content.founderName}
+                  </h2>
                   <p className="mt-2 max-w-sm text-white/85 text-base font-normal tracking-normal leading-6 sm:leading-7">
                     {content.founderImageBio}
                   </p>
@@ -101,9 +118,16 @@ export function AboutHeroSections({ t }: { t: Translations }) {
         <div className="border-t border-slate-200">
           <div className="mx-auto grid max-w-7xl gap-4 px-4 py-5 sm:grid-cols-3 sm:px-6 lg:px-10">
             {companyStatsData.map((stat) => (
-              <div key={stat.label} className="flex items-center justify-between gap-4 sm:justify-start sm:gap-5">
-                <span className="text-xs uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">{stat.label}</span>
-                <span className="text-sm font-semibold text-[#152b29] tracking-normal tabular-nums"><DigitalNumber value={stat.value} /></span>
+              <div
+                key={stat.label}
+                className="flex items-center justify-between gap-4 sm:justify-start sm:gap-5"
+              >
+                <span className="text-xs uppercase text-[#137c63] text-sm font-semibold tracking-wide leading-5">
+                  {stat.label}
+                </span>
+                <span className="text-sm font-semibold text-[#152b29] tracking-normal tabular-nums">
+                  <DigitalNumber value={stat.value} />
+                </span>
               </div>
             ))}
           </div>

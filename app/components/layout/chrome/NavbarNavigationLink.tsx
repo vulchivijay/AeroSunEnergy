@@ -31,13 +31,11 @@ export function NavbarNavigationLink({
   const disabled = Boolean(link.disabled)
   const comingSoon = isComingSoonNavigationLink(link.href)
   const active = isActive(link.href) && !disabled
-  const hasActiveSubpage = !disabled && (
-    (link.href === '/about' && pathname.startsWith('/about/')) ||
-    (link.href === '/solar-energy' && pathname.startsWith('/solar-energy/'))
-  )
-  const subpageOutline = hasActiveSubpage
-    ? ''
-    : ''
+  const hasActiveSubpage =
+    !disabled &&
+    ((link.href === '/about' && pathname.startsWith('/about/')) ||
+      (link.href === '/solar-energy' && pathname.startsWith('/solar-energy/')))
+  const subpageOutline = hasActiveSubpage ? '' : ''
   const navigationIcon = getNavigationIcon(link.href)
   const classes = mobile
     ? `relative flex min-h-12 w-full items-center justify-between text-sm ${subpageOutline} ${
@@ -56,12 +54,20 @@ export function NavbarNavigationLink({
       }`
 
   const content = (
-    <span className={mobile ? 'flex w-full items-center justify-between gap-3' : 'flex w-full min-w-0 flex-col items-center gap-1'}>
+    <span
+      className={
+        mobile
+          ? 'flex w-full items-center justify-between gap-3'
+          : 'flex w-full min-w-0 flex-col items-center gap-1'
+      }
+    >
       {mobile ? (
         <span className={comingSoon ? 'relative inline-flex flex-col items-center pb-4' : ''}>
           {link.label}
           {comingSoon && (
-            <span className={`absolute bottom-0 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap text-[11px] leading-3 tracking-wide ${active ? 'text-white' : 'text-[#F59E0B]'} ${comingSoonNavigationBadgeClassName}`}>
+            <span
+              className={`absolute bottom-0 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap text-[11px] leading-3 tracking-wide ${active ? 'text-white' : 'text-[#F59E0B]'} ${comingSoonNavigationBadgeClassName}`}
+            >
               {comingSoonLabel}
             </span>
           )}
@@ -86,10 +92,14 @@ export function NavbarNavigationLink({
               </span>
             )}
           </span>
-          <span className={`relative block min-w-0 w-full max-w-full whitespace-normal break-keep text-center leading-tight line-clamp-2 ${comingSoon ? 'pb-4' : ''}`}>
+          <span
+            className={`relative block min-w-0 w-full max-w-full whitespace-normal break-keep text-center leading-tight line-clamp-2 ${comingSoon ? 'pb-4' : ''}`}
+          >
             {link.label}
             {comingSoon && (
-              <span className={`absolute bottom-0 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap text-[11px] leading-3 tracking-wide ${active ? 'text-white' : 'text-[#F59E0B]'} ${comingSoonNavigationBadgeClassName}`}>
+              <span
+                className={`absolute bottom-0 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap text-[11px] leading-3 tracking-wide ${active ? 'text-white' : 'text-[#F59E0B]'} ${comingSoonNavigationBadgeClassName}`}
+              >
                 {comingSoonLabel}
               </span>
             )}
@@ -97,7 +107,9 @@ export function NavbarNavigationLink({
         </div>
       )}
       {disabled && (
-        <span className={`${mobile ? 'inline-flex' : 'hidden'} items-center gap-1.5 rounded-full border border-slate-200 bg-[#e5e7eb] px-2 py-1 uppercase text-[#333333] text-sm font-semibold tracking-wide leading-5`}>
+        <span
+          className={`${mobile ? 'inline-flex' : 'hidden'} items-center gap-1.5 rounded-full border border-slate-200 bg-[#e5e7eb] px-2 py-1 uppercase text-[#333333] text-sm font-semibold tracking-wide leading-5`}
+        >
           <span className="shrink-0 h-2 w-2 rounded-full bg-current" aria-hidden="true" />
           {comingSoonLabel}
         </span>

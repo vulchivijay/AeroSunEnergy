@@ -1,33 +1,33 @@
-"use client";
+'use client'
 
-import { useLocale } from "@/lib/LocaleContext";
-import { DashboardCollapsibleSection } from "@/app/components/ui/DashboardCollapsibleSection";
-import { createSections, parseMarkdown, type ContentSection, type HeadingBlock } from "./researchMarkdown";
-import { InlineContent, MarkdownBlockView } from "./ResearchMarkdownRenderer";
+import { useLocale } from '@/lib/LocaleContext'
+import { DashboardCollapsibleSection } from '@/app/components/ui/DashboardCollapsibleSection'
+import {
+  createSections,
+  parseMarkdown,
+  type ContentSection,
+  type HeadingBlock,
+} from './researchMarkdown'
+import { InlineContent, MarkdownBlockView } from './ResearchMarkdownRenderer'
 
 export default function ResearchDevelopmentPage() {
-  const { t } = useLocale();
-  const copy = t.researchDevelopmentPage.wrapper;
-  const inline = copy.inline;
-  const blocks = parseMarkdown(copy.content);
+  const { t } = useLocale()
+  const copy = t.researchDevelopmentPage.wrapper
+  const inline = copy.inline
+  const blocks = parseMarkdown(copy.content)
   const sourceTitle = blocks.find(
-    (block): block is HeadingBlock =>
-      block.type === "heading" && block.level === 1,
-  );
+    (block): block is HeadingBlock => block.type === 'heading' && block.level === 1,
+  )
   const sourceSubtitle = blocks.find(
-    (block): block is HeadingBlock =>
-      block.type === "heading" && block.level === 2,
-  );
-  const heroHeadingIds = new Set([sourceTitle?.id, sourceSubtitle?.id]);
+    (block): block is HeadingBlock => block.type === 'heading' && block.level === 2,
+  )
+  const heroHeadingIds = new Set([sourceTitle?.id, sourceSubtitle?.id])
   const sections = createSections(
-    blocks.filter(
-      (block) => block.type !== "heading" || !heroHeadingIds.has(block.id),
-    ),
-  );
+    blocks.filter((block) => block.type !== 'heading' || !heroHeadingIds.has(block.id)),
+  )
   const navigationSections = sections.filter(
-    (section): section is ContentSection & { heading: HeadingBlock } =>
-      Boolean(section.heading),
-  );
+    (section): section is ContentSection & { heading: HeadingBlock } => Boolean(section.heading),
+  )
 
   return (
     <main className="overflow-hidden bg-[#f5f6ef] text-slate-900">
@@ -93,7 +93,9 @@ export default function ResearchDevelopmentPage() {
                     <span className="font-mono text-sm text-lime-200/70 tabular-nums">
                       0{index + 1}
                     </span>
-                    <p className="mt-1 text-white text-base font-normal tracking-normal leading-6 sm:leading-7">{item}</p>
+                    <p className="mt-1 text-white text-base font-normal tracking-normal leading-6 sm:leading-7">
+                      {item}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -111,8 +113,8 @@ export default function ResearchDevelopmentPage() {
           <div
             className={`grid gap-7 lg:gap-10 ${
               navigationSections.length > 0
-                ? "lg:grid-cols-[minmax(15rem,0.8fr)_minmax(0,2fr)]"
-                : "grid-cols-1"
+                ? 'lg:grid-cols-[minmax(15rem,0.8fr)_minmax(0,2fr)]'
+                : 'grid-cols-1'
             }`}
           >
             {navigationSections.length > 0 && (
@@ -138,11 +140,9 @@ export default function ResearchDevelopmentPage() {
                           className="group flex items-start gap-3 rounded-xl px-3 py-2.5 text-slate-700 transition hover:bg-emerald-50 hover:text-emerald-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
                         >
                           <span className="mt-0.5 font-mono text-sm font-bold text-emerald-700 tracking-normal tabular-nums">
-                            {String(index + 1).padStart(2, "0")}
+                            {String(index + 1).padStart(2, '0')}
                           </span>
-                          <span className="text-sm font-medium leading-5">
-                            {heading.text}
-                          </span>
+                          <span className="text-sm font-medium leading-5">{heading.text}</span>
                         </a>
                       </li>
                     ))}
@@ -155,25 +155,23 @@ export default function ResearchDevelopmentPage() {
               <div className="space-y-5">
                 {sections.map((section, sectionIndex) => (
                   <DashboardCollapsibleSection
-                    key={section.heading?.id ?? "opening"}
+                    key={section.heading?.id ?? 'opening'}
                     id={section.heading?.id}
                     title={
-                      section.heading ? (
-                        <InlineContent text={section.heading.text} />
-                      ) : undefined
+                      section.heading ? <InlineContent text={section.heading.text} /> : undefined
                     }
                     titleClassName="max-w-4xl text-slate-950"
                     contentClassName="mt-5"
                     className={`scroll-mt-24 rounded-xl border border-emerald-950/10 bg-white px-5 py-7 shadow-[0_8px_24px_rgba(20,55,47,0.05)] sm:px-8 sm:py-9 lg:px-10 ${
                       sectionIndex === 0
-                        ? "border-l-4 border-l-lime-500"
-                        : "transition-shadow hover:shadow-[0_12px_30px_rgba(20,55,47,0.09)]"
+                        ? 'border-l-4 border-l-lime-500'
+                        : 'transition-shadow hover:shadow-[0_12px_30px_rgba(20,55,47,0.09)]'
                     }`}
                   >
                     <div className="max-w-4xl">
                       {section.blocks.map((block, blockIndex) => (
                         <MarkdownBlockView
-                          key={`${section.heading?.id ?? "opening"}-${blockIndex}`}
+                          key={`${section.heading?.id ?? 'opening'}-${blockIndex}`}
                           block={block}
                         />
                       ))}
@@ -187,8 +185,8 @@ export default function ResearchDevelopmentPage() {
           <div
             className={`mt-7 grid gap-7 lg:gap-10 ${
               navigationSections.length > 0
-                ? "lg:grid-cols-[minmax(15rem,0.8fr)_minmax(0,2fr)]"
-                : "grid-cols-1"
+                ? 'lg:grid-cols-[minmax(15rem,0.8fr)_minmax(0,2fr)]'
+                : 'grid-cols-1'
             }`}
           >
             {navigationSections.length > 0 && (
@@ -210,5 +208,5 @@ export default function ResearchDevelopmentPage() {
         </div>
       </div>
     </main>
-  );
+  )
 }

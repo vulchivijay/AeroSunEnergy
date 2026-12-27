@@ -47,7 +47,11 @@ export function SharedFormField<TFieldValues extends FieldValues>({
         aria-describedby={error ? `${inputId}-error` : undefined}
         className={inputClassName}
       />
-      {error && <p id={`${inputId}-error`} className={errorClassName}>{error.message}</p>}
+      {error && (
+        <p id={`${inputId}-error`} className={errorClassName}>
+          {error.message}
+        </p>
+      )}
     </div>
   )
 }

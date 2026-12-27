@@ -38,11 +38,13 @@ export function isValidEmailAddress(value: unknown): value is string {
   if (localPart.length > 64 || localPart.startsWith('.') || localPart.endsWith('.')) return false
 
   const labels = domain.split('.')
-  if (labels.length < 2 || labels.some((label) =>
-    label.length < 1 ||
-    label.length > 63 ||
-    !/^[a-z\d](?:[a-z\d-]*[a-z\d])?$/i.test(label),
-  )) {
+  if (
+    labels.length < 2 ||
+    labels.some(
+      (label) =>
+        label.length < 1 || label.length > 63 || !/^[a-z\d](?:[a-z\d-]*[a-z\d])?$/i.test(label),
+    )
+  ) {
     return false
   }
 

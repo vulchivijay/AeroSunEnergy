@@ -1,5 +1,5 @@
-import { DigitalNumber } from "@/app/components/ui/DigitalNumber";
-import type { Translations } from '@/lib/LocaleContext';
+import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import type { Translations } from '@/lib/LocaleContext'
 
 type MaterialType = 'monocrystalline' | 'polycrystalline' | 'thinFilm'
 
@@ -13,26 +13,166 @@ type Brand = {
 }
 
 const brandImages: Brand[] = [
-  { file: 'adani-solar.webp', name: 'Adani Solar', hue: 160, prices: ['₹21.5–34/Wp'], basis: 'Non-DCR to DCR retail examples.', materialTypes: [] },
-  { file: 'amara-raja-solar.webp', name: 'Amara Raja Solar', hue: 215, prices: [], basis: 'No current public module price verified.', materialTypes: [] },
-  { file: 'emmvee-solar.webp', name: 'Emmvee Solar', hue: 270, prices: ['₹21–22/Wp · DCR', '₹14–15/Wp · non-DCR'], basis: 'Company-reported pricing; bulk/module realization.', materialTypes: [] },
-  { file: 'freyr-energy.webp', name: 'Freyr Energy', hue: 198, prices: ['Monocrystalline: ₹40–₹60/W', 'Polycrystalline: ₹30–₹45/W', 'Thin-film: ₹20–₹35/W'], basis: 'Indicative price ranges by module technology; confirm the exact model and quote.', materialTypes: ['monocrystalline', 'polycrystalline', 'thinFilm'] },
-  { file: 'goldi-solar.webp', name: 'Goldi Solar', hue: 40, prices: ['₹23–28/Wp'], basis: 'Estimated market range; confirm the exact model.', materialTypes: [] },
-  { file: 'havells.webp', name: 'Havells', hue: 350, prices: ['₹28–33/Wp'], basis: 'Seller-listed range.', materialTypes: [] },
-  { file: 'insolation-energy.webp', name: 'Insolation Energy', hue: 24, prices: ['₹20–22.5/Wp · DCR', '₹13–14/Wp · non-DCR'], basis: 'Reported module-price signals; bulk basis.', materialTypes: [] },
-  { file: 'jakson-solar.webp', name: 'Jakson Solar', hue: 195, prices: ['≈ ₹26/Wp'], basis: 'Retail listing for a 330 W module.', materialTypes: [] },
-  { file: 'loom-solar.webp', name: 'Loom Solar', hue: 82, prices: ['₹18.2/Wp · non-DCR', '₹28.2/Wp · DCR'], basis: 'Retail examples for different models.', materialTypes: [] },
-  { file: 'luminous.webp', name: 'Luminous', hue: 245, prices: ['₹21.0/Wp · DCR', '₹24.8/Wp · non-DCR'], basis: 'Listed examples; different models and wattages.', materialTypes: [] },
-  { file: 'microtek-solar.webp', name: 'Microtek Solar', hue: 12, prices: ['₹20.2–22.2/Wp · non-DCR', '≈ ₹24.5/Wp · DCR'], basis: 'Official-store examples plus a distributor price list.', materialTypes: [] },
-  { file: 'premier-energies.webp', name: 'Premier Energies', hue: 285, prices: ['₹23–24/Wp · DCR'], basis: 'Company call cited prevailing retail DCR pricing; bulk pricing may differ.', materialTypes: [] },
-  { file: 'rayzon-solar.webp', name: 'Rayzon Solar', hue: 185, prices: ['₹15/Wp · non-DCR', '₹28.2/Wp · DCR'], basis: 'Dealer-listed TOPCon examples.', materialTypes: [] },
-  { file: 'renew-power.webp', name: 'ReNew Power', hue: 135, prices: ['₹24.70/Wp · DCR'], basis: 'ReNew’s listed DCR module price includes GST.', materialTypes: [] },
-  { file: 'renewsys-solar.webp', name: 'RenewSys Solar', hue: 46, prices: ['₹25.60/Wp · DCR'], basis: 'Full-truckload price, ex-works plus GST.', materialTypes: [] },
-  { file: 'saatvik-solar.webp', name: 'Saatvik Solar', hue: 305, prices: ['₹20–21/Wp · DCR', '₹12–13/Wp · non-DCR'], basis: 'Reported module realizations, not retail quotes.', materialTypes: [] },
-  { file: 'servotech-power-systems.webp', name: 'Servotech', hue: 5, prices: ['≈ ₹25/Wp'], basis: 'Company-stated average; model-specific quote needed.', materialTypes: [] },
-  { file: 'tata-power-solar.webp', name: 'Tata Power Solar', hue: 225, prices: ['₹26–32/Wp'], basis: 'Dealer/market listings; varies by model and DCR status.', materialTypes: [] },
-  { file: 'vikram-solar.webp', name: 'Vikram Solar', hue: 165, prices: ['₹18.6–30/Wp'], basis: 'Non-DCR to DCR market examples.', materialTypes: [] },
-  { file: 'waaree-energies.webp', name: 'Waaree Energies', hue: 29, prices: ['₹21.4/Wp · non-DCR', '₹27.9/Wp · DCR'], basis: 'Official-store examples; listed prices exclude GST.', materialTypes: [] },
+  {
+    file: 'adani-solar.webp',
+    name: 'Adani Solar',
+    hue: 160,
+    prices: ['₹21.5–34/Wp'],
+    basis: 'Non-DCR to DCR retail examples.',
+    materialTypes: [],
+  },
+  {
+    file: 'amara-raja-solar.webp',
+    name: 'Amara Raja Solar',
+    hue: 215,
+    prices: [],
+    basis: 'No current public module price verified.',
+    materialTypes: [],
+  },
+  {
+    file: 'emmvee-solar.webp',
+    name: 'Emmvee Solar',
+    hue: 270,
+    prices: ['₹21–22/Wp · DCR', '₹14–15/Wp · non-DCR'],
+    basis: 'Company-reported pricing; bulk/module realization.',
+    materialTypes: [],
+  },
+  {
+    file: 'freyr-energy.webp',
+    name: 'Freyr Energy',
+    hue: 198,
+    prices: ['Monocrystalline: ₹40–₹60/W', 'Polycrystalline: ₹30–₹45/W', 'Thin-film: ₹20–₹35/W'],
+    basis: 'Indicative price ranges by module technology; confirm the exact model and quote.',
+    materialTypes: ['monocrystalline', 'polycrystalline', 'thinFilm'],
+  },
+  {
+    file: 'goldi-solar.webp',
+    name: 'Goldi Solar',
+    hue: 40,
+    prices: ['₹23–28/Wp'],
+    basis: 'Estimated market range; confirm the exact model.',
+    materialTypes: [],
+  },
+  {
+    file: 'havells.webp',
+    name: 'Havells',
+    hue: 350,
+    prices: ['₹28–33/Wp'],
+    basis: 'Seller-listed range.',
+    materialTypes: [],
+  },
+  {
+    file: 'insolation-energy.webp',
+    name: 'Insolation Energy',
+    hue: 24,
+    prices: ['₹20–22.5/Wp · DCR', '₹13–14/Wp · non-DCR'],
+    basis: 'Reported module-price signals; bulk basis.',
+    materialTypes: [],
+  },
+  {
+    file: 'jakson-solar.webp',
+    name: 'Jakson Solar',
+    hue: 195,
+    prices: ['≈ ₹26/Wp'],
+    basis: 'Retail listing for a 330 W module.',
+    materialTypes: [],
+  },
+  {
+    file: 'loom-solar.webp',
+    name: 'Loom Solar',
+    hue: 82,
+    prices: ['₹18.2/Wp · non-DCR', '₹28.2/Wp · DCR'],
+    basis: 'Retail examples for different models.',
+    materialTypes: [],
+  },
+  {
+    file: 'luminous.webp',
+    name: 'Luminous',
+    hue: 245,
+    prices: ['₹21.0/Wp · DCR', '₹24.8/Wp · non-DCR'],
+    basis: 'Listed examples; different models and wattages.',
+    materialTypes: [],
+  },
+  {
+    file: 'microtek-solar.webp',
+    name: 'Microtek Solar',
+    hue: 12,
+    prices: ['₹20.2–22.2/Wp · non-DCR', '≈ ₹24.5/Wp · DCR'],
+    basis: 'Official-store examples plus a distributor price list.',
+    materialTypes: [],
+  },
+  {
+    file: 'premier-energies.webp',
+    name: 'Premier Energies',
+    hue: 285,
+    prices: ['₹23–24/Wp · DCR'],
+    basis: 'Company call cited prevailing retail DCR pricing; bulk pricing may differ.',
+    materialTypes: [],
+  },
+  {
+    file: 'rayzon-solar.webp',
+    name: 'Rayzon Solar',
+    hue: 185,
+    prices: ['₹15/Wp · non-DCR', '₹28.2/Wp · DCR'],
+    basis: 'Dealer-listed TOPCon examples.',
+    materialTypes: [],
+  },
+  {
+    file: 'renew-power.webp',
+    name: 'ReNew Power',
+    hue: 135,
+    prices: ['₹24.70/Wp · DCR'],
+    basis: 'ReNew’s listed DCR module price includes GST.',
+    materialTypes: [],
+  },
+  {
+    file: 'renewsys-solar.webp',
+    name: 'RenewSys Solar',
+    hue: 46,
+    prices: ['₹25.60/Wp · DCR'],
+    basis: 'Full-truckload price, ex-works plus GST.',
+    materialTypes: [],
+  },
+  {
+    file: 'saatvik-solar.webp',
+    name: 'Saatvik Solar',
+    hue: 305,
+    prices: ['₹20–21/Wp · DCR', '₹12–13/Wp · non-DCR'],
+    basis: 'Reported module realizations, not retail quotes.',
+    materialTypes: [],
+  },
+  {
+    file: 'servotech-power-systems.webp',
+    name: 'Servotech',
+    hue: 5,
+    prices: ['≈ ₹25/Wp'],
+    basis: 'Company-stated average; model-specific quote needed.',
+    materialTypes: [],
+  },
+  {
+    file: 'tata-power-solar.webp',
+    name: 'Tata Power Solar',
+    hue: 225,
+    prices: ['₹26–32/Wp'],
+    basis: 'Dealer/market listings; varies by model and DCR status.',
+    materialTypes: [],
+  },
+  {
+    file: 'vikram-solar.webp',
+    name: 'Vikram Solar',
+    hue: 165,
+    prices: ['₹18.6–30/Wp'],
+    basis: 'Non-DCR to DCR market examples.',
+    materialTypes: [],
+  },
+  {
+    file: 'waaree-energies.webp',
+    name: 'Waaree Energies',
+    hue: 29,
+    prices: ['₹21.4/Wp · non-DCR', '₹27.9/Wp · DCR'],
+    basis: 'Official-store examples; listed prices exclude GST.',
+    materialTypes: [],
+  },
 ]
 
 function getHighestListedPrice(prices: string[]): number | null {
@@ -55,7 +195,10 @@ const featuredBrands = sortedBrands.filter((brand) => featuredBrandNames.has(bra
 
 function BrandSectionBackground() {
   return (
-    <div className="pointer-events-none absolute inset-0 z-0 hidden min-[900px]:block" aria-hidden="true">
+    <div
+      className="pointer-events-none absolute inset-0 z-0 hidden min-[900px]:block"
+      aria-hidden="true"
+    >
       <svg
         className="absolute inset-0 h-full w-full"
         viewBox="0 0 1280 800"
@@ -63,22 +206,49 @@ function BrandSectionBackground() {
         aria-hidden="true"
       >
         <defs>
-          <radialGradient id="brand-sun-glow" cx="1085" cy="155" r="205" gradientUnits="userSpaceOnUse">
+          <radialGradient
+            id="brand-sun-glow"
+            cx="1085"
+            cy="155"
+            r="205"
+            gradientUnits="userSpaceOnUse"
+          >
             <stop stopColor="#ffba52" stopOpacity=".64" />
             <stop offset=".62" stopColor="#ffba52" stopOpacity=".22" />
             <stop offset="1" stopColor="#ffc764" stopOpacity="0" />
           </radialGradient>
-          <linearGradient id="brand-sun" x1="960" x2="1210" y1="42" y2="268" gradientUnits="userSpaceOnUse">
+          <linearGradient
+            id="brand-sun"
+            x1="960"
+            x2="1210"
+            y1="42"
+            y2="268"
+            gradientUnits="userSpaceOnUse"
+          >
             <stop stopColor="#ffe99f" />
             <stop offset=".58" stopColor="#ffc65e" />
             <stop offset="1" stopColor="#ff9f35" />
           </linearGradient>
-          <linearGradient id="brand-panel-fill" x1="850" x2="1280" y1="300" y2="78" gradientUnits="userSpaceOnUse">
+          <linearGradient
+            id="brand-panel-fill"
+            x1="850"
+            x2="1280"
+            y1="300"
+            y2="78"
+            gradientUnits="userSpaceOnUse"
+          >
             <stop stopColor="#061b36" />
             <stop offset=".58" stopColor="#0d315a" />
             <stop offset="1" stopColor="#1c4c76" />
           </linearGradient>
-          <linearGradient id="brand-ground" x1="870" x2="1280" y1="360" y2="800" gradientUnits="userSpaceOnUse">
+          <linearGradient
+            id="brand-ground"
+            x1="870"
+            x2="1280"
+            y1="360"
+            y2="800"
+            gradientUnits="userSpaceOnUse"
+          >
             <stop stopColor="#8cae62" stopOpacity="0" />
             <stop offset=".42" stopColor="#8cae62" stopOpacity=".08" />
             <stop offset="1" stopColor="#8cae62" stopOpacity=".18" />
@@ -87,15 +257,30 @@ function BrandSectionBackground() {
             <path d="m835 302 195-124L1280 78v224z" />
           </clipPath>
         </defs>
-        <path d="M730 800V460c128-72 215 5 320-44 83-39 153-96 230-80v464z" fill="url(#brand-ground)" />
+        <path
+          d="M730 800V460c128-72 215 5 320-44 83-39 153-96 230-80v464z"
+          fill="url(#brand-ground)"
+        />
         <circle cx="1085" cy="155" r="205" fill="url(#brand-sun-glow)" />
         <circle cx="1085" cy="155" r="132" fill="url(#brand-sun)" />
         <path d="m835 302 195-124 250-100v224z" fill="url(#brand-panel-fill)" />
-        <g clipPath="url(#brand-panel-clip)" fill="none" stroke="#a8c9df" strokeOpacity=".82" strokeWidth="2">
+        <g
+          clipPath="url(#brand-panel-clip)"
+          fill="none"
+          stroke="#a8c9df"
+          strokeOpacity=".82"
+          strokeWidth="2"
+        >
           <path d="m814 295 466-56m-441 38 441-54m-416 36 416-52m-391 34 391-50m-366 32 366-48m-341 30 341-46m-316 28 316-44m-291 26 291-42" />
           <path d="m870 330 215-177m-145 165 224-177m-153 165 233-177m-162 165 242-177m-171 165 251-177m-180 165 260-177" />
         </g>
-        <path d="m835 302 195-124 250-100" fill="none" stroke="#dceaf2" strokeOpacity=".9" strokeWidth="2.5" />
+        <path
+          d="m835 302 195-124 250-100"
+          fill="none"
+          stroke="#dceaf2"
+          strokeOpacity=".9"
+          strokeWidth="2.5"
+        />
         <path d="M1280 78v224" fill="none" stroke="#dceaf2" strokeOpacity=".58" strokeWidth="2.5" />
         <g>
           <path d="M1162 312c-49-75-52-144-12-203 52 54 61 122 12 203Z" fill="#347b39" />
@@ -103,9 +288,21 @@ function BrandSectionBackground() {
           <path d="M1240 312c24-84 66-135 128-157-5 77-48 129-128 157Z" fill="#5c9b43" />
           <path d="M1138 312c-65-53-94-112-81-176 70 39 96 95 81 176Z" fill="#6ba34a" />
           <path d="M1181 312c-78-23-125-67-140-133 77 13 126 55 140 133Z" fill="#8aae4e" />
-          <path d="M1204 800c-84-159-81-314 11-464 76 168 67 322-11 464Z" fill="#4a913d" fillOpacity=".2" />
-          <path d="M1262 800c-21-185 29-329 153-438 17 166-34 314-153 438Z" fill="#5c9b43" fillOpacity=".18" />
-          <path d="M1130 800c-125-112-172-239-140-381 121 91 171 216 140 381Z" fill="#8aae4e" fillOpacity=".16" />
+          <path
+            d="M1204 800c-84-159-81-314 11-464 76 168 67 322-11 464Z"
+            fill="#4a913d"
+            fillOpacity=".2"
+          />
+          <path
+            d="M1262 800c-21-185 29-329 153-438 17 166-34 314-153 438Z"
+            fill="#5c9b43"
+            fillOpacity=".18"
+          />
+          <path
+            d="M1130 800c-125-112-172-239-140-381 121 91 171 216 140 381Z"
+            fill="#8aae4e"
+            fillOpacity=".16"
+          />
         </g>
       </svg>
     </div>
@@ -132,7 +329,10 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
               <span className="h-2 w-2 shrink-0 rounded-full bg-current" aria-hidden="true" />
               {section.eyebrow}
             </p>
-            <h2 id="brand-section-title" className="mt-6 max-w-5xl text-[#0b1745] text-3xl sm:text-4xl font-semibold tracking-tight! leading-[1.1]">
+            <h2
+              id="brand-section-title"
+              className="mt-6 max-w-5xl text-[#0b1745] text-3xl sm:text-4xl font-semibold tracking-tight! leading-[1.1]"
+            >
               {section.title}
             </h2>
             <p className="mt-2 max-w-4xl text-slate-600 text-base lg:text-2xl font-normal tracking-normal leading-6 lg:leading-8">
@@ -145,14 +345,13 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
         </div>
 
         <div id="brands-content" className="relative z-10 mt-8">
-          <ul
-            className="mx-auto grid w-full list-none grid-cols-1 justify-items-center gap-4 sm:gap-5 min-[900px]:grid-cols-3 lg:gap-5"
-          >
+          <ul className="mx-auto grid w-full list-none grid-cols-1 justify-items-center gap-4 sm:gap-5 min-[900px]:grid-cols-3 lg:gap-5">
             {featuredBrands.map((brand, index) => {
               const maxPrice = getHighestListedPrice(brand.prices)
-              const formattedMaxPrice = maxPrice?.toLocaleString('en-IN', { maximumFractionDigits: 2 })
-              const brandName =
-                brand.name === 'Freyr Energy' ? section.freyrEnergy : brand.name
+              const formattedMaxPrice = maxPrice?.toLocaleString('en-IN', {
+                maximumFractionDigits: 2,
+              })
+              const brandName = brand.name === 'Freyr Energy' ? section.freyrEnergy : brand.name
 
               return (
                 <li
@@ -170,14 +369,25 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                     preserveAspectRatio="none"
                     aria-hidden="true"
                   >
-                    <path d="M0 42c60-28 107 7 164 0s100-34 196-5v33H0z" fill={`hsl(${brand.hue} 72% 82%)`} />
-                    <path d="M0 56c72-25 122 1 190-5s112-21 170-9v28H0z" fill={`hsl(${brand.hue} 74% 77%)`} fillOpacity=".58" />
+                    <path
+                      d="M0 42c60-28 107 7 164 0s100-34 196-5v33H0z"
+                      fill={`hsl(${brand.hue} 72% 82%)`}
+                    />
+                    <path
+                      d="M0 56c72-25 122 1 190-5s112-21 170-9v28H0z"
+                      fill={`hsl(${brand.hue} 74% 77%)`}
+                      fillOpacity=".58"
+                    />
                   </svg>
                   <div className="relative z-10 flex min-h-0 flex-1 flex-col">
                     <h3 className="text-left text-slate-900 text-xl sm:text-2xl font-bold tracking-tight! leading-snug lg:text-[2rem]">
                       {brandName}
                     </h3>
-                    <div className="mt-3 h-px w-full lg:mt-4" style={{ backgroundColor: `hsl(${brand.hue} 42% 70%)` }} aria-hidden="true" />
+                    <div
+                      className="mt-3 h-px w-full lg:mt-4"
+                      style={{ backgroundColor: `hsl(${brand.hue} 42% 70%)` }}
+                      aria-hidden="true"
+                    />
                     <div className="mt-3">
                       <p className="uppercase text-slate-600 text-sm font-semibold tracking-wide leading-5 lg:text-sm">
                         {section.materialTypesLabel}
@@ -232,7 +442,10 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                         {section.maxListedLabel}
                       </span>
                       <span className="text-lg font-bold tabular-nums text-slate-950 sm:text-xl tracking-normal">
-                        <DigitalNumber value={`₹${formattedMaxPrice}`} /><span className="ml-1 text-sm font-bold text-slate-600 tracking-normal">/Wp</span>
+                        <DigitalNumber value={`₹${formattedMaxPrice}`} />
+                        <span className="ml-1 text-sm font-bold text-slate-600 tracking-normal">
+                          /Wp
+                        </span>
                       </span>
                     </div>
                   ) : (

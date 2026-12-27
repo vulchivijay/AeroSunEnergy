@@ -22,21 +22,29 @@ export default function PerformanceMonitor() {
     if (typeof window === 'undefined') return
 
     const handleLoad = () => {
-      const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
+      const navigation = performance.getEntriesByType('navigation')[0] as
+        PerformanceNavigationTiming | undefined
       const paintEntries = performance.getEntriesByType('paint')
       const layoutShiftEntries = performance.getEntriesByType('layout-shift') as PerformanceEntry[]
       const firstPaint = paintEntries.find((entry) => entry.name === 'first-paint')
-      const firstContentfulPaint = paintEntries.find((entry) => entry.name === 'first-contentful-paint')
+      const firstContentfulPaint = paintEntries.find(
+        (entry) => entry.name === 'first-contentful-paint',
+      )
 
       const cls = layoutShiftEntries.reduce(
         (sum, entry) =>
-          sum + ('value' in entry ? Number((entry as PerformanceEntry & { value?: number }).value ?? 0) : 0),
+          sum +
+          ('value' in entry
+            ? Number((entry as PerformanceEntry & { value?: number }).value ?? 0)
+            : 0),
         0,
       )
 
       const nextMetrics: Metrics = {
         ttfb: navigation ? navigation.responseStart - navigation.startTime : 0,
-        domContentLoaded: navigation ? navigation.domContentLoadedEventEnd - navigation.startTime : 0,
+        domContentLoaded: navigation
+          ? navigation.domContentLoadedEventEnd - navigation.startTime
+          : 0,
         load: navigation ? navigation.loadEventEnd - navigation.startTime : 0,
         firstPaint: firstPaint ? firstPaint.startTime : 0,
         firstContentfulPaint: firstContentfulPaint ? firstContentfulPaint.startTime : 0,
@@ -94,7 +102,9 @@ export default function PerformanceMonitor() {
         {rows.map((row) => (
           <div key={row.label} className="flex items-center justify-between gap-4">
             <span className="text-slate-400">{row.label}</span>
-            <span className="font-semibold text-white tracking-normal tabular-nums"><DigitalNumber value={row.value} /></span>
+            <span className="font-semibold text-white tracking-normal tabular-nums">
+              <DigitalNumber value={row.value} />
+            </span>
           </div>
         ))}
       </div>

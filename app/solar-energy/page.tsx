@@ -1,9 +1,9 @@
-import { getRequestTranslations } from '@/lib/serverLocale';
-import { SolarHeroSections } from '@/app/components/pages/solar-energy/SolarHeroSections';
-import { SolarOfferingsSections } from '@/app/components/pages/solar-energy/SolarOfferingsSections';
-import { SolarSystemTypesSections } from '@/app/components/pages/solar-energy/SolarSystemTypesSections';
-import { SolarSubsidySections } from '@/app/components/pages/solar-energy/SolarSubsidySections';
-import { SolarComparisonAndMeasurementSections } from '@/app/components/pages/solar-energy/SolarComparisonAndMeasurementSections';
+import { getRequestTranslations } from '@/lib/serverLocale'
+import { SolarHeroSections } from '@/app/components/pages/solar-energy/SolarHeroSections'
+import { SolarOfferingsSections } from '@/app/components/pages/solar-energy/SolarOfferingsSections'
+import { SolarSystemTypesSections } from '@/app/components/pages/solar-energy/SolarSystemTypesSections'
+import { SolarSubsidySections } from '@/app/components/pages/solar-energy/SolarSubsidySections'
+import { SolarComparisonAndMeasurementSections } from '@/app/components/pages/solar-energy/SolarComparisonAndMeasurementSections'
 import { SolarStructuringLinkSection } from '@/app/components/pages/solar-structuring/SolarStructuringLinkSection'
 import { SolarSolutionsNavigation } from '@/app/components/pages/solar-energy/SolarSolutionsNavigation'
 

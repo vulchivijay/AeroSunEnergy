@@ -73,12 +73,20 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
   return (
     <main className="relative isolate flex min-h-[65vh] items-center justify-center overflow-hidden bg-[#f7faf7] px-4 py-16 sm:px-6">
-      <div className="absolute -left-24 top-8 -z-10 h-64 w-64 rounded-full bg-emerald-200/50 blur-3xl" aria-hidden="true" />
-      <div className="absolute -right-20 bottom-0 -z-10 h-72 w-72 rounded-full bg-amber-100/70 blur-3xl" aria-hidden="true" />
+      <div
+        className="absolute -left-24 top-8 -z-10 h-64 w-64 rounded-full bg-emerald-200/50 blur-3xl"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute -right-20 bottom-0 -z-10 h-72 w-72 rounded-full bg-amber-100/70 blur-3xl"
+        aria-hidden="true"
+      />
 
       <section className="w-full max-w-md rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
         <div className="mb-8">
-          <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">{auth.brand}</p>
+          <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">
+            {auth.brand}
+          </p>
           <h1 className="mt-3 text-slate-950 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight">
             {isSignup ? auth.signupHeading : auth.loginHeading}
           </h1>

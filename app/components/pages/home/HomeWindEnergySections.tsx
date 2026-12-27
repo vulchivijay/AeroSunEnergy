@@ -1,9 +1,15 @@
-import { getAccentOrDefault } from "@/lib/utils/utils";
-import RenewableEnergySection from "@/app/components/ui/RenewableEnergySection";
-import { WindCapacityTable, WindContentBlock, WindFeatureCard, WindInfoPanel, WindSectionEyebrow } from "@/app/components/ui";
-import { EnergyDevelopmentNotice } from "@/app/components/ui/EnergyDevelopmentNotice";
-import { windSolutionImages } from "@/app/components/ui/EnergyContentImages";
-import type { Translations } from '@/lib/LocaleContext';
+import { getAccentOrDefault } from '@/lib/utils/utils'
+import RenewableEnergySection from '@/app/components/ui/RenewableEnergySection'
+import {
+  WindCapacityTable,
+  WindContentBlock,
+  WindFeatureCard,
+  WindInfoPanel,
+  WindSectionEyebrow,
+} from '@/app/components/ui'
+import { EnergyDevelopmentNotice } from '@/app/components/ui/EnergyDevelopmentNotice'
+import { windSolutionImages } from '@/app/components/ui/EnergyContentImages'
+import type { Translations } from '@/lib/LocaleContext'
 
 export function HomeWindEnergySections({ t }: { t: Translations }) {
   const home = t.home
@@ -30,18 +36,34 @@ export function HomeWindEnergySections({ t }: { t: Translations }) {
                   description={card.description}
                   descriptionClassName="line-clamp-3"
                   points={[]}
-                  accent={getAccentOrDefault(card.accent, ['amber', 'sky', 'violet'] as const, 'emerald')}
+                  accent={getAccentOrDefault(
+                    card.accent,
+                    ['amber', 'sky', 'violet'] as const,
+                    'emerald',
+                  )}
                   imageSrc={windSolutionImages[index]}
                 />
-                  ))}
+              ))}
             </div>
             <div className="mt-10">
-              <WindContentBlock eyebrow={wind.eyebrow} title={wind.title} description={t.windPage.hero.subtitle} benefits={wind.benefits} imageSrc={windSolutionImages[0]} />
+              <WindContentBlock
+                eyebrow={wind.eyebrow}
+                title={wind.title}
+                description={t.windPage.hero.subtitle}
+                benefits={wind.benefits}
+                imageSrc={windSolutionImages[0]}
+              />
             </div>
             <div className="mt-10 grid gap-5 lg:grid-cols-2">
               {wind.panels.map((panel, index) => (
-                <WindInfoPanel key={panel.title} title={panel.title} index={index} accent={getAccentOrDefault(panel.accent, ['emerald', 'amber'] as const, 'sky')} content={panel.content} />
-                  ))}
+                <WindInfoPanel
+                  key={panel.title}
+                  title={panel.title}
+                  index={index}
+                  accent={getAccentOrDefault(panel.accent, ['emerald', 'amber'] as const, 'sky')}
+                  content={panel.content}
+                />
+              ))}
             </div>
             <div className="mt-8">
               <WindCapacityTable rows={wind.capacity} />

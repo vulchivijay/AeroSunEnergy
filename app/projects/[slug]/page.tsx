@@ -1,5 +1,5 @@
-import { readdir } from "node:fs/promises";
-import { join } from "node:path";
+import { readdir } from 'node:fs/promises'
+import { join } from 'node:path'
 import {
   ArrowLeft,
   ArrowRight,
@@ -11,120 +11,114 @@ import {
   MapPin,
   PackageCheck,
   Zap,
-} from "lucide-react";
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import { getRequestTranslations } from "@/lib/serverLocale";
-import type { Translations } from "@/lib/LocaleContext";
-import OptimizedImage from "@/app/components/ui/OptimizedImage";
-import projectData from "@/public/locales/en/projects.json";
+} from 'lucide-react'
+import Link from 'next/link'
+import { notFound } from 'next/navigation'
+import { getRequestTranslations } from '@/lib/serverLocale'
+import type { Translations } from '@/lib/LocaleContext'
+import OptimizedImage from '@/app/components/ui/OptimizedImage'
+import projectData from '@/public/locales/en/projects.json'
 
-type InstallationLabels =
-  Translations["projectsPage"]["labels"]["installationDetails"];
-type ProjectCategory = typeof projectData.projectCategories[number];
-type ProjectDetails = ProjectCategory["installationDetails"];
-type ProjectPhoto = ProjectDetails["photos"][number];
-type ProjectImage = ProjectPhoto & { kind: "image" };
-type ProjectVideo = { src: string; alt: string; caption: string; kind: "video" };
-type ProjectMedia = ProjectImage | ProjectVideo;
+type InstallationLabels = Translations['projectsPage']['labels']['installationDetails']
+type ProjectCategory = (typeof projectData.projectCategories)[number]
+type ProjectDetails = ProjectCategory['installationDetails']
+type ProjectPhoto = ProjectDetails['photos'][number]
+type ProjectImage = ProjectPhoto & { kind: 'image' }
+type ProjectVideo = { src: string; alt: string; caption: string; kind: 'video' }
+type ProjectMedia = ProjectImage | ProjectVideo
 
-const dateFormatter = new Intl.DateTimeFormat("en-IN", {
-  day: "2-digit",
-  month: "short",
-  year: "numeric",
-  timeZone: "UTC",
-});
+const dateFormatter = new Intl.DateTimeFormat('en-IN', {
+  day: '2-digit',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+})
 
 export function generateStaticParams() {
-  return projectData.projectCategories.map(({ slug }) => ({ slug }));
+  return projectData.projectCategories.map(({ slug }) => ({ slug }))
 }
 
 function formatDate(value: string | null, fallback: string) {
-  if (!value) return fallback;
+  if (!value) return fallback
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) {
-    throw new Error(`Invalid project date: ${value}`);
+    throw new Error(`Invalid project date: ${value}`)
   }
 
-  const date = new Date(`${value}T00:00:00.000Z`);
+  const date = new Date(`${value}T00:00:00.000Z`)
   if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== value) {
-    throw new Error(`Invalid project date: ${value}`);
+    throw new Error(`Invalid project date: ${value}`)
   }
 
-  return dateFormatter.format(date);
+  return dateFormatter.format(date)
 }
 
 function getStagePresentation(status: string, labels: InstallationLabels) {
   switch (status) {
-    case "completed":
+    case 'completed':
       return {
         label: labels.stageStatus.completed,
-        badge: "border-blue-200 bg-blue-50 text-blue-800",
-        marker: "bg-blue-600 text-white",
-      };
-    case "inProgress":
+        badge: 'border-blue-200 bg-blue-50 text-blue-800',
+        marker: 'bg-blue-600 text-white',
+      }
+    case 'inProgress':
       return {
         label: labels.stageStatus.inProgress,
-        badge: "border-amber-200 bg-amber-50 text-amber-800",
-        marker: "bg-amber-500 text-white",
-      };
-    case "upcoming":
+        badge: 'border-amber-200 bg-amber-50 text-amber-800',
+        marker: 'bg-amber-500 text-white',
+      }
+    case 'upcoming':
       return {
         label: labels.stageStatus.upcoming,
-        badge: "border-violet-200 bg-violet-50 text-violet-800",
-        marker: "bg-violet-200 text-violet-900",
-      };
-    case "notApplicable":
+        badge: 'border-violet-200 bg-violet-50 text-violet-800',
+        marker: 'bg-violet-200 text-violet-900',
+      }
+    case 'notApplicable':
       return {
         label: labels.stageStatus.notApplicable,
-        badge: "border-slate-200 bg-slate-100 text-slate-600",
-        marker: "bg-slate-200 text-slate-600",
-      };
+        badge: 'border-slate-200 bg-slate-100 text-slate-600',
+        marker: 'bg-slate-200 text-slate-600',
+      }
     default:
-      throw new Error(`Unknown project stage status: ${status}`);
+      throw new Error(`Unknown project stage status: ${status}`)
   }
 }
 
 async function getProjectMedia(details: ProjectDetails): Promise<ProjectMedia[]> {
   if (details.projectNumber === null) {
-    return details.photos.map((photo) => ({ ...photo, kind: "image" }));
+    return details.photos.map((photo) => ({ ...photo, kind: 'image' }))
   }
 
   const projectDirectory = join(
     process.cwd(),
-    "public",
-    "images",
-    "projects",
+    'public',
+    'images',
+    'projects',
     String(details.projectNumber),
-  );
-  const entries = await readdir(projectDirectory, { withFileTypes: true });
+  )
+  const entries = await readdir(projectDirectory, { withFileTypes: true })
   const mediaFiles = entries
     .filter(
       (entry) =>
-        entry.isFile() &&
-        /\.(avif|gif|jpe?g|png|webp|mp4|webm|ogv|ogg)$/i.test(entry.name),
+        entry.isFile() && /\.(avif|gif|jpe?g|png|webp|mp4|webm|ogv|ogg)$/i.test(entry.name),
     )
-    .sort((left, right) =>
-      left.name.localeCompare(right.name, undefined, { numeric: true }),
-    );
+    .sort((left, right) => left.name.localeCompare(right.name, undefined, { numeric: true }))
 
   if (mediaFiles.length === 0) {
-    throw new Error(`No project media found in ${projectDirectory}`);
+    throw new Error(`No project media found in ${projectDirectory}`)
   }
 
-  const configuredPhotos = new Map(
-    details.photos.map((photo) => [photo.src, photo]),
-  );
+  const configuredPhotos = new Map(details.photos.map((photo) => [photo.src, photo]))
 
   return mediaFiles.map((file, index) => {
-    const src = `/images/projects/${details.projectNumber}/${file.name}`;
+    const src = `/images/projects/${details.projectNumber}/${file.name}`
     if (/\.(mp4|webm|ogv|ogg)$/i.test(file.name)) {
-      const caption = file.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ");
+      const caption = file.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ')
       return {
         src,
         alt: `${caption} video for project ${details.projectNumber}`,
         caption,
-        kind: "video",
-      };
+        kind: 'video',
+      }
     }
 
     return {
@@ -132,83 +126,69 @@ async function getProjectMedia(details: ProjectDetails): Promise<ProjectMedia[]>
         src,
         alt: `Installation image ${index + 1} for project ${details.projectNumber}`,
         caption: `Project ${details.projectNumber} image ${index + 1}`,
-        imageType: "projectPhoto" as const,
+        imageType: 'projectPhoto' as const,
       }),
-      kind: "image",
-    };
-  });
+      kind: 'image',
+    }
+  })
 }
 
-function DetailValue({
-  label,
-  value,
-}: {
-  label: string;
-  value: string;
-}) {
+function DetailValue({ label, value }: { label: string; value: string }) {
   return (
     <div className="min-w-0">
-      <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-        {label}
-      </dt>
+      <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</dt>
       <dd className="mt-1 wrap-break-word text-sm font-semibold leading-6 text-slate-900">
         {value}
       </dd>
     </div>
-  );
+  )
 }
 
 export default async function ProjectCategoryPage({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ slug: string }>
 }) {
-  const { slug } = await params;
-  const translations = await getRequestTranslations();
-  const { statusMeta, labels, projectCategories: localizedCategories } =
-    translations.projectsPage;
-  const projectRecord = projectData.projectCategories.find(
-    (category) => category.slug === slug,
-  );
+  const { slug } = await params
+  const translations = await getRequestTranslations()
+  const { statusMeta, labels, projectCategories: localizedCategories } = translations.projectsPage
+  const projectRecord = projectData.projectCategories.find((category) => category.slug === slug)
 
-  if (!projectRecord) notFound();
+  if (!projectRecord) notFound()
 
-  const project =
-    localizedCategories?.find((category) => category.slug === slug) ??
-    projectRecord;
+  const project = localizedCategories?.find((category) => category.slug === slug) ?? projectRecord
 
-  const details = project.installationDetails;
-  const detailLabels = labels.installationDetails;
-  const applicationTracking =
-    "applicationTracking" in details ? details.applicationTracking : null;
-  const galleryMedia = await getProjectMedia(details);
+  const details = project.installationDetails
+  const detailLabels = labels.installationDetails
+  const applicationTracking = 'applicationTracking' in details ? details.applicationTracking : null
+  const galleryMedia = await getProjectMedia(details)
   const totalDurationDays = details.timeline.reduce((total, stage) => {
-    if (stage.status === "notApplicable") return total;
+    if (stage.status === 'notApplicable') return total
 
-    const duration = Number(stage.duration);
+    const duration = Number(stage.duration)
     if (!Number.isSafeInteger(duration) || duration < 0) {
-      throw new Error(`Invalid project stage duration for slug: ${slug}`);
+      throw new Error(`Invalid project stage duration for slug: ${slug}`)
     }
 
-    return total + duration;
-  }, 0);
-  const heroImage = galleryMedia.find((media): media is ProjectImage => media.kind === "image");
+    return total + duration
+  }, 0)
+  const heroImage = galleryMedia.find((media): media is ProjectImage => media.kind === 'image')
   const localizedStatus = Object.entries(statusMeta).find(
     ([statusKey]) => statusKey === project.statusKey,
-  );
+  )
 
-  if (!localizedStatus) notFound();
+  if (!localizedStatus) notFound()
   if (details.timeline.length !== detailLabels.timelineStages.length) {
-    throw new Error(`Project timeline data is incomplete for slug: ${slug}`);
+    throw new Error(`Project timeline data is incomplete for slug: ${slug}`)
   }
 
-  const [statusKey, status] = localizedStatus;
+  const [statusKey, status] = localizedStatus
   const statusTone =
-    statusKey === "In Queue"
-      ? "border-amber-200 bg-amber-50 text-amber-900"
-      : statusKey === "Completed"
-        ? "border-violet-200 bg-violet-50 text-violet-900"
-        : "border-blue-200 bg-blue-50 text-blue-900";
+    statusKey === 'In Queue'
+      ? 'border-amber-200 bg-amber-50 text-amber-900'
+      : statusKey === 'Completed'
+        ? 'border-violet-200 bg-violet-50 text-violet-900'
+        : 'border-blue-200 bg-blue-50 text-blue-900'
 
   return (
     <>
@@ -256,7 +236,7 @@ export default async function ProjectCategoryPage({
                   <Clock3 className="h-5 w-5 shrink-0 text-amber-200" aria-hidden="true" />
                   <span>{detailLabels.projectDuration}</span>
                   <span className="font-bold text-white">
-                    {totalDurationDays}{" "}
+                    {totalDurationDays}{' '}
                     {totalDurationDays === 1 ? detailLabels.day : detailLabels.days}
                   </span>
                 </div>
@@ -282,7 +262,10 @@ export default async function ProjectCategoryPage({
                   <div className="absolute -right-4 top-0 h-64 w-64 rounded-full border border-emerald-100/15" />
                   <div className="absolute right-12 top-16 h-40 w-40 rounded-full border border-amber-100/20" />
                   <div className="absolute bottom-0 left-0 h-1/2 w-full bg-linear-to-t from-[#0b1528]/80 to-transparent" />
-                  <Zap className="absolute right-12 top-1/2 h-20 w-20 -translate-y-1/2 text-amber-200/80 sm:right-20 sm:h-28 sm:w-28" aria-hidden="true" />
+                  <Zap
+                    className="absolute right-12 top-1/2 h-20 w-20 -translate-y-1/2 text-amber-200/80 sm:right-20 sm:h-28 sm:w-28"
+                    aria-hidden="true"
+                  />
                 </div>
               )}
               <div className="absolute inset-0 bg-linear-to-t from-[#0b1528]/95 via-[#0b1528]/20 to-[#0b1528]/10" />
@@ -348,31 +331,35 @@ export default async function ProjectCategoryPage({
               >
                 {applicationTracking.stages.map((stage, index) => {
                   const pendingStatuses = [
-                    "Pending",
-                    "लंबित",
-                    "పెండింగ్",
-                    "நிலுவையில்",
-                    "ಬಾಕಿ ಇದೆ",
-                    "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-                  ];
-                  const completed = !pendingStatuses.includes(stage.status);
+                    'Pending',
+                    'लंबित',
+                    'పెండింగ్',
+                    'நிலுவையில்',
+                    'ಬಾಕಿ ಇದೆ',
+                    'തീർച്ചപ്പെടുത്തിയിട്ടില്ല',
+                  ]
+                  const completed = !pendingStatuses.includes(stage.status)
                   const inspectionPending =
                     pendingStatuses.includes(stage.status) &&
-                    ["Inspection", "निरीक्षण", "తనిఖీ", "ஆய்வு", "ತನಿಖೆ", "ഇൻസ്പെക്ഷൻ"].includes(stage.title);
-                  const isGreenPending =
-                    stage.status === "Pending" && index <= 10;
+                    ['Inspection', 'निरीक्षण', 'తనిఖీ', 'ஆய்வு', 'ತನಿಖೆ', 'ഇൻസ്പെക്ഷൻ'].includes(
+                      stage.title,
+                    )
+                  const isGreenPending = stage.status === 'Pending' && index <= 10
 
                   return (
-                    <li key={`${stage.title}-${stage.actor}-${index}`} className="relative min-w-0 px-2 text-center">
+                    <li
+                      key={`${stage.title}-${stage.actor}-${index}`}
+                      className="relative min-w-0 px-2 text-center"
+                    >
                       <span
                         className={`relative z-10 mx-auto flex h-10 w-10 items-center justify-center rounded-full border-4 border-white ${
                           completed
-                            ? "bg-[#21a84b] text-white shadow-[0_4px_12px_rgba(33,168,75,0.28)]"
+                            ? 'bg-[#21a84b] text-white shadow-[0_4px_12px_rgba(33,168,75,0.28)]'
                             : inspectionPending
-                              ? "bg-[#54a7d9] text-white shadow-[0_4px_12px_rgba(84,167,217,0.28)]"
+                              ? 'bg-[#54a7d9] text-white shadow-[0_4px_12px_rgba(84,167,217,0.28)]'
                               : isGreenPending
-                                ? "bg-[#21a84b] text-white shadow-[0_4px_12px_rgba(33,168,75,0.28)]"
-                                : "bg-slate-300 text-slate-600"
+                                ? 'bg-[#21a84b] text-white shadow-[0_4px_12px_rgba(33,168,75,0.28)]'
+                                : 'bg-slate-300 text-slate-600'
                         }`}
                         aria-hidden="true"
                       >
@@ -399,7 +386,7 @@ export default async function ProjectCategoryPage({
                         )}
                       </div>
                     </li>
-                  );
+                  )
                 })}
               </ol>
             </div>
@@ -424,9 +411,7 @@ export default async function ProjectCategoryPage({
             </div>
             <div className="pt-5">
               <p className="text-sm text-slate-300">{detailLabels.finalPrice}</p>
-              <p className="mt-1 text-3xl font-bold text-amber-200">
-                {details.finalPrice}
-              </p>
+              <p className="mt-1 text-3xl font-bold text-amber-200">{details.finalPrice}</p>
             </div>
           </section>
 
@@ -438,18 +423,15 @@ export default async function ProjectCategoryPage({
               <span
                 className={`rounded-full border px-3 py-1 text-sm font-bold uppercase tracking-wide ${
                   details.subsidy.applied
-                    ? "border-blue-200 bg-blue-50 text-blue-800"
-                    : "border-slate-200 bg-slate-100 text-slate-600"
+                    ? 'border-blue-200 bg-blue-50 text-blue-800'
+                    : 'border-slate-200 bg-slate-100 text-slate-600'
                 }`}
               >
                 {details.subsidy.applied ? detailLabels.applied : detailLabels.notApplied}
               </span>
             </div>
             <dl className="mt-6 space-y-5">
-              <DetailValue
-                label={detailLabels.subsidyAmount}
-                value={details.subsidy.amount}
-              />
+              <DetailValue label={detailLabels.subsidyAmount} value={details.subsidy.amount} />
               <DetailValue
                 label={detailLabels.registeredDate}
                 value={formatDate(details.subsidy.registeredDate, detailLabels.notScheduled)}
@@ -465,8 +447,8 @@ export default async function ProjectCategoryPage({
               <span
                 className={`rounded-full border px-3 py-1 text-sm font-bold uppercase tracking-wide ${
                   details.finance.applied
-                    ? "border-violet-200 bg-violet-50 text-violet-800"
-                    : "border-slate-200 bg-slate-100 text-slate-600"
+                    ? 'border-violet-200 bg-violet-50 text-violet-800'
+                    : 'border-slate-200 bg-slate-100 text-slate-600'
                 }`}
               >
                 {details.finance.applied ? detailLabels.applied : detailLabels.notApplied}
@@ -486,7 +468,7 @@ export default async function ProjectCategoryPage({
                   {details.finance.initialCreditAmount}
                 </p>
                 <p className="text-xs leading-5 text-slate-500">
-                  {detailLabels.creditedDate}:{" "}
+                  {detailLabels.creditedDate}:{' '}
                   {formatDate(details.finance.initialCreditDate, detailLabels.notScheduled)}
                 </p>
               </div>
@@ -505,10 +487,7 @@ export default async function ProjectCategoryPage({
           </div>
           <dl className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {details.materials.map((item) => (
-              <div
-                key={item.material}
-                className="rounded-2xl bg-slate-50 p-4"
-              >
+              <div key={item.material} className="rounded-2xl bg-slate-50 p-4">
                 <dt className="text-xs font-bold uppercase tracking-wide text-slate-500">
                   {item.material}
                 </dt>
@@ -537,12 +516,12 @@ export default async function ProjectCategoryPage({
 
           <ol className="relative mt-7 space-y-3 before:absolute before:bottom-5 before:left-4 before:top-5 before:w-px before:bg-slate-200">
             {details.timeline.map((stage, index) => {
-              const presentation = getStagePresentation(stage.status, detailLabels);
-              const date = formatDate(stage.date, detailLabels.notScheduled);
+              const presentation = getStagePresentation(stage.status, detailLabels)
+              const date = formatDate(stage.date, detailLabels.notScheduled)
               const duration =
-                stage.status === "notApplicable"
+                stage.status === 'notApplicable'
                   ? detailLabels.notApplied
-                  : `${stage.duration} ${stage.duration === "1" ? detailLabels.day : detailLabels.days}`;
+                  : `${stage.duration} ${stage.duration === '1' ? detailLabels.day : detailLabels.days}`
 
               return (
                 <li
@@ -553,7 +532,7 @@ export default async function ProjectCategoryPage({
                     className={`absolute left-0 top-4 z-10 flex h-8 w-8 items-center justify-center rounded-full border-4 border-white font-mono text-[10px] font-bold tabular-nums ${presentation.marker}`}
                     aria-hidden="true"
                   >
-                    {String(index + 1).padStart(2, "0")}
+                    {String(index + 1).padStart(2, '0')}
                   </span>
                   <div className="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center sm:px-5">
                     <div className="min-w-0">
@@ -574,13 +553,15 @@ export default async function ProjectCategoryPage({
                         {date}
                       </span>
                       <span>
-                        <span className="font-semibold text-slate-500">{detailLabels.stageDuration}: </span>
+                        <span className="font-semibold text-slate-500">
+                          {detailLabels.stageDuration}:{' '}
+                        </span>
                         {duration}
                       </span>
                     </div>
                   </div>
                 </li>
-              );
+              )
             })}
           </ol>
         </section>
@@ -602,7 +583,7 @@ export default async function ProjectCategoryPage({
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {galleryMedia.map((media) => (
               <figure key={media.src} className="overflow-hidden rounded-2xl bg-slate-100">
-                {media.kind === "video" ? (
+                {media.kind === 'video' ? (
                   <>
                     <div className="relative aspect-16/10">
                       <video
@@ -634,7 +615,7 @@ export default async function ProjectCategoryPage({
                     <figcaption className="flex items-center justify-between gap-3 px-4 py-3">
                       <span className="text-sm font-semibold text-slate-800">{media.caption}</span>
                       <span className="shrink-0 rounded-full bg-white px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-slate-500">
-                        {media.imageType === "projectPhoto"
+                        {media.imageType === 'projectPhoto'
                           ? detailLabels.projectPhotoBadge
                           : detailLabels.visualBadge}
                       </span>
@@ -663,5 +644,5 @@ export default async function ProjectCategoryPage({
         </section>
       </div>
     </>
-  );
+  )
 }

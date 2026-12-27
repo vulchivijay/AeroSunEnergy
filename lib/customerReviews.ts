@@ -25,7 +25,9 @@ export type ApprovedCustomerReview = {
   location: string
 }
 
-export async function getLatestApprovedCustomerReviews(limit = 3): Promise<ApprovedCustomerReview[]> {
+export async function getLatestApprovedCustomerReviews(
+  limit = 3,
+): Promise<ApprovedCustomerReview[]> {
   const database = await getDatabase()
   const reviews = await database
     .collection<CustomerReviewDocument>(COLLECTIONS.customerReviews)

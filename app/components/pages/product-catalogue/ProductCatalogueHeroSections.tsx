@@ -1,6 +1,6 @@
-import { ArrowUpRight, Building2, Download, Sun, Tractor, Zap } from "lucide-react";
+import { ArrowUpRight, Building2, Download, Sun, Tractor, Zap } from 'lucide-react'
 import Link from 'next/link'
-import type { Translations } from '@/lib/LocaleContext';
+import type { Translations } from '@/lib/LocaleContext'
 
 function SectionHeading({
   number,
@@ -17,14 +17,22 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-7 max-w-3xl">
-      <p className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-sm font-semibold tracking-[0.18em] leading-5`}>
+      <p
+        className={`inline-flex w-fit items-center gap-2 border px-3 py-1.5 uppercase before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] ${inverse ? 'border-cyan-200/20 bg-white/[0.08] text-cyan-200' : 'border-sky-800/15 bg-white text-sky-900'} text-sm font-semibold tracking-[0.18em] leading-5`}
+      >
         {number} / {eyebrow}
       </p>
-      <h2 className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}>
+      <h2
+        className={`mt-4 ${inverse ? 'text-white' : 'text-[#12283a]'} text-3xl sm:text-4xl font-semibold tracking-tight! leading-snug`}
+      >
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}>{description}</p>
+        <p
+          className={`mt-4 ${inverse ? 'text-indigo-100/90' : ' text-slate-600 '} text-base font-normal tracking-normal leading-6 sm:leading-7`}
+        >
+          {description}
+        </p>
       )}
     </div>
   )
@@ -43,16 +51,12 @@ function BulletList({ items }: { items: string[] }) {
   )
 }
 
-function DetailCard({
-  title,
-  children,
-}: {
-  title: string
-  children: React.ReactNode
-}) {
+function DetailCard({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="border border-sky-900/10 border-l-4 border-l-sky-600 bg-white p-5 shadow-sm sm:p-6">
-      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{title}</h3>
+      <h3 className="mb-4 text-[#12283a] text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+        {title}
+      </h3>
       {children}
     </div>
   )
@@ -61,8 +65,7 @@ function DetailCard({
 export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
   const c = t.productCataloguePage
   const productsLinkLabel =
-    t.navbar.links.find(({ href }) => href === '/about/product-catalogue')?.label ??
-    c.hero.title
+    t.navbar.links.find(({ href }) => href === '/about/product-catalogue')?.label ?? c.hero.title
   return (
     <>
       <section className="relative isolate overflow-hidden bg-[#0b1c2b] text-white">
@@ -104,15 +107,22 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {c.hero.audiences.map(({ label, description }, index) => {
-                    const Icon = [Sun, Building2, Tractor, Zap][index]
-                    return (
-                      <div key={label} className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/6 p-5 backdrop-blur-sm">
-                        <Icon className="h-5 w-5 text-cyan-300" aria-hidden="true" />
-                        <p className="mt-4 uppercase text-cyan-200 text-sm font-semibold tracking-[0.16em] leading-5">{label}</p>
-                        <p className="mt-1 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">{description}</p>
-                      </div>
-                    )
-                  })}
+              const Icon = [Sun, Building2, Tractor, Zap][index]
+              return (
+                <div
+                  key={label}
+                  className="border border-cyan-100/20 border-t-2 border-t-cyan-300 bg-white/6 p-5 backdrop-blur-sm"
+                >
+                  <Icon className="h-5 w-5 text-cyan-300" aria-hidden="true" />
+                  <p className="mt-4 uppercase text-cyan-200 text-sm font-semibold tracking-[0.16em] leading-5">
+                    {label}
+                  </p>
+                  <p className="mt-1 text-slate-200 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                    {description}
+                  </p>
+                </div>
+              )
+            })}
           </div>
         </div>
       </section>
@@ -125,15 +135,21 @@ export function ProductCatalogueHeroSections({ t }: { t: Translations }) {
             description={c.residential.description}
           />
           <div className="grid gap-5 lg:grid-cols-2">
-            <DetailCard title={c.residential.suitableForLabel}><BulletList items={c.residential.suitableFor} /></DetailCard>
+            <DetailCard title={c.residential.suitableForLabel}>
+              <BulletList items={c.residential.suitableFor} />
+            </DetailCard>
             <DetailCard title={c.residential.systemOptionsLabel}>
               <div className="space-y-4 text-sm leading-7 text-slate-700">
                 {c.residential.systemOptions.map(({ label, description }) => (
-                  <p key={label}><strong className="text-slate-950">{label}</strong> {description}</p>
-                      ))}
+                  <p key={label}>
+                    <strong className="text-slate-950">{label}</strong> {description}
+                  </p>
+                ))}
               </div>
             </DetailCard>
-            <DetailCard title={c.residential.benefitsLabel}><BulletList items={c.residential.benefits} /></DetailCard>
+            <DetailCard title={c.residential.benefitsLabel}>
+              <BulletList items={c.residential.benefits} />
+            </DetailCard>
             <DetailCard title={c.residential.customisationLabel}>
               <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
                 {c.residential.customisation}

@@ -1,10 +1,14 @@
 import { expect, test } from '@playwright/test'
 
-test('shows one comparison table for 3 kW, 5 kW, and 10 kW residential rooftop systems', async ({ page }) => {
+test('shows one comparison table for 3 kW, 5 kW, and 10 kW residential rooftop systems', async ({
+  page,
+}) => {
   const response = await page.goto('/solar-energy/residential-solar')
 
   expect(response?.status()).toBe(200)
-  await expect(page.getByRole('heading', { name: 'Compare 3 kW, 5 kW, and 10 kW systems' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { name: 'Compare 3 kW, 5 kW, and 10 kW systems' }),
+  ).toBeVisible()
 
   const comparisonTable = page.getByRole('table', {
     name: 'Comparison of 3 kW, 5 kW, and 10 kW residential rooftop solar systems',
@@ -22,7 +26,9 @@ test('shows one comparison table for 3 kW, 5 kW, and 10 kW residential rooftop s
   await expect(page.getByText(/recommendation/i)).toHaveCount(0)
 })
 
-test('does not render homepage notifications or scheme notices on the residential solar page', async ({ page }) => {
+test('does not render homepage notifications or scheme notices on the residential solar page', async ({
+  page,
+}) => {
   await page.goto('/solar-energy/residential-solar')
 
   await expect(page.locator('#site-notification-content')).toHaveCount(0)

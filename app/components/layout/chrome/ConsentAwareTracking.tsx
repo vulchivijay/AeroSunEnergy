@@ -16,25 +16,31 @@ export default function ConsentAwareTracking({
   gaMeasurementId?: string
 }) {
   const { t } = useLocale()
-  const adsTagIds = Array.from(new Set([
-    ...(googleAdsId ? [googleAdsId] : []),
-    ...t.componentData.consentAwareTracking.adsTagIds,
-  ]))
+  const adsTagIds = Array.from(
+    new Set([
+      ...(googleAdsId ? [googleAdsId] : []),
+      ...t.componentData.consentAwareTracking.adsTagIds,
+    ]),
+  )
   const [consent, setConsent] = useState<'loading' | 'accepted' | 'declined'>('loading')
 
   useEffect(() => {
     const syncConsent = () => {
       const savedConsent = window.localStorage.getItem(TRACKING_COOKIE_KEY)
-      setConsent(savedConsent === 'accepted'
-        ? 'accepted'
-        : savedConsent === 'declined'
-          ? 'declined'
-          : 'loading')
+      setConsent(
+        savedConsent === 'accepted'
+          ? 'accepted'
+          : savedConsent === 'declined'
+            ? 'declined'
+            : 'loading',
+      )
     }
 
     const handleConsentChange = (event: Event) => {
       const choice = (event as CustomEvent<{ choice?: string }>).detail?.choice
-      setConsent(choice === 'accepted' ? 'accepted' : choice === 'declined' ? 'declined' : 'loading')
+      setConsent(
+        choice === 'accepted' ? 'accepted' : choice === 'declined' ? 'declined' : 'loading',
+      )
     }
 
     syncConsent()

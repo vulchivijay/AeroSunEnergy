@@ -51,20 +51,9 @@
         "content": {
           "purpose": "Converts electrical energy into mechanical motion",
           "working": "Current flowing through coils creates a magnetic field that rotates the motor shaft",
-          "types": [
-            "Brushed DC Motor",
-            "Brushless DC Motor"
-          ],
-          "applications": [
-            "Fans",
-            "Toys",
-            "Wind generator systems"
-          ],
-          "benefits": [
-            "Simple design",
-            "Low cost",
-            "Easy speed control"
-          ]
+          "types": ["Brushed DC Motor", "Brushless DC Motor"],
+          "applications": ["Fans", "Toys", "Wind generator systems"],
+          "benefits": ["Simple design", "Low cost", "Easy speed control"]
         },
         "image": "/images/basics/dc-motor.webp"
       },
@@ -74,20 +63,9 @@
         "content": {
           "purpose": "Converts AC electrical energy into mechanical motion",
           "working": "Uses alternating current to create a rotating magnetic field",
-          "types": [
-            "Induction Motor",
-            "Synchronous Motor"
-          ],
-          "applications": [
-            "Pumps",
-            "Fans",
-            "Industrial machines"
-          ],
-          "benefits": [
-            "Efficient",
-            "Durable",
-            "Low maintenance"
-          ]
+          "types": ["Induction Motor", "Synchronous Motor"],
+          "applications": ["Pumps", "Fans", "Industrial machines"],
+          "benefits": ["Efficient", "Durable", "Low maintenance"]
         },
         "image": "/images/basics/ac-motor.webp"
       },
@@ -97,18 +75,9 @@
         "content": {
           "purpose": "Converts mechanical energy into electrical energy",
           "working": "Rotating a coil in a magnetic field induces voltage",
-          "types": [
-            "DC Generator",
-            "AC Generator"
-          ],
-          "applications": [
-            "Wind turbines",
-            "Backup power systems"
-          ],
-          "benefits": [
-            "Energy generation",
-            "Renewable integration"
-          ]
+          "types": ["DC Generator", "AC Generator"],
+          "applications": ["Wind turbines", "Backup power systems"],
+          "benefits": ["Energy generation", "Renewable integration"]
         },
         "image": "/images/basics/generator.webp"
       },
@@ -118,21 +87,9 @@
         "content": {
           "purpose": "Stores electrical energy for later use",
           "working": "Chemical reactions produce and store electrical energy",
-          "types": [
-            "Lithium-ion",
-            "Lead-acid",
-            "NiMH"
-          ],
-          "applications": [
-            "Solar storage",
-            "Electronics",
-            "Backup systems"
-          ],
-          "benefits": [
-            "Portable energy",
-            "Rechargeable",
-            "Essential for off-grid systems"
-          ]
+          "types": ["Lithium-ion", "Lead-acid", "NiMH"],
+          "applications": ["Solar storage", "Electronics", "Backup systems"],
+          "benefits": ["Portable energy", "Rechargeable", "Essential for off-grid systems"]
         },
         "image": "/images/basics/battery.webp"
       },
@@ -142,20 +99,9 @@
         "content": {
           "purpose": "Produces light when current flows",
           "working": "Electrons emit photons when passing through semiconductor material",
-          "types": [
-            "Standard LED",
-            "RGB LED",
-            "High-power LED"
-          ],
-          "applications": [
-            "Indicators",
-            "Lighting",
-            "Displays"
-          ],
-          "benefits": [
-            "Energy efficient",
-            "Long lifespan"
-          ]
+          "types": ["Standard LED", "RGB LED", "High-power LED"],
+          "applications": ["Indicators", "Lighting", "Displays"],
+          "benefits": ["Energy efficient", "Long lifespan"]
         },
         "image": "/images/basics/led.webp"
       },
@@ -165,19 +111,9 @@
         "content": {
           "purpose": "Limits current flow in circuits",
           "working": "Dissipates electrical energy as heat",
-          "types": [
-            "Carbon film",
-            "Metal film",
-            "Wire wound"
-          ],
-          "applications": [
-            "LED protection",
-            "Voltage division"
-          ],
-          "benefits": [
-            "Prevents damage",
-            "Controls current"
-          ]
+          "types": ["Carbon film", "Metal film", "Wire wound"],
+          "applications": ["LED protection", "Voltage division"],
+          "benefits": ["Prevents damage", "Controls current"]
         },
         "image": "/images/basics/resistor.webp"
       },
@@ -187,19 +123,9 @@
         "content": {
           "purpose": "Stores electrical charge temporarily",
           "working": "Stores energy in an electric field between plates",
-          "types": [
-            "Electrolytic",
-            "Ceramic",
-            "Film"
-          ],
-          "applications": [
-            "Power smoothing",
-            "Timing circuits"
-          ],
-          "benefits": [
-            "Stabilizes voltage",
-            "Improves circuit performance"
-          ]
+          "types": ["Electrolytic", "Ceramic", "Film"],
+          "applications": ["Power smoothing", "Timing circuits"],
+          "benefits": ["Stabilizes voltage", "Improves circuit performance"]
         },
         "image": "/images/basics/capacitor.webp"
       },
@@ -209,19 +135,9 @@
         "content": {
           "purpose": "Allows current in one direction only",
           "working": "Uses PN junction to block reverse current",
-          "types": [
-            "Rectifier",
-            "Zener",
-            "Schottky"
-          ],
-          "applications": [
-            "Rectifiers",
-            "Protection circuits"
-          ],
-          "benefits": [
-            "Prevents damage",
-            "Enables AC to DC conversion"
-          ]
+          "types": ["Rectifier", "Zener", "Schottky"],
+          "applications": ["Rectifiers", "Protection circuits"],
+          "benefits": ["Prevents damage", "Enables AC to DC conversion"]
         },
         "image": "/images/basics/diode.webp"
       },
@@ -231,18 +147,9 @@
         "content": {
           "purpose": "Acts as a switch or amplifier",
           "working": "Controls current using a small input signal",
-          "types": [
-            "BJT",
-            "MOSFET"
-          ],
-          "applications": [
-            "Switching circuits",
-            "Amplifiers"
-          ],
-          "benefits": [
-            "High efficiency",
-            "Fast operation"
-          ]
+          "types": ["BJT", "MOSFET"],
+          "applications": ["Switching circuits", "Amplifiers"],
+          "benefits": ["High efficiency", "Fast operation"]
         },
         "image": "/images/basics/transistor.webp"
       },
@@ -252,18 +159,9 @@
         "content": {
           "purpose": "Controls high power circuits using low power signals",
           "working": "Electromagnetic coil switches contacts",
-          "types": [
-            "Electromechanical",
-            "Solid-state"
-          ],
-          "applications": [
-            "Automation",
-            "Switching systems"
-          ],
-          "benefits": [
-            "Electrical isolation",
-            "Safe control"
-          ]
+          "types": ["Electromechanical", "Solid-state"],
+          "applications": ["Automation", "Switching systems"],
+          "benefits": ["Electrical isolation", "Safe control"]
         },
         "image": "/images/basics/relay.webp"
       },
@@ -273,20 +171,9 @@
         "content": {
           "purpose": "Converts sunlight into electrical energy",
           "working": "Photovoltaic cells generate electricity when exposed to sunlight",
-          "types": [
-            "Monocrystalline",
-            "Polycrystalline",
-            "Thin-film"
-          ],
-          "applications": [
-            "Home solar systems",
-            "Charging batteries"
-          ],
-          "benefits": [
-            "Renewable",
-            "Eco-friendly",
-            "Low maintenance"
-          ]
+          "types": ["Monocrystalline", "Polycrystalline", "Thin-film"],
+          "applications": ["Home solar systems", "Charging batteries"],
+          "benefits": ["Renewable", "Eco-friendly", "Low maintenance"]
         },
         "image": "/images/basics/solar-panel.webp"
       },
@@ -296,18 +183,9 @@
         "content": {
           "purpose": "Regulates voltage and current from solar panels to batteries",
           "working": "Prevents overcharging and controls energy flow",
-          "types": [
-            "PWM",
-            "MPPT"
-          ],
-          "applications": [
-            "Solar systems",
-            "Battery protection"
-          ],
-          "benefits": [
-            "Extends battery life",
-            "Improves efficiency"
-          ]
+          "types": ["PWM", "MPPT"],
+          "applications": ["Solar systems", "Battery protection"],
+          "benefits": ["Extends battery life", "Improves efficiency"]
         },
         "image": "/images/basics/solar-charge-controller.webp"
       },
@@ -317,18 +195,9 @@
         "content": {
           "purpose": "Maintains constant voltage output",
           "working": "Adjusts output voltage regardless of input variation",
-          "types": [
-            "Linear regulator",
-            "Switching regulator"
-          ],
-          "applications": [
-            "Power supplies",
-            "Electronics circuits"
-          ],
-          "benefits": [
-            "Protects components",
-            "Stable performance"
-          ]
+          "types": ["Linear regulator", "Switching regulator"],
+          "applications": ["Power supplies", "Electronics circuits"],
+          "benefits": ["Protects components", "Stable performance"]
         },
         "image": "/images/basics/voltage-regulator.webp"
       },
@@ -338,18 +207,9 @@
         "content": {
           "purpose": "Converts AC voltage to DC voltage",
           "working": "Uses four diodes arranged in a bridge configuration",
-          "types": [
-            "Full bridge",
-            "Half wave"
-          ],
-          "applications": [
-            "Power adapters",
-            "Generators"
-          ],
-          "benefits": [
-            "Efficient conversion",
-            "Reliable output"
-          ]
+          "types": ["Full bridge", "Half wave"],
+          "applications": ["Power adapters", "Generators"],
+          "benefits": ["Efficient conversion", "Reliable output"]
         },
         "image": "/images/basics/bridge-rectifier.webp"
       },
@@ -359,18 +219,9 @@
         "content": {
           "purpose": "Reduces DC voltage efficiently",
           "working": "Uses switching and inductors to step down voltage",
-          "types": [
-            "Synchronous",
-            "Non-synchronous"
-          ],
-          "applications": [
-            "Battery-powered devices",
-            "Power regulation"
-          ],
-          "benefits": [
-            "High efficiency",
-            "Low heat loss"
-          ]
+          "types": ["Synchronous", "Non-synchronous"],
+          "applications": ["Battery-powered devices", "Power regulation"],
+          "benefits": ["High efficiency", "Low heat loss"]
         },
         "image": "/images/basics/buck-converter.webp"
       },
@@ -380,18 +231,9 @@
         "content": {
           "purpose": "Increases DC voltage",
           "working": "Stores energy in inductor and releases at higher voltage",
-          "types": [
-            "Basic boost",
-            "Synchronous boost"
-          ],
-          "applications": [
-            "LED drivers",
-            "Battery systems"
-          ],
-          "benefits": [
-            "Efficient voltage increase",
-            "Compact design"
-          ]
+          "types": ["Basic boost", "Synchronous boost"],
+          "applications": ["LED drivers", "Battery systems"],
+          "benefits": ["Efficient voltage increase", "Compact design"]
         },
         "image": "/images/basics/boost-converter.webp"
       },
@@ -401,18 +243,9 @@
         "content": {
           "purpose": "Converts wind energy into electrical energy",
           "working": "Wind rotates blades connected to generator",
-          "types": [
-            "Horizontal axis",
-            "Vertical axis"
-          ],
-          "applications": [
-            "Renewable energy systems",
-            "Off-grid power"
-          ],
-          "benefits": [
-            "Clean energy",
-            "Sustainable"
-          ]
+          "types": ["Horizontal axis", "Vertical axis"],
+          "applications": ["Renewable energy systems", "Off-grid power"],
+          "benefits": ["Clean energy", "Sustainable"]
         },
         "image": "/images/basics/wind-turbine.webp"
       },
@@ -422,18 +255,9 @@
         "content": {
           "purpose": "Converts DC into AC",
           "working": "Switches DC rapidly to simulate AC waveform",
-          "types": [
-            "Pure sine wave",
-            "Modified sine wave"
-          ],
-          "applications": [
-            "Home backup",
-            "Solar systems"
-          ],
-          "benefits": [
-            "Supports AC devices",
-            "Efficient conversion"
-          ]
+          "types": ["Pure sine wave", "Modified sine wave"],
+          "applications": ["Home backup", "Solar systems"],
+          "benefits": ["Supports AC devices", "Efficient conversion"]
         },
         "image": "/images/basics/inverter.webp"
       },
@@ -443,17 +267,9 @@
         "content": {
           "purpose": "Changes AC voltage levels",
           "working": "Uses electromagnetic induction between coils",
-          "types": [
-            "Step-up",
-            "Step-down"
-          ],
-          "applications": [
-            "Power transmission",
-            "Adapters"
-          ],
-          "benefits": [
-            "Efficient voltage conversion"
-          ]
+          "types": ["Step-up", "Step-down"],
+          "applications": ["Power transmission", "Adapters"],
+          "benefits": ["Efficient voltage conversion"]
         },
         "image": "/images/basics/transformer.webp"
       },
@@ -463,18 +279,9 @@
         "content": {
           "purpose": "Monitors and protects battery systems",
           "working": "Controls charging, discharging, and temperature",
-          "types": [
-            "Passive BMS",
-            "Active BMS"
-          ],
-          "applications": [
-            "EV batteries",
-            "Solar storage"
-          ],
-          "benefits": [
-            "Improves safety",
-            "Extends battery life"
-          ]
+          "types": ["Passive BMS", "Active BMS"],
+          "applications": ["EV batteries", "Solar storage"],
+          "benefits": ["Improves safety", "Extends battery life"]
         },
         "image": "/images/basics/battery-management-system-bms.webp"
       },
@@ -484,18 +291,9 @@
         "content": {
           "purpose": "Measures voltage, current, and resistance",
           "working": "Uses internal circuits to calculate electrical values",
-          "types": [
-            "Digital multimeter",
-            "Analog multimeter"
-          ],
-          "applications": [
-            "Circuit testing",
-            "Battery checking"
-          ],
-          "benefits": [
-            "Accurate readings",
-            "Essential tool"
-          ]
+          "types": ["Digital multimeter", "Analog multimeter"],
+          "applications": ["Circuit testing", "Battery checking"],
+          "benefits": ["Accurate readings", "Essential tool"]
         },
         "image": "/images/basics/multimeter.webp"
       },
@@ -505,17 +303,9 @@
         "content": {
           "purpose": "Measures electric current",
           "working": "Connected in series to measure flow of current",
-          "types": [
-            "Analog",
-            "Digital"
-          ],
-          "applications": [
-            "Circuit analysis",
-            "Electrical testing"
-          ],
-          "benefits": [
-            "Accurate current monitoring"
-          ]
+          "types": ["Analog", "Digital"],
+          "applications": ["Circuit analysis", "Electrical testing"],
+          "benefits": ["Accurate current monitoring"]
         },
         "image": "/images/basics/ammeter.webp"
       },
@@ -525,17 +315,9 @@
         "content": {
           "purpose": "Measures voltage across components",
           "working": "Connected in parallel to measure potential difference",
-          "types": [
-            "Analog",
-            "Digital"
-          ],
-          "applications": [
-            "Battery testing",
-            "Circuit diagnostics"
-          ],
-          "benefits": [
-            "Precise voltage reading"
-          ]
+          "types": ["Analog", "Digital"],
+          "applications": ["Battery testing", "Circuit diagnostics"],
+          "benefits": ["Precise voltage reading"]
         },
         "image": "/images/basics/voltmeter.webp"
       },
@@ -545,19 +327,9 @@
         "content": {
           "purpose": "Detects temperature changes",
           "working": "Changes resistance or voltage based on temperature",
-          "types": [
-            "Thermistor",
-            "LM35",
-            "DS18B20"
-          ],
-          "applications": [
-            "Weather monitoring",
-            "Battery protection"
-          ],
-          "benefits": [
-            "Accurate sensing",
-            "Essential for automation"
-          ]
+          "types": ["Thermistor", "LM35", "DS18B20"],
+          "applications": ["Weather monitoring", "Battery protection"],
+          "benefits": ["Accurate sensing", "Essential for automation"]
         },
         "image": "/images/basics/temperature-sensor.webp"
       },
@@ -567,17 +339,9 @@
         "content": {
           "purpose": "Detects light intensity",
           "working": "Resistance decreases as light increases",
-          "types": [
-            "Photoresistor"
-          ],
-          "applications": [
-            "Street lights",
-            "Automatic lighting"
-          ],
-          "benefits": [
-            "Simple",
-            "Low cost"
-          ]
+          "types": ["Photoresistor"],
+          "applications": ["Street lights", "Automatic lighting"],
+          "benefits": ["Simple", "Low cost"]
         },
         "image": "/images/basics/light-sensor-ldr.webp"
       },
@@ -587,18 +351,9 @@
         "content": {
           "purpose": "Detects objects using infrared light",
           "working": "Emits IR rays and detects reflection",
-          "types": [
-            "Active IR",
-            "Passive IR"
-          ],
-          "applications": [
-            "Obstacle detection",
-            "Security systems"
-          ],
-          "benefits": [
-            "Non-contact sensing",
-            "Fast response"
-          ]
+          "types": ["Active IR", "Passive IR"],
+          "applications": ["Obstacle detection", "Security systems"],
+          "benefits": ["Non-contact sensing", "Fast response"]
         },
         "image": "/images/basics/ir-sensor.webp"
       },
@@ -608,18 +363,9 @@
         "content": {
           "purpose": "Acts as a high-speed electronic switch",
           "working": "Voltage at gate controls current flow between drain and source",
-          "types": [
-            "N-channel",
-            "P-channel"
-          ],
-          "applications": [
-            "Power supplies",
-            "Motor control"
-          ],
-          "benefits": [
-            "High efficiency",
-            "Fast switching"
-          ]
+          "types": ["N-channel", "P-channel"],
+          "applications": ["Power supplies", "Motor control"],
+          "benefits": ["High efficiency", "Fast switching"]
         },
         "image": "/images/basics/mosfet.webp"
       },
@@ -629,20 +375,9 @@
         "content": {
           "purpose": "Generates timing pulses",
           "working": "Charges and discharges capacitor to create oscillations",
-          "types": [
-            "Astable",
-            "Monostable",
-            "Bistable"
-          ],
-          "applications": [
-            "Blinking LEDs",
-            "Timers",
-            "PWM circuits"
-          ],
-          "benefits": [
-            "Versatile",
-            "Low cost"
-          ]
+          "types": ["Astable", "Monostable", "Bistable"],
+          "applications": ["Blinking LEDs", "Timers", "PWM circuits"],
+          "benefits": ["Versatile", "Low cost"]
         },
         "image": "/images/basics/555-timer-ic.webp"
       },
@@ -652,18 +387,9 @@
         "content": {
           "purpose": "Amplifies electrical signals",
           "working": "Amplifies difference between input signals",
-          "types": [
-            "Inverting",
-            "Non-inverting"
-          ],
-          "applications": [
-            "Signal processing",
-            "Audio systems"
-          ],
-          "benefits": [
-            "High gain",
-            "Versatile"
-          ]
+          "types": ["Inverting", "Non-inverting"],
+          "applications": ["Signal processing", "Audio systems"],
+          "benefits": ["High gain", "Versatile"]
         },
         "image": "/images/basics/operational-amplifier-op-amp.webp"
       },
@@ -673,18 +399,9 @@
         "content": {
           "purpose": "Controls and automates electronic systems",
           "working": "Executes programmed instructions to control devices",
-          "types": [
-            "Arduino Uno",
-            "Arduino Nano"
-          ],
-          "applications": [
-            "Automation",
-            "IoT projects"
-          ],
-          "benefits": [
-            "Easy to learn",
-            "Highly flexible"
-          ]
+          "types": ["Arduino Uno", "Arduino Nano"],
+          "applications": ["Automation", "IoT projects"],
+          "benefits": ["Easy to learn", "Highly flexible"]
         },
         "image": "/images/basics/arduino.webp"
       },
@@ -694,18 +411,9 @@
         "content": {
           "purpose": "Conducts electricity between components",
           "working": "Allows flow of current through conductive material",
-          "types": [
-            "Solid wire",
-            "Stranded wire"
-          ],
-          "applications": [
-            "Circuit connections",
-            "Power transmission"
-          ],
-          "benefits": [
-            "Flexible",
-            "Efficient conduction"
-          ]
+          "types": ["Solid wire", "Stranded wire"],
+          "applications": ["Circuit connections", "Power transmission"],
+          "benefits": ["Flexible", "Efficient conduction"]
         },
         "image": "/images/basics/electrical-wire.webp"
       },
@@ -715,18 +423,9 @@
         "content": {
           "purpose": "Temporary circuit building without soldering",
           "working": "Internal connections allow easy component placement",
-          "types": [
-            "Full-size",
-            "Half-size"
-          ],
-          "applications": [
-            "Testing circuits",
-            "Learning electronics"
-          ],
-          "benefits": [
-            "Reusable",
-            "Easy to modify"
-          ]
+          "types": ["Full-size", "Half-size"],
+          "applications": ["Testing circuits", "Learning electronics"],
+          "benefits": ["Reusable", "Easy to modify"]
         },
         "image": "/images/basics/breadboard.webp"
       },
@@ -736,19 +435,9 @@
         "content": {
           "purpose": "Holds and connects electronic components permanently",
           "working": "Copper tracks conduct electricity between components",
-          "types": [
-            "Single layer",
-            "Double layer",
-            "Multilayer"
-          ],
-          "applications": [
-            "Electronics devices",
-            "Industrial systems"
-          ],
-          "benefits": [
-            "Compact",
-            "Reliable"
-          ]
+          "types": ["Single layer", "Double layer", "Multilayer"],
+          "applications": ["Electronics devices", "Industrial systems"],
+          "benefits": ["Compact", "Reliable"]
         },
         "image": "/images/basics/printed-circuit-board-pcb.webp"
       },
@@ -758,18 +447,9 @@
         "content": {
           "purpose": "Joins components using molten solder",
           "working": "Heats solder to create permanent connections",
-          "types": [
-            "Basic iron",
-            "Temperature-controlled"
-          ],
-          "applications": [
-            "PCB assembly",
-            "Repairs"
-          ],
-          "benefits": [
-            "Strong connections",
-            "Durable"
-          ]
+          "types": ["Basic iron", "Temperature-controlled"],
+          "applications": ["PCB assembly", "Repairs"],
+          "benefits": ["Strong connections", "Durable"]
         },
         "image": "/images/basics/soldering-iron.webp"
       },
@@ -779,18 +459,9 @@
         "content": {
           "purpose": "Protects circuits from excessive current",
           "working": "Melts and breaks circuit when current exceeds limit",
-          "types": [
-            "Glass fuse",
-            "Cartridge fuse"
-          ],
-          "applications": [
-            "Power supplies",
-            "Home wiring"
-          ],
-          "benefits": [
-            "Simple",
-            "Reliable protection"
-          ]
+          "types": ["Glass fuse", "Cartridge fuse"],
+          "applications": ["Power supplies", "Home wiring"],
+          "benefits": ["Simple", "Reliable protection"]
         },
         "image": "/images/basics/fuse.webp"
       },
@@ -800,18 +471,9 @@
         "content": {
           "purpose": "Automatically disconnects circuit during faults",
           "working": "Trips when current exceeds safe limit",
-          "types": [
-            "MCB",
-            "MCCB"
-          ],
-          "applications": [
-            "Home wiring",
-            "Industrial systems"
-          ],
-          "benefits": [
-            "Reusable",
-            "Safe operation"
-          ]
+          "types": ["MCB", "MCCB"],
+          "applications": ["Home wiring", "Industrial systems"],
+          "benefits": ["Reusable", "Safe operation"]
         },
         "image": "/images/basics/circuit-breaker.webp"
       },
@@ -821,18 +483,9 @@
         "content": {
           "purpose": "Connects electrical circuits securely",
           "working": "Provides removable connection between wires",
-          "types": [
-            "Terminal blocks",
-            "Plug connectors"
-          ],
-          "applications": [
-            "Wiring systems",
-            "Electronics"
-          ],
-          "benefits": [
-            "Easy connection",
-            "Safe disconnection"
-          ]
+          "types": ["Terminal blocks", "Plug connectors"],
+          "applications": ["Wiring systems", "Electronics"],
+          "benefits": ["Easy connection", "Safe disconnection"]
         },
         "image": "/images/basics/electrical-connector.webp"
       },
@@ -842,19 +495,9 @@
         "content": {
           "purpose": "Controls ON/OFF state of circuit",
           "working": "Opens or closes electrical path",
-          "types": [
-            "Toggle",
-            "Push button",
-            "Rocker"
-          ],
-          "applications": [
-            "Lighting",
-            "Devices"
-          ],
-          "benefits": [
-            "Simple control",
-            "Reliable"
-          ]
+          "types": ["Toggle", "Push button", "Rocker"],
+          "applications": ["Lighting", "Devices"],
+          "benefits": ["Simple control", "Reliable"]
         },
         "image": "/images/basics/switch.webp"
       },
@@ -864,18 +507,9 @@
         "content": {
           "purpose": "Connects multiple wires securely",
           "working": "Uses screws or clamps to hold wires",
-          "types": [
-            "Screw type",
-            "Spring clamp"
-          ],
-          "applications": [
-            "Control panels",
-            "Distribution systems"
-          ],
-          "benefits": [
-            "Organized wiring",
-            "Secure connection"
-          ]
+          "types": ["Screw type", "Spring clamp"],
+          "applications": ["Control panels", "Distribution systems"],
+          "benefits": ["Organized wiring", "Secure connection"]
         },
         "image": "/images/basics/terminal-block.webp"
       },
@@ -885,18 +519,9 @@
         "content": {
           "purpose": "Insulates and protects wires",
           "working": "Shrinks when heated to form tight insulation",
-          "types": [
-            "Standard",
-            "Adhesive-lined"
-          ],
-          "applications": [
-            "Wire protection",
-            "Cable insulation"
-          ],
-          "benefits": [
-            "Durable",
-            "Water resistant"
-          ]
+          "types": ["Standard", "Adhesive-lined"],
+          "applications": ["Wire protection", "Cable insulation"],
+          "benefits": ["Durable", "Water resistant"]
         },
         "image": "/images/basics/heat-shrink-tube.webp"
       },
@@ -906,20 +531,9 @@
         "content": {
           "purpose": "Generates and stores electricity from sunlight",
           "working": "Solar panel → charge controller → battery → inverter → load",
-          "components": [
-            "Solar panel",
-            "Battery",
-            "Charge controller",
-            "Inverter"
-          ],
-          "applications": [
-            "Homes",
-            "Off-grid systems"
-          ],
-          "benefits": [
-            "Renewable energy",
-            "Cost savings"
-          ]
+          "components": ["Solar panel", "Battery", "Charge controller", "Inverter"],
+          "applications": ["Homes", "Off-grid systems"],
+          "benefits": ["Renewable energy", "Cost savings"]
         },
         "image": "/images/basics/solar-power-system.webp"
       },
@@ -929,20 +543,9 @@
         "content": {
           "purpose": "Generates electricity using wind",
           "working": "Wind turbine → generator → rectifier → battery",
-          "components": [
-            "Blades",
-            "Motor/generator",
-            "Rectifier",
-            "Battery"
-          ],
-          "applications": [
-            "Off-grid power",
-            "DIY projects"
-          ],
-          "benefits": [
-            "Clean energy",
-            "Low cost"
-          ]
+          "components": ["Blades", "Motor/generator", "Rectifier", "Battery"],
+          "applications": ["Off-grid power", "DIY projects"],
+          "benefits": ["Clean energy", "Low cost"]
         },
         "image": "/images/basics/wind-energy-system.webp"
       },
@@ -952,20 +555,9 @@
         "content": {
           "purpose": "Combines solar and wind for continuous energy",
           "working": "Solar + wind → controller → battery → load",
-          "components": [
-            "Solar panel",
-            "Wind turbine",
-            "Controller",
-            "Battery"
-          ],
-          "applications": [
-            "Remote areas",
-            "Backup systems"
-          ],
-          "benefits": [
-            "Reliable energy",
-            "Max efficiency"
-          ]
+          "components": ["Solar panel", "Wind turbine", "Controller", "Battery"],
+          "applications": ["Remote areas", "Backup systems"],
+          "benefits": ["Reliable energy", "Max efficiency"]
         },
         "image": "/images/basics/hybrid-solar-wind-system.webp"
       },
@@ -975,18 +567,9 @@
         "content": {
           "purpose": "Demonstrates basic circuit design",
           "working": "Battery → resistor → LED → return path",
-          "components": [
-            "Battery",
-            "Resistor",
-            "LED"
-          ],
-          "applications": [
-            "Learning electronics"
-          ],
-          "benefits": [
-            "Easy to build",
-            "Beginner friendly"
-          ]
+          "components": ["Battery", "Resistor", "LED"],
+          "applications": ["Learning electronics"],
+          "benefits": ["Easy to build", "Beginner friendly"]
         },
         "image": "/images/basics/led-circuit-diy.webp"
       },
@@ -996,19 +579,9 @@
         "content": {
           "purpose": "Generates electricity using a motor",
           "working": "Rotating motor shaft produces voltage",
-          "components": [
-            "DC motor",
-            "LED",
-            "Wires"
-          ],
-          "applications": [
-            "Wind energy",
-            "Learning projects"
-          ],
-          "benefits": [
-            "Low cost",
-            "Simple setup"
-          ]
+          "components": ["DC motor", "LED", "Wires"],
+          "applications": ["Wind energy", "Learning projects"],
+          "benefits": ["Low cost", "Simple setup"]
         },
         "image": "/images/basics/motor-as-generator-diy.webp"
       },
@@ -1018,19 +591,9 @@
         "content": {
           "purpose": "Charges batteries safely",
           "working": "Power source → controller → battery",
-          "components": [
-            "Power source",
-            "Controller",
-            "Battery"
-          ],
-          "applications": [
-            "Solar systems",
-            "Backup systems"
-          ],
-          "benefits": [
-            "Battery protection",
-            "Efficient charging"
-          ]
+          "components": ["Power source", "Controller", "Battery"],
+          "applications": ["Solar systems", "Backup systems"],
+          "benefits": ["Battery protection", "Efficient charging"]
         },
         "image": "/images/basics/battery-charging-system.webp"
       },
@@ -1040,16 +603,9 @@
         "content": {
           "purpose": "Converts DC power into AC power",
           "working": "Battery → inverter → AC output",
-          "components": [
-            "Battery",
-            "Inverter"
-          ],
-          "applications": [
-            "Home appliances"
-          ],
-          "benefits": [
-            "Supports AC loads"
-          ]
+          "components": ["Battery", "Inverter"],
+          "applications": ["Home appliances"],
+          "benefits": ["Supports AC loads"]
         },
         "image": "/images/basics/dc-to-ac-system.webp"
       },
@@ -1059,19 +615,9 @@
         "content": {
           "purpose": "Stores energy for later use",
           "working": "Stores excess energy in batteries",
-          "components": [
-            "Battery",
-            "BMS",
-            "Controller"
-          ],
-          "applications": [
-            "Solar",
-            "Wind"
-          ],
-          "benefits": [
-            "Reliable supply",
-            "Energy backup"
-          ]
+          "components": ["Battery", "BMS", "Controller"],
+          "applications": ["Solar", "Wind"],
+          "benefits": ["Reliable supply", "Energy backup"]
         },
         "image": "/images/basics/energy-storage-system.webp"
       },
@@ -1081,17 +627,9 @@
         "content": {
           "purpose": "Provides electricity without grid connection",
           "working": "Renewable sources → storage → load",
-          "components": [
-            "Solar/wind",
-            "Battery",
-            "Controller"
-          ],
-          "applications": [
-            "Remote areas"
-          ],
-          "benefits": [
-            "Energy independence"
-          ]
+          "components": ["Solar/wind", "Battery", "Controller"],
+          "applications": ["Remote areas"],
+          "benefits": ["Energy independence"]
         },
         "image": "/images/basics/off-grid-system.webp"
       },
@@ -1101,18 +639,9 @@
         "content": {
           "purpose": "Distributes electricity safely in homes",
           "working": "Grid → breaker → wiring → appliances",
-          "components": [
-            "Breaker",
-            "Wires",
-            "Switches"
-          ],
-          "applications": [
-            "Residential buildings"
-          ],
-          "benefits": [
-            "Safe distribution",
-            "Efficient usage"
-          ]
+          "components": ["Breaker", "Wires", "Switches"],
+          "applications": ["Residential buildings"],
+          "benefits": ["Safe distribution", "Efficient usage"]
         },
         "image": "/images/basics/home-electrical-system.webp"
       }

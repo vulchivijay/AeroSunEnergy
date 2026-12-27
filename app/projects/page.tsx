@@ -14,8 +14,7 @@ const projectCategoryAccents = [
 export default async function ProjectsPage() {
   const t = await getRequestTranslations()
   const projectsPage = t.projectsPage
-  const projectCategoriesData =
-    projectsPage.projectCategories ?? projectData.projectCategories
+  const projectCategoriesData = projectsPage.projectCategories ?? projectData.projectCategories
   const projectStepsData = projectsPage.projectSteps
   const labels = projectsPage.labels
 
@@ -104,29 +103,47 @@ export default async function ProjectsPage() {
 
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 sm:py-14 lg:grid-cols-[minmax(0,1fr)_290px] lg:gap-12 lg:px-10 lg:py-16">
         <article className="min-w-0">
-          <section id="project-approach" className="scroll-mt-28 mb-8 rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8">
+          <section
+            id="project-approach"
+            className="scroll-mt-28 mb-8 rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-6 shadow-sm sm:p-8"
+          >
             <div className="flex items-start gap-4">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">i</span>
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-lg text-emerald-800">
+                i
+              </span>
               <div>
-                <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.approach}</p>
-                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.approachDescription}</p>
+                <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
+                  {labels.approach}
+                </p>
+                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  {labels.approachDescription}
+                </p>
               </div>
             </div>
             <div className="mt-6 grid gap-3 border-t border-slate-200 pt-5 sm:grid-cols-2">
               {projectStepsData.map((step, index) => (
                 <div key={step} className="flex gap-3 rounded-xl bg-[#f4f8fc] p-3">
-                  <span className="font-mono text-base font-bold text-emerald-700 tracking-normal tabular-nums">0{index + 1}</span>
+                  <span className="font-mono text-base font-bold text-emerald-700 tracking-normal tabular-nums">
+                    0{index + 1}
+                  </span>
                   <span className="text-base leading-5 text-slate-600">{step}</span>
                 </div>
               ))}
             </div>
           </section>
 
-          <section id="project-categories" className="scroll-mt-28 mb-8 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm">
+          <section
+            id="project-categories"
+            className="scroll-mt-28 mb-8 overflow-hidden rounded-xl border border-slate-200 bg-linear-to-br from-[#f1f2f6] to-white shadow-sm"
+          >
             <div className="flex items-start gap-4 p-5 sm:p-6">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-base font-bold text-emerald-800 tracking-normal tabular-nums">01</span>
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 font-mono text-base font-bold text-emerald-800 tracking-normal tabular-nums">
+                01
+              </span>
               <div className="min-w-0 flex-1">
-                <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">{labels.solutions}</h2>
+                <h2 className="text-slate-950 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+                  {labels.solutions}
+                </h2>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   {projectCategoriesData.map((project, index) => (
                     <Link
@@ -135,14 +152,29 @@ export default async function ProjectsPage() {
                       className="group rounded-xl bg-[#f4f8fc] p-4 transition hover:-translate-y-0.5 hover:bg-white hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
                     >
                       <div className="mb-3 flex items-center gap-3">
-                        <div className={`h-1.5 flex-1 rounded-full bg-linear-to-r ${projectCategoryAccents[index] ?? projectCategoryAccents[0]}`} aria-hidden="true" />
-                        <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700" aria-hidden="true" />
+                        <div
+                          className={`h-1.5 flex-1 rounded-full bg-linear-to-r ${projectCategoryAccents[index] ?? projectCategoryAccents[0]}`}
+                          aria-hidden="true"
+                        />
+                        <ArrowUpRight
+                          className="h-4 w-4 shrink-0 text-slate-400 transition-colors group-hover:text-blue-700"
+                          aria-hidden="true"
+                        />
                       </div>
-                      <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">{project.title}</h3>
-                      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">{project.description}</p>
+                      <h3 className="text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
+                        {project.title}
+                      </h3>
+                      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                        {project.description}
+                      </p>
                       <ul className="mt-3 flex flex-wrap gap-2">
                         {project.outcomes.map((outcome) => (
-                          <li key={outcome} className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-sm font-semibold text-slate-600 tracking-normal">{outcome}</li>
+                          <li
+                            key={outcome}
+                            className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-sm font-semibold text-slate-600 tracking-normal"
+                          >
+                            {outcome}
+                          </li>
                         ))}
                       </ul>
                     </Link>
@@ -152,14 +184,20 @@ export default async function ProjectsPage() {
             </div>
             <div className="h-px bg-linear-to-r from-emerald-100 via-sky-100 to-transparent" />
           </section>
-
         </article>
 
         <aside className="space-y-5">
-          <nav aria-label={labels.sectionsLabel} className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+          <nav
+            aria-label={labels.sectionsLabel}
+            className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
+          >
             <div className="border-b border-slate-200 px-5 py-4">
-              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.findTopic}</p>
-              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.projectOverview}</p>
+              <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-emerald-50 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
+                {labels.findTopic}
+              </p>
+              <p className="mt-1 text-slate-900 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                {labels.projectOverview}
+              </p>
             </div>
             <ol className="space-y-1 p-3">
               {[
@@ -168,8 +206,13 @@ export default async function ProjectsPage() {
                 ['project-pipeline', labels.statusOverview],
               ].map(([id, label], index) => (
                 <li key={id}>
-                  <a href={`#${id}`} className="flex items-start gap-3 rounded-xl px-3 py-2.5 text-base leading-5 text-slate-600 transition hover:bg-emerald-50 hover:text-emerald-900">
-                    <span className="font-mono font-bold text-emerald-700/70 tracking-normal tabular-nums">{String(index + 1).padStart(2, '0')}</span>
+                  <a
+                    href={`#${id}`}
+                    className="flex items-start gap-3 rounded-xl px-3 py-2.5 text-base leading-5 text-slate-600 transition hover:bg-emerald-50 hover:text-emerald-900"
+                  >
+                    <span className="font-mono font-bold text-emerald-700/70 tracking-normal tabular-nums">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
                     <span>{label}</span>
                   </a>
                 </li>
@@ -177,15 +220,28 @@ export default async function ProjectsPage() {
             </ol>
           </nav>
           <section className="rounded-xl bg-linear-to-br from-[#f1f2f6] to-white p-5">
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.planningPriorities}</p>
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/70 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
+              {labels.planningPriorities}
+            </p>
             <ul className="mt-4 space-y-3 text-base leading-6 text-slate-700">
-              {labels.planningSteps.map((step) => <li key={step}>{step}</li>)}
+              {labels.planningSteps.map((step) => (
+                <li key={step}>{step}</li>
+              ))}
             </ul>
           </section>
           <section className="rounded-xl border border-emerald-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
-            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/75 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">{labels.startConversation}</p>
-            <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">{labels.startConversationDescription}</p>
-            <a href="/contact#contact-form-title" className="mt-4 inline-flex rounded-full bg-[#101c32] px-4 py-2.5 text-base font-bold text-white transition hover:bg-emerald-900 tracking-normal">{labels.requestConsultation}</a>
+            <p className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex w-fit rounded-full border border-slate-200 bg-white/75 px-3 py-1.5 uppercase text-emerald-800 text-sm font-semibold tracking-wide leading-5">
+              {labels.startConversation}
+            </p>
+            <p className="mt-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
+              {labels.startConversationDescription}
+            </p>
+            <a
+              href="/contact#contact-form-title"
+              className="mt-4 inline-flex rounded-full bg-[#101c32] px-4 py-2.5 text-base font-bold text-white transition hover:bg-emerald-900 tracking-normal"
+            >
+              {labels.requestConsultation}
+            </a>
           </section>
         </aside>
       </div>
@@ -195,8 +251,20 @@ export default async function ProjectsPage() {
 
         <p className="mt-7 rounded-xl border border-slate-200 bg-white p-5 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
           {labels.contactPrompt}{' '}
-          <a href="/contact#contact-form-title" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactEnquiryLink}</a>
-          {' '}{labels.or}{' '}<a href="/services" className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal">{labels.contactServicesLink}</a>.
+          <a
+            href="/contact#contact-form-title"
+            className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal"
+          >
+            {labels.contactEnquiryLink}
+          </a>{' '}
+          {labels.or}{' '}
+          <a
+            href="/services"
+            className="font-bold text-emerald-800 underline decoration-emerald-300 underline-offset-4 hover:text-sky-800 tracking-normal"
+          >
+            {labels.contactServicesLink}
+          </a>
+          .
         </p>
       </div>
     </main>

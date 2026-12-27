@@ -30,9 +30,7 @@ export function ContentIllustratedBenefitCard({
         <h4 className="mt-4 max-w-[60%] font-serif text-[1.45rem] font-bold leading-[1.08] tracking-tight text-[#102b1c] sm:text-[1.7rem]">
           {title}
         </h4>
-        <p className="mt-4 max-w-[62%] text-[1rem] leading-[1.45] text-[#171d19]">
-          {description}
-        </p>
+        <p className="mt-4 max-w-[62%] text-[1rem] leading-[1.45] text-[#171d19]">{description}</p>
       </div>
     </article>
   )

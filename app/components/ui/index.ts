@@ -15,10 +15,8 @@ export {
   solarSystemImages,
   solarOfferingAccents,
   solarSystemAccents,
-
   InfoPanel,
   SuitableForInfoPanel,
-
 } from './SolarContentBlocks'
 export {
   WindSectionEyebrow,
@@ -27,7 +25,6 @@ export {
   WindBenefitCard,
   WindInfoPanel,
   WindCapacityTable,
-
 } from './WindContentBlocks'
 export {
   HybridSectionEyebrow,

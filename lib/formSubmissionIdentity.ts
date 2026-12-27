@@ -90,9 +90,7 @@ const existingSubmissionFields: readonly SubmissionFieldMap[] = [
   },
 ]
 
-type SubmissionIdentitySaveResult<T> =
-  | { duplicate: true }
-  | { duplicate: false; result: T }
+type SubmissionIdentitySaveResult<T> = { duplicate: true } | { duplicate: false; result: T }
 
 function isDuplicateKeyError(error: unknown): boolean {
   return (
@@ -109,12 +107,10 @@ function escapeRegularExpression(value: string): string {
 
 function normalizeIdentity(identity: SubmissionIdentity): NormalizedIdentity {
   const email = typeof identity.email === 'string' ? identity.email.trim().toLowerCase() : ''
-  const phone = typeof identity.phone === 'string'
-    ? normalizeIndianMobileNumber(identity.phone) ?? ''
-    : ''
-  const name = typeof identity.name === 'string'
-    ? identity.name.trim().replace(/\s+/g, ' ').toLowerCase()
-    : ''
+  const phone =
+    typeof identity.phone === 'string' ? (normalizeIndianMobileNumber(identity.phone) ?? '') : ''
+  const name =
+    typeof identity.name === 'string' ? identity.name.trim().replace(/\s+/g, ' ').toLowerCase() : ''
 
   return {
     ...(email ? { email } : {}),
@@ -146,20 +142,16 @@ function getIdentityReservationKeys(identity: NormalizedIdentity): string[] {
   if (identity.newsletterEmailOnly && identity.email) {
     keys.push(JSON.stringify(['newsletter_email', identity.email]))
   }
-  return [...new Set(keys)].map((key) =>
-    createHash('sha256').update(key).digest('hex'),
-  )
+  return [...new Set(keys)].map((key) => createHash('sha256').update(key).digest('hex'))
 }
 
 function hasIdentityToReserve(identity: NormalizedIdentity): boolean {
-  return getIdentityPairs(identity).length > 0 ||
-    Boolean(identity.newsletterEmailOnly && identity.email)
+  return (
+    getIdentityPairs(identity).length > 0 || Boolean(identity.newsletterEmailOnly && identity.email)
+  )
 }
 
-function hasTwoMatches(
-  left: NormalizedIdentity,
-  right: NormalizedIdentity,
-): boolean {
+function hasTwoMatches(left: NormalizedIdentity, right: NormalizedIdentity): boolean {
   let matches = 0
   for (const field of ['email', 'phone', 'name'] as const) {
     if (left[field] && left[field] === right[field]) matches += 1
@@ -179,16 +171,14 @@ function getNestedValue(document: Document, path: string): unknown {
 function getFieldQuery(field: IdentityField, value: string): unknown {
   if (field === 'phone') return { $exists: true }
 
-  const pattern = field === 'name'
-    ? `^\\s*${value.split(' ').map(escapeRegularExpression).join('\\s+')}\\s*$`
-    : `^${escapeRegularExpression(value)}$`
+  const pattern =
+    field === 'name'
+      ? `^\\s*${value.split(' ').map(escapeRegularExpression).join('\\s+')}\\s*$`
+      : `^${escapeRegularExpression(value)}$`
   return { $regex: pattern, $options: 'i' }
 }
 
-async function hasExistingSubmission(
-  database: Db,
-  identity: NormalizedIdentity,
-): Promise<boolean> {
+async function hasExistingSubmission(database: Db, identity: NormalizedIdentity): Promise<boolean> {
   if (identity.newsletterEmailOnly && identity.email) {
     const existingNewsletter = await database
       .collection<Document>(COLLECTIONS.newsletterSubmissions)
@@ -204,16 +194,19 @@ async function hasExistingSubmission(
       const leftPath = fields[left]
       const rightPath = fields[right]
       if (!leftPath || !rightPath) return []
-      return [{
-        [leftPath]: getFieldQuery(left, identity[left]!),
-        [rightPath]: getFieldQuery(right, identity[right]!),
-      }]
+      return [
+        {
+          [leftPath]: getFieldQuery(left, identity[left]!),
+          [rightPath]: getFieldQuery(right, identity[right]!),
+        },
+      ]
     })
     if (pairFilters.length === 0) continue
 
     const projection = Object.fromEntries(
-      (['email', 'phone', 'name'] as const)
-        .flatMap((field) => fields[field] ? [[fields[field], 1]] : []),
+      (['email', 'phone', 'name'] as const).flatMap((field) =>
+        fields[field] ? [[fields[field], 1]] : [],
+      ),
     )
     const candidates = await database
       .collection<Document>(fields.collection)
@@ -221,14 +214,16 @@ async function hasExistingSubmission(
       .project(projection)
       .toArray()
 
-    if (candidates.some((document) => {
-      const existingIdentity = normalizeIdentity({
-        email: fields.email ? getNestedValue(document, fields.email) : undefined,
-        phone: fields.phone ? getNestedValue(document, fields.phone) : undefined,
-        name: fields.name ? getNestedValue(document, fields.name) : undefined,
+    if (
+      candidates.some((document) => {
+        const existingIdentity = normalizeIdentity({
+          email: fields.email ? getNestedValue(document, fields.email) : undefined,
+          phone: fields.phone ? getNestedValue(document, fields.phone) : undefined,
+          name: fields.name ? getNestedValue(document, fields.name) : undefined,
+        })
+        return hasTwoMatches(identity, existingIdentity)
       })
-      return hasTwoMatches(identity, existingIdentity)
-    })) {
+    ) {
       return true
     }
   }
@@ -296,17 +291,18 @@ export async function saveSubmissionUnlessDuplicate<T>(
         { projection: { _id: 1 } },
       )
       const legacyFilters = getIdentityFilters(identity)
-      const existingLegacyIdentity = legacyFilters.length > 0
-        ? await legacyIdentityCollection.findOne(
-            { $or: legacyFilters },
-            { projection: { _id: 1 } },
-          )
-        : null
+      const existingLegacyIdentity =
+        legacyFilters.length > 0
+          ? await legacyIdentityCollection.findOne(
+              { $or: legacyFilters },
+              { projection: { _id: 1 } },
+            )
+          : null
 
       if (
         existingReservation ||
         existingLegacyIdentity ||
-        await hasExistingSubmission(database, identity)
+        (await hasExistingSubmission(database, identity))
       ) {
         await releaseReservations(database, reservedIds)
         return { duplicate: true }

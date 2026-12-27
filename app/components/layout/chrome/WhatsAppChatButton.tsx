@@ -20,15 +20,16 @@ export default function WhatsAppChatButton() {
     >
       <span className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-linear-to-br from-indigo-600 to-violet-800 text-white shadow-sm sm:rounded-xl">
         <MessageCircle className="h-6 w-6" strokeWidth={2.2} aria-hidden="true" />
-        <span className="absolute -bottom-1 -right-1 h-3.5 w-3.5 rounded-full border-2 border-white bg-[#FF9933]" aria-hidden="true" />
+        <span
+          className="absolute -bottom-1 -right-1 h-3.5 w-3.5 rounded-full border-2 border-white bg-[#FF9933]"
+          aria-hidden="true"
+        />
       </span>
       <span className="hidden min-w-0 flex-col sm:flex">
         <span className="text-[10px] font-semibold uppercase leading-4 tracking-[0.14em] text-indigo-800">
           AeroSun Energy
         </span>
-        <span className="text-sm font-bold leading-5 text-slate-900">
-          {footer.whatsappCta}
-        </span>
+        <span className="text-sm font-bold leading-5 text-slate-900">{footer.whatsappCta}</span>
       </span>
       <span className="ml-1 hidden h-8 w-8 shrink-0 items-center justify-center rounded-full bg-violet-50 text-violet-800 transition group-hover:bg-violet-100 sm:flex">
         <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

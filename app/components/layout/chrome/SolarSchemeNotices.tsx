@@ -7,9 +7,7 @@ export default function SolarSchemeNotices() {
   const { t } = useLocale()
 
   return (
-    <NoticeGroup
-      heading={t.notifications.badge}
-    >
+    <NoticeGroup heading={t.notifications.badge}>
       <Notice variant="warning">
         <p>
           {t.home.schemeNotices.allocation.before}

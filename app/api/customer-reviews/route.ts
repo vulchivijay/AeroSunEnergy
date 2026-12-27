@@ -9,15 +9,17 @@ import { indianStates } from '@/lib/contactFormOptions'
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 16 * 1024
-const reviewSchema = z.object({
-  fullName: z.string().trim().min(2).max(80),
-  email: z.string().trim().email().max(254),
-  townCity: z.string().trim().min(2).max(100),
-  state: z.enum(indianStates),
-  review: z.string().trim().min(20).max(1200),
-  consent: z.literal(true),
-  website: z.string().max(0).optional(),
-}).strict()
+const reviewSchema = z
+  .object({
+    fullName: z.string().trim().min(2).max(80),
+    email: z.string().trim().email().max(254),
+    townCity: z.string().trim().min(2).max(100),
+    state: z.enum(indianStates),
+    review: z.string().trim().min(20).max(1200),
+    consent: z.literal(true),
+    website: z.string().max(0).optional(),
+  })
+  .strict()
 
 function jsonResponse(body: unknown, status: number): Response {
   return Response.json(body, {
@@ -29,9 +31,10 @@ function jsonResponse(body: unknown, status: number): Response {
 function getErrorCode(error: unknown): string {
   if (typeof error === 'object' && error !== null) {
     const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code = 'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-      ? String(error.code)
-      : undefined
+    const code =
+      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
+        ? String(error.code)
+        : undefined
     if (name && code) return `${name} (${code})`
     if (name) return name
     if (code) return code
@@ -39,7 +42,9 @@ function getErrorCode(error: unknown): string {
   return 'UNKNOWN'
 }
 
-async function readJsonBody(request: Request): Promise<{ value: unknown } | { response: Response }> {
+async function readJsonBody(
+  request: Request,
+): Promise<{ value: unknown } | { response: Response }> {
   const contentType = request.headers.get('content-type')?.split(';', 1)[0].trim().toLowerCase()
   if (contentType !== 'application/json') {
     return { response: jsonResponse({ error: 'invalid_content_type' }, 415) }

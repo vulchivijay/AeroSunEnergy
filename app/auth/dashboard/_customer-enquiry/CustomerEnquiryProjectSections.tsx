@@ -1,17 +1,13 @@
-import type { CustomerEnquiryCopy } from "../dashboardCopy";
+import type { CustomerEnquiryCopy } from '../dashboardCopy'
 import {
   CustomerEnquiryChoiceGroup,
   CustomerEnquiryEditableTable,
   CustomerEnquirySectionTitle,
   CustomerEnquirySelectField,
   CustomerEnquiryTextField,
-} from "./CustomerEnquiryFormFields";
+} from './CustomerEnquiryFormFields'
 
-export function CustomerEnquiryProjectSections({
-  page,
-}: {
-  page: CustomerEnquiryCopy;
-}) {
+export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiryCopy }) {
   return (
     <>
       <section className="rounded-xl border border-slate-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
@@ -24,18 +20,19 @@ export function CustomerEnquiryProjectSections({
             <strong className="tracking-normal">{page.company.cin}</strong> {page.company.cinValue}
           </p>
           <p className="sm:col-span-2 text-base font-normal tracking-normal leading-6 sm:leading-7">
-            <strong className="tracking-normal">{page.company.registeredOffice}</strong>{" "}
+            <strong className="tracking-normal">{page.company.registeredOffice}</strong>{' '}
             {page.company.registeredOfficeValue}
           </p>
           <p>
-            <strong className="tracking-normal">{page.company.msme}</strong> {page.company.msmeValue}
+            <strong className="tracking-normal">{page.company.msme}</strong>{' '}
+            {page.company.msmeValue}
           </p>
           <p>
-            <strong className="tracking-normal">{page.company.startupIndia}</strong>{" "}
+            <strong className="tracking-normal">{page.company.startupIndia}</strong>{' '}
             {page.company.startupIndiaValue}
           </p>
           <p>
-            <strong className="tracking-normal">{page.company.website}</strong>{" "}
+            <strong className="tracking-normal">{page.company.website}</strong>{' '}
             {page.company.websiteValue}
           </p>
           <p>
@@ -167,18 +164,14 @@ export function CustomerEnquiryProjectSections({
           headers={[page.proposedSpecification, page.unit]}
           rows={page.technicalSpecifications.map((item) => ({
             label: item.label,
-            unit: "unit" in item ? item.unit : "",
+            unit: 'unit' in item ? item.unit : '',
             fields: [
               {
                 label: item.label,
                 name: item.name,
-                type:
-                  "type" in item && item.type === "number" ? "number" : "text",
-                min: "type" in item && item.type === "number" ? 0 : undefined,
-                step:
-                  "type" in item && item.type === "number"
-                    ? "any"
-                    : undefined,
+                type: 'type' in item && item.type === 'number' ? 'number' : 'text',
+                min: 'type' in item && item.type === 'number' ? 0 : undefined,
+                step: 'type' in item && item.type === 'number' ? 'any' : undefined,
               },
             ],
           }))}
@@ -201,9 +194,9 @@ export function CustomerEnquiryProjectSections({
               {
                 label: item,
                 name: `bom_${index + 1}_quantity`,
-                type: "number",
+                type: 'number',
                 min: 0,
-                step: "any",
+                step: 'any',
               },
             ],
           }))}
@@ -213,5 +206,5 @@ export function CustomerEnquiryProjectSections({
         </p>
       </section>
     </>
-  );
+  )
 }

@@ -16,7 +16,9 @@ export function EnergySavingsReportOverviewSections({ t }: { t: Translations }) 
           <ul className="mt-6 grid gap-3 sm:grid-cols-2">
             {content.benefits.map((benefit) => (
               <li key={benefit} className="flex gap-3 text-sm leading-6 text-slate-700">
-                <span className="font-bold text-emerald-700" aria-hidden="true">✓</span>
+                <span className="font-bold text-emerald-700" aria-hidden="true">
+                  ✓
+                </span>
                 <span>{benefit}</span>
               </li>
             ))}
@@ -29,8 +31,13 @@ export function EnergySavingsReportOverviewSections({ t }: { t: Translations }) 
           </h2>
           <ul className="mt-6 grid gap-3">
             {content.audiences.map((audience) => (
-              <li key={audience} className="flex gap-3 text-sm leading-6 text-slate-700 sm:text-base">
-                <span className="font-bold text-emerald-700" aria-hidden="true">•</span>
+              <li
+                key={audience}
+                className="flex gap-3 text-sm leading-6 text-slate-700 sm:text-base"
+              >
+                <span className="font-bold text-emerald-700" aria-hidden="true">
+                  •
+                </span>
                 <span>{audience}</span>
               </li>
             ))}

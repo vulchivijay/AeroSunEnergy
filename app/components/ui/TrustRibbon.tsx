@@ -78,33 +78,62 @@ function EnergyLandscape() {
         <clipPath id="trust-solar-panel-clip">
           <path d="M980 360 1318 310 1458 420H980Z" />
         </clipPath>
-        <linearGradient id="trust-solar-glow" x1="430" y1="200" x2="1450" y2="430" gradientUnits="userSpaceOnUse">
+        <linearGradient
+          id="trust-solar-glow"
+          x1="430"
+          y1="200"
+          x2="1450"
+          y2="430"
+          gradientUnits="userSpaceOnUse"
+        >
           <stop stopColor="#5546ff" stopOpacity=".9" />
           <stop offset=".48" stopColor="#ffc66d" stopOpacity=".98" />
           <stop offset="1" stopColor="#a9d8ff" stopOpacity=".85" />
         </linearGradient>
-        <radialGradient id="trust-sun-glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 185 -240 0 1320 264)" gradientUnits="userSpaceOnUse">
+        <radialGradient
+          id="trust-sun-glow"
+          cx="0"
+          cy="0"
+          r="1"
+          gradientTransform="matrix(0 185 -240 0 1320 264)"
+          gradientUnits="userSpaceOnUse"
+        >
           <stop stopColor="#fff2a8" stopOpacity=".95" />
           <stop offset=".3" stopColor="#ffb950" stopOpacity=".42" />
           <stop offset="1" stopColor="#ff9b64" stopOpacity="0" />
         </radialGradient>
-        <linearGradient id="trust-sun-disc" x1="1320" y1="188" x2="1320" y2="340" gradientUnits="userSpaceOnUse">
+        <linearGradient
+          id="trust-sun-disc"
+          x1="1320"
+          y1="188"
+          x2="1320"
+          y2="340"
+          gradientUnits="userSpaceOnUse"
+        >
           <stop stopColor="#fff9d6" />
           <stop offset="1" stopColor="#ffbd58" />
         </linearGradient>
-        <filter id="trust-sun-aura" x="1150" y="90" width="340" height="350" filterUnits="userSpaceOnUse">
+        <filter
+          id="trust-sun-aura"
+          x="1150"
+          y="90"
+          width="340"
+          height="350"
+          filterUnits="userSpaceOnUse"
+        >
           <feGaussianBlur stdDeviation="20" />
         </filter>
       </defs>
 
-      <ellipse
+      <ellipse cx="1320" cy="264" rx="250" ry="195" fill="url(#trust-sun-glow)" />
+      <circle
         cx="1320"
         cy="264"
-        rx="250"
-        ry="195"
-        fill="url(#trust-sun-glow)"
+        r="82"
+        fill="#ffc85e"
+        fillOpacity=".62"
+        filter="url(#trust-sun-aura)"
       />
-      <circle cx="1320" cy="264" r="82" fill="#ffc85e" fillOpacity=".62" filter="url(#trust-sun-aura)" />
       <circle cx="1320" cy="264" r="76" fill="url(#trust-sun-disc)" />
       <path
         d="M1320 176v-44M1320 352v44M1232 264h-44M1408 264h44M1258 202l-31-31M1382 202l31-31M1258 326l-31 31M1382 326l31 31"
@@ -119,22 +148,43 @@ function EnergyLandscape() {
           dur="2.4s"
           repeatCount="indefinite"
         />
-        <animate
-          attributeName="stroke-width"
-          values="3;5;3"
-          dur="2.4s"
-          repeatCount="indefinite"
-        />
+        <animate attributeName="stroke-width" values="3;5;3" dur="2.4s" repeatCount="indefinite" />
       </path>
-      <path d="M0 267c150-35 270 19 414 2 135-16 223-96 368-73 131 21 211 85 340 55 176-42 283-2 478 10v169H0z" fill="#39266f" fillOpacity=".24" />
-      <path d="M0 316c166-54 300-28 456-3 158 25 263-58 401-37 182 28 253 49 405 6 144-41 231-32 338-4v152H0z" fill="#101b60" fillOpacity=".34" />
-      <path d="M0 358c190-35 332-49 495-8 149 38 258-15 380-7 160 11 254 39 399 6 119-27 226-51 326-30v111H0z" fill="#07143f" fillOpacity=".42" />
+      <path
+        d="M0 267c150-35 270 19 414 2 135-16 223-96 368-73 131 21 211 85 340 55 176-42 283-2 478 10v169H0z"
+        fill="#39266f"
+        fillOpacity=".24"
+      />
+      <path
+        d="M0 316c166-54 300-28 456-3 158 25 263-58 401-37 182 28 253 49 405 6 144-41 231-32 338-4v152H0z"
+        fill="#101b60"
+        fillOpacity=".34"
+      />
+      <path
+        d="M0 358c190-35 332-49 495-8 149 38 258-15 380-7 160 11 254 39 399 6 119-27 226-51 326-30v111H0z"
+        fill="#07143f"
+        fillOpacity=".42"
+      />
       <WindTurbineIllustration x={1400} y={150} width={200} height={280} />
-      <path d="M980 360 1318 310 1458 420H980Z" fill="#101d68" stroke="url(#trust-solar-glow)" strokeWidth="3" />
-      <g clipPath="url(#trust-solar-panel-clip)" stroke="#b8e0ff" strokeOpacity=".76" strokeWidth="2">
+      <path
+        d="M980 360 1318 310 1458 420H980Z"
+        fill="#101d68"
+        stroke="url(#trust-solar-glow)"
+        strokeWidth="3"
+      />
+      <g
+        clipPath="url(#trust-solar-panel-clip)"
+        stroke="#b8e0ff"
+        strokeOpacity=".76"
+        strokeWidth="2"
+      >
         <path d="M1048 350 1076 420m39-80 56 80m12-90 84 90m-17-100 112 100m-61-108 144 108M980 375 1353 338M980 390 1388 365M980 405 1423 393" />
       </g>
-      <path d="M0 337c242 38 415 61 625 21s356-94 558-34 291 36 417-11" stroke="url(#trust-solar-glow)" strokeWidth="4" />
+      <path
+        d="M0 337c242 38 415 61 625 21s356-94 558-34 291 36 417-11"
+        stroke="url(#trust-solar-glow)"
+        strokeWidth="4"
+      />
     </svg>
   )
 }
@@ -153,10 +203,7 @@ export function TrustRibbon({
   const content = t.home.trustRibbon
 
   return (
-    <section
-      aria-labelledby="aerosun-banner-title"
-      className={className}
-    >
+    <section aria-labelledby="aerosun-banner-title" className={className}>
       <div
         className="relative isolate w-full overflow-hidden bg-[#08164e] text-white"
         style={{ background: TRUST_RIBBON_BACKGROUND }}
@@ -174,98 +221,110 @@ export function TrustRibbon({
           <EnergyLandscape />
 
           <div className="relative z-10 grid min-h-[900px] gap-8 px-6 py-9 sm:min-h-[760px] sm:px-10 sm:py-12 md:absolute md:inset-0 md:min-h-0 md:grid-cols-[48.5%_49.5%] md:items-center md:gap-0 md:px-[3.3%] md:py-[2.5%] lg:px-[3.5%]">
-          <div className="max-w-[620px] self-center md:-translate-y-6">
-            <div className="inline-flex items-center gap-3 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-sm uppercase text-sky-100 shadow-md backdrop-blur-md text-sm tracking-wide leading-5">
-              <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
-              {content.eyebrow}
-            </div>
+            <div className="max-w-[620px] self-center md:-translate-y-6">
+              <div className="inline-flex items-center gap-3 rounded-full border border-slate-700 bg-white/10 px-4 py-2 text-sm uppercase text-sky-100 shadow-md backdrop-blur-md text-sm tracking-wide leading-5">
+                <span className="shrink-0 h-2 w-2 rounded-full bg-current" />
+                {content.eyebrow}
+              </div>
 
-            <Heading
-              id="aerosun-banner-title"
-              className="mt-3 max-w-[650px] font-serif text-white md:mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight"
-            >
-              <span className="block whitespace-nowrap">{content.titleFirst}</span>
-              <span className="mt-1 block whitespace-nowrap bg-linear-to-r from-amber-100 via-orange-200 to-rose-200 bg-clip-text italic text-transparent">
-                {content.titleSecond}
-              </span>
-            </Heading>
-
-            <p className="mt-3 max-w-[590px] text-blue-50/95 md:mt-3 text-sm tracking-wide leading-5">
-              {content.description}
-            </p>
-          </div>
-
-          <div className="relative min-h-[400px] sm:min-h-[450px] md:h-full md:min-h-0 md:-translate-y-6">
-            <svg
-              className="pointer-events-none absolute inset-0 z-0 hidden h-full w-full md:block"
-              viewBox="0 0 800 300"
-              preserveAspectRatio="none"
-              fill="none"
-              aria-hidden="true"
-            >
-              <defs>
-                <linearGradient id="trust-journey-line" x1="90" y1="126" x2="700" y2="27" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#9b9bff" stopOpacity=".7" />
-                  <stop offset=".45" stopColor="#ffd77b" />
-                  <stop offset="1" stopColor="#fff0c2" />
-                </linearGradient>
-                <filter id="trust-journey-glow" x="-20%" y="-50%" width="140%" height="200%">
-                  <feGaussianBlur stdDeviation="5" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              <path d="M92 126C180 126 200 96 292 96S400 63 492 63 600 27 692 27" stroke="url(#trust-journey-line)" strokeWidth="3" filter="url(#trust-journey-glow)" />
-            </svg>
-
-            <div
-              className="absolute left-1/2 top-0 z-20 grid h-[68px] w-[68px] -translate-x-1/2 place-items-center rounded-full border border-amber-200/20 bg-white/6 sm:h-[82px] sm:w-[82px] md:left-[7%] md:top-[1%] md:h-[86px] md:w-[86px] md:translate-x-0"
-              aria-hidden="true"
-            >
-              <span className="absolute inset-2 rounded-full border border-sky-200/20" />
-              <span className="absolute inset-4 rounded-full border border-amber-200/25" />
-              <svg
-                className="relative h-9 w-9 text-amber-100 sm:h-11 sm:w-11"
-                viewBox="0 0 48 48"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+              <Heading
+                id="aerosun-banner-title"
+                className="mt-3 max-w-[650px] font-serif text-white md:mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight! leading-tight"
               >
-                <path d="M24 5 39 11v11c0 10-6.4 16.7-15 21-8.6-4.3-15-11-15-21V11z" />
-                <path d="m16.5 24 5 5 10-11" />
-              </svg>
+                <span className="block whitespace-nowrap">{content.titleFirst}</span>
+                <span className="mt-1 block whitespace-nowrap bg-linear-to-r from-amber-100 via-orange-200 to-rose-200 bg-clip-text italic text-transparent">
+                  {content.titleSecond}
+                </span>
+              </Heading>
+
+              <p className="mt-3 max-w-[590px] text-blue-50/95 md:mt-3 text-sm tracking-wide leading-5">
+                {content.description}
+              </p>
             </div>
 
-            <div className="relative z-10 grid grid-cols-2 gap-3 pt-[84px] sm:gap-4 md:absolute md:inset-0 md:block md:pt-0">
-              {steps.map((step, index) => (
-                <article
-                  key={step.number}
-                  className={[
-                    'relative flex min-h-[128px] flex-col justify-between rounded-xl border border-slate-700 bg-[#281f69]/50 p-3 shadow-md backdrop-blur-xl sm:min-h-[140px] sm:p-4 md:absolute md:h-[82px] md:min-h-0 md:w-[22.2%] md:p-2 lg:h-[clamp(82px,8vw,112px)] lg:p-3',
-                    index === 0 ? 'md:left-0 md:top-[42%]' : '',
-                    index === 1 ? 'md:left-[25%] md:top-[32%]' : '',
-                    index === 2 ? 'md:left-[50%] md:top-[21%]' : '',
-                    index === 3 ? 'md:left-[75%] md:top-[9%]' : '',
-                  ].join(' ')}
+            <div className="relative min-h-[400px] sm:min-h-[450px] md:h-full md:min-h-0 md:-translate-y-6">
+              <svg
+                className="pointer-events-none absolute inset-0 z-0 hidden h-full w-full md:block"
+                viewBox="0 0 800 300"
+                preserveAspectRatio="none"
+                fill="none"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient
+                    id="trust-journey-line"
+                    x1="90"
+                    y1="126"
+                    x2="700"
+                    y2="27"
+                    gradientUnits="userSpaceOnUse"
+                  >
+                    <stop stopColor="#9b9bff" stopOpacity=".7" />
+                    <stop offset=".45" stopColor="#ffd77b" />
+                    <stop offset="1" stopColor="#fff0c2" />
+                  </linearGradient>
+                  <filter id="trust-journey-glow" x="-20%" y="-50%" width="140%" height="200%">
+                    <feGaussianBlur stdDeviation="5" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+                <path
+                  d="M92 126C180 126 200 96 292 96S400 63 492 63 600 27 692 27"
+                  stroke="url(#trust-journey-line)"
+                  strokeWidth="3"
+                  filter="url(#trust-journey-glow)"
+                />
+              </svg>
+
+              <div
+                className="absolute left-1/2 top-0 z-20 grid h-[68px] w-[68px] -translate-x-1/2 place-items-center rounded-full border border-amber-200/20 bg-white/6 sm:h-[82px] sm:w-[82px] md:left-[7%] md:top-[1%] md:h-[86px] md:w-[86px] md:translate-x-0"
+                aria-hidden="true"
+              >
+                <span className="absolute inset-2 rounded-full border border-sky-200/20" />
+                <span className="absolute inset-4 rounded-full border border-amber-200/25" />
+                <svg
+                  className="relative h-9 w-9 text-amber-100 sm:h-11 sm:w-11"
+                  viewBox="0 0 48 48"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                 >
-                  <span className="absolute -top-3 left-1/2 z-10 grid h-7 w-7 -translate-x-1/2 place-items-center rounded-full border border-amber-100/70 bg-[#5b3e99] text-sm text-amber-50">
-                    {step.number}
-                  </span>
-                  <div className="flex flex-1 items-center justify-center pt-2">
-                    <StepIcon kind={step.kind} />
-                  </div>
-                  <h2 className="mx-auto mt-1 max-w-[10rem] text-center text-sm leading-tight text-white">
-                    {content.steps[step.kind]}
-                  </h2>
-                </article>
-              ))}
+                  <path d="M24 5 39 11v11c0 10-6.4 16.7-15 21-8.6-4.3-15-11-15-21V11z" />
+                  <path d="m16.5 24 5 5 10-11" />
+                </svg>
+              </div>
+
+              <div className="relative z-10 grid grid-cols-2 gap-3 pt-[84px] sm:gap-4 md:absolute md:inset-0 md:block md:pt-0">
+                {steps.map((step, index) => (
+                  <article
+                    key={step.number}
+                    className={[
+                      'relative flex min-h-[128px] flex-col justify-between rounded-xl border border-slate-700 bg-[#281f69]/50 p-3 shadow-md backdrop-blur-xl sm:min-h-[140px] sm:p-4 md:absolute md:h-[82px] md:min-h-0 md:w-[22.2%] md:p-2 lg:h-[clamp(82px,8vw,112px)] lg:p-3',
+                      index === 0 ? 'md:left-0 md:top-[42%]' : '',
+                      index === 1 ? 'md:left-[25%] md:top-[32%]' : '',
+                      index === 2 ? 'md:left-[50%] md:top-[21%]' : '',
+                      index === 3 ? 'md:left-[75%] md:top-[9%]' : '',
+                    ].join(' ')}
+                  >
+                    <span className="absolute -top-3 left-1/2 z-10 grid h-7 w-7 -translate-x-1/2 place-items-center rounded-full border border-amber-100/70 bg-[#5b3e99] text-sm text-amber-50">
+                      {step.number}
+                    </span>
+                    <div className="flex flex-1 items-center justify-center pt-2">
+                      <StepIcon kind={step.kind} />
+                    </div>
+                    <h2 className="mx-auto mt-1 max-w-[10rem] text-center text-sm leading-tight text-white">
+                      {content.steps[step.kind]}
+                    </h2>
+                  </article>
+                ))}
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </div>
     </section>

@@ -36,16 +36,14 @@ const currencyFormatter = new Intl.NumberFormat('en-IN', {
   currencyDisplay: 'narrowSymbol',
 })
 
-const formatCurrency = (amount: number) =>
-  currencyFormatter.format(amount).replace('₹', '₹ ')
+const formatCurrency = (amount: number) => currencyFormatter.format(amount).replace('₹', '₹ ')
 
 const formatSystemCapacity = (capacityKw: number, capacityUnit: string) =>
   capacityKw >= KW_PER_MW
     ? `${(capacityKw / KW_PER_MW).toLocaleString('en-IN', { maximumFractionDigits: 3 })} MW`
     : `${capacityKw.toLocaleString('en-IN')} ${capacityUnit}`
 
-const clamp = (value: number, min: number, max: number) =>
-  Math.min(max, Math.max(min, value))
+const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
 
 export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolean }) {
   const { t } = useLocale()
@@ -85,32 +83,19 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
       ? Math.max(1, Math.ceil(monthlyUnitsFromBill / MONTHLY_GENERATION_PER_KW))
       : selectedSystemSize
   const monthlyUnits =
-    inputMode === 'bill'
-      ? monthlyUnitsFromBill
-      : recommendedKw * MONTHLY_GENERATION_PER_KW
+    inputMode === 'bill' ? monthlyUnitsFromBill : recommendedKw * MONTHLY_GENERATION_PER_KW
   const monthlyBill =
-    inputMode === 'bill'
-      ? billAmount
-      : Math.round(monthlyUnits * AVERAGE_TARIFF_PER_UNIT)
+    inputMode === 'bill' ? billAmount : Math.round(monthlyUnits * AVERAGE_TARIFF_PER_UNIT)
   const annualGeneration = recommendedKw * MONTHLY_GENERATION_PER_KW * 12
-  const annualSavings = Math.min(
-    monthlyBill * 12,
-    annualGeneration * AVERAGE_TARIFF_PER_UNIT,
-  )
+  const annualSavings = Math.min(monthlyBill * 12, annualGeneration * AVERAGE_TARIFF_PER_UNIT)
   const subsidy =
-    selectedPropertyIndex === 0
-      ? recommendedKw >= 3
-        ? 78000
-        : recommendedKw * 30000
-      : 0
+    selectedPropertyIndex === 0 ? (recommendedKw >= 3 ? 78000 : recommendedKw * 30000) : 0
   const totalPrice = recommendedKw * ESTIMATED_PRICE_PER_KW
   const gstEstimate = Math.round(totalPrice * EPC_GST_ESTIMATE_RATE)
   const netMeteringWaiverAvailable =
     selectedPropertyIndex === 0 && recommendedKw <= AP_NET_METERING_WAIVER_MAX_KW
   const netMeteringWaived = netMeteringWaiverAvailable && assumeNetMeteringWaiver
-  const netMeteringCharge = netMeteringWaived
-    ? 0
-    : getNetMeteringCharge(recommendedKw)
+  const netMeteringCharge = netMeteringWaived ? 0 : getNetMeteringCharge(recommendedKw)
   const calculation: Calculation = {
     recommendedKw,
     monthlyUnits,
@@ -125,10 +110,7 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
     netMeteringCharge,
     netMeteringWaiverAvailable,
     netMeteringWaived,
-    finalEffectiveCost: Math.max(
-      0,
-      totalPrice + gstEstimate + (netMeteringCharge ?? 0) - subsidy,
-    ),
+    finalEffectiveCost: Math.max(0, totalPrice + gstEstimate + (netMeteringCharge ?? 0) - subsidy),
   }
 
   async function handleLeadFormSubmit(event: FormEvent<HTMLFormElement>) {
@@ -187,7 +169,9 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
         roofArea: calculation.roofArea,
       })
       trackGoogleAdsQuoteConversion()
-      toast.success(`${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`)
+      toast.success(
+        `${t.formSubmission.success} ${t.formSubmission.referenceLabel}: ${referenceCode}`,
+      )
       if (whatsAppWindow) {
         whatsAppWindow.opener = null
         whatsAppWindow.location.href = url
@@ -304,12 +288,7 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
           onCancel={() => setShowLeadForm(false)}
         />
       )}
-      {showGstGuide && (
-        <SolarGstGuide
-          guide={solarGstGuide}
-          titleId={`${leadFormId}-gst-title`}
-        />
-      )}
+      {showGstGuide && <SolarGstGuide guide={solarGstGuide} titleId={`${leadFormId}-gst-title`} />}
     </section>
   )
 }

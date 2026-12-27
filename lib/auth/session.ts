@@ -62,7 +62,9 @@ export async function getSessionUser(token: string): Promise<AuthUser | null> {
   })
   if (!session) return null
 
-  const user = await database.collection<AuthUserDocument>(COLLECTIONS.users).findOne({ _id: session.user_id })
+  const user = await database
+    .collection<AuthUserDocument>(COLLECTIONS.users)
+    .findOne({ _id: session.user_id })
   if (!user || user.approved !== true) return null
 
   return {

@@ -77,7 +77,10 @@ export function ContentFeatureCard({
             sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
-          <div className="absolute inset-0 bg-linear-to-t from-slate-950/20 to-transparent" aria-hidden="true" />
+          <div
+            className="absolute inset-0 bg-linear-to-t from-slate-950/20 to-transparent"
+            aria-hidden="true"
+          />
           <span className="absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-slate-900 shadow-sm backdrop-blur-sm [&_svg]:h-6 [&_svg]:w-6">
             {icon}
           </span>
@@ -86,31 +89,64 @@ export function ContentFeatureCard({
       <div className={hasImage ? 'flex flex-1 flex-col p-5 sm:p-6' : ''}>
         {hasImage ? (
           <div>
-            <span className={`uppercase ${featureClassName} text-sm font-bold tracking-widest leading-5`}>{label}</span>
-            <div className={`mt-2 h-1 w-12 rounded-full ${contentFeatureCardAccents[accent]}`} aria-hidden="true" />
+            <span
+              className={`uppercase ${featureClassName} text-sm font-bold tracking-widest leading-5`}
+            >
+              {label}
+            </span>
+            <div
+              className={`mt-2 h-1 w-12 rounded-full ${contentFeatureCardAccents[accent]}`}
+              aria-hidden="true"
+            />
           </div>
         ) : (
           <div className="mb-5 flex items-center justify-between gap-4 border-b border-slate-200 pb-4">
-            <span className={`uppercase ${featureClassName} text-sm font-semibold tracking-wide leading-5`}>{label}</span>
-            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white/80">{icon}</span>
+            <span
+              className={`uppercase ${featureClassName} text-sm font-semibold tracking-wide leading-5`}
+            >
+              {label}
+            </span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white/80">
+              {icon}
+            </span>
           </div>
         )}
-        <h3 className={`${hasImage ? 'mt-2 ' : ''}${titleClassName} ${hasImage ? 'text-lg font-semibold leading-snug' : 'text-xl sm:text-2xl font-semibold tracking-tight! leading-snug'}`}>
+        <h3
+          className={`${hasImage ? 'mt-2 ' : ''}${titleClassName} ${hasImage ? 'text-lg font-semibold leading-snug' : 'text-xl sm:text-2xl font-semibold tracking-tight! leading-snug'}`}
+        >
           {title}
         </h3>
-        <p className={`mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 ${descriptionClassName}`}>{description}</p>
+        <p
+          className={`mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7 ${descriptionClassName}`}
+        >
+          {description}
+        </p>
         {points.length > 0 && (
-          <ul className={`${hasImage ? 'mt-4 ' : 'mt-5 '}${hasImage ? 'text-xs sm:text-sm leading-5' : 'text-base leading-6 sm:leading-7'} divide-y divide-slate-200 font-normal text-slate-700`}>
+          <ul
+            className={`${hasImage ? 'mt-4 ' : 'mt-5 '}${hasImage ? 'text-xs sm:text-sm leading-5' : 'text-base leading-6 sm:leading-7'} divide-y divide-slate-200 font-normal text-slate-700`}
+          >
             {points.map((point) => (
-              <li key={point} className={`flex items-start gap-2.5 ${hasImage ? 'py-2.5' : 'py-3'} first:pt-0 last:pb-0`}>
-                <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-sm font-bold ${pointIconClassName} tracking-normal`}>✓</span>
+              <li
+                key={point}
+                className={`flex items-start gap-2.5 ${hasImage ? 'py-2.5' : 'py-3'} first:pt-0 last:pb-0`}
+              >
+                <span
+                  className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-sm font-bold ${pointIconClassName} tracking-normal`}
+                >
+                  ✓
+                </span>
                 <span className={hasImage ? 'leading-5' : 'leading-6'}>{point}</span>
               </li>
             ))}
           </ul>
         )}
       </div>
-      {hasImage && <span className={`absolute inset-x-0 bottom-0 h-1 ${contentFeatureCardAccents[accent]}`} aria-hidden="true" />}
+      {hasImage && (
+        <span
+          className={`absolute inset-x-0 bottom-0 h-1 ${contentFeatureCardAccents[accent]}`}
+          aria-hidden="true"
+        />
+      )}
     </article>
   )
 }

@@ -67,7 +67,10 @@ export function SolarAssessmentLeadForm({
         <p className="uppercase text-amber-100 text-sm font-semibold tracking-wide leading-5">
           {e.freeAssessmentLabel}
         </p>
-        <h2 id={`${leadFormId}-title`} className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
+        <h2
+          id={`${leadFormId}-title`}
+          className="mt-3 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug"
+        >
           {e.freeAssessmentCta}
         </h2>
         <div className="mt-6 space-y-3">
@@ -77,30 +80,54 @@ export function SolarAssessmentLeadForm({
             label={e.recommendedCapacity}
             value={formatSystemCapacity(calculation.recommendedKw, e.capacityUnit)}
           />
-          <SolarLeadSummary label={e.annualGeneration} value={`${calculation.annualGeneration.toLocaleString('en-IN')} ${e.generationUnit}`} />
-          <SolarLeadSummary label={e.annualSavings} value={`${formatCurrency(calculation.annualSavings)}/${e.yearSuffix}`} />
-          <SolarLeadSummary label={e.twentyFiveYearSavings} value={formatCurrency(calculation.annualSavings * savingsEstimateYears)} />
-          <SolarLeadSummary label={e.roofRequired} value={`${calculation.roofArea} ${e.squareFootUnit}`} />
-          <SolarLeadSummary label={calculatorText.effectiveCost} value={formatCurrency(calculation.effectiveCost)} />
-          <SolarLeadSummary label={calculatorText.gstEstimate} value={formatCurrency(calculation.gstEstimate)} />
+          <SolarLeadSummary
+            label={e.annualGeneration}
+            value={`${calculation.annualGeneration.toLocaleString('en-IN')} ${e.generationUnit}`}
+          />
+          <SolarLeadSummary
+            label={e.annualSavings}
+            value={`${formatCurrency(calculation.annualSavings)}/${e.yearSuffix}`}
+          />
+          <SolarLeadSummary
+            label={e.twentyFiveYearSavings}
+            value={formatCurrency(calculation.annualSavings * savingsEstimateYears)}
+          />
+          <SolarLeadSummary
+            label={e.roofRequired}
+            value={`${calculation.roofArea} ${e.squareFootUnit}`}
+          />
+          <SolarLeadSummary
+            label={calculatorText.effectiveCost}
+            value={formatCurrency(calculation.effectiveCost)}
+          />
+          <SolarLeadSummary
+            label={calculatorText.gstEstimate}
+            value={formatCurrency(calculation.gstEstimate)}
+          />
           <SolarLeadSummary
             label={calculatorText.netMeteringFee}
             value={formatCurrency(calculation.netMeteringCharge)}
           />
           <SolarLeadSummary
-            label={calculation.netMeteringWaived
-                  ? calculatorText.finalEffectiveCost
-                  : calculatorText.finalEffectiveCostBeforeMetering}
+            label={
+              calculation.netMeteringWaived
+                ? calculatorText.finalEffectiveCost
+                : calculatorText.finalEffectiveCostBeforeMetering
+            }
             value={formatCurrency(calculation.finalEffectiveCost)}
           />
         </div>
-        <p className="mt-6 text-indigo-100/90 text-base font-normal tracking-normal leading-6 sm:leading-7">{e.whatsAppDisclosure}</p>
+        <p className="mt-6 text-indigo-100/90 text-base font-normal tracking-normal leading-6 sm:leading-7">
+          {e.whatsAppDisclosure}
+        </p>
       </div>
 
       <form onSubmit={onSubmit} className="p-6 sm:p-8">
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="block text-sm font-semibold tracking-normal leading-5">
-            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadName}</span>
+            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">
+              {e.leadName}
+            </span>
             <input
               id={leadNameInputId}
               name="name"
@@ -116,7 +143,9 @@ export function SolarAssessmentLeadForm({
             />
           </label>
           <label className="block text-sm font-semibold tracking-normal leading-5">
-            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadMobile}</span>
+            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">
+              {e.leadMobile}
+            </span>
             <input
               id={leadPhoneInputId}
               name="phone"
@@ -133,7 +162,9 @@ export function SolarAssessmentLeadForm({
             />
           </label>
           <label className="block text-sm font-semibold tracking-normal leading-5">
-            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadPinCode}</span>
+            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">
+              {e.leadPinCode}
+            </span>
             <input
               id={leadPinInputId}
               name="pinCode"
@@ -148,19 +179,27 @@ export function SolarAssessmentLeadForm({
             />
           </label>
           <label className="block text-sm font-semibold tracking-normal leading-5">
-            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">{e.leadPropertyType}</span>
+            <span className="mb-1.5 block text-sm font-bold text-slate-700 tracking-normal">
+              {e.leadPropertyType}
+            </span>
             <select
               id={leadPropertyTypeInputId}
               name="propertyType"
               required
               value={leadPropertyIndex}
-              onChange={(event) => setLeadPropertyIndex(event.target.value === '' ? '' : Number(event.target.value))}
+              onChange={(event) =>
+                setLeadPropertyIndex(event.target.value === '' ? '' : Number(event.target.value))
+              }
               className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-600 focus:ring-4 focus:ring-sky-100"
             >
-              <option value="" disabled>{e.propertyTypePlaceholder}</option>
+              <option value="" disabled>
+                {e.propertyTypePlaceholder}
+              </option>
               {e.propertyTypeOptions.map((propertyType, index) => (
-                <option key={propertyType} value={index}>{propertyType}</option>
-                  ))}
+                <option key={propertyType} value={index}>
+                  {propertyType}
+                </option>
+              ))}
             </select>
           </label>
         </div>
@@ -172,7 +211,9 @@ export function SolarAssessmentLeadForm({
             className="inline-flex min-h-12 items-center justify-center rounded-full bg-indigo-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:cursor-wait disabled:opacity-70 tracking-normal"
           >
             {leadFormPending ? savingLabel : e.whatsAppMyReport}
-            <span className="ml-2" aria-hidden="true">↗</span>
+            <span className="ml-2" aria-hidden="true">
+              ↗
+            </span>
           </button>
           <button
             type="button"
@@ -183,12 +224,20 @@ export function SolarAssessmentLeadForm({
           </button>
         </div>
         {whatsAppFallbackUrl && (
-        <p className="mt-4 text-indigo-800 text-base font-normal tracking-normal leading-6 sm:leading-7" aria-live="polite">
-          <a href={whatsAppFallbackUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
-            {e.openWhatsAppFallback}
-          </a>
-        </p>
-            )}
+          <p
+            className="mt-4 text-indigo-800 text-base font-normal tracking-normal leading-6 sm:leading-7"
+            aria-live="polite"
+          >
+            <a
+              href={whatsAppFallbackUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4"
+            >
+              {e.openWhatsAppFallback}
+            </a>
+          </p>
+        )}
         <div className="mt-4">
           <FormDataNotice />
         </div>

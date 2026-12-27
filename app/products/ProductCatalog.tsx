@@ -50,7 +50,9 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
         categoryLabels.get(product.category) ?? '',
         product.description ?? '',
         ...(product.features ?? []),
-      ].join(' ').toLocaleLowerCase()
+      ]
+        .join(' ')
+        .toLocaleLowerCase()
 
       return matchesCategory && (!query || searchableText.includes(query))
     })
@@ -65,11 +67,17 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
         />
         <div className="relative grid gap-5 md:grid-cols-[minmax(0,1.35fr)_minmax(16rem,0.85fr)] md:items-end">
           <div>
-            <label htmlFor="product-search" className="mb-2 block text-sm font-bold uppercase tracking-[0.12em] text-slate-600">
+            <label
+              htmlFor="product-search"
+              className="mb-2 block text-sm font-bold uppercase tracking-[0.12em] text-slate-600"
+            >
               {labels.searchLabel}
             </label>
             <div className="relative">
-              <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-800" aria-hidden="true" />
+              <Search
+                className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-800"
+                aria-hidden="true"
+              />
               <input
                 id="product-search"
                 type="search"
@@ -82,18 +90,26 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
           </div>
 
           <div>
-            <label htmlFor="product-category" className="mb-2 block text-sm font-bold uppercase tracking-[0.12em] text-slate-600">
+            <label
+              htmlFor="product-category"
+              className="mb-2 block text-sm font-bold uppercase tracking-[0.12em] text-slate-600"
+            >
               {labels.filterLabel}
             </label>
             <div className="relative">
-              <SlidersHorizontal className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-800" aria-hidden="true" />
+              <SlidersHorizontal
+                className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal-800"
+                aria-hidden="true"
+              />
               <select
                 id="product-category"
                 value={selectedCategory}
                 onChange={(event) => setSelectedCategory(event.target.value)}
                 className="min-h-14 w-full appearance-none rounded-2xl border border-slate-200 bg-white/90 py-3 pl-12 pr-11 text-base text-slate-900 shadow-sm outline-none transition hover:border-slate-300 focus:border-teal-700 focus:ring-4 focus:ring-teal-700/10"
               >
-                <option value="">{labels.allCategories} ({items.length})</option>
+                <option value="">
+                  {labels.allCategories} ({items.length})
+                </option>
                 {categories.map((category) => {
                   const count = items.filter((product) => product.category === category.id).length
 
@@ -104,7 +120,10 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                   )
                 })}
               </select>
-              <ChevronDown className="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" aria-hidden="true" />
+              <ChevronDown
+                className="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500"
+                aria-hidden="true"
+              />
             </div>
           </div>
         </div>
@@ -147,7 +166,10 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                   <ul className="mt-4 space-y-2">
                     {product.features.map((feature) => (
                       <li key={feature} className="flex gap-2 text-sm leading-6 text-slate-700">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" aria-hidden="true" />
+                        <span
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600"
+                          aria-hidden="true"
+                        />
                         <span>{feature}</span>
                       </li>
                     ))}

@@ -34,9 +34,7 @@ const referralSchema = z
     }
   })
 
-type BodyResult =
-  | { ok: true; data: unknown }
-  | { ok: false; status: number; error: string }
+type BodyResult = { ok: true; data: unknown } | { ok: false; status: number; error: string }
 
 function jsonResponse(body: unknown, status: number): Response {
   return Response.json(body, {
@@ -97,9 +95,10 @@ async function readReferralBody(request: Request): Promise<BodyResult> {
 function getErrorCode(error: unknown): string {
   if (typeof error === 'object' && error !== null) {
     const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code = 'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-      ? String(error.code)
-      : undefined
+    const code =
+      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
+        ? String(error.code)
+        : undefined
     if (name && code) return `${name} (${code})`
     if (name) return name
     if (code) return code
@@ -131,24 +130,27 @@ async function postReferral(request: Request) {
   try {
     const now = new Date()
     const database = await getDatabase()
-    const saved = await saveSubmissionUnlessDuplicate(database, [
-      { name: referral.referrerName, phone: referral.referrerPhone },
-      { name: referral.referredName, phone: referral.referredPhone },
-    ], () =>
-      database.collection(COLLECTIONS.referrals).insertOne({
-        _id: new ObjectId(),
-        reference_code: referenceCode,
-        referrer_name: referral.referrerName,
-        referrer_phone: referral.referrerPhone,
-        referred_name: referral.referredName,
-        referred_phone: referral.referredPhone,
-        postal_code: referral.postalCode,
-        property_type: referral.propertyType,
-        status: 'new',
-        referrer_permission_confirmed_at: now,
-        created_at: now,
-        updated_at: now,
-      }),
+    const saved = await saveSubmissionUnlessDuplicate(
+      database,
+      [
+        { name: referral.referrerName, phone: referral.referrerPhone },
+        { name: referral.referredName, phone: referral.referredPhone },
+      ],
+      () =>
+        database.collection(COLLECTIONS.referrals).insertOne({
+          _id: new ObjectId(),
+          reference_code: referenceCode,
+          referrer_name: referral.referrerName,
+          referrer_phone: referral.referrerPhone,
+          referred_name: referral.referredName,
+          referred_phone: referral.referredPhone,
+          postal_code: referral.postalCode,
+          property_type: referral.propertyType,
+          status: 'new',
+          referrer_permission_confirmed_at: now,
+          created_at: now,
+          updated_at: now,
+        }),
     )
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)

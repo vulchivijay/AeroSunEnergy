@@ -40,9 +40,8 @@ export default function ProductGallery({ productName, images, labels }: ProductG
   useEffect(() => {
     if (!isModalOpen) return
 
-    const previousFocus = document.activeElement instanceof HTMLElement
-      ? document.activeElement
-      : null
+    const previousFocus =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null
     const previousOverflow = document.body.style.overflow
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setIsModalOpen(false)
@@ -181,9 +180,7 @@ export default function ProductGallery({ productName, images, labels }: ProductG
             <X className="h-6 w-6" aria-hidden="true" />
           </button>
           <div className="relative h-[86vh] max-h-[900px] w-full max-w-7xl overflow-hidden rounded-2xl bg-slate-100">
-            <div className="group absolute inset-0">
-              {renderSlide(true)}
-            </div>
+            <div className="group absolute inset-0">{renderSlide(true)}</div>
             {renderControls(true)}
           </div>
         </div>

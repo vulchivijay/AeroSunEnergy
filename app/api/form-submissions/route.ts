@@ -2,7 +2,11 @@ import { randomBytes } from 'node:crypto'
 import { z } from 'zod'
 import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
-import { getDatabase, type WebsiteFormSubmissionDocument, type WebsiteFormSubmissionValue } from '@/lib/auth/database'
+import {
+  getDatabase,
+  type WebsiteFormSubmissionDocument,
+  type WebsiteFormSubmissionValue,
+} from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import {
   getSubmissionIdentityForForm,
@@ -108,56 +112,167 @@ const customerEnquiryFields = new Set([
 
 const allowedFields: Record<FormType, (field: string) => boolean> = {
   newsletter: (field) => field === 'email',
-  solar_assessment: (field) => [
-    'name',
-    'phone',
-    'pinCode',
-    'propertyType',
-    'monthlyBill',
-    'recommendedKw',
-    'annualGeneration',
-    'annualSavings',
-    'twentyFiveYearSavings',
-    'roofArea',
-  ].includes(field),
+  solar_assessment: (field) =>
+    [
+      'name',
+      'phone',
+      'pinCode',
+      'propertyType',
+      'monthlyBill',
+      'recommendedKw',
+      'annualGeneration',
+      'annualSavings',
+      'twentyFiveYearSavings',
+      'roofArea',
+    ].includes(field),
   customer_enquiry: (field) =>
     customerEnquiryFields.has(field) ||
-    /^(price_item|scope_activity|schedule_duration|warranty_provider|warranty_period|payment_percentage|payment_amount)_\d+$/.test(field),
-  warranty_policy: (field) => ['customerName', 'companyName', 'email', 'phone', 'projectName', 'productLine', 'warrantyStart', 'servicePlan', 'acceptTerms'].includes(field),
-  purchase_order: (field) => ['customerName', 'companyName', 'email', 'phone', 'poNumber', 'projectTitle', 'supplierName', 'productLine', 'quantity', 'unitPrice', 'totalValue', 'deliverySchedule', 'warranty', 'termsAccepted'].includes(field),
-  invoice_receipt: (field) => ['customerName', 'companyName', 'email', 'phone', 'invoiceNumber', 'projectName', 'invoiceDate', 'amount', 'paymentMode', 'receiptNote', 'paymentReceived'].includes(field),
-  customer_agreement: (field) => [
-    'customerName',
-    'companyName',
-    'email',
-    'phone',
-    'agreementNumber',
-    'agreementDate',
-    'projectReference',
-    'projectType',
-    'systemCapacity',
-    'projectLocation',
-    'quotedAmount',
-    'siteAccessDate',
-    'scopeItems',
-    'acceptanceCustomerName',
-    'signature',
-    'acceptanceDate',
-    'acceptancePlace',
-    'agreed',
-  ].includes(field),
-  installation_checklist: (field) => ['customerName', 'companyName', 'email', 'phone', 'projectName', 'siteLocation', 'installationDate', 'checklistStatus', 'safetyCheck', 'commissioningCheck', 'notes'].includes(field),
+    /^(price_item|scope_activity|schedule_duration|warranty_provider|warranty_period|payment_percentage|payment_amount)_\d+$/.test(
+      field,
+    ),
+  warranty_policy: (field) =>
+    [
+      'customerName',
+      'companyName',
+      'email',
+      'phone',
+      'projectName',
+      'productLine',
+      'warrantyStart',
+      'servicePlan',
+      'acceptTerms',
+    ].includes(field),
+  purchase_order: (field) =>
+    [
+      'customerName',
+      'companyName',
+      'email',
+      'phone',
+      'poNumber',
+      'projectTitle',
+      'supplierName',
+      'productLine',
+      'quantity',
+      'unitPrice',
+      'totalValue',
+      'deliverySchedule',
+      'warranty',
+      'termsAccepted',
+    ].includes(field),
+  invoice_receipt: (field) =>
+    [
+      'customerName',
+      'companyName',
+      'email',
+      'phone',
+      'invoiceNumber',
+      'projectName',
+      'invoiceDate',
+      'amount',
+      'paymentMode',
+      'receiptNote',
+      'paymentReceived',
+    ].includes(field),
+  customer_agreement: (field) =>
+    [
+      'customerName',
+      'companyName',
+      'email',
+      'phone',
+      'agreementNumber',
+      'agreementDate',
+      'projectReference',
+      'projectType',
+      'systemCapacity',
+      'projectLocation',
+      'quotedAmount',
+      'siteAccessDate',
+      'scopeItems',
+      'acceptanceCustomerName',
+      'signature',
+      'acceptanceDate',
+      'acceptancePlace',
+      'agreed',
+    ].includes(field),
+  installation_checklist: (field) =>
+    [
+      'customerName',
+      'companyName',
+      'email',
+      'phone',
+      'projectName',
+      'siteLocation',
+      'installationDate',
+      'checklistStatus',
+      'safetyCheck',
+      'commissioningCheck',
+      'notes',
+    ].includes(field),
 }
 
 const requiredFields: Record<FormType, string[]> = {
   newsletter: ['email'],
   solar_assessment: ['name', 'phone', 'pinCode', 'propertyType', 'monthlyBill'],
-  customer_enquiry: ['quotation_reference', 'customer_name', 'customer_email', 'mobile_number', 'project_name', 'pin_code', 'price_total', 'accept_terms'],
-  warranty_policy: ['customerName', 'email', 'phone', 'projectName', 'productLine', 'warrantyStart', 'servicePlan', 'acceptTerms'],
-  purchase_order: ['customerName', 'email', 'phone', 'poNumber', 'projectTitle', 'supplierName', 'productLine', 'quantity', 'unitPrice', 'totalValue', 'deliverySchedule', 'warranty', 'termsAccepted'],
-  invoice_receipt: ['customerName', 'email', 'phone', 'invoiceNumber', 'projectName', 'invoiceDate', 'amount', 'paymentMode', 'receiptNote', 'paymentReceived'],
+  customer_enquiry: [
+    'quotation_reference',
+    'customer_name',
+    'customer_email',
+    'mobile_number',
+    'project_name',
+    'pin_code',
+    'price_total',
+    'accept_terms',
+  ],
+  warranty_policy: [
+    'customerName',
+    'email',
+    'phone',
+    'projectName',
+    'productLine',
+    'warrantyStart',
+    'servicePlan',
+    'acceptTerms',
+  ],
+  purchase_order: [
+    'customerName',
+    'email',
+    'phone',
+    'poNumber',
+    'projectTitle',
+    'supplierName',
+    'productLine',
+    'quantity',
+    'unitPrice',
+    'totalValue',
+    'deliverySchedule',
+    'warranty',
+    'termsAccepted',
+  ],
+  invoice_receipt: [
+    'customerName',
+    'email',
+    'phone',
+    'invoiceNumber',
+    'projectName',
+    'invoiceDate',
+    'amount',
+    'paymentMode',
+    'receiptNote',
+    'paymentReceived',
+  ],
   customer_agreement: ['customerName', 'email', 'phone', 'agreed'],
-  installation_checklist: ['customerName', 'email', 'phone', 'projectName', 'siteLocation', 'installationDate', 'checklistStatus', 'safetyCheck', 'commissioningCheck', 'notes'],
+  installation_checklist: [
+    'customerName',
+    'email',
+    'phone',
+    'projectName',
+    'siteLocation',
+    'installationDate',
+    'checklistStatus',
+    'safetyCheck',
+    'commissioningCheck',
+    'notes',
+  ],
 }
 
 const submissionValueSchema = z.union([
@@ -167,16 +282,16 @@ const submissionValueSchema = z.union([
   z.array(z.string().max(200)).max(100),
 ])
 
-const requestSchema = z.object({
-  formType: z.enum(formTypes),
-  data: z.record(z.string().regex(/^[A-Za-z][A-Za-z0-9_]{0,63}$/), submissionValueSchema),
-}).strict()
+const requestSchema = z
+  .object({
+    formType: z.enum(formTypes),
+    data: z.record(z.string().regex(/^[A-Za-z][A-Za-z0-9_]{0,63}$/), submissionValueSchema),
+  })
+  .strict()
 
 type SubmissionValue = WebsiteFormSubmissionValue
 
-type BodyResult =
-  | { ok: true; data: unknown }
-  | { ok: false; status: number; error: string }
+type BodyResult = { ok: true; data: unknown } | { ok: false; status: number; error: string }
 
 function jsonResponse(body: unknown, status: number): Response {
   return Response.json(body, {
@@ -237,9 +352,10 @@ async function readSubmissionBody(request: Request): Promise<BodyResult> {
 function getErrorCode(error: unknown): string {
   if (typeof error === 'object' && error !== null) {
     const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code = 'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-      ? String(error.code)
-      : undefined
+    const code =
+      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
+        ? String(error.code)
+        : undefined
     if (name && code) return `${name} (${code})`
     if (name) return name
     if (code) return code
@@ -252,7 +368,9 @@ function hasRequiredValues(formType: FormType, data: Record<string, SubmissionVa
 
   return required.every((field) => {
     const value = data[field]
-    return typeof value === 'string' ? value.trim().length > 0 : value === true || (typeof value === 'number' && Number.isFinite(value))
+    return typeof value === 'string'
+      ? value.trim().length > 0
+      : value === true || (typeof value === 'number' && Number.isFinite(value))
   })
 }
 
@@ -271,41 +389,63 @@ function isValidSubmission(formType: FormType, data: Record<string, SubmissionVa
   if (!hasRequiredValues(formType, data)) return false
 
   const emailField = formType === 'customer_enquiry' ? 'customer_email' : 'email'
-  if (['newsletter', 'customer_enquiry', 'warranty_policy', 'purchase_order', 'invoice_receipt', 'customer_agreement', 'installation_checklist'].includes(formType)) {
+  if (
+    [
+      'newsletter',
+      'customer_enquiry',
+      'warranty_policy',
+      'purchase_order',
+      'invoice_receipt',
+      'customer_agreement',
+      'installation_checklist',
+    ].includes(formType)
+  ) {
     if (!isValidEmail(data[emailField])) return false
   }
 
   const phoneField = formType === 'customer_enquiry' ? 'mobile_number' : 'phone'
-  if (data[phoneField] !== undefined && String(data[phoneField]).trim() && !isValidPhone(data[phoneField])) {
+  if (
+    data[phoneField] !== undefined &&
+    String(data[phoneField]).trim() &&
+    !isValidPhone(data[phoneField])
+  ) {
     return false
   }
 
-  if (formType === 'solar_assessment' && (typeof data.monthlyBill !== 'number' || data.monthlyBill < 500 || data.monthlyBill > 50_000)) {
+  if (
+    formType === 'solar_assessment' &&
+    (typeof data.monthlyBill !== 'number' || data.monthlyBill < 500 || data.monthlyBill > 50_000)
+  ) {
     return false
   }
 
-  if (formType === 'solar_assessment' && (
-    typeof data.name !== 'string' ||
-    data.name.trim().length < 2 ||
-    typeof data.pinCode !== 'string' ||
-    !/^[1-9]\d{5}$/.test(data.pinCode)
-  )) {
+  if (
+    formType === 'solar_assessment' &&
+    (typeof data.name !== 'string' ||
+      data.name.trim().length < 2 ||
+      typeof data.pinCode !== 'string' ||
+      !/^[1-9]\d{5}$/.test(data.pinCode))
+  ) {
     return false
   }
 
-  if (formType === 'customer_enquiry' && (
-    (typeof data.price_total !== 'string' && typeof data.price_total !== 'number') ||
-    !/^\d+(?:\.\d{1,2})?$/.test(String(data.price_total)) ||
-    typeof data.pin_code !== 'string' ||
-    !/^[1-9]\d{5}$/.test(data.pin_code)
-  )) {
+  if (
+    formType === 'customer_enquiry' &&
+    ((typeof data.price_total !== 'string' && typeof data.price_total !== 'number') ||
+      !/^\d+(?:\.\d{1,2})?$/.test(String(data.price_total)) ||
+      typeof data.pin_code !== 'string' ||
+      !/^[1-9]\d{5}$/.test(data.pin_code))
+  ) {
     return false
   }
 
   return true
 }
 
-function normalizeSubmissionData(formType: FormType, data: Record<string, SubmissionValue>): Record<string, SubmissionValue> {
+function normalizeSubmissionData(
+  formType: FormType,
+  data: Record<string, SubmissionValue>,
+): Record<string, SubmissionValue> {
   const normalized = { ...data }
   const emailField = formType === 'customer_enquiry' ? 'customer_email' : 'email'
   if (typeof normalized[emailField] === 'string') {
@@ -348,15 +488,17 @@ async function postSubmission(request: Request) {
     const database = await getDatabase()
     const identity = getSubmissionIdentityForForm(formType, data)
     const saved = await saveSubmissionUnlessDuplicate(database, identity, () =>
-      database.collection<WebsiteFormSubmissionDocument>(submissionCollections[formType]).insertOne({
-        _id: new ObjectId(),
-        reference_code: referenceCode,
-        form_type: formType,
-        payload: data,
-        status: 'new',
-        created_at: now,
-        updated_at: now,
-      }),
+      database
+        .collection<WebsiteFormSubmissionDocument>(submissionCollections[formType])
+        .insertOne({
+          _id: new ObjectId(),
+          reference_code: referenceCode,
+          form_type: formType,
+          payload: data,
+          status: 'new',
+          created_at: now,
+          updated_at: now,
+        }),
     )
     if (saved.duplicate) {
       return jsonResponse({ error: 'duplicate_submission' }, 409)

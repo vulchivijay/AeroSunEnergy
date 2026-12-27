@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test'
 
-test('shows localized scheme notices on the contact page without the homepage notification bar', async ({ page }) => {
+test('shows localized scheme notices on the contact page without the homepage notification bar', async ({
+  page,
+}) => {
   const response = await page.goto('/contact')
 
   expect(response?.status()).toBe(200)

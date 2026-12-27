@@ -1,77 +1,72 @@
-"use client";
+'use client'
 
-import { useState, type FormEvent } from "react";
-import { ArrowUpRight } from "lucide-react";
-import { useToast } from "@/app/components/ui/ToastContext";
-import { INDIAN_MOBILE_HTML_PATTERN } from "@/lib/validation/contact";
-import { trackGoogleAdsConversion } from "@/lib/googleAdsConversion";
-import type { Translations } from "@/lib/LocaleContext";
+import { useState, type FormEvent } from 'react'
+import { ArrowUpRight } from 'lucide-react'
+import { useToast } from '@/app/components/ui/ToastContext'
+import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
+import { trackGoogleAdsConversion } from '@/lib/googleAdsConversion'
+import type { Translations } from '@/lib/LocaleContext'
 
-type ReferralFormContent =
-  Translations["home"]["referralProgram"]["form"];
+type ReferralFormContent = Translations['home']['referralProgram']['form']
 
 type ReferralResponse = {
-  referenceCode: string;
-};
+  referenceCode: string
+}
 
 function isReferralResponse(value: unknown): value is ReferralResponse {
   return (
-    typeof value === "object" &&
+    typeof value === 'object' &&
     value !== null &&
-    "referenceCode" in value &&
-    typeof value.referenceCode === "string"
-  );
+    'referenceCode' in value &&
+    typeof value.referenceCode === 'string'
+  )
 }
 
-export default function ReferralForm({
-  content,
-}: {
-  content: ReferralFormContent;
-}) {
-  const toast = useToast();
-  const [submitting, setSubmitting] = useState(false);
+export default function ReferralForm({ content }: { content: ReferralFormContent }) {
+  const toast = useToast()
+  const [submitting, setSubmitting] = useState(false)
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const formData = new FormData(form);
-    setSubmitting(true);
+    event.preventDefault()
+    const form = event.currentTarget
+    const formData = new FormData(form)
+    setSubmitting(true)
 
     try {
-      const response = await fetch("/api/referrals", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
+      const response = await fetch('/api/referrals', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          referrerName: formData.get("referrerName"),
-          referrerPhone: formData.get("referrerPhone"),
-          referredName: formData.get("referredName"),
-          referredPhone: formData.get("referredPhone"),
-          postalCode: formData.get("postalCode"),
-          propertyType: formData.get("propertyType"),
-          consent: formData.get("consent") === "true",
+          referrerName: formData.get('referrerName'),
+          referrerPhone: formData.get('referrerPhone'),
+          referredName: formData.get('referredName'),
+          referredPhone: formData.get('referredPhone'),
+          postalCode: formData.get('postalCode'),
+          propertyType: formData.get('propertyType'),
+          consent: formData.get('consent') === 'true',
         }),
-      });
-      const result: unknown = await response.json();
+      })
+      const result: unknown = await response.json()
 
       if (!response.ok || !isReferralResponse(result)) {
-        toast.error(content.error);
-        return;
+        toast.error(content.error)
+        return
       }
 
-      trackGoogleAdsConversion();
+      trackGoogleAdsConversion()
       toast.success(
         `${content.successTitle} ${content.successDescription} ${content.referenceLabel}: ${result.referenceCode}`,
-      );
-      form.reset();
+      )
+      form.reset()
     } catch {
-      toast.error(content.error);
+      toast.error(content.error)
     } finally {
-      setSubmitting(false);
+      setSubmitting(false)
     }
   }
 
   const inputClassName =
-    "mt-1.5 min-h-11 w-full rounded-lg border border-slate-300 bg-white px-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15";
+    'mt-1.5 min-h-11 w-full rounded-lg border border-slate-300 bg-white px-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15'
 
   return (
     <div className="min-w-0 rounded-xl bg-[#f8f7f1] p-5 text-slate-900 shadow-sm sm:p-7 lg:p-9">
@@ -162,12 +157,7 @@ export default function ReferralForm({
           </label>
           <label className="block text-slate-600 text-sm font-semibold tracking-normal leading-5">
             {content.propertyTypeLabel}
-            <select
-              className={inputClassName}
-              name="propertyType"
-              defaultValue=""
-              required
-            >
+            <select className={inputClassName} name="propertyType" defaultValue="" required>
               <option value="" disabled>
                 {content.propertyTypePlaceholder}
               </option>
@@ -205,5 +195,5 @@ export default function ReferralForm({
         </button>
       </form>
     </div>
-  );
+  )
 }

@@ -1,16 +1,12 @@
-import type { CustomerEnquiryCopy } from "../dashboardCopy";
+import type { CustomerEnquiryCopy } from '../dashboardCopy'
 import {
   CustomerEnquiryEditableTable,
   CustomerEnquirySectionTitle,
   CustomerEnquirySelectField,
   CustomerEnquiryTextField,
-} from "./CustomerEnquiryFormFields";
+} from './CustomerEnquiryFormFields'
 
-export function CustomerEnquiryTechnicalSections({
-  page,
-}: {
-  page: CustomerEnquiryCopy;
-}) {
+export function CustomerEnquiryTechnicalSections({ page }: { page: CustomerEnquiryCopy }) {
   return (
     <>
       <section className="rounded-xl border border-sky-200 bg-linear-to-br from-white to-[#f1f2f6] p-5">
@@ -21,7 +17,7 @@ export function CustomerEnquiryTechnicalSections({
           rows={page.generationParameters.map(({ label, name, unit }) => ({
             label,
             unit,
-            fields: [{ label, name, type: "number", min: 0, step: "any" }],
+            fields: [{ label, name, type: 'number', min: 0, step: 'any' }],
           }))}
         />
         <h3 className="mb-3 mt-5 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
@@ -186,5 +182,5 @@ export function CustomerEnquiryTechnicalSections({
         </p>
       </section>
     </>
-  );
+  )
 }

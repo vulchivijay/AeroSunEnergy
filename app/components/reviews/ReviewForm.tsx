@@ -60,7 +60,9 @@ export function ReviewForm({ content }: { content: ReviewPageContent }) {
           {content.eyebrow}
         </p>
         <h1 className="mt-5 text-3xl font-semibold tracking-tight! sm:text-4xl">{content.title}</h1>
-        <p className="mt-3 max-w-2xl text-sm leading-6 text-violet-100 sm:text-base sm:leading-7">{content.description}</p>
+        <p className="mt-3 max-w-2xl text-sm leading-6 text-violet-100 sm:text-base sm:leading-7">
+          {content.description}
+        </p>
       </header>
 
       {isSubmitted ? (
@@ -120,10 +122,19 @@ export function ReviewForm({ content }: { content: ReviewPageContent }) {
                   defaultValue=""
                   required
                 >
-                  <option value="" disabled>{content.statePlaceholder}</option>
-                  {indianStates.map((state) => <option key={state} value={state}>{state}</option>)}
+                  <option value="" disabled>
+                    {content.statePlaceholder}
+                  </option>
+                  {indianStates.map((state) => (
+                    <option key={state} value={state}>
+                      {state}
+                    </option>
+                  ))}
                 </select>
-                <ChevronDown className="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-600" aria-hidden="true" />
+                <ChevronDown
+                  className="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-600"
+                  aria-hidden="true"
+                />
               </span>
             </label>
           </div>
@@ -157,7 +168,11 @@ export function ReviewForm({ content }: { content: ReviewPageContent }) {
             <input name="website" type="text" tabIndex={-1} autoComplete="off" />
           </label>
 
-          {error && <p className="text-sm font-medium text-rose-700" role="alert">{error}</p>}
+          {error && (
+            <p className="text-sm font-medium text-rose-700" role="alert">
+              {error}
+            </p>
+          )}
 
           <button
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#5b3cc4] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#4b2fad] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700 disabled:cursor-not-allowed disabled:opacity-60"

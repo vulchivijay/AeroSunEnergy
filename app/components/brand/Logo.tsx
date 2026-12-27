@@ -1,11 +1,11 @@
-"use client";
+'use client'
 
-import Image from "next/image";
-import Link from "next/link";
-import { useLocale } from "@/lib/LocaleContext";
+import Image from 'next/image'
+import Link from 'next/link'
+import { useLocale } from '@/lib/LocaleContext'
 
 export default function Logo({ compact = false }: { compact?: boolean }) {
-  const { t } = useLocale();
+  const { t } = useLocale()
 
   return (
     <Link
@@ -13,7 +13,7 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
       title={t.logo.homeTitle}
       aria-label={t.logo.homeAriaLabel}
       data-logo="brand"
-      className={`relative flex items-center gap-2 font-(--font-logo) ${compact ? "w-max max-w-auto px-2 py-1" : "max-w-full"}`}
+      className={`relative flex items-center gap-2 font-(--font-logo) ${compact ? 'w-max max-w-auto px-2 py-1' : 'max-w-full'}`}
     >
       <Image
         src="/images/logo.webp"
@@ -21,7 +21,7 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
         width={70}
         height={52}
         priority
-        style={{ height: "auto" }}
+        style={{ height: 'auto' }}
         className="h-auto w-14 shrink-0 object-contain sm:w-18"
       />
       <div className="flex min-w-0 flex-col items-start justify-center text-left">
@@ -38,18 +38,16 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
           >
             {t.logo.wordmarkSuffix}
             <sup
-              className={`absolute text-[9px] font-normal text-white ${compact ? "-right-2.2 top-3" : "-right-4.2 top-2"}`}
+              className={`absolute text-[9px] font-normal text-white ${compact ? '-right-2.2 top-3' : '-right-4.2 top-2'}`}
             >
               {t.logo.trademark}
             </sup>
           </span>
         </div>
-        <div
-          className="max-w-[16rem] whitespace-normal break-keep text-sm font-normal tracking-normal leading-5 line-clamp-2 text-white"
-        >
+        <div className="max-w-[16rem] whitespace-normal break-keep text-sm font-normal tracking-normal leading-5 line-clamp-2 text-white">
           - {t.navbar.brandTagline} -
         </div>
       </div>
     </Link>
-  );
+  )
 }
