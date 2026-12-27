@@ -12901,6 +12901,22 @@
       ],
       "disclaimer": "ഇത് പൊതുവിവരമാണ്; യോഗ്യതാ തീരുമാനം, സബ്സിഡി ഉറപ്പ്, സാമ്പത്തിക ഉപദേശം, ഔദ്യോഗിക പദ്ധതി രേഖകൾക്ക് പകരം എന്നിവയല്ല."
     },
+    "stateWiseSolarSubsidy": {
+      "backLink": "എല്ലാ സബ്സിഡി मार्गദर्शികൾ",
+      "eyebrow": "ഇന്ത്യ · PM Surya Ghar",
+      "title": "സംസ്ഥാനവാറി സോളാർ സബ്സിഡി പരിധികൾ",
+      "intro": "2026–2027ൽ residential rooftop solar-നുള്ള കേന്ദ്രവും സംസ്ഥാന അധിക സബ്സിഡികളുടെയും താരതമ്യം.",
+      "updated": "2026–2027 സമാഹാരം · അപേക്ഷിക്കുന്നതിന് മുമ്പ് ഓരോ scheme-ഉം പരിശോധിക്കുക",
+      "stateSectionTitle": "1. സംസ്ഥാനവാറി സബ്സിഡി താരതമ്യം",
+      "stateSectionIntro": "മറ്റുവിധം വ്യക്തമാക്കിയിട്ടില്ലെങ്കിൽ, താഴെയുള്ള തുകകൾ 3 kW residential system-നുള്ളതാണ്.",
+      "highestTitle": "4. ഏറ്റവും ഉയർന്ന അധിക സബ്സിഡി നൽകുന്ന സംസ്ഥാനങ്ങൾ",
+      "highestIntro": "Illustrative maximum figures; eligibility, system-size conditions differ.",
+      "sourcesTitle": "5. ഔദ്യോഗിക application, reference വെബ്‌സൈറ്റുകൾ",
+      "sourcesNotice": "ചില സംസ്ഥാന സബ്സിഡികൾ നേരിട്ടുള്ള cash payment എന്നതിലുപരി targeted or cost-sharing arrangements ആയിരിക്കാം.",
+      "portalLink": "PM Surya Ghar ദേശീയ പോർട്ടൽ",
+      "mnreLink": "New and Renewable Energy മന്ത്രാലയം",
+      "stateDataLink": "ഭാരത സർക്കാർ — സംസ്ഥാനവാറി installation, subsidy data"
+    },
     "pmSuryaGhar": {
       "backLink": "എല്ലാ സബ്സിഡി മാർഗ്ഗനിർദ്ദേശങ്ങളും",
       "eyebrow": "വീട്ടുമേൽക്കൂര സോളാർ · ആന്ധ്രാപ്രദേശ്",

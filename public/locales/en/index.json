@@ -19,6 +19,14 @@
           "linkText": "Read the scheme timeline"
         },
         {
+          "category": "Residential rooftop solar",
+          "title": "State-wise subsidy comparison",
+          "description": "Compare reported central and additional state subsidies for 3 kW residential rooftop systems across all states and Union Territories.",
+          "note": "State top-ups vary by eligibility and may be cost-sharing assistance rather than direct cash payment.",
+          "href": "/subsidy/statewise-subsidy",
+          "linkText": "Compare state-wise subsidies"
+        },
+        {
           "category": "Agriculture and rural energy",
           "title": "PM-KUSUM",
           "description": "The PM-KUSUM scheme supports eligible solarisation of agricultural pumps and other approved agricultural energy uses through the applicable state implementing agency.",
@@ -36,6 +44,301 @@
         }
       ],
       "disclaimer": "This page is general information, not an eligibility decision, subsidy commitment, financial advice or substitute for official scheme documents."
+    },
+    "stateWiseSolarSubsidy": {
+      "backLink": "All subsidy guides",
+      "eyebrow": "India · PM Surya Ghar",
+      "title": "State-wise Solar Subsidy Limits",
+      "intro": "A comparison of reported central and additional state subsidies for residential rooftop solar in 2026–2027.",
+      "updated": "Compilation for 2026–2027 · verify every scheme before applying",
+      "stateSectionTitle": "1. State-wise subsidy comparison",
+      "stateSectionIntro": "The following amounts are for a 3 kW residential system unless otherwise specified.",
+      "stateTableHeadings": {
+        "state": "State / UT",
+        "central": "Central subsidy",
+        "additional": "Additional state subsidy",
+        "total": "Total subsidy"
+      },
+      "stateRows": [
+        {
+          "state": "Andhra Pradesh",
+          "central": "₹78,000",
+          "additional": "Category-specific",
+          "total": "Varies"
+        },
+        {
+          "state": "Arunachal Pradesh",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Assam",
+          "central": "₹85,800",
+          "additional": "Up to ₹45,000",
+          "total": "Up to ₹1,30,800"
+        },
+        {
+          "state": "Bihar",
+          "central": "₹78,000",
+          "additional": "Up to ₹20,000",
+          "total": "Up to ₹98,000"
+        },
+        {
+          "state": "Chhattisgarh",
+          "central": "₹78,000",
+          "additional": "Up to ₹30,000",
+          "total": "Up to ₹1,08,000"
+        },
+        {
+          "state": "Goa",
+          "central": "₹78,000",
+          "additional": "Cost-linked assistance",
+          "total": "Varies"
+        },
+        {
+          "state": "Gujarat",
+          "central": "₹78,000",
+          "additional": "Cost-linked assistance",
+          "total": "Varies"
+        },
+        {
+          "state": "Haryana",
+          "central": "₹78,000",
+          "additional": "Repayable assistance",
+          "total": "Not a cash top-up"
+        },
+        {
+          "state": "Himachal Pradesh",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Jharkhand",
+          "central": "₹78,000",
+          "additional": "No verified general top-up",
+          "total": "₹78,000"
+        },
+        {
+          "state": "Karnataka",
+          "central": "₹78,000",
+          "additional": "No verified general top-up",
+          "total": "₹78,000"
+        },
+        {
+          "state": "Kerala",
+          "central": "₹78,000",
+          "additional": "No verified general top-up",
+          "total": "₹78,000"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "central": "₹78,000",
+          "additional": "No verified general top-up",
+          "total": "₹78,000"
+        },
+        {
+          "state": "Maharashtra",
+          "central": "₹78,000",
+          "additional": "Up to ₹17,500 for eligible 1 kW households",
+          "total": "Varies"
+        },
+        {
+          "state": "Manipur",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Meghalaya",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Mizoram",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Nagaland",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Odisha",
+          "central": "₹78,000",
+          "additional": "Up to ₹60,000",
+          "total": "Up to ₹1,38,000"
+        },
+        {
+          "state": "Punjab",
+          "central": "₹78,000",
+          "additional": "No verified general top-up",
+          "total": "₹78,000"
+        },
+        {
+          "state": "Rajasthan",
+          "central": "₹78,000",
+          "additional": "₹17,000",
+          "total": "Up to ₹95,000"
+        },
+        {
+          "state": "Sikkim",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Tamil Nadu",
+          "central": "₹78,000",
+          "additional": "Up to ₹22,000",
+          "total": "Up to ₹1,00,000"
+        },
+        {
+          "state": "Telangana",
+          "central": "₹78,000",
+          "additional": "No verified general top-up",
+          "total": "₹78,000"
+        },
+        {
+          "state": "Tripura",
+          "central": "₹85,800",
+          "additional": "No verified general top-up",
+          "total": "₹85,800"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "central": "₹78,000",
+          "additional": "Up to ₹30,000",
+          "total": "Up to ₹1,08,000"
+        },
+        {
+          "state": "Uttarakhand",
+          "central": "₹85,800",
+          "additional": "Up to ₹51,000",
+          "total": "Up to ₹1,36,800"
+        },
+        {
+          "state": "West Bengal",
+          "central": "₹78,000",
+          "additional": "Up to ₹15,000",
+          "total": "Up to ₹93,000"
+        }
+      ],
+      "utSectionTitle": "2. Union Territories",
+      "utTableHeadings": {
+        "ut": "Union Territory",
+        "central": "Central subsidy",
+        "additional": "Additional state subsidy"
+      },
+      "utRows": [
+        {
+          "ut": "Andaman & Nicobar Islands",
+          "central": "Up to ₹85,800",
+          "additional": "No verified general top-up"
+        },
+        {
+          "ut": "Chandigarh",
+          "central": "Up to ₹78,000",
+          "additional": "No verified general top-up"
+        },
+        {
+          "ut": "Dadra & Nagar Haveli and Daman & Diu",
+          "central": "Up to ₹78,000",
+          "additional": "No verified general top-up"
+        },
+        { "ut": "Delhi", "central": "Up to ₹78,000", "additional": "Up to ₹78,000" },
+        { "ut": "Jammu & Kashmir", "central": "Up to ₹85,800", "additional": "Up to ₹9,000" },
+        {
+          "ut": "Ladakh",
+          "central": "Up to ₹85,800",
+          "additional": "Additional assistance reported"
+        },
+        {
+          "ut": "Lakshadweep",
+          "central": "Up to ₹85,800",
+          "additional": "No verified general top-up"
+        },
+        {
+          "ut": "Puducherry",
+          "central": "Up to ₹78,000",
+          "additional": "No verified general top-up"
+        }
+      ],
+      "capacityTitle": "3. Central subsidy limits by solar capacity",
+      "capacityIntro": "The standard residential subsidy rates under PM Surya Ghar.",
+      "capacityTableHeadings": {
+        "capacity": "Solar capacity",
+        "normal": "Normal states",
+        "special": "Special-category states"
+      },
+      "capacityRows": [
+        { "capacity": "1 kW", "normal": "₹30,000", "special": "₹33,000" },
+        { "capacity": "2 kW", "normal": "₹60,000", "special": "₹66,000" },
+        { "capacity": "3 kW", "normal": "₹78,000", "special": "₹85,800" },
+        { "capacity": "4 kW", "normal": "₹78,000", "special": "₹85,800" },
+        { "capacity": "5 kW", "normal": "₹78,000", "special": "₹85,800" },
+        { "capacity": "10 kW", "normal": "₹78,000", "special": "₹85,800" },
+        { "capacity": "20 kW", "normal": "₹78,000", "special": "₹85,800" }
+      ],
+      "capacityImportant": "Important: The central residential subsidy is capped at 3 kW even if the installed system is larger. Special-category states receive higher central assistance.",
+      "highestTitle": "4. States offering the highest additional subsidy",
+      "highestIntro": "Illustrative maximum figures; eligibility and system-size conditions differ.",
+      "highestCards": [
+        {
+          "state": "Delhi",
+          "amount": "₹1.56 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,56,000"
+        },
+        {
+          "state": "Odisha",
+          "amount": "₹1.38 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,38,000"
+        },
+        {
+          "state": "Uttarakhand",
+          "amount": "₹1.37 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,36,800"
+        },
+        {
+          "state": "Assam",
+          "amount": "₹1.31 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,30,800"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "amount": "₹1.08 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,08,000"
+        },
+        {
+          "state": "Chhattisgarh",
+          "amount": "₹1.08 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,08,000"
+        },
+        {
+          "state": "Tamil Nadu",
+          "amount": "₹1.00 lakh",
+          "note": "Maximum reported combined subsidy: ₹1,00,000"
+        },
+        {
+          "state": "Bihar",
+          "amount": "₹0.98 lakh",
+          "note": "Maximum reported combined subsidy: ₹98,000"
+        }
+      ],
+      "highestNotice": "Delhi's figure is ₹1.56 lakh, including central assistance.",
+      "sourcesTitle": "5. Official application and reference websites",
+      "sourcesNotice": "Some state subsidies are conditional, targeted or cost-sharing arrangements rather than direct cash payments. This table is a compilation of reported schemes, not confirmation that every amount is currently open for applications.",
+      "portalLink": "PM Surya Ghar national portal",
+      "mnreLink": "Ministry of New and Renewable Energy",
+      "stateDataLink": "Government of India — state-wise installation and subsidy data",
+      "portalUrl": "https://pmsuryaghar.gov.in/",
+      "mnreUrl": "https://mnre.gov.in/",
+      "stateDataUrl": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2806_bFn9By.pdf?utm_source=aerosun#page=1"
     },
     "pmSuryaGhar": {
       "backLink": "All subsidy guides",
