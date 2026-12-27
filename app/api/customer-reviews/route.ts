@@ -5,6 +5,12 @@ import { COLLECTIONS } from '@/lib/auth/collections'
 import { getDatabase } from '@/lib/auth/database'
 import type { CustomerReviewDocument } from '@/lib/customerReviews'
 import { indianStates } from '@/lib/contactFormOptions'
+import {
+  getApiErrorCode,
+  jsonNoStore,
+  readApiJsonBody,
+  type ApiJsonBodyResult,
+} from '@/lib/apiRequest'
 
 export const runtime = 'nodejs'
 
@@ -21,58 +27,21 @@ const reviewSchema = z
   })
   .strict()
 
-function jsonResponse(body: unknown, status: number): Response {
-  return Response.json(body, {
-    status,
-    headers: { 'Cache-Control': 'no-store' },
-  })
-}
-
-function getErrorCode(error: unknown): string {
-  if (typeof error === 'object' && error !== null) {
-    const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code =
-      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-        ? String(error.code)
-        : undefined
-    if (name && code) return `${name} (${code})`
-    if (name) return name
-    if (code) return code
-  }
-  return 'UNKNOWN'
-}
-
-async function readJsonBody(
-  request: Request,
-): Promise<{ value: unknown } | { response: Response }> {
-  const contentType = request.headers.get('content-type')?.split(';', 1)[0].trim().toLowerCase()
-  if (contentType !== 'application/json') {
-    return { response: jsonResponse({ error: 'invalid_content_type' }, 415) }
-  }
-
-  const contentLength = Number(request.headers.get('content-length') ?? '0')
-  if (contentLength > MAX_REQUEST_LENGTH) {
-    return { response: jsonResponse({ error: 'request_too_large' }, 413) }
-  }
-
-  try {
-    const text = await request.text()
-    if (new TextEncoder().encode(text).byteLength > MAX_REQUEST_LENGTH) {
-      return { response: jsonResponse({ error: 'request_too_large' }, 413) }
-    }
-    return { value: JSON.parse(text) as unknown }
-  } catch {
-    return { response: jsonResponse({ error: 'invalid_request_body' }, 400) }
-  }
-}
-
 async function postCustomerReview(request: Request): Promise<Response> {
-  const body = await readJsonBody(request)
-  if ('response' in body) return body.response
+  let body: ApiJsonBodyResult
+  try {
+    body = await readApiJsonBody(request, MAX_REQUEST_LENGTH, {
+      invalidJson: 'invalid_request_body',
+    })
+  } catch (error) {
+    console.error('Customer review request body could not be read.', getApiErrorCode(error))
+    return jsonNoStore({ error: 'invalid_request_body' }, 400)
+  }
+  if (!body.ok) return jsonNoStore({ error: body.error }, body.status)
 
-  const parsed = reviewSchema.safeParse(body.value)
+  const parsed = reviewSchema.safeParse(body.data)
   if (!parsed.success || parsed.data.website) {
-    return jsonResponse({ error: 'invalid_input' }, 400)
+    return jsonNoStore({ error: 'invalid_input' }, 400)
   }
 
   const now = new Date()
@@ -92,10 +61,10 @@ async function postCustomerReview(request: Request): Promise<Response> {
       created_at: now,
       updated_at: now,
     })
-    return jsonResponse({ submitted: true }, 201)
+    return jsonNoStore({ submitted: true }, 201)
   } catch (error) {
-    console.error('Customer review submission failed.', getErrorCode(error))
-    return jsonResponse({ error: 'service_unavailable' }, 503)
+    console.error('Customer review submission failed.', getApiErrorCode(error))
+    return jsonNoStore({ error: 'service_unavailable' }, 503)
   }
 }
 

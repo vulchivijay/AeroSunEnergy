@@ -16,6 +16,7 @@ import {
   indianStates,
   solarNeedOptions,
 } from '@/lib/contactFormOptions'
+import { getApiErrorCode, jsonNoStore, readApiJsonBody } from '@/lib/apiRequest'
 
 export const runtime = 'nodejs'
 
@@ -41,45 +42,17 @@ const contactSchema = z
   })
   .strict()
 
-function jsonResponse(body: unknown, status: number): Response {
-  return Response.json(body, {
-    status,
-    headers: { 'Cache-Control': 'no-store' },
-  })
-}
-
-function getErrorCode(error: unknown): string {
-  if (typeof error === 'object' && error !== null) {
-    const name = 'name' in error && typeof error.name === 'string' ? error.name : undefined
-    const code =
-      'code' in error && (typeof error.code === 'string' || typeof error.code === 'number')
-        ? String(error.code)
-        : undefined
-    if (name && code) return `${name} (${code})`
-    if (name) return name
-    if (code) return code
-  }
-  return 'UNKNOWN'
-}
-
-async function readBody(request: Request): Promise<unknown | null> {
-  const contentType = request.headers.get('content-type')?.split(';', 1)[0].trim().toLowerCase()
-  if (contentType !== 'application/json') return null
-  const contentLength = Number(request.headers.get('content-length') ?? 0)
-  if (contentLength > MAX_REQUEST_LENGTH) return null
-  try {
-    const text = await request.text()
-    if (new TextEncoder().encode(text).byteLength > MAX_REQUEST_LENGTH) return null
-    return JSON.parse(text) as unknown
-  } catch {
-    return null
-  }
-}
-
 async function postContact(request: Request): Promise<Response> {
-  const body = await readBody(request)
+  let body: unknown
+  try {
+    const result = await readApiJsonBody(request, MAX_REQUEST_LENGTH)
+    body = result.ok ? result.data : null
+  } catch (error) {
+    console.error('Contact request body could not be read.', getApiErrorCode(error))
+    body = null
+  }
   const parsed = contactSchema.safeParse(body)
-  if (!parsed.success) return jsonResponse({ error: 'invalid_input' }, 400)
+  if (!parsed.success) return jsonNoStore({ error: 'invalid_input' }, 400)
 
   const data = parsed.data
   const phone = normalizeIndianMobileNumber(data.phone)
@@ -95,7 +68,7 @@ async function postContact(request: Request): Promise<Response> {
     (data.interestedInFinancing &&
       !financingOptions.some((option) => option.value === data.interestedInFinancing))
   ) {
-    return jsonResponse({ error: 'invalid_input' }, 400)
+    return jsonNoStore({ error: 'invalid_input' }, 400)
   }
 
   const payload: Record<string, WebsiteFormSubmissionValue> = {
@@ -146,13 +119,13 @@ async function postContact(request: Request): Promise<Response> {
           }),
     )
     if (saved.duplicate) {
-      return jsonResponse({ error: 'duplicate_submission' }, 409)
+      return jsonNoStore({ error: 'duplicate_submission' }, 409)
     }
 
-    return jsonResponse({ referenceCode }, 201)
+    return jsonNoStore({ referenceCode }, 201)
   } catch (error) {
-    console.error('Contact form submission failed.', getErrorCode(error))
-    return jsonResponse({ error: 'service_unavailable' }, 503)
+    console.error('Contact form submission failed.', getApiErrorCode(error))
+    return jsonNoStore({ error: 'service_unavailable' }, 503)
   }
 }
 

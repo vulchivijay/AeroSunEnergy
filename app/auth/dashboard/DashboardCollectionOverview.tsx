@@ -1,6 +1,6 @@
 'use client'
 
-import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
+import { DashboardMetricCard } from './DashboardMetricCard'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { dashboardCopy } from './dashboardCopy'
 import {
@@ -78,39 +78,21 @@ export function DashboardCollectionOverview({
       </div>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
-        <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
-            Matching records
-          </p>
-          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
-            <DigitalNumber value={data ? data.total.toLocaleString() : '—'} />
-          </p>
-          <p className="mt-1 truncate text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
-            {formatCollectionName(activeCollection || 'Collections')}
-          </p>
-        </article>
-        <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
-            Visible on this page
-          </p>
-          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
-            <DigitalNumber value={data ? data.rows.length : '—'} />
-          </p>
-          <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
-            Records currently loaded
-          </p>
-        </article>
-        <article className="rounded-xl border border-slate-200 bg-white/45 p-4">
-          <p className="uppercase text-slate-500 text-sm font-semibold tracking-wide leading-5">
-            Page
-          </p>
-          <p className="mt-2 text-slate-950 text-lg font-semibold tracking-normal leading-snug tabular-nums">
-            <DigitalNumber value={data ? `${data.page} / ${pageCount}` : '—'} />
-          </p>
-          <p className="mt-1 text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">
-            Pagination position
-          </p>
-        </article>
+        <DashboardMetricCard
+          label="Matching records"
+          value={data ? data.total.toLocaleString() : '—'}
+          description={formatCollectionName(activeCollection || 'Collections')}
+        />
+        <DashboardMetricCard
+          label="Visible on this page"
+          value={data ? String(data.rows.length) : '—'}
+          description="Records currently loaded"
+        />
+        <DashboardMetricCard
+          label="Page"
+          value={data ? `${data.page} / ${pageCount}` : '—'}
+          description="Pagination position"
+        />
       </div>
     </>
   )
