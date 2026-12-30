@@ -216,14 +216,17 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </span>
             </div>
             <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-4 py-4 shadow-xl backdrop-blur-md sm:px-6 sm:py-5">
-              <h2 className="text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-5xl xl:text-6xl">
+              <h1 className="text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-5xl xl:text-6xl">
                 <span className="block">{banner.title}</span>
                 <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
-              </h2>
+              </h1>
               <p className="mt-3 text-base leading-7 text-white">
                 <DigitalNumber value={banner.description} />
               </p>
-              <p className="mt-2 text-xs font-medium leading-5 text-blue-100">
+              <p
+                role="note"
+                className="mt-3 rounded-xl border border-amber-200/60 bg-amber-300/10 px-3 py-2 text-sm leading-5 text-amber-50"
+              >
                 {banner.providerDisclaimer}
               </p>
             </div>

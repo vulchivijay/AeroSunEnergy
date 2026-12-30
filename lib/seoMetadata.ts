@@ -146,10 +146,10 @@ function createPublicSeoMetadata({
 
 const HOME_SEO_TITLE = 'AeroSun Energy | Solar, Wind & Hybrid Energy Solutions'
 const HOME_SEO_DESCRIPTION =
-  'AeroSun Energy, based in Tirupati, provides rooftop solar, solar panels, wind power and solar-wind hybrid systems for homes, farms and businesses across India. Request a free consultation and explore our renewable energy solutions.'
+  'AeroSun Energy is an independent private solar installer and consultant in Tirupati, offering rooftop solar planning, installation and PM Surya Ghar application guidance. Scheme decisions remain with official authorities.'
 const HOME_SEO_KEYWORDS = [
   'Solar Panels in Tirupati',
-  'Solar Panels in Tirupati',
+  'Private Solar Installer Tirupati',
   'Solar Renewable Energy in Tirupati',
   'Solar Energy Solutions',
   'Solar Installation',

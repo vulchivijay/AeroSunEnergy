@@ -3,7 +3,7 @@ import products from '@/public/locales/en/products.json'
 
 const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-05')
-const HOME_LAST_MODIFIED = new Date('2026-12-08')
+const HOME_LAST_MODIFIED = new Date('2026-12-30')
 const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
 const PROJECT_PAGES_LAST_MODIFIED = new Date('2026-12-16')
 const PRODUCT_PAGES_LAST_MODIFIED = new Date('2026-12-25')
