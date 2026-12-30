@@ -11,7 +11,6 @@ const indexNowUrls = [
   `https://${host}/warranty-policy`,
   `https://${host}/terms-conditions`,
   `https://${host}/installation-checklist`,
-  `https://${host}/customer-agreement`,
   `https://${host}/review`,
 ]
 

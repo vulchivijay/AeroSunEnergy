@@ -108,6 +108,19 @@ function getBrowserLocale(): Locale {
   return 'en'
 }
 
+function getBrowserLanguage() {
+  return navigator.language
+}
+
+function getServerBrowserLanguage() {
+  return 'en'
+}
+
+function subscribeToBrowserLanguage(callback: () => void) {
+  window.addEventListener('languagechange', callback)
+  return () => window.removeEventListener('languagechange', callback)
+}
+
 export type BrowserLocation = {
   latitude: number
   longitude: number
@@ -215,8 +228,10 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     locale: Locale
     translations: Translations
   } | null>(null)
-  const [browserLanguage] = useState(() =>
-    typeof navigator === 'undefined' ? 'en' : navigator.language,
+  const browserLanguage = useSyncExternalStore(
+    subscribeToBrowserLanguage,
+    getBrowserLanguage,
+    getServerBrowserLanguage,
   )
   const [location, setLocation] = useState<BrowserLocation | null>(null)
   const [locationError, setLocationError] = useState<string | null>(null)

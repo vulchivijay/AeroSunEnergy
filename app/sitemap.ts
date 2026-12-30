@@ -1,5 +1,4 @@
 import type { MetadataRoute } from 'next'
-import products from '@/public/locales/en/products.json'
 
 const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-30')
@@ -139,12 +138,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
-    ...products.items.map(({ id }) => ({
-      url: `${SITE_URL}/products/${id}`,
-      lastModified: PRODUCT_PAGES_LAST_MODIFIED,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    })),
     {
       url: `${SITE_URL}/projects/residential-solar`,
       lastModified: PROJECT_PAGES_LAST_MODIFIED,
