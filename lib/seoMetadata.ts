@@ -144,28 +144,35 @@ function createPublicSeoMetadata({
   }
 }
 
-const HOME_SEO_TITLE = 'AeroSun Energy | Solar, Wind & Hybrid Energy Solutions'
+const HOME_SEO_TITLE = 'AeroSun Energy | Solar, Wind & Hybrid Energy Solutions India'
 const HOME_SEO_DESCRIPTION =
-  'AeroSun Energy is an independent private solar installer and consultant in Tirupati, offering rooftop solar planning, installation and PM Surya Ghar application guidance. Scheme decisions remain with official authorities.'
+  'AeroSun Energy provides rooftop solar, commercial solar, wind energy and solar-wind hybrid solutions. Consult our team for renewable energy projects.'
 const HOME_SEO_KEYWORDS = [
-  'Solar Panels in Tirupati',
-  'Private Solar Installer Tirupati',
-  'Solar Renewable Energy in Tirupati',
-  'Solar Energy Solutions',
-  'Solar Installation',
-  'Rooftop Solar',
-  'Residential Solar Systems',
-  'Commercial Solar Installation',
-  'Industrial Solar Solutions',
-  'Solar EPC Service',
-  'Renewable Energy',
-  'Clean Energy Solutions',
-  'Solar Wind Hybrid System',
-  'Solar Battery Storage',
-  'Solar Power System',
-  'Solar Energy in India',
+  'Solar installation in Tirupati',
+  'Solar panel installation Tirupati',
+  'Rooftop solar installers Tirupati',
+  'Solar company in Tirupati',
+  'Solar subsidy in Andhra Pradesh',
+  '3kW solar installation cost',
+  'Commercial solar installation',
+  'Solar energy solutions India',
+  'Residential rooftop solar systems',
+  'Commercial solar power systems',
+  'Industrial solar installation',
+  'Solar agricultural pumps',
+  'Solar battery storage systems',
+  'Off-grid solar power systems',
+  'Solar street lighting solutions',
+  'Vertical axis wind turbine India',
+  'VAWT wind turbine manufacturer India',
+  'Small wind turbines for homes',
+  '1kW wind turbine',
+  '3kW wind turbine',
+  'Solar wind hybrid system',
+  'Solar wind hybrid for agriculture',
+  'Off-grid solar wind battery system',
+  'Small wind generator development',
   'AeroSun Energy',
-  'Free Solar Consultation',
 ]
 
 export const pageSeoMetadata = {
