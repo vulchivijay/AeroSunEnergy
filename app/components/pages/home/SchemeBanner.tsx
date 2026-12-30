@@ -225,7 +225,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </p>
               <p
                 role="note"
-                className="mt-3 rounded-xl border border-amber-200/60 bg-amber-300/10 px-3 py-2 text-sm leading-5 text-amber-50"
+                className="mt-3 py-2 text-[14px] leading-5 text-amber-50 animate-pulse underline underline-offset-2"
               >
                 {banner.providerDisclaimer}
               </p>
