@@ -304,20 +304,32 @@ export function TrustRibbon({
                   <article
                     key={step.number}
                     className={[
-                      'relative flex min-h-[128px] flex-col justify-between rounded-xl border border-slate-700 bg-[#281f69]/50 p-3 shadow-md backdrop-blur-xl sm:min-h-[140px] sm:p-4 md:absolute md:h-[82px] md:min-h-0 md:w-[22.2%] md:p-2 lg:h-[clamp(82px,8vw,112px)] lg:p-3',
+                      'trust-ribbon-card relative flex min-h-[128px] flex-col justify-between rounded-xl border border-slate-700 bg-[#281f69]/50 p-3 shadow-md backdrop-blur-xl sm:min-h-[140px] sm:p-4 md:absolute md:h-[82px] md:min-h-0 md:w-[22.2%] md:p-2 lg:h-[clamp(82px,8vw,112px)] lg:p-3',
                       index === 0 ? 'md:left-0 md:top-[42%]' : '',
                       index === 1 ? 'md:left-[25%] md:top-[32%]' : '',
                       index === 2 ? 'md:left-[50%] md:top-[21%]' : '',
                       index === 3 ? 'md:left-[75%] md:top-[9%]' : '',
                     ].join(' ')}
+                    style={{ animationDelay: `${index * 140}ms, -${index * 1.15}s` }}
                   >
                     <span className="absolute -top-3 left-1/2 z-10 grid h-7 w-7 -translate-x-1/2 place-items-center rounded-full border border-amber-100/70 bg-[#5b3e99] text-sm text-amber-50">
-                      {step.number}
+                      <span
+                        className="motion-safe:animate-[trust-ribbon-rise_620ms_cubic-bezier(0.16,1,0.3,1)_both] motion-reduce:animate-none"
+                        style={{ animationDelay: `${index * 140 + 180}ms` }}
+                      >
+                        {step.number}
+                      </span>
                     </span>
-                    <div className="flex flex-1 items-center justify-center pt-2">
+                    <div
+                      className="motion-safe:animate-[trust-ribbon-rise_680ms_cubic-bezier(0.16,1,0.3,1)_both] motion-reduce:animate-none flex flex-1 items-center justify-center pt-2"
+                      style={{ animationDelay: `${index * 140 + 260}ms` }}
+                    >
                       <StepIcon kind={step.kind} />
                     </div>
-                    <h2 className="mx-auto mt-1 max-w-[10rem] text-center text-sm leading-tight text-white">
+                    <h2
+                      className="motion-safe:animate-[trust-ribbon-rise_640ms_cubic-bezier(0.16,1,0.3,1)_both] motion-reduce:animate-none mx-auto mt-1 max-w-[10rem] text-center text-sm leading-tight text-white"
+                      style={{ animationDelay: `${index * 140 + 340}ms` }}
+                    >
                       {content.steps[step.kind]}
                     </h2>
                   </article>

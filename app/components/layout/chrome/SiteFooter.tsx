@@ -198,19 +198,33 @@ export default function Footer() {
               <div className="absolute inset-2 rounded-full border border-emerald-700/25" />
               <div className="absolute inset-5 animate-[spin_28s_linear_infinite] rounded-full border border-dashed border-amber-500/50 motion-reduce:animate-none" />
               <div className="absolute inset-0 animate-[spin_38s_linear_infinite_reverse] rounded-full border border-emerald-700/20 motion-reduce:animate-none" />
-              <div className="relative flex h-20 w-20 items-center justify-center rounded-full bg-[#F5C76A] text-slate-900 shadow-sm">
+              <div className="relative flex h-20 w-20 items-center justify-center rounded-full bg-[#F5C76A] text-slate-950 shadow-md">
                 <Sun
-                  className="h-10 w-10 motion-safe:animate-[spin_20s_linear_infinite] motion-reduce:animate-none"
-                  strokeWidth={1.5}
+                  className="h-11 w-11 motion-safe:animate-[spin_10s_linear_infinite] motion-reduce:animate-none"
+                  strokeWidth={1.8}
                   aria-hidden="true"
                 />
               </div>
-              <span className="absolute right-5 top-6 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-white/85 text-[#137c63] shadow-sm">
-                <Wind className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <span className="absolute bottom-7 left-2 flex h-8 w-8 items-center justify-center rounded-full border border-amber-300 bg-white/85 text-amber-700 shadow-sm">
-                <Zap className="h-4 w-4" aria-hidden="true" />
-              </span>
+              <div className="absolute inset-0 motion-safe:animate-[spin_18s_linear_infinite] motion-reduce:animate-none">
+                <span className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full border-2 border-emerald-600 bg-white text-emerald-800 shadow-lg shadow-slate-950/30">
+                  <Wind
+                    className="h-5 w-5 motion-safe:animate-[spin_18s_linear_infinite_reverse] motion-reduce:animate-none"
+                    strokeWidth={2.2}
+                    aria-hidden="true"
+                  />
+                </span>
+              </div>
+              <div className="absolute inset-0 motion-safe:animate-[spin_24s_linear_infinite_reverse] motion-reduce:animate-none">
+                <span className="absolute bottom-6 left-2 flex h-10 w-10 items-center justify-center rounded-full border-2 border-amber-500 bg-white text-amber-800 shadow-lg shadow-slate-950/30">
+                  <span className="motion-safe:animate-[spin_24s_linear_infinite] motion-reduce:animate-none">
+                    <Zap
+                      className="h-5 w-5 motion-safe:animate-pulse motion-reduce:animate-none"
+                      strokeWidth={2.4}
+                      aria-hidden="true"
+                    />
+                  </span>
+                </span>
+              </div>
             </div>
           </div>
         </section>
