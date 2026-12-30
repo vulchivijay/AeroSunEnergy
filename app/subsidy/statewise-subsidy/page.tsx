@@ -64,9 +64,11 @@ export default async function StateWiseSolarSubsidyPage() {
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             {page.backLink}
           </Link>
-          <p className="mt-8 inline-flex rounded-full border border-emerald-200/30 bg-white/10 px-4 py-2 text-sm font-semibold uppercase tracking-wide text-emerald-100">
-            {page.eyebrow}
-          </p>
+          <div className="mt-8 flex items-center gap-4">
+            <p className="inline-flex rounded-full border border-emerald-200/30 bg-white/10 px-4 py-2 text-sm font-semibold uppercase tracking-wide text-emerald-100">
+              {page.eyebrow}
+            </p>
+          </div>
           <h1 className="mt-5 max-w-4xl text-3xl font-bold leading-tight tracking-tight sm:text-5xl">
             {page.title}
           </h1>
