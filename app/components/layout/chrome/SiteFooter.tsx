@@ -145,7 +145,7 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="relative w-full overflow-hidden border-t border-slate-700 bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(23,37,84,0.96),rgba(23,37,84,0.96))] text-white/90 shadow-sm before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-linear-to-r before:from-amber-400 before:via-white/40 before:to-sky-300"
+      className="relative w-full overflow-hidden border-t border-amber-200 bg-[linear-gradient(135deg,rgba(23,37,84,0.96),rgba(23,37,84,0.96),rgba(23,37,84,0.96))] text-white/90 shadow-sm before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-linear-to-r before:from-amber-400 before:via-white/40 before:to-sky-300"
     >
       <div
         className="pointer-events-none absolute -right-40 top-0 h-[34rem] w-[34rem] rounded-full border border-amber-700/10"
