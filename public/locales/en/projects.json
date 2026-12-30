@@ -246,24 +246,6 @@
             }
           ]
         }
-      },
-      "seo": {
-        "title": "Residential Solar Project Example | AeroSun Energy",
-        "description": "View an illustrative 5 kWp residential rooftop solar project example with equipment, installation stages, sample pricing, and financing details.",
-        "keywords": [
-          "residential solar project example",
-          "rooftop solar installation",
-          "5 kWp solar system",
-          "solar installation timeline",
-          "AeroSun Energy projects"
-        ],
-        "canonical": "/projects/residential-solar",
-        "openGraphTitle": "Residential Rooftop Solar Project Example | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-3.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     },
     {
@@ -402,24 +384,6 @@
             "status": "upcoming"
           }
         ]
-      },
-      "seo": {
-        "title": "Commercial Solar Project Example | AeroSun Energy",
-        "description": "Explore an illustrative 48 kWp commercial rooftop solar project example, including equipment brands, financing, commissioning milestones, and sample project costs.",
-        "keywords": [
-          "commercial rooftop solar project example",
-          "48 kWp commercial solar",
-          "industrial solar installation",
-          "commercial solar project timeline",
-          "AeroSun Energy projects"
-        ],
-        "canonical": "/projects/commercial-industrial",
-        "openGraphTitle": "Commercial & Industrial Solar Project Example | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-8.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     },
     {
@@ -558,24 +522,6 @@
             "status": "completed"
           }
         ]
-      },
-      "seo": {
-        "title": "Agricultural Solar Pump Project Example | AeroSun Energy",
-        "description": "Review an illustrative agricultural solar pump installation example with a 15 kWp system, sample equipment, subsidy status, and completed project stages.",
-        "keywords": [
-          "agricultural solar pump project example",
-          "solar irrigation system",
-          "15 kWp agricultural solar",
-          "solar pump installation stages",
-          "AeroSun Energy projects"
-        ],
-        "canonical": "/projects/agricultural-rural",
-        "openGraphTitle": "Agricultural Solar Pump Project Example | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-6.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     },
     {
@@ -714,24 +660,6 @@
             "status": "upcoming"
           }
         ]
-      },
-      "seo": {
-        "title": "Solar Wind Hybrid Project Example | AeroSun Energy",
-        "description": "See an illustrative solar-wind hybrid project example with battery storage, system components, finance details, and a staged installation timeline.",
-        "keywords": [
-          "solar wind hybrid project example",
-          "hybrid renewable energy system",
-          "solar wind battery installation",
-          "hybrid energy project timeline",
-          "AeroSun Energy projects"
-        ],
-        "canonical": "/projects/wind-hybrid-systems",
-        "openGraphTitle": "Solar-Wind Hybrid Project Example | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-13.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     }
   ]

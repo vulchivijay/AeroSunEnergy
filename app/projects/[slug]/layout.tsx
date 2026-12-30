@@ -1,8 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { createSeoMetadata } from '@/lib/seoMetadata'
-import { getRequestTranslations } from '@/lib/serverLocale'
-import projectData from '@/public/locales/en/projects.json'
+import { getProjectCategorySeoMetadata } from '@/lib/seoMetadata'
 
 export async function generateMetadata({
   params,
@@ -10,22 +8,10 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
-  const translations = await getRequestTranslations()
-  const project =
-    translations.projectsPage.projectCategories?.find((category) => category.slug === slug) ??
-    projectData.projectCategories.find((category) => category.slug === slug)
+  const metadata = getProjectCategorySeoMetadata(slug)
 
-  if (!project) notFound()
-
-  return createSeoMetadata({
-    title: project.seo.title,
-    description: project.seo.description,
-    keywords: project.seo.keywords,
-    canonical: project.seo.canonical,
-    openGraphTitle: project.seo.openGraphTitle,
-    openGraphImage: `/images/opengraph/projects/${slug}.png`,
-    robots: project.seo.robots,
-  })
+  if (!metadata) notFound()
+  return metadata
 }
 
 export default function ProjectCategoryLayout({ children }: { children: React.ReactNode }) {

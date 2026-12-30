@@ -61,11 +61,59 @@ export async function generateMetadata({
 
   if (!product) notFound()
 
+  const category = catalog.categories.find(({ id }) => id === product.category)
+  if (!category) {
+    throw new Error(`Missing product category "${product.category}" for product "${product.id}"`)
+  }
+  const hasDuplicateName = catalog.items.some(
+    (item) => item.id !== product.id && item.name === product.name,
+  )
+  const productNumber = hasDuplicateName ? ` (${product.id.slice(-2)})` : ''
+  const categoryTitle = category.label
+    .replace(/^Innovative\s+/i, '')
+    .replace(/\s+(?:products|solutions|accessories|innovations)$/i, '')
+  const titlePrefix = `${product.name}${productNumber} | `
+  const brandSuffix = ' | AeroSun'
+  let title = `${titlePrefix}${categoryTitle}`
+  if (title.length < 45) title += brandSuffix
+  if (title.length > 60) {
+    const maxCategoryLength = 60 - titlePrefix.length - brandSuffix.length
+    const shortCategoryTitle = categoryTitle
+      .split(/\s+/)
+      .reduce((current, word) => {
+        const candidate = current ? `${current} ${word}` : word
+        return candidate.length <= maxCategoryLength ? candidate : current
+      }, '')
+    title = `${titlePrefix}${shortCategoryTitle}${brandSuffix}`
+  }
+  const productDescription = `Explore ${product.name} in AeroSun Energy's solar product range. Review available details, development status and specifications.`
+  const seoDescription =
+    productDescription.length < 140
+      ? productDescription.replace('specifications.', 'specifications for intended use.')
+      : productDescription
+
   return createSeoMetadata({
     canonical: `/products/${product.id}`,
-    title: `${product.name} | AeroSun Energy™`,
-    description:
-      product.description ?? `${product.name} from the AeroSun Energy™ solar products range.`,
+    title,
+    description: seoDescription,
+    keywords: [
+      product.name,
+      `${product.name} India`,
+      `${product.name} product details`,
+      `${product.name} specifications`,
+      `${product.name} features`,
+      `AeroSun Energy ${product.name}`,
+      category.label,
+      `${category.label} India`,
+      `${category.label} products`,
+      `${category.label} product catalogue`,
+      `${category.label} solutions`,
+      'solar product catalogue India',
+      'solar products in India',
+      'solar powered technology products',
+      'renewable energy product information',
+      'AeroSun Energy product catalogue',
+    ],
     robots: {
       index: true,
       follow: true,

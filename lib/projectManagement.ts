@@ -212,16 +212,6 @@ export function createProjectDraft(slug: string): ProjectCategory {
     duration: '0',
     status: 'notApplicable',
   }))
-  project.seo = {
-    ...project.seo,
-    title: '',
-    description: '',
-    keywords: [],
-    canonical: `/projects/${slug}`,
-    openGraphTitle: '',
-    openGraphImage: '',
-    robots: { index: false, follow: false },
-  }
 
   return project
 }
