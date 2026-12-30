@@ -24,8 +24,7 @@
     "test:e2e": "playwright test",
     "start": "next start -H 0.0.0.0",
     "lint": "eslint .",
-    "audit:prod": "npm audit --omit=dev",
-    "branchsync": "git pull & git checkout main & git pull origin main & git checkout developer & git fetch origin & git reset --hard origin/main & git push --force-with-lease origin developer"
+    "audit:prod": "npm audit --omit=dev"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.12",

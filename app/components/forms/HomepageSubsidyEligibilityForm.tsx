@@ -2,8 +2,8 @@
 
 import { useId, type FormEvent } from 'react'
 import { MapPin, Phone, UserRound } from 'lucide-react'
-import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
-import type { Translations } from '@/lib/LocaleContext'
+import { useToast } from '@/app/components/ui/ToastContext'
+import { useLocale, type Translations } from '@/lib/LocaleContext'
 
 type SubsidyEligibilityContent = Translations['home']['subsidyEligibility']
 
@@ -16,9 +16,34 @@ export function HomepageSubsidyEligibilityForm({
   const phoneInputId = useId()
   const pinCodeInputId = useId()
   const cityInputId = useId()
+  const { t } = useLocale()
+  const toast = useToast()
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    const formData = new FormData(event.currentTarget)
+    const whatsAppNumber = t.footer.phoneHref.replace(/\D/g, '')
+
+    if (!whatsAppNumber) {
+      toast.error(t.estimation.whatsAppUnavailable)
+      return
+    }
+
+    const message = [
+      content.title,
+      `${content.fullName}: ${String(formData.get('fullName') ?? '').trim()}`,
+      `${content.whatsAppNumber}: ${String(formData.get('phone') ?? '').trim()}`,
+      `${content.city}: ${String(formData.get('townCity') ?? '').trim()}`,
+      `${content.pinCode}: ${String(formData.get('pinCode') ?? '').trim()}`,
+    ].join('\n')
+    const url = `https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(message)}`
+    const whatsAppWindow = window.open(url, '_blank')
+
+    if (whatsAppWindow) {
+      whatsAppWindow.opener = null
+    } else {
+      window.location.assign(url)
+    }
   }
 
   return (
@@ -36,7 +61,7 @@ export function HomepageSubsidyEligibilityForm({
       <p className="mt-1 text-sm leading-5 text-blue-50">{content.description}</p>
 
       <form onSubmit={handleSubmit} className="mt-4">
-        <fieldset disabled className="grid gap-3 sm:grid-cols-2">
+        <fieldset className="grid gap-3 sm:grid-cols-2">
           <label htmlFor={nameInputId} className="block text-sm font-semibold text-white">
             <span className="flex items-center gap-1.5">
               <UserRound className="h-3.5 w-3.5 text-blue-100" aria-hidden="true" />
@@ -109,26 +134,12 @@ export function HomepageSubsidyEligibilityForm({
           </label>
           <button
             type="submit"
-            disabled
-            className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#ffd42a] px-5 py-3 text-sm font-bold text-[#06143f] shadow-[0_6px_18px_rgba(255,212,42,0.24)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#ffe36a] hover:shadow-[0_10px_26px_rgba(255,212,42,0.38)] active:translate-y-0 active:bg-[#f5c400] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 disabled:cursor-wait disabled:opacity-70 sm:col-span-2"
+            className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#ffd42a] px-5 py-3 text-sm font-bold text-[#06143f] shadow-[0_6px_18px_rgba(255,212,42,0.24)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#ffe36a] hover:shadow-[0_10px_26px_rgba(255,212,42,0.38)] active:translate-y-0 active:bg-[#f5c400] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200 sm:col-span-2"
           >
             {content.submit}
           </button>
-          <div className="sm:col-span-2">
-            <FormDataNotice className="text-xs text-slate-100" />
-          </div>
         </fieldset>
       </form>
-      <div
-        className="absolute inset-0 z-20 flex items-center justify-center bg-[#06143f]/55 p-4 backdrop-blur-[2px]"
-        role="status"
-        aria-label="Eligibility check temporarily unavailable"
-      >
-        <p className="max-w-md rounded-xl border border-amber-200/70 bg-black/75 px-4 py-3 text-center text-sm leading-6 text-white shadow-2xl">
-          Eligibility Check is currently unavailable. Portal is now closed for accepting new
-          Applications. Once the slots are available, portal will be reopen.
-        </p>
-      </div>
     </section>
   )
 }

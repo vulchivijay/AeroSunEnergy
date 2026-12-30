@@ -14,6 +14,7 @@ import { FooterContactInformation } from './FooterContactInformation'
 import { FooterNewsletterSignup } from './FooterNewsletterSignup'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import { CompanyAge } from './CompanyAge'
+import GovernmentSchemeDisclaimer from './GovernmentSchemeDisclaimer'
 import { comingSoonNavigationBadgeClassName, isComingSoonNavigationLink } from './navigation'
 
 const socialIconClassName = 'h-5 w-5 shrink-0'
@@ -375,6 +376,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-slate-700 bg-white/5 backdrop-blur">
+        <GovernmentSchemeDisclaimer />
         <div className="flex w-full flex-col items-center justify-between gap-1 border-t border-slate-700 px-5 py-5 text-center sm:px-8 lg:flex-row lg:px-10">
           <div className="flex flex-wrap items-center justify-center gap-1 text-sm uppercase text-white/70 tracking-wide leading-5">
             {footer.legalLinks.map((link: { href: string; label: string }) => (
