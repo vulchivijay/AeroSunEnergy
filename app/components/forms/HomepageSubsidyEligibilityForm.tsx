@@ -54,7 +54,7 @@ export function HomepageSubsidyEligibilityForm({
       <p className="text-xs font-bold uppercase tracking-wide text-white">{content.eyebrow}</p>
       <h3
         id="subsidy-eligibility-title"
-        className="mt-1 text-lg font-bold leading-snug text-[#ffd42a]"
+        className="mt-1 text-lg font-semibold leading-snug text-[#ffd42a]"
       >
         {content.title}
       </h3>

@@ -5503,8 +5503,8 @@
     ],
     "subsidyEligibility": {
       "eyebrow": "Tirupati • Andhra Pradesh",
-      "title": "Check your ₹78,000 solar subsidy eligibility in 30 seconds",
-      "description": "Share your contact and site details. Our Tirupati team will confirm current PM Surya Ghar requirements; subsidy up to ₹78,000 depends on eligibility and official rules.",
+      "title": "Check your ₹78,000 solar subsidy eligibility!",
+      "description": "Please share your contact and site details. Our Tirupati team will help check your eligibility for a government solar subsidy of up to ₹78,000, as per applicable rules.",
       "fullName": "Name",
       "fullNamePlaceholder": "Your full name",
       "whatsAppNumber": "WhatsApp number",
@@ -5540,8 +5540,8 @@
       "badgeSubtitle": "Renewable Energy Installation & Subsidy Guidance",
       "title": "Renewable Energy Solutions, ",
       "titleAccent": "Engineering & Installation",
-      "description": "We provides independent rooftop solar consultations and PM Surya Ghar application guidance for eligible households.",
-      "providerDisclaimer": "Subsidy eligibility, amount and approval are determined under official scheme rules.",
+      "description": "We provide independent rooftop solar consultations and PM Surya Ghar application guidance for eligible households.",
+      "providerDisclaimer": "Note: Subsidy eligibility, amount and approval are determined under official scheme rules.",
       "metrics": [
         {
           "value": "₹ 78,000",

@@ -157,6 +157,8 @@ export default function Footer() {
         aria-hidden="true"
       />
 
+      <GovernmentSchemeDisclaimer />
+
       <div className="relative mx-auto max-w-7xl px-5 pb-14 pt-14 sm:px-8 sm:pb-20 sm:pt-20 lg:px-10">
         <section className="relative mb-14 overflow-hidden rounded-xl bg-[linear-gradient(135deg,#d72b0b_0%,#f99104_52%,#faf206_100%)] p-7 text-slate-900 sm:p-10 lg:mb-20 lg:p-14 shadow-sm">
           <div
@@ -376,7 +378,6 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-slate-700 bg-white/5 backdrop-blur">
-        <GovernmentSchemeDisclaimer />
         <div className="flex w-full flex-col items-center justify-between gap-1 border-t border-slate-700 px-5 py-5 text-center sm:px-8 lg:flex-row lg:px-10">
           <div className="flex flex-wrap items-center justify-center gap-1 text-sm uppercase text-white/70 tracking-wide leading-5">
             {footer.legalLinks.map((link: { href: string; label: string }) => (
