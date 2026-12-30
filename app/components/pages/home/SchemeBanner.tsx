@@ -164,8 +164,8 @@ export function SchemeBanner({ t }: { t: Translations }) {
           </span>
         </div>
         <div className="absolute right-3 top-3 z-[60] max-w-[calc(100%-1.5rem)] rounded-xl bg-black/60 px-3 py-2 text-center text-sm leading-5 text-white shadow-[0_8px_28px_rgba(0,0,0,0.65)] [text-shadow:0_2px_8px_rgba(0,0,0,0.95),0_1px_2px_rgba(0,0,0,1)] sm:right-6 sm:top-5 sm:max-w-md sm:px-4">
-          PM Surya Ghar (Central goverment subsidy) - Portal is now closed for accepting new
-          Applications. Once the slots are available, portal will be reopen.
+          Central Goverment Subsidy portal is now closed for accepting new Applications. Once the
+          slots are available, portal will be reopen.
         </div>
         <div className="absolute bottom-2 left-1/2 z-50 inline-flex -translate-x-1/2 flex-col items-center gap-1 text-[12px] text-black/90 drop-shadow-[0_1px_5px_rgba(0,0,0,0.95)] transition hover:text-black focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 shadow-2xl">
           <span className="flex h-12 w-8 items-center justify-center rounded-full border border-amber-200 bg-[#ffd42a]">
@@ -216,14 +216,17 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </span>
             </div>
             <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-4 py-4 shadow-xl backdrop-blur-md sm:px-6 sm:py-5">
-              <h2 className="text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-5xl xl:text-6xl">
+              <h1 className="text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-4xl xl:text-5xl">
                 <span className="block">{banner.title}</span>
                 <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
-              </h2>
+              </h1>
               <p className="mt-3 text-base leading-7 text-white">
                 <DigitalNumber value={banner.description} />
               </p>
-              <p className="mt-2 text-xs font-medium leading-5 text-blue-100">
+              <p
+                role="note"
+                className="mt-3 py-2 text-[14px] leading-5 text-amber-50 animate-pulse underline underline-offset-2"
+              >
                 {banner.providerDisclaimer}
               </p>
             </div>

@@ -246,24 +246,6 @@
             }
           ]
         }
-      },
-      "seo": {
-        "title": "గృహ సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "description": "పరికరాలు, అమరిక దశలు, నమూనా ధరలు మరియు ఆర్థిక వివరాలతో కూడిన 5 kWp గృహ పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణను చూడండి.",
-        "keywords": [
-          "గృహ సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ",
-          "పైకప్పు సౌర విద్యుత్ అమరిక",
-          "5 kWp సౌర విద్యుత్ వ్యవస్థ",
-          "సౌర విద్యుత్ అమరిక కాలక్రమం",
-          "AeroSun Energy ప్రాజెక్టులు"
-        ],
-        "canonical": "/projects/residential-solar",
-        "openGraphTitle": "గృహ పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-3.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     },
     {
@@ -402,24 +384,6 @@
             "status": "upcoming"
           }
         ]
-      },
-      "seo": {
-        "title": "వాణిజ్య సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "description": "పరికరాల బ్రాండ్లు, ఆర్థిక సహాయం, ప్రారంభ దశలు మరియు నమూనా ఖర్చులతో కూడిన 48 kWp వాణిజ్య పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణను పరిశీలించండి.",
-        "keywords": [
-          "వాణిజ్య పైకప్పు సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ",
-          "48 kWp వాణిజ్య సౌర విద్యుత్",
-          "పారిశ్రామిక సౌర విద్యుత్ అమరిక",
-          "వాణిజ్య సౌర ప్రాజెక్ట్ కాలక్రమం",
-          "AeroSun Energy ప్రాజెక్టులు"
-        ],
-        "canonical": "/projects/commercial-industrial",
-        "openGraphTitle": "వాణిజ్య మరియు పారిశ్రామిక సౌర విద్యుత్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-8.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     },
     {
@@ -558,24 +522,6 @@
             "status": "completed"
           }
         ]
-      },
-      "seo": {
-        "title": "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "description": "15 kWp వ్యవస్థ, నమూనా పరికరాలు, సబ్సిడీ స్థితి మరియు పూర్తయిన ప్రాజెక్ట్ దశలతో కూడిన వ్యవసాయ సౌర పంపు అమరిక ఉదాహరణను పరిశీలించండి.",
-        "keywords": [
-          "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ",
-          "సౌర నీటిపారుదల వ్యవస్థ",
-          "15 kWp వ్యవసాయ సౌర విద్యుత్",
-          "సౌర పంపు అమరిక దశలు",
-          "AeroSun Energy ప్రాజెక్టులు"
-        ],
-        "canonical": "/projects/agricultural-rural",
-        "openGraphTitle": "వ్యవసాయ సౌర పంపు ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-6.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     },
     {
@@ -714,24 +660,6 @@
             "status": "upcoming"
           }
         ]
-      },
-      "seo": {
-        "title": "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "description": "బ్యాటరీ నిల్వ, వ్యవస్థ భాగాలు, ఆర్థిక వివరాలు మరియు దశలవారీ అమరిక కాలక్రమంతో కూడిన సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణను చూడండి.",
-        "keywords": [
-          "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ",
-          "హైబ్రిడ్ పునరుత్పాదక ఇంధన వ్యవస్థ",
-          "సౌర-గాలి-బ్యాటరీ అమరిక",
-          "హైబ్రిడ్ ఇంధన ప్రాజెక్ట్ కాలక్రమం",
-          "AeroSun Energy ప్రాజెక్టులు"
-        ],
-        "canonical": "/projects/wind-hybrid-systems",
-        "openGraphTitle": "సౌర-గాలి హైబ్రిడ్ ప్రాజెక్ట్ ఉదాహరణ | AeroSun Energy",
-        "openGraphImage": "/images/slider/slider-13.webp",
-        "robots": {
-          "index": true,
-          "follow": true
-        }
       }
     }
   ]

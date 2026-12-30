@@ -1,14 +1,13 @@
 import type { MetadataRoute } from 'next'
-import products from '@/public/locales/en/products.json'
 
 const SITE_URL = 'https://aerosunenergy.in'
-const LAST_MODIFIED = new Date('2026-12-05')
-const HOME_LAST_MODIFIED = new Date('2026-12-08')
-const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-10')
-const PROJECT_PAGES_LAST_MODIFIED = new Date('2026-12-16')
-const PRODUCT_PAGES_LAST_MODIFIED = new Date('2026-12-25')
-const REVIEW_PAGE_LAST_MODIFIED = new Date('2026-12-14')
-const SUBSIDY_PAGES_LAST_MODIFIED = new Date('2026-12-23')
+const LAST_MODIFIED = new Date('2026-12-30')
+const HOME_LAST_MODIFIED = new Date('2026-12-30')
+const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-30')
+const PROJECT_PAGES_LAST_MODIFIED = new Date('2026-12-30')
+const PRODUCT_PAGES_LAST_MODIFIED = new Date('2026-12-30')
+const REVIEW_PAGE_LAST_MODIFIED = new Date('2026-12-30')
+const SUBSIDY_PAGES_LAST_MODIFIED = new Date('2026-12-30')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -139,12 +138,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
-    ...products.items.map(({ id }) => ({
-      url: `${SITE_URL}/products/${id}`,
-      lastModified: PRODUCT_PAGES_LAST_MODIFIED,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    })),
     {
       url: `${SITE_URL}/projects/residential-solar`,
       lastModified: PROJECT_PAGES_LAST_MODIFIED,
@@ -228,12 +221,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: LAST_MODIFIED,
       changeFrequency: 'yearly',
       priority: 0.3,
-    },
-    {
-      url: `${SITE_URL}/customer-agreement`,
-      lastModified: LAST_MODIFIED,
-      changeFrequency: 'monthly',
-      priority: 0.5,
     },
     {
       url: `${SITE_URL}/installation-checklist`,
