@@ -11,7 +11,7 @@ const SUBSIDY_PAGES_LAST_MODIFIED = new Date('2026-12-30')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: SITE_URL, lastModified: HOME_LAST_MODIFIED, changeFrequency: 'weekly', priority: 1 },
+    { url: `${SITE_URL}/`, lastModified: HOME_LAST_MODIFIED, changeFrequency: 'weekly', priority: 1 },
     {
       url: `${SITE_URL}/about`,
       lastModified: LAST_MODIFIED,

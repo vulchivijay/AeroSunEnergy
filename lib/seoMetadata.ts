@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { getRequestTranslations } from '@/lib/serverLocale'
 
 const SITE_URL = 'https://aerosunenergy.in'
+const HOME_URL = `${SITE_URL}/`
 const DEFAULT_IMAGE = '/images/og-image.webp'
 const GOOGLE_SITE_VERIFICATION =
   process.env._NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '4ake-o4myYSacZqH6saBrPJVLpD7JqBSdZr7OKjy6sk'
@@ -206,10 +207,10 @@ export const pageSeoMetadata = {
       telephone: false,
     },
     alternates: {
-      canonical: SITE_URL,
+      canonical: HOME_URL,
       languages: {
-        'en-IN': SITE_URL,
-        en: SITE_URL,
+        'en-IN': HOME_URL,
+        en: HOME_URL,
       },
     },
     robots: {
@@ -226,7 +227,7 @@ export const pageSeoMetadata = {
     openGraph: {
       title: HOME_SEO_TITLE,
       description: HOME_SEO_DESCRIPTION,
-      url: SITE_URL,
+      url: HOME_URL,
       siteName: 'AeroSun Energy',
       locale: 'en_IN',
       type: 'website',
@@ -261,7 +262,7 @@ export const pageSeoMetadata = {
     openGraph: {
       title: HOME_SEO_TITLE,
       description: HOME_SEO_DESCRIPTION,
-      url: SITE_URL,
+      url: HOME_URL,
       siteName: 'AeroSun Energy Pvt Ltd, Bharath.',
       locale: 'en_IN',
       type: 'website',
