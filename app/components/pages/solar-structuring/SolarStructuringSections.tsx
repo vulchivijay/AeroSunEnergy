@@ -358,11 +358,11 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
             </article>
           </div>
 
-          <div className="mt-8 grid gap-8 xl:grid-cols-[1fr_2fr]">
+          <div className="mt-8 grid gap-5 xl:grid-cols-[15rem_1fr]">
             <h3 className="text-xl font-bold text-slate-950">
               {page.fabricationGuide.foundation.recommendations.title}
             </h3>
-            <div className="grid gap-4 md:grid-cols-3">
+            <div className="grid gap-4 md:grid-cols-2">
               {page.fabricationGuide.foundation.recommendations.groups.map((group) => (
                 <article key={group.title} className="min-w-0 border border-slate-300 bg-white p-4">
                   <h4 className="mb-3 font-semibold text-slate-900">{group.title}</h4>
@@ -632,9 +632,7 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
                         }`}
                       >
                         {images.length > 0 ? (
-                          <div
-                            className={`mb-5 grid gap-2 ${images.length > 1 ? 'grid-cols-2' : ''}`}
-                          >
+                          <div className={`mb-5 grid gap-2 ${images.length > 1 ? '' : ''}`}>
                             {images.map((src) => (
                               <StructureIllustration key={src} src={src} alt={item.title} />
                             ))}
