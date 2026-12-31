@@ -174,7 +174,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               aria-hidden="true"
             />
           </span>
-          {banner.learnMore}
+          <span className="bg-black/75 text-slate-50 px-2 py-1">{banner.learnMore}</span>
         </div>
         <div
           className="relative overflow-hidden grid lg:min-h-[650px] lg:grid-cols-[1.08fr_0.92fr]"
@@ -215,7 +215,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 </span>
               </span>
             </div>
-            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-4 py-4 shadow-xl backdrop-blur-md sm:px-6 sm:py-5">
+            <div className="mt-3 w-fit max-w-full rounded-2xl border border-white/25 bg-[#06143f]/40 px-4 py-4 shadow-xl backdrop-blur-md sm:px-6 sm:py-5 opacity-25">
               <h1 className="text-2xl font-extrabold tracking-tight! leading-[1.03] sm:text-4xl xl:text-5xl">
                 <span className="block">{banner.title}</span>
                 <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
@@ -225,7 +225,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
               </p>
               <p
                 role="note"
-                className="mt-3 py-2 text-[14px] leading-5 text-amber-50 animate-pulse underline underline-offset-2"
+                className="mt-3 py-2 text-[14px] leading-5 text-amber-50 animate-pulse underline underline-offset-2 hidden"
               >
                 {banner.providerDisclaimer}
               </p>
