@@ -14,7 +14,7 @@ test('shows one comparison table for 3 kW, 5 kW, and 10 kW residential rooftop s
     name: 'Comparison of 3 kW, 5 kW, and 10 kW residential rooftop solar systems',
   })
   await expect(comparisonTable).toHaveCount(1)
-  await expect(comparisonTable).toContainText('6 × 550 W Waaree DCR TOPCon')
+  await expect(comparisonTable).toContainText('6 × 550 W DCR TOPCon modules')
   await expect(comparisonTable).toContainText('10 × 550 W DCR TOPCon')
   await expect(comparisonTable).toContainText('₹4–₹6 lakh')
   await expect(comparisonTable).toContainText('Indicative up to ₹78,000')

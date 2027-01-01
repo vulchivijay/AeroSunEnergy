@@ -14,164 +14,28 @@ type Brand = {
 
 const brandImages: Brand[] = [
   {
-    file: 'adani-solar.webp',
-    name: 'Adani Solar',
+    file: 'dcr-solar-modules',
+    name: 'DCR solar modules',
     hue: 160,
-    prices: ['₹21.5–34/Wp'],
-    basis: 'Non-DCR to DCR retail examples.',
+    prices: ['Current quote required'],
+    basis: 'Model and availability vary by supplier and current market terms.',
     materialTypes: [],
   },
   {
-    file: 'amara-raja-solar.webp',
-    name: 'Amara Raja Solar',
+    file: 'non-dcr-solar-modules',
+    name: 'Non-DCR solar modules',
     hue: 215,
-    prices: [],
-    basis: 'No current public module price verified.',
+    prices: ['Current quote required'],
+    basis: 'Model and availability vary by supplier and current market terms.',
     materialTypes: [],
   },
   {
-    file: 'emmvee-solar.webp',
-    name: 'Emmvee Solar',
+    file: 'monocrystalline-modules',
+    name: 'Monocrystalline modules',
     hue: 270,
-    prices: ['₹21–22/Wp · DCR', '₹14–15/Wp · non-DCR'],
-    basis: 'Company-reported pricing; bulk/module realization.',
-    materialTypes: [],
-  },
-  {
-    file: 'freyr-energy.webp',
-    name: 'Freyr Energy',
-    hue: 198,
-    prices: ['Monocrystalline: ₹40–₹60/W', 'Polycrystalline: ₹30–₹45/W', 'Thin-film: ₹20–₹35/W'],
-    basis: 'Indicative price ranges by module technology; confirm the exact model and quote.',
-    materialTypes: ['monocrystalline', 'polycrystalline', 'thinFilm'],
-  },
-  {
-    file: 'goldi-solar.webp',
-    name: 'Goldi Solar',
-    hue: 40,
-    prices: ['₹23–28/Wp'],
-    basis: 'Estimated market range; confirm the exact model.',
-    materialTypes: [],
-  },
-  {
-    file: 'havells.webp',
-    name: 'Havells',
-    hue: 350,
-    prices: ['₹28–33/Wp'],
-    basis: 'Seller-listed range.',
-    materialTypes: [],
-  },
-  {
-    file: 'insolation-energy.webp',
-    name: 'Insolation Energy',
-    hue: 24,
-    prices: ['₹20–22.5/Wp · DCR', '₹13–14/Wp · non-DCR'],
-    basis: 'Reported module-price signals; bulk basis.',
-    materialTypes: [],
-  },
-  {
-    file: 'jakson-solar.webp',
-    name: 'Jakson Solar',
-    hue: 195,
-    prices: ['≈ ₹26/Wp'],
-    basis: 'Retail listing for a 330 W module.',
-    materialTypes: [],
-  },
-  {
-    file: 'loom-solar.webp',
-    name: 'Loom Solar',
-    hue: 82,
-    prices: ['₹18.2/Wp · non-DCR', '₹28.2/Wp · DCR'],
-    basis: 'Retail examples for different models.',
-    materialTypes: [],
-  },
-  {
-    file: 'luminous.webp',
-    name: 'Luminous',
-    hue: 245,
-    prices: ['₹21.0/Wp · DCR', '₹24.8/Wp · non-DCR'],
-    basis: 'Listed examples; different models and wattages.',
-    materialTypes: [],
-  },
-  {
-    file: 'microtek-solar.webp',
-    name: 'Microtek Solar',
-    hue: 12,
-    prices: ['₹20.2–22.2/Wp · non-DCR', '≈ ₹24.5/Wp · DCR'],
-    basis: 'Official-store examples plus a distributor price list.',
-    materialTypes: [],
-  },
-  {
-    file: 'premier-energies.webp',
-    name: 'Premier Energies',
-    hue: 285,
-    prices: ['₹23–24/Wp · DCR'],
-    basis: 'Company call cited prevailing retail DCR pricing; bulk pricing may differ.',
-    materialTypes: [],
-  },
-  {
-    file: 'rayzon-solar.webp',
-    name: 'Rayzon Solar',
-    hue: 185,
-    prices: ['₹15/Wp · non-DCR', '₹28.2/Wp · DCR'],
-    basis: 'Dealer-listed TOPCon examples.',
-    materialTypes: [],
-  },
-  {
-    file: 'renew-power.webp',
-    name: 'ReNew Power',
-    hue: 135,
-    prices: ['₹24.70/Wp · DCR'],
-    basis: 'ReNew’s listed DCR module price includes GST.',
-    materialTypes: [],
-  },
-  {
-    file: 'renewsys-solar.webp',
-    name: 'RenewSys Solar',
-    hue: 46,
-    prices: ['₹25.60/Wp · DCR'],
-    basis: 'Full-truckload price, ex-works plus GST.',
-    materialTypes: [],
-  },
-  {
-    file: 'saatvik-solar.webp',
-    name: 'Saatvik Solar',
-    hue: 305,
-    prices: ['₹20–21/Wp · DCR', '₹12–13/Wp · non-DCR'],
-    basis: 'Reported module realizations, not retail quotes.',
-    materialTypes: [],
-  },
-  {
-    file: 'servotech-power-systems.webp',
-    name: 'Servotech',
-    hue: 5,
-    prices: ['≈ ₹25/Wp'],
-    basis: 'Company-stated average; model-specific quote needed.',
-    materialTypes: [],
-  },
-  {
-    file: 'tata-power-solar.webp',
-    name: 'Tata Power Solar',
-    hue: 225,
-    prices: ['₹26–32/Wp'],
-    basis: 'Dealer/market listings; varies by model and DCR status.',
-    materialTypes: [],
-  },
-  {
-    file: 'vikram-solar.webp',
-    name: 'Vikram Solar',
-    hue: 165,
-    prices: ['₹18.6–30/Wp'],
-    basis: 'Non-DCR to DCR market examples.',
-    materialTypes: [],
-  },
-  {
-    file: 'waaree-energies.webp',
-    name: 'Waaree Energies',
-    hue: 29,
-    prices: ['₹21.4/Wp · non-DCR', '₹27.9/Wp · DCR'],
-    basis: 'Official-store examples; listed prices exclude GST.',
-    materialTypes: [],
+    prices: ['Current quote required'],
+    basis: 'Specifications and availability vary by selected model.',
+    materialTypes: ['monocrystalline'],
   },
 ]
 
@@ -189,9 +53,7 @@ const sortedBrands = [...brandImages].sort((first, second) => {
   return secondPrice - firstPrice
 })
 
-const featuredBrandNames = new Set(['Adani Solar', 'Tata Power Solar', 'Waaree Energies'])
-
-const featuredBrands = sortedBrands.filter((brand) => featuredBrandNames.has(brand.name))
+const featuredBrands = sortedBrands
 
 function BrandSectionBackground() {
   return (
@@ -443,9 +305,6 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                       </span>
                       <span className="text-lg font-bold tabular-nums text-slate-950 sm:text-xl tracking-normal">
                         <DigitalNumber value={`₹${formattedMaxPrice}`} />
-                        <span className="ml-1 text-sm font-bold text-slate-600 tracking-normal">
-                          /Wp
-                        </span>
                       </span>
                     </div>
                   ) : (

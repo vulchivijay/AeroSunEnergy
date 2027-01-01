@@ -10,7 +10,6 @@ import { HomeEvidenceSections } from '@/app/components/pages/home/HomeEvidenceSe
 import { HomeFinancialCalculators } from '@/app/components/pages/home/HomeFinancialCalculators'
 import { HomeLocalServiceAreas } from '@/app/components/pages/home/HomeLocalServiceAreas'
 import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEnergySections'
-import { HomeBrandsSection } from '@/app/components/pages/home/HomeBrandsSection'
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection'
 import { HomeHeroSections } from './components/pages/home/HomeHeroSections'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
@@ -48,7 +47,6 @@ export default async function Home() {
       <HomeHeroSections t={t} />
       <HomeWindEnergySections t={t} />
       <HomeHybridEnergySection t={t} />
-      <HomeBrandsSection t={t} />
     </main>
   )
 }

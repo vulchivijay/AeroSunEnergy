@@ -6,8 +6,8 @@ const systemComparisonRows = [
   {
     feature: 'PV array and panels',
     systems: [
-      'Approximately 3.3 kWp DC; 6 × 550 W Waaree DCR TOPCon',
-      'Approximately 5.5 kWp DC; 10 × 550 W DCR TOPCon, Waaree preferred',
+      'Approximately 3.3 kWp DC; 6 × 550 W DCR TOPCon modules',
+      'Approximately 5.5 kWp DC; 10 × 550 W DCR TOPCon modules',
       'Not specified in the current planning data',
     ],
   },
