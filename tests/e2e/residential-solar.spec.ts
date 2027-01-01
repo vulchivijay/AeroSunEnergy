@@ -17,7 +17,7 @@ test('shows one comparison table for 3 kW, 5 kW, and 10 kW residential rooftop s
   await expect(comparisonTable).toContainText('6 × 550 W Waaree DCR TOPCon')
   await expect(comparisonTable).toContainText('10 × 550 W DCR TOPCon')
   await expect(comparisonTable).toContainText('₹4–₹6 lakh')
-  await expect(comparisonTable).toContainText('Up to ₹78,000')
+  await expect(comparisonTable).toContainText('Indicative up to ₹78,000')
   await expect(
     page.getByRole('table', {
       name: /Standard [35] kW residential solar package specifications|AeroSun [35] kW package options|10 kW residential rooftop planning guide/i,

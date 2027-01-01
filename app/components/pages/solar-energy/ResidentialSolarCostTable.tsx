@@ -34,9 +34,9 @@ const systemComparisonRows = [
   {
     feature: 'Potential PM Surya Ghar subsidy',
     systems: [
-      'Up to ₹78,000, subject to eligibility and approval',
-      'Up to ₹78,000, subject to eligibility and approval',
-      'Up to ₹78,000, subject to eligibility and approval',
+      'Indicative up to ₹78,000; eligibility and approval required',
+      'Indicative up to ₹78,000; eligibility and approval required',
+      'Indicative up to ₹78,000; eligibility and approval required',
     ],
   },
   {

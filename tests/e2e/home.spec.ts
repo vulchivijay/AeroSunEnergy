@@ -43,15 +43,15 @@ test('shows scheme allocation and installation deadline notices', async ({ page 
   await expect(notices.nth(1).locator('p')).toBeVisible()
   await expect(notices).toHaveCount(2)
   await expect(notices.nth(0)).toContainText(
-    'Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of 1 Crore applications for the financial year 2026–2027. As per the current information, this application limit has already been reached.',
+    'Scheme availability and application limits change. Verify the current status on the official PM Surya Ghar portal before applying.',
   )
   await expect(notices.nth(0).locator('strong')).toHaveText(
-    '1 Crore applications for the financial year 2026–2027',
+    'Verify the current status',
   )
   await expect(notices.nth(1)).toContainText(
-    'Furthermore, applications for which solar installations are not completed within 45 days may be cancelled, and the allocated opportunity may be reassigned to other eligible applicants, subject to the applicable scheme guidelines.',
+    'Subsidy benefits, timelines and installation requirements are subject to the current official scheme rules. AeroSun Energy is an independent service provider and is not the application authority.',
   )
-  await expect(notices.nth(1).locator('strong')).toHaveText('45 days')
+  await expect(notices.nth(1).locator('strong')).toHaveText('the current official scheme rules')
 
   const collapseButton = noticeRegion.getByRole('button', { name: 'Collapse notice' })
   await expect(noticeRegion.getByRole('button')).toHaveCount(1)
@@ -92,7 +92,7 @@ test('submits homepage eligibility details and opens WhatsApp with a prefilled m
     (request) => request.url().endsWith('/api/contact-submissions') && request.method() === 'POST',
   )
   const popupPromise = page.waitForEvent('popup')
-  await page.getByRole('button', { name: 'Request eligibility check' }).click()
+  await page.getByRole('button', { name: 'Request a guidance call' }).click()
   const submission = await submissionPromise
   expect(submission.postDataJSON()).toMatchObject({
     fullName: 'Test Applicant',

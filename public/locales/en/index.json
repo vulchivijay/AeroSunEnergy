@@ -5049,14 +5049,14 @@
   "home": {
     "schemeNotices": {
       "allocation": {
-        "before": "Please be informed that the PM Solar Subsidy Scheme has a maximum allocation limit of ",
-        "emphasis": "1 Crore applications for the financial year 2026–2027",
-        "after": ". As per the current information, this application limit has already been reached."
+        "before": "Scheme availability and application limits change. ",
+        "emphasis": "Verify the current status",
+        "after": " on the official PM Surya Ghar portal before applying."
       },
       "installation": {
-        "before": "Furthermore, applications for which solar installations are not completed within ",
-        "emphasis": "45 days",
-        "after": " may be cancelled, and the allocated opportunity may be reassigned to other eligible applicants, subject to the applicable scheme guidelines."
+        "before": "Subsidy benefits, timelines and installation requirements are subject to ",
+        "emphasis": "the current official scheme rules",
+        "after": ". AeroSun Energy is an independent service provider and is not the application authority."
       },
       "toggleOpen": "Expand notice",
       "toggleClose": "Collapse notice"
@@ -5503,8 +5503,8 @@
     ],
     "subsidyEligibility": {
       "eyebrow": "Tirupati • Andhra Pradesh",
-      "title": "Check your ₹78,000 solar subsidy eligibility!",
-      "description": "Please share your contact and site details. Our team will help & check your eligibility for a government solar subsidy as per applicable rules.",
+      "title": "Request solar and subsidy guidance",
+      "description": "Share your contact and site details for a private AeroSun Energy consultation. Subsidy eligibility and amounts are not guaranteed and must be confirmed through official scheme rules.",
       "fullName": "Name",
       "fullNamePlaceholder": "Your full name",
       "whatsAppNumber": "WhatsApp number",
@@ -5513,7 +5513,7 @@
       "pinCodePlaceholder": "6-digit PIN code",
       "city": "City",
       "cityPlaceholder": "e.g. Tirupati",
-      "submit": "Request eligibility check",
+      "submit": "Request a guidance call",
       "submitting": "Sending request...",
       "submission": {
         "state": "Andhra Pradesh",
@@ -5545,7 +5545,7 @@
       "metrics": [
         {
           "value": "₹ 78,000",
-          "label": "Maximum Subsidy"
+          "label": "Potential Maximum Subsidy"
         },
         {
           "value": "25+ Years",
@@ -6285,7 +6285,7 @@
           "note": "per kW for additional capacity up to 3 kW"
         },
         {
-          "label": "Maximum Subsidy",
+          "label": "Potential Maximum Subsidy",
           "value": "₹ 78,000",
           "note": "Total subsidy for systems larger than 3 kW"
         },
@@ -12044,7 +12044,7 @@
       "averageDailyGeneration": "units/day avg",
       "pricingBreakdown": "Pricing breakdown",
       "priceBeforeSubsidy": "Price (Excl. Subsidy & GST)",
-      "governmentSubsidy": "Govt Subsidy (PM Surya Ghar)",
+      "governmentSubsidy": "Indicative subsidy (PM Surya Ghar, not guaranteed)",
       "effectiveCost": "Cost after subsidy (before GST/metering)",
       "taxesExtra": "*The estimate below excluded indicative GST; metering fees may vary.",
       "finalEffectiveCost": "Estimated final cost after subsidy",

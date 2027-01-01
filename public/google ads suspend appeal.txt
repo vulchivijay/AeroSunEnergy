@@ -17,5 +17,9 @@ Please provide a brief description of your business *
 AeroSun Energy (aerosunenergy.in) is an Indian renewable energy company specializing in the design, manufacture, and deployment of hybrid solar-wind energy systems and low-wind smart turbines. We provide durable, low-maintenance clean power solutions for residential, commercial, and remote applications. Our services include comprehensive site surveys, custom engineering, turnkey installation, and client support for navigating clean energy subsidies to achieve sustainable electricity savings. We operate as an independent direct manufacturer and renewable energy solutions provider.
 
 Information regarding client-agency relationship *
+Option A: You are the direct business owner or an in-house employee (no agency)
+"Not applicable. I am the direct owner/administrator of AeroSun Energy (aerosunenergy.in). This account is managed entirely in-house. We do not employ a third-party agency or external contractor to run or fund our Google Ads campaigns. All campaign settings, creatives, and landing pages are owned and maintained directly by our internal team."
 
+Option B: An agency or freelancer manages the account on behalf of AeroSun Energy
+"We are [Agency Name], an authorized advertising agency managing this Google Ads account on behalf of our client, AeroSun Energy (aerosunenergy.in). We have a valid client-agency service contract authorizing us to manage their advertising campaigns and digital presence. AeroSun Energy remains the primary beneficiary and owner of the promoted products and domain."
 
