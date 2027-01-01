@@ -216,7 +216,7 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 <span className="block">{banner.title}</span>
                 <span className="mt-1 block text-[#ffd42a]">{banner.titleAccent}</span>
               </h1>
-              <p className="mt-3 text-base leading-7 text-white">
+              <p className="mt-3 text-base leading-5 text-white">
                 <DigitalNumber value={banner.description} />
               </p>
               <p
@@ -224,6 +224,9 @@ export function SchemeBanner({ t }: { t: Translations }) {
                 className="mt-3 py-2 text-[14px] leading-5 text-amber-50 animate-pulse underline underline-offset-2 hidden"
               >
                 {banner.providerDisclaimer}
+              </p>
+              <p className="mt-3 rounded-lg border border-amber-200/70 bg-amber-50 px-4 py-1 text-[14px] leading-5 text-slate-950">
+                {t.governmentSchemeDisclaimer}
               </p>
             </div>
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />

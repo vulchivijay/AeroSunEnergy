@@ -59,7 +59,7 @@ export function HomepageSubsidyEligibilityForm({
         {content.title}
       </h3>
       <p className="mt-1 text-sm leading-5 text-blue-50">{content.description}</p>
-
+      
       <form onSubmit={handleSubmit} className="mt-4">
         <fieldset className="grid gap-3 sm:grid-cols-2">
           <label htmlFor={nameInputId} className="block text-sm font-semibold text-white">
