@@ -25,6 +25,9 @@ test('renders the home page with its primary heading and SEO metadata', async ({
   const homeMain = page.locator('main').first()
   await expect(homeMain).toBeVisible()
   await expect(homeMain.getByRole('heading', { level: 1 }).first()).toBeVisible()
+  await expect(page.getByRole('note', { name: 'AeroSun Energy independence disclaimer' })).toContainText(
+    'AeroSun Energy is an independent private renewable energy provider',
+  )
   await expect(page).toHaveTitle(/AeroSun Energy/)
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /.+/)
 })

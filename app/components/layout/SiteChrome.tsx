@@ -14,6 +14,7 @@ import Navbar from './chrome/SiteNavbar'
 import Footer from './chrome/SiteFooter'
 import BackToTop from './chrome/BackToTop'
 import WhatsAppChatButton from './chrome/WhatsAppChatButton'
+import GovernmentSchemeDisclaimer from './chrome/GovernmentSchemeDisclaimer'
 
 const DeferredOverlays = dynamic(() => import('./DeferredOverlays'), {
   ssr: false,
@@ -65,7 +66,12 @@ export default function SiteChrome({
         <ToastProvider>
           <NetworkStatus />
           <DeferredOverlayLoader />
-          {!isDashboardRoute && <Navbar />}
+          {!isDashboardRoute && (
+            <>
+              <GovernmentSchemeDisclaimer />
+              <Navbar />
+            </>
+          )}
           <div id="main-content" tabIndex={-1} className="scroll-mt-32 outline-none">
             {children}
           </div>

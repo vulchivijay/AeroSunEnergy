@@ -14,7 +14,6 @@ import { FooterContactInformation } from './FooterContactInformation'
 import { FooterNewsletterSignup } from './FooterNewsletterSignup'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import { CompanyAge } from './CompanyAge'
-import GovernmentSchemeDisclaimer from './GovernmentSchemeDisclaimer'
 import { comingSoonNavigationBadgeClassName, isComingSoonNavigationLink } from './navigation'
 
 const socialIconClassName = 'h-5 w-5 shrink-0'
@@ -156,8 +155,6 @@ export default function Footer() {
         className="pointer-events-none absolute -right-24 top-16 h-[24rem] w-[24rem] rounded-full border border-slate-700"
         aria-hidden="true"
       />
-
-      <GovernmentSchemeDisclaimer />
 
       <div className="relative mx-auto max-w-7xl px-5 pb-14 pt-14 sm:px-8 sm:pb-20 sm:pt-20 lg:px-10">
         <section className="relative mb-14 overflow-hidden rounded-xl bg-[linear-gradient(135deg,#d72b0b_0%,#f99104_52%,#faf206_100%)] p-7 text-slate-900 sm:p-10 lg:mb-20 lg:p-14 shadow-sm">
