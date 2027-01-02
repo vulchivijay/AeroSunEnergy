@@ -4100,8 +4100,6 @@
     }
   },
   "solarFaqs": {
-    "expandAnswer": "Expand answer",
-    "collapseAnswer": "Collapse answer",
     "items": [
       {
         "question": "Will solar panels work on cloudy or rainy days?",
@@ -4311,11 +4309,8 @@
     ],
     "startProject": "Start a Project",
     "comingSoon": "Coming soon",
-    "toggleDark": "Toggle dark mode",
     "toggleMenu": "Toggle menu",
-    "navigateTo": "Navigate to",
     "goTo": "Go to",
-    "section": "section",
     "languageLabel": "Language",
     "researchDevelopment": "Research & development",
     "startProjectTitle": "Start a renewable energy project with AeroSun Energy",
@@ -4397,8 +4392,7 @@
     "imageAlt": "AeroSun Energy logo",
     "wordmark": "AeroSun",
     "wordmarkSuffix": "Energy",
-    "trademark": "TM",
-    "tagline": "Private Limited"
+    "trademark": "TM"
   },
   "hero": {
     "buttons": {
@@ -4409,8 +4403,7 @@
     "recognitionHeader": {
       "badge": "Credentials",
       "title": "Government-backed credentials.",
-      "description": "AeroSun Energy Private Limited shares its company credentials clearly for project due diligence.",
-      "status": "Verified credentials"
+      "description": "AeroSun Energy Private Limited shares its company credentials clearly for project due diligence."
     },
     "recognition": [
       {
@@ -5773,32 +5766,6 @@
         "Small wind turbines, 1–10 kW",
         "Solar–wind hybrid systems",
         "Commercial systems, 10–100 kW"
-      ],
-      "sections": [
-        {
-          "title": "Vertical Axis Turbine for Rooftops",
-          "heading": "Compact wind energy for suitable rooftops and urban pilot projects",
-          "overview": "Urban buildings, commercial properties, institutional facilities, and industrial rooftops may offer opportunities to explore small-scale wind energy generation.",
-          "applications": [
-            {
-              "title": "Residential buildings",
-              "description": "Supplementary renewable electricity for homes with suitable rooftop wind exposure."
-            }
-          ],
-          "benefits": ["Compact design options for suitable rooftops"],
-          "calculation": {
-            "label": "Illustrative rooftop example",
-            "formula": "3 kW × 8,760 hr × 0.20 = 5,256 kWh/year",
-            "result": "Estimated annual generation: 5,256 kWh",
-            "note": "This is an illustrative estimate and not a guaranteed output."
-          },
-          "faqs": [
-            {
-              "question": "Is rooftop wind suitable for every building?",
-              "answer": "No. Rooftop installations require suitable wind exposure, a stable structure, and realistic expectations for annual generation."
-            }
-          ]
-        }
       ]
     },
     "labels": {
@@ -5812,8 +5779,7 @@
       "applications": "Typical applications",
       "keyBenefits": "Key benefits",
       "illustrativeCalculation": "Illustrative calculation",
-      "faqs": "FAQs",
-      "sliderAriaLabel": "Wind energy solutions"
+      "faqs": "FAQs"
     },
     "sections": [
       {
@@ -5966,7 +5932,6 @@
     },
     "fit": {
       "eyebrow": "Application fit",
-      "title": "How hybrid systems align with operational needs",
       "rows": [
         {
           "label": "Small residential hybrid",
@@ -5985,14 +5950,9 @@
         }
       ]
     },
-    "recommended": {
-      "eyebrow": "Recommended launch",
-      "title": "Recommended launch"
-    },
     "common": {
       "whyWorks": "Why hybrid works",
       "feasibilityChecklist": "Feasibility checklist",
-      "service": "Service",
       "benefits": [
         "Improves renewable energy availability across variable weather",
         "Better resilience for operations and critical loads",
@@ -6001,7 +5961,6 @@
       ]
     },
     "labels": {
-      "sliderAriaLabel": "Hybrid energy solutions",
       "statusBalanced": "Balanced",
       "sources": [
         {
@@ -6173,7 +6132,6 @@
     "overviewTitle": "Solar options for homes, businesses, farms, and communities",
     "overviewDescription": "Choose a solution to explore system options, planning considerations, and next steps for your site.",
     "detailEyebrow": "Solution details",
-    "backToOverview": "All solar solutions",
     "contactHeading": "Planning a solar project?",
     "contactDescription": "Talk with our team about your site, energy use, and the right next steps for a solar assessment.",
     "contactCta": "Request a consultation",
@@ -6997,10 +6955,6 @@
     "recommendations": {
       "eyebrow": "Quick selection guide",
       "title": "Recommended structure types",
-      "columns": {
-        "application": "Application",
-        "structure": "Suitable structure"
-      },
       "rows": [
         {
           "application": "Home RCC roof",
@@ -7287,58 +7241,7 @@
         "Expanding into additional Indian markets."
       ]
     },
-    "features": [
-      {
-        "title": "Always-On Generation",
-        "desc": "Solar powers your system through the day while wind turbines keep generating at night and on cloudy days — ensuring uninterrupted electricity supply."
-      },
-      {
-        "title": "Cut Your Energy Bills",
-        "desc": "Reduce electricity costs by up to 80% with our optimised solar wind hybrid systems — a smart investment that pays for itself and then keeps paying you."
-      },
-      {
-        "title": "Built to Last",
-        "desc": "Engineered for low maintenance and peak performance across all climates — urban rooftops, open highways, rural farmland, and public parks alike."
-      }
-    ],
     "quote": "Clean energy works best when the solution fits the life around it",
-    "coreValuesHeading": "Our Core Values",
-    "coreValues": [
-      {
-        "title": "Sustainability",
-        "desc": "Accelerating India's transition to renewable energy by reducing carbon footprints through clean wind solutions."
-      },
-      {
-        "title": "Innovation",
-        "desc": "Designing low-wind, smart, and efficient turbine technology tailored for real-world conditions."
-      },
-      {
-        "title": "Accessibility",
-        "desc": "Making renewable energy affordable and easy to adopt for homes, businesses, and rural communities."
-      },
-      {
-        "title": "Empowerment",
-        "desc": "Enabling energy independence and strengthening rural and urban economies alike."
-      },
-      {
-        "title": "Reliability",
-        "desc": "Delivering quiet, durable, and low-maintenance systems that perform consistently over time."
-      }
-    ],
-    "techBadge": "The Technology",
-    "techHeading": "Hybrid Solar and Wind Energy System Overview",
-    "techIntegratedBadge": "Integrated Technology",
-    "techSubheading": "A hybrid platform designed to keep producing when single-source systems slow down.",
-    "techPara1": "Our hybrid solar wind energy system combines photovoltaic solar panels and compact wind turbines into one integrated, intelligent power unit. Solar panels capture sunlight during the day while the wind turbines generate power continuously — day or night, rain or shine. Together, they complement each other perfectly: when solar output drops (overcast skies or night-time), wind steps in to fill the gap.",
-    "techPara2": "The result is a smart energy system that delivers far more consistent power than either source alone. Paired with IoT-enabled monitoring and optional battery storage, you get real-time visibility and control over every kilowatt generated — the foundation of India's green energy infrastructure.",
-    "techPara3": "AeroSun Energy designs and installs tailored renewable energy solutions across India — for homes, businesses, public spaces, and large-scale infrastructure — making clean, affordable power accessible to everyone.",
-    "techPoints": [
-      "Dual-source generation that reduces idle periods.",
-      "Smart controls that balance solar, wind, and storage.",
-      "Scalable deployment from home rooftops to public assets."
-    ],
-    "techImageBadge": "Future Ready",
-    "techImageCaption": "Hybrid systems engineered for dependable output, smart monitoring, and scalable installations.",
     "heroBadge": "Company profile · Renewable energy",
     "heroTitleA": "AeroSun",
     "heroTitleB": "Energy",
@@ -7351,7 +7254,6 @@
     "ctaLeadership": "Meet the leadership",
     "ctaCompanyProfile": "Read our company profile",
     "ctaProductCatalogue": "Browse product catalogue",
-    "backToAbout": "Back to About",
     "subpagesNavigation": {
       "eyebrow": "Explore AeroSun",
       "title": "More about our company",
@@ -7692,7 +7594,6 @@
       "eyebrow": "ABOUT",
       "brandFirst": "AeroSun",
       "brandSecond": "Energy",
-      "badge": "Clean Energy Partner",
       "title": "Powering a sustainable future with purpose.",
       "tags": ["Solar", "Wind", "Hybrid"],
       "audience": ["Residential", "Commercial", "Industrial", "Institutional"],
@@ -8169,12 +8070,6 @@
     "saveEarth": "Save Earth",
     "saveSanatanaDharma": "Save Sanatana Dharma",
     "followUs": "Follow Us",
-    "scan": "Scan",
-    "devNotice": "This website is currently under development. Some content and images may be incomplete, and page titles or locations may change as updates are made.",
-    "devNoticeChatGPT": "ChatGPT",
-    "devNoticeGitHub": "GitHub",
-    "devNoticeAnd": "and",
-    "registrationNotice": "(Registration is in process)",
     "allRightsReserved": "All rights reserved.",
     "ourSolutions": "Our Solutions",
     "contactInformation": "Contact Information",
@@ -8183,7 +8078,6 @@
     "newsletterHint": "Your address will be saved as an update request.",
     "subscribe": "Subscribe",
     "solarWindHybrid": "Solar · Wind · Hybrid",
-    "developmentNotice": "This website is currently under development. Some content and images may be incomplete, and page titles or locations may change as updates are made.",
     "heroTitle": "Let's Build a Cleaner Energy Future Together.",
     "heroDescription": "Power your next project with thoughtful solar, wind and hybrid energy solutions.",
     "contactCta": "Talk to Our Energy Experts",
@@ -8249,11 +8143,7 @@
     "visitTrustLink": "Visit {trust} (opens in new tab)",
     "newsletterEmailLabel": "Email address for clean energy updates",
     "newsletterPlaceholder": "you@example.com",
-    "newsletterSubject": "Clean energy newsletter subscription request",
-    "newsletterBody": "Please add {email} to the AeroSun Energy clean energy newsletter.",
     "newsletterStatus": "Your update request has been saved.",
-    "attributionLinkLabel": "Open ChatGPT in a new tab",
-    "attributionLinkText": "ChatGPT.",
     "legalLinks": [
       {
         "label": "Policies",
@@ -8712,7 +8602,6 @@
   },
   "notifications": {
     "badge": "Updates",
-    "toggleOpen": "Show notification",
     "toggleClose": "Hide notification",
     "text": "AeroSun Energy Private Limited is committed to providing reliable and sustainable renewable energy solutions through solar, wind, and hybrid energy systems.",
     "highlight": " Our business approach focuses on sourcing quality equipment, supporting installation and implementation, ",
@@ -8722,55 +8611,15 @@
     "badge": "Start a Project",
     "callNow": "Call our team",
     "contactUs": "Contact us",
-    "contactCardTitle": "Speak with our team",
-    "connectionPrompt": "Choose the best way to connect or begin planning your energy project.",
     "faqHeader": "FAQ",
     "faqTitle": "Common questions",
-    "imageAlt": "AeroSun Energy consultation",
-    "heroTitle": "Let’s shape a contact plan for your solar + wind project",
-    "heroDescription": "Use this page to brief our team about rooftops, roads, parks, or commercial land. We’ll respond with a practical system direction, estimated scale, and the next steps to move forward.",
-    "estimationButton": "Open estimation",
     "location": "Andhra Pradesh, India",
-    "energyBadge": "Sun",
-    "energyBadgeAccent": "wind",
-    "energyBadgeSuffix": "better together",
-    "projectStory": "Practical renewable energy, shaped around your project.",
-    "stepIntroLabel": "From first question to next step",
-    "stepIntroTitle": "A simple way to get started",
-    "stepIntroCopy": "Tell us what you need, and we'll help you explore the right renewable-energy direction.",
-    "submitEnquiry": "Submit an enquiry",
     "faqIntro": "Explore answers to common questions about solar energy and project planning.",
-    "quickAccess": "Quick access",
-    "quickAccessTitle": "Speak with the right team fast",
-    "quickAccessCopy": "Use the channels below if you already know the project direction. The same visual rhythm carries through here for consistency and a cleaner customer experience.",
-    "whatHappensNext": "What happens next",
-    "projectBrief": "Project brief",
-    "projectBriefTitle": "Send a concise enquiry",
-    "projectBriefCopy": "Share your project details below. Your enquiry will be saved securely so the AeroSun team can review it and follow up.",
-    "builtForClarity": "Built for clarity",
-    "builtForClarityTitle": "Designed for modern project conversations",
-    "builtForClarityCopy": "This contact page follows the same visual rhythm as the home page: luminous gradients, glassy cards, and strong contrast for key calls to action.",
-    "brandPalette": "Brand palette",
-    "brandPaletteCopy": "Primary amber, custom blue, warm red, and deep slate backgrounds.",
-    "mobileFirst": "Mobile first",
-    "mobileFirstCopy": "Stacks cleanly on phones and expands into a split-layout on larger screens.",
-    "helpfulRoutes": "Helpful routes",
-    "aboutAeroSun": "About AeroSun",
-    "services": "Services",
-    "estimation": "Estimation",
-    "emailDirect": "Email directly",
-    "openEmailDraft": "Open email draft",
     "form": {
       "title": "Talk with our solar team",
       "titleAccent": "about your site",
       "description": "Share your name, phone and location to get a quote tailored to your project. Project type and email are optional.",
       "sustainableFuture": "Four quick details to get started",
-      "benefits": [
-        "Reduce Your Electricity Bill",
-        "Go Green, Live Better",
-        "Discuss a site survey and project estimate"
-      ],
-      "trustBadges": ["100% Trusted", "Eco Friendly", "Site-specific project planning"],
       "fullName": "Full Name",
       "fullNamePlaceholder": "Full Name",
       "email": "Email Address (optional)",
@@ -8783,75 +8632,10 @@
       "statePlaceholder": "State",
       "townCity": "Town/City",
       "townCityPlaceholder": "Enter town or city",
-      "monthlyAverageElectricityBill": "Select Monthly Average Electricity Bill",
-      "monthlyAverageElectricityBillPlaceholder": "Monthly Average Electricity Bill",
-      "interestedInFinancing": "Interested in Financing?",
-      "interestedInFinancingPlaceholder": "Interested in Financing?",
       "solarNeedOptions": ["Residential", "Commercial", "Industrial", "Agricultural", "Other"],
-      "electricityBillOptions": [
-        "Below ₹1,500",
-        "₹1,500 – ₹3,000",
-        "₹3,000 – ₹5,000",
-        "₹5,000 – ₹10,000",
-        "Above ₹10,000"
-      ],
-      "financingOptions": ["Yes", "No", "Not sure"],
-      "projectType": "Project type",
-      "projectTypePlaceholder": "Rooftop, park, road, commercial",
-      "usage": "Approx. usage",
-      "usagePlaceholder": "Monthly units or kW target",
-      "message": "Message",
-      "messagePlaceholder": "Tell us where the site is, what you want to power, and when you want to start.",
       "submit": "Request a tailored quote",
-      "submitting": "Submitting…",
       "success": "Your enquiry has been saved."
-    },
-    "highlights": [
-      {
-        "label": "Project fit",
-        "value": "Homes, roads, parks, and commercial sites"
-      },
-      {
-        "label": "Response style",
-        "value": "Detailed, practical, and site-specific"
-      },
-      {
-        "label": "Support scope",
-        "value": "Design, estimation, installation, and monitoring"
-      }
-    ],
-    "steps": [
-      {
-        "title": "Share the site context",
-        "description": "Tell us whether the project is for a rooftop, road, park, factory, or other open site."
-      },
-      {
-        "title": "We map the energy mix",
-        "description": "Our team checks usage, space, and growth goals to shape the right solar and wind combination."
-      },
-      {
-        "title": "You get the proposal",
-        "description": "We send a practical recommendation with pricing, savings logic, and implementation next steps."
-      }
-    ],
-    "channels": [
-      {
-        "label": "Email",
-        "value": "customercare@aerosunenergy.in"
-      },
-      {
-        "label": "Website",
-        "value": "aerosunenergy.in"
-      },
-      {
-        "label": "trust",
-        "value": "sanatanadharmam.in"
-      },
-      {
-        "label": "Finance",
-        "value": "Open the finance page"
-      }
-    ]
+    }
   },
   "electricityBillAnalyzer": {
     "eyebrow": "Understand your electricity costs",
@@ -9417,7 +9201,6 @@
       "approachDescription": "We tailor every system to the site, energy use, operating conditions, and project goals—balancing performance, safety, cost, and long-term service.",
       "solutions": "Project solutions",
       "statusOverview": "Project status overview",
-      "statusDescription": "Browse the project pipeline by status. Updates will appear here as projects are scheduled, assigned, or completed.",
       "statusFilterLabel": "Filter projects by status",
       "emptyProjectsTitle": "No {status} projects yet",
       "emptyProjectsDescription": "New renewable energy opportunities and project updates will appear here as they are scheduled, assigned, or completed.",
@@ -9439,7 +9222,6 @@
       "startConversationDescription": "Share your project needs and our team can help plan the next steps.",
       "requestConsultation": "Request consultation",
       "installationDetails": {
-        "demoBadge": "Illustrative demo project",
         "demoNotice": "All project values are illustrative examples, not customer records. Confirm actual scope, prices, brands, and finance terms before relying on them.",
         "installationVisualNotice": "Photos found in a project folder are used as uploaded; other gallery visuals are labeled as concept artwork. All accompanying demo dates and figures are fictional.",
         "visualBadge": "Demo visual",
