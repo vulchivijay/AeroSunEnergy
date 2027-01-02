@@ -45,7 +45,15 @@ const formatSystemCapacity = (capacityKw: number, capacityUnit: string) =>
 
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
 
-export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolean }) {
+export function SolarEstimation({
+  showGstGuide = true,
+  showProposalGenerator = true,
+  leadCtaLabel,
+}: {
+  showGstGuide?: boolean
+  showProposalGenerator?: boolean
+  leadCtaLabel?: string
+}) {
   const { t } = useLocale()
   const toast = useToast()
   const e = t.estimation
@@ -242,19 +250,22 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
             setShowLeadForm={setShowLeadForm}
             leadFormId={leadFormId}
             setWhatsAppFallbackUrl={setWhatsAppFallbackUrl}
+            leadCtaLabel={leadCtaLabel}
           />
         </div>
       </div>
-      <CustomSolarProposalGenerator
-        content={e.proposalGenerator}
-        calculatorText={calculatorText}
-        calculation={calculation}
-        propertyType={currentPropertyType}
-        monthlyBill={monthlyBill}
-        capacityUnit={e.capacityUnit}
-        formatCurrency={formatCurrency}
-        formatSystemCapacity={formatSystemCapacity}
-      />
+      {showProposalGenerator && (
+        <CustomSolarProposalGenerator
+          content={e.proposalGenerator}
+          calculatorText={calculatorText}
+          calculation={calculation}
+          propertyType={currentPropertyType}
+          monthlyBill={monthlyBill}
+          capacityUnit={e.capacityUnit}
+          formatCurrency={formatCurrency}
+          formatSystemCapacity={formatSystemCapacity}
+        />
+      )}
       {showLeadForm && (
         <SolarAssessmentLeadForm
           e={e}

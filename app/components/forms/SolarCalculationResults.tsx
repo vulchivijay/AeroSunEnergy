@@ -21,6 +21,7 @@ export function SolarCalculationResults({
   setShowLeadForm,
   leadFormId,
   setWhatsAppFallbackUrl,
+  leadCtaLabel,
 }: {
   e: EstimationCopy
   calculatorText: SolarCalculatorCopy
@@ -34,6 +35,7 @@ export function SolarCalculationResults({
   setShowLeadForm: Dispatch<SetStateAction<boolean>>
   leadFormId: string
   setWhatsAppFallbackUrl: Dispatch<SetStateAction<string | null>>
+  leadCtaLabel?: string
 }) {
   return (
     <div className="bg-linear-to-br from-[#f7faff] via-[#f2f4ff] to-[#eef9fb] p-5 sm:p-7 lg:p-9">
@@ -243,7 +245,7 @@ export function SolarCalculationResults({
         }}
         className="mt-5 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-linear-to-r from-indigo-700 to-violet-700 px-5 py-4 text-base font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:from-indigo-800 hover:to-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400 tracking-normal"
       >
-        {calculatorText.quoteCta}
+        {leadCtaLabel ?? calculatorText.quoteCta}
         <span aria-hidden="true">→</span>
       </button>
       <p className="mt-4 text-center text-slate-500 text-base font-normal tracking-normal leading-6 sm:leading-7">

@@ -1,4 +1,3 @@
-import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import type { Translations } from '@/lib/LocaleContext'
 
 type MaterialType = 'monocrystalline' | 'polycrystalline' | 'thinFilm'
@@ -7,7 +6,6 @@ type Brand = {
   file: string
   name: string
   hue: number
-  prices: string[]
   basis: string
   materialTypes: MaterialType[]
 }
@@ -17,7 +15,6 @@ const brandImages: Brand[] = [
     file: 'dcr-solar-modules',
     name: 'DCR solar modules',
     hue: 160,
-    prices: ['Current quote required'],
     basis: 'Model and availability vary by supplier and current market terms.',
     materialTypes: [],
   },
@@ -25,7 +22,6 @@ const brandImages: Brand[] = [
     file: 'non-dcr-solar-modules',
     name: 'Non-DCR solar modules',
     hue: 215,
-    prices: ['Current quote required'],
     basis: 'Model and availability vary by supplier and current market terms.',
     materialTypes: [],
   },
@@ -33,27 +29,12 @@ const brandImages: Brand[] = [
     file: 'monocrystalline-modules',
     name: 'Monocrystalline modules',
     hue: 270,
-    prices: ['Current quote required'],
     basis: 'Specifications and availability vary by selected model.',
     materialTypes: ['monocrystalline'],
   },
 ]
 
-function getHighestListedPrice(prices: string[]): number | null {
-  const values = prices.flatMap((price) => (price.match(/\d+(?:\.\d+)?/g) ?? []).map(Number))
-  return values.length > 0 ? Math.max(...values) : null
-}
-
-const sortedBrands = [...brandImages].sort((first, second) => {
-  const firstPrice = getHighestListedPrice(first.prices)
-  const secondPrice = getHighestListedPrice(second.prices)
-
-  if (firstPrice === null) return secondPrice === null ? 0 : 1
-  if (secondPrice === null) return -1
-  return secondPrice - firstPrice
-})
-
-const featuredBrands = sortedBrands
+const featuredBrands = brandImages
 
 function BrandSectionBackground() {
   return (
@@ -197,9 +178,6 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
             >
               {section.title}
             </h2>
-            <p className="mt-2 max-w-4xl text-slate-600 text-base lg:text-2xl font-normal tracking-normal leading-6 lg:leading-8">
-              {section.subtitle}
-            </p>
             <p className="mt-6 max-w-[50rem] border-l-[6px] border-amber-500 py-1 pl-4 text-slate-700 text-sm lg:text-xl font-medium tracking-normal leading-5 lg:leading-6">
               {section.priceDisclaimer}
             </p>
@@ -208,11 +186,8 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
 
         <div id="brands-content" className="relative z-10 mt-8">
           <ul className="mx-auto grid w-full list-none grid-cols-1 justify-items-center gap-4 sm:gap-5 min-[900px]:grid-cols-3 lg:gap-5">
-            {featuredBrands.map((brand, index) => {
-              const maxPrice = getHighestListedPrice(brand.prices)
-              const formattedMaxPrice = maxPrice?.toLocaleString('en-IN', {
-                maximumFractionDigits: 2,
-              })
+            {featuredBrands.map((brand) => {
+
               const brandName = brand.name === 'Freyr Energy' ? section.freyrEnergy : brand.name
 
               return (
@@ -271,47 +246,7 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
                         )}
                       </div>
                     </div>
-                    <div className="mt-3 flex min-h-8 flex-wrap items-center justify-start gap-2 lg:-mx-3 lg:mt-5 lg:min-h-10">
-                      {index === 0 && maxPrice !== null && (
-                        <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 rounded-full bg-emerald-800 px-3 py-1.5 text-center text-sm font-semibold tracking-wide leading-5 text-white shadow-sm lg:px-4 lg:py-2.5 lg:text-base">
-                          {section.topPriceLabel}
-                        </span>
-                      )}
-                      {brand.prices.map((price) => (
-                        <span
-                          key={price}
-                          className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 w-auto max-w-full rounded-full border px-1.5 py-1.5 text-center text-[11px] font-bold leading-4 tracking-normal tabular-nums shadow-sm lg:px-5 lg:py-2.5 lg:text-base lg:leading-5"
-                          style={{
-                            backgroundColor: `hsl(${brand.hue} 76% 88%)`,
-                            borderColor: `hsl(${brand.hue} 64% 76%)`,
-                            color: `hsl(${brand.hue} 58% 25%)`,
-                          }}
-                        >
-                          {price}
-                        </span>
-                      ))}
-                    </div>
                   </div>
-                  {maxPrice !== null && formattedMaxPrice ? (
-                    <div
-                      className="sr-only mt-3 flex min-h-[4.5rem] flex-col items-center justify-center rounded-xl border px-2 py-2 text-center"
-                      style={{
-                        borderColor: `hsl(${brand.hue} 58% 78%)`,
-                        backgroundColor: `hsl(${brand.hue} 78% 94%)`,
-                      }}
-                    >
-                      <span className="uppercase text-slate-600 text-sm font-semibold tracking-wide leading-5">
-                        {section.maxListedLabel}
-                      </span>
-                      <span className="text-lg font-bold tabular-nums text-slate-950 sm:text-xl tracking-normal">
-                        <DigitalNumber value={`₹${formattedMaxPrice}`} />
-                      </span>
-                    </div>
-                  ) : (
-                    <div className="mt-2 flex min-h-8 items-center justify-center rounded-xl border border-dashed border-slate-300 bg-white/70 px-2 py-1 text-center text-sm font-bold text-slate-600 tracking-normal">
-                      {section.quoteRequired}
-                    </div>
-                  )}
                   <p className="sr-only mt-auto flex min-h-[5.5rem] items-center justify-center rounded-xl border border-slate-200 bg-white/60 px-2 py-2 text-center text-sm leading-4 text-slate-600 sm:text-sm sm:leading-5">
                     {brand.basis}
                   </p>
@@ -319,12 +254,6 @@ export function HomeBrandsSection({ t }: { t: Translations }) {
               )
             })}
           </ul>
-          <p
-            aria-hidden="true"
-            className="mt-12 select-none bg-[linear-gradient(145deg,#ff9933_0%,#ff9933_33%,#ffffff_33%,#ffffff_66%,#138808_66%,#138808_100%)] bg-clip-text text-center uppercase text-transparent drop-shadow-sm text-sm font-semibold tracking-wide leading-5"
-          >
-            {section.moreBrandsAvailable}
-          </p>
         </div>
       </div>
     </section>

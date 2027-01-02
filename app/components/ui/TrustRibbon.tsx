@@ -4,16 +4,15 @@ import { useLocale } from '@/lib/LocaleContext'
 import type { ReactNode } from 'react'
 import WindTurbineIllustration from './WindTurbineIllustration'
 
-type StepKind = 'consultation' | 'quotation' | 'system' | 'installation'
+type StepKind = 'consultation' | 'system' | 'installation'
 
 const TRUST_RIBBON_BACKGROUND =
   'radial-gradient(ellipse at 82% 80%, rgba(255,180,89,.38), transparent 34%), radial-gradient(ellipse at 54% 8%, rgba(70,151,255,.25), transparent 36%), linear-gradient(112deg,#06143f 0%,#102c9e 34%,#4932b3 64%,#9a3fa7 82%,#f27d61 100%)'
 
 const steps: { number: string; kind: StepKind }[] = [
   { number: '1', kind: 'consultation' },
-  { number: '2', kind: 'quotation' },
-  { number: '3', kind: 'system' },
-  { number: '4', kind: 'installation' },
+  { number: '2', kind: 'system' },
+  { number: '3', kind: 'installation' },
 ]
 
 function StepIcon({ kind }: { kind: StepKind }) {
@@ -35,15 +34,6 @@ function StepIcon({ kind }: { kind: StepKind }) {
         <path d="M6.5 38v-3.5A9.5 9.5 0 0 1 16 25h4a9.5 9.5 0 0 1 9.5 9.5V38" />
         <circle cx="34" cy="18" r="4.5" />
         <path d="M33 27h1.5a7.5 7.5 0 0 1 7.5 7.5V38" />
-      </svg>
-    )
-  }
-
-  if (kind === 'quotation') {
-    return (
-      <svg {...common}>
-        <path d="M12 5h17l8 8v30H12z" />
-        <path d="M29 5v9h8M18 22h13M18 28h13M18 34h9" />
       </svg>
     )
   }
@@ -237,9 +227,6 @@ export function TrustRibbon({
                 </span>
               </Heading>
 
-              <p className="mt-3 max-w-[590px] text-blue-50/95 md:mt-3 text-sm tracking-wide leading-5">
-                {content.description}
-              </p>
             </div>
 
             <div className="relative min-h-[400px] sm:min-h-[450px] md:h-full md:min-h-0 md:-translate-y-6">
@@ -305,10 +292,9 @@ export function TrustRibbon({
                     key={step.number}
                     className={[
                       'trust-ribbon-card relative flex min-h-[128px] flex-col justify-between rounded-xl border border-slate-700 bg-[#281f69]/50 p-3 shadow-md backdrop-blur-xl sm:min-h-[140px] sm:p-4 md:absolute md:h-[82px] md:min-h-0 md:w-[22.2%] md:p-2 lg:h-[clamp(82px,8vw,112px)] lg:p-3',
-                      index === 0 ? 'md:left-0 md:top-[42%]' : '',
-                      index === 1 ? 'md:left-[25%] md:top-[32%]' : '',
-                      index === 2 ? 'md:left-[50%] md:top-[21%]' : '',
-                      index === 3 ? 'md:left-[75%] md:top-[9%]' : '',
+                      index === 0 ? 'md:left-[4%] md:top-[42%]' : '',
+                      index === 1 ? 'md:left-[37%] md:top-[27%]' : '',
+                      index === 2 ? 'md:left-[70%] md:top-[12%]' : '',
                     ].join(' ')}
                     style={{ animationDelay: `${index * 140}ms, -${index * 1.15}s` }}
                   >

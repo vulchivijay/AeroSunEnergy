@@ -5,7 +5,6 @@ import {
   ArrowUpRight,
   BadgeCheck,
   BriefcaseBusiness,
-  CalendarDays,
   Mail,
   MapPin,
   Phone,
@@ -181,13 +180,12 @@ function RecognitionHighlight({ t }: { t: Translations }) {
   )
 }
 
-const serviceFactIcons = [Sun, MapPin, CalendarDays, Zap]
+const serviceFactIcons = [Sun, MapPin, Zap]
 
 const serviceFactStyles = [
   'border-emerald-200 bg-emerald-50 text-emerald-800',
   'border-sky-200 bg-sky-50 text-sky-800',
   'border-amber-200 bg-amber-50 text-amber-800',
-  'border-violet-200 bg-violet-50 text-violet-800',
 ]
 
 function CompanyTrustSection({ t }: { t: Translations }) {
@@ -305,10 +303,7 @@ function CompanyTrustSection({ t }: { t: Translations }) {
           </div>
 
           <div className="rounded-[1.5rem] border border-white/80 bg-white/75 p-5 text-slate-800 shadow-[0_18px_38px_-24px_rgba(30,41,59,0.42)] backdrop-blur-md sm:p-6">
-            <p className="text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {content.residentialServiceDescription}
-            </p>
-            <div className="mt-5 grid grid-cols-2 gap-3 min-[1100px]:grid-cols-4">
+            <div className="grid grid-cols-2 gap-3 min-[1100px]:grid-cols-3">
               {content.serviceFacts.map((fact, index) => {
                 const Icon = serviceFactIcons[index] ?? BadgeCheck
                 const style =

@@ -43,7 +43,7 @@ export default async function Home() {
         reviews={[...reviewResult.reviews]}
         reviewUnavailable={reviewResult.unavailable}
       />
-      <HomeFinancialCalculators />
+      <HomeFinancialCalculators contactLabel={t.contact.contactUs} />
       <HomeHeroSections t={t} />
       <HomeWindEnergySections t={t} />
       <HomeHybridEnergySection t={t} />

@@ -2,9 +2,6 @@
   "projectCategories": [
     {
       "title": "ವಸತಿ ಸೌರಶಕ್ತಿ",
-      "slug": "residential-solar",
-      "statusKey": "In Progress",
-      "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "ಮನೆಗಳು ಮತ್ತು ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ಗಳಿಗಾಗಿ ರೂಪಿಸಿದ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವ್ಯವಸ್ಥೆಗಳು ವಿದ್ಯುತ್ ಬಿಲ್‌ಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ಇಂಧನ ಸ್ವಾವಲಂಬನೆಯನ್ನು ಹೆಚ್ಚಿಸಿ, ದೀರ್ಘಕಾಲೀನ ಸುಸ್ಥಿರತೆಯನ್ನು ಬೆಂಬಲಿಸುತ್ತವೆ.",
       "outcomes": [
         "ಕಡಿಮೆ ಮಾಸಿಕ ವಿದ್ಯುತ್ ವೆಚ್ಚ",
@@ -13,23 +10,17 @@
       ],
       "status": "?????????????",
       "installationDetails": {
-        "projectNumber": 1,
         "projectName": "ವಸತಿ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ - ಮಾದರಿ",
         "location": "ಉದಾಹರಣಾತ್ಮಕ ಸ್ಥಳ, Tirupati, Andhra Pradesh",
         "systemCapacity": "5 kWp (5,000 Wp)",
         "systemType": "ಗ್ರಿಡ್‌ಗೆ ಸಂಪರ್ಕಿತ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್",
         "marketPrice": "₹4,60,000",
-        "finalPrice": "₹1,99,000",
-        "estimatedCompletionDate": "2026-11-23",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "ಮಾದರಿ ವಸತಿ ಬ್ಯಾಂಕ್",
           "loanAmount": "₹2,00,000",
           "interestRate": "ವರ್ಷಕ್ಕೆ 10.5% (ಮಾದರಿ)",
           "tenure": "48 ತಿಂಗಳು",
           "monthlyEmi": "₹5,115 (ಮಾದರಿ)",
-          "initialCreditDate": "2026-12-05",
           "initialCreditAmount": "₹1,00,000 (ಮಾದರಿ)"
         },
         "materials": [
@@ -56,83 +47,12 @@
         ],
         "photos": [
           {
-            "src": "/images/projects/1/1.png",
             "alt": "ವಸತಿ ಕಟ್ಟಡದ ಮೇಲ್ಛಾವಣಿಯಲ್ಲಿ ಅಳವಡಿಸಿದ ಸೌರ ಫಲಕಗಳ ಸಾಲು",
-            "caption": "ಯೋಜನೆ 1ರ ಮೇಲ್ಛಾವಣಿ ಸೌರ ಫಲಕಗಳ ಸಾಲು",
-            "imageType": "projectPhoto"
+            "caption": "ಯೋಜನೆ 1ರ ಮೇಲ್ಛಾವಣಿ ಸೌರ ಫಲಕಗಳ ಸಾಲು"
           },
           {
-            "src": "/images/projects/1/2.png",
             "alt": "ಯೋಜನೆ 1ಕ್ಕಾಗಿ ಅಳವಡಿಸಿದ ಸೌರ ಫಲಕಗಳು",
-            "caption": "ಯೋಜನೆ 1ರ ಸೌರ ಫಲಕಗಳು",
-            "imageType": "projectPhoto"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-21",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-23",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "12",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-05",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-06",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-09",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-15",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-21",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-24",
-            "duration": "1",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-25",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-28",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "ಯೋಜನೆ 1ರ ಸೌರ ಫಲಕಗಳು"
           }
         ],
         "applicationTracking": {
@@ -141,93 +61,67 @@
             {
               "title": "ನೋಂದಣಿ",
               "actor": "ಗ್ರಾಹಕ",
-              "status": "ನೋಂದಾಯಿಸಲಾಗಿದೆ",
-              "date": "24-11-2026",
-              "time": "9:42 AM"
+              "status": "ನೋಂದಾಯಿಸಲಾಗಿದೆ"
             },
             {
               "title": "ಅರ್ಜಿ",
               "actor": "ಗ್ರಾಹಕ",
-              "status": "ಬಾಕಿ ಇದೆ",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ಬಾಕಿ ಇದೆ"
             },
             {
               "title": "ಅರ್ಜಿ",
               "actor": "ಗ್ರಾಹಕ",
-              "status": "ಸಲ್ಲಿಸಲಾಗಿದೆ",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ಸಲ್ಲಿಸಲಾಗಿದೆ"
             },
             {
               "title": "ಸಾಧ್ಯತಾ ಪರಿಶೀಲನೆ",
               "actor": "ವಿತರಣೆ ಸಂಸ್ಥೆ",
-              "status": "ಅನುಮೋದಿಸಲಾಗಿದೆ",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ಅನುಮೋದಿಸಲಾಗಿದೆ"
             },
             {
               "title": "ವಿತರಕರ ಆಯ್ಕೆ",
               "actor": "ಗ್ರಾಹಕ",
-              "status": "ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ"
             },
             {
               "title": "ವಿತರಕರ ಆಯ್ಕೆ",
               "actor": "ಗ್ರಾಹಕ",
-              "status": "ಪೂರ್ಣಗೊಂಡಿದೆ",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ಪೂರ್ಣಗೊಂಡಿದೆ"
             },
             {
               "title": "ಒಪ್ಪಂದ ಅಪ್ಲೋಡ್",
               "actor": "ವಿತರಕ",
-              "status": "ಬಾಕಿ ಇದೆ",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ಬಾಕಿ ಇದೆ"
             },
             {
               "title": "ಒಪ್ಪಂದ ಅಪ್ಲೋಡ್",
               "actor": "ವಿತರಕ",
-              "status": "ಬಾಕಿ ಇದೆ",
-              "date": "24-11-2026",
-              "time": "9:53 AM"
+              "status": "ಬಾಕಿ ಇದೆ"
             },
             {
               "title": "ಒಪ್ಪಂದ ಅಪ್ಲೋಡ್",
               "actor": "ವಿತರಕ",
-              "status": "ಪೂರ್ಣಗೊಂಡಿದೆ",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "ಪೂರ್ಣಗೊಂಡಿದೆ"
             },
             {
               "title": "ಸ್ಥಾಪನೆ",
               "actor": "ವಿತರಕ",
-              "status": "ಬಾಕಿ ಇದೆ",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "ಬಾಕಿ ಇದೆ"
             },
             {
               "title": "ಸ್ಥಾಪನೆ",
               "actor": "ವಿತರಕ",
-              "status": "ಪೂರ್ಣಗೊಂಡಿದೆ",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "ಪೂರ್ಣಗೊಂಡಿದೆ"
             },
             {
               "title": "ತನಿಖೆ",
               "actor": "ವಿತರಣೆ ಸಂಸ್ಥೆ",
-              "status": "ಬಾಕಿ ಇದೆ",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "ಬಾಕಿ ಇದೆ"
             },
             {
               "title": "ಯೋಜನೆ ಪ್ರಾರಂಭಿಕೆ",
               "actor": "ವಿತರಣೆ ಸಂಸ್ಥೆ",
-              "status": "ಬಾಕಿ ಇದೆ",
-              "date": null,
-              "time": null
+              "status": "ಬಾಕಿ ಇದೆ"
             },
             {
               "title": "ಸಬ್ಸಿಡಿ ವಿನಂತಿ",
@@ -249,9 +143,6 @@
     },
     {
       "title": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ",
-      "slug": "commercial-industrial",
-      "statusKey": "Draft",
-      "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ ವಿದ್ಯುತ್ ಬಯಸುವ ವ್ಯಾಪಾರ ಉದ್ಯಾನಗಳು, ಕಾರ್ಖಾನೆಗಳು, ಗೋದಾಮುಗಳು, ಶಾಲೆಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳಿಗಾಗಿ ಸೌರ ಮತ್ತು ಹೈಬ್ರಿಡ್ ಇಂಧನ ವ್ಯವಸ್ಥೆಗಳು.",
       "outcomes": [
         "ಕಡಿಮೆ ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ",
@@ -260,23 +151,14 @@
       ],
       "status": "ಕರಡು",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ - ಮಾದರಿ",
         "location": "ಉದಾಹರಣಾತ್ಮಕ ಕೈಗಾರಿಕಾ ಸ್ಥಳ, Hyderabad, Telangana",
-        "systemCapacity": "48 kWp (48,000 Wp)",
         "systemType": "ಗ್ರಿಡ್‌ಗೆ ಸಂಪರ್ಕಿತ ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್",
-        "marketPrice": "₹36,50,000",
-        "finalPrice": "₹32,80,000",
-        "estimatedCompletionDate": "2026-12-22",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "ಮಾದರಿ ವ್ಯವಹಾರ ಬ್ಯಾಂಕ್",
-          "loanAmount": "₹18,00,000",
           "interestRate": "ವರ್ಷಕ್ಕೆ 10.75% (ಮಾದರಿ)",
           "tenure": "60 ತಿಂಗಳು",
           "monthlyEmi": "₹38,900 (ಮಾದರಿ)",
-          "initialCreditDate": "2026-11-01",
           "initialCreditAmount": "₹5,00,000 (ಮಾದರಿ)"
         },
         "materials": [
@@ -303,92 +185,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-8.webp",
             "alt": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಸೌರ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆಯ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
-            "caption": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಪರಿಕಲ್ಪನೆ",
-            "imageType": "illustration"
+            "caption": "ವಾಣಿಜ್ಯ ಮೇಲ್ಛಾವಣಿ ಪರಿಕಲ್ಪನೆ"
           },
           {
-            "src": "/images/slider/slider-16.webp",
             "alt": "ಸೌರ ವಿದ್ಯುತ್ ಬಳಸುವ ಕೈಗಾರಿಕಾ ಘಟಕದ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
-            "caption": "ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್ ಪರಿಕಲ್ಪನೆ",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-20",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-23",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-08",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-12",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-15",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-17",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-20",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-22",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "ಕೈಗಾರಿಕಾ ಸೌರ ವಿದ್ಯುತ್ ಪರಿಕಲ್ಪನೆ"
           }
         ]
       }
     },
     {
       "title": "ಕೃಷಿ ಮತ್ತು ಗ್ರಾಮೀಣ",
-      "slug": "agricultural-rural",
-      "statusKey": "Draft",
-      "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "ವಿಶ್ವಾಸಾರ್ಹತೆ ಅತ್ಯಂತ ಮುಖ್ಯವಾದ ನೀರಾವರಿ, ಪಂಪಿಂಗ್, ಶೀತ ಸಂಗ್ರಹಣೆ, ಕೃಷಿ ಕಾರ್ಯಾಚರಣೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯಕ್ಕಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಿದ ಇಂಧನ ಪರಿಹಾರಗಳು.",
       "outcomes": [
         "ಸೌರ ಪಂಪಿಂಗ್",
@@ -397,23 +205,15 @@
       ],
       "status": "ಕರಡು",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "ಕೃಷಿ ಸೌರ ಪಂಪ್ - ಮಾದರಿ",
         "location": "ಉದಾಹರಣಾತ್ಮಕ ಕೃಷಿ ಸ್ಥಳ, Guntur ಜಿಲ್ಲೆ, Andhra Pradesh",
-        "systemCapacity": "15 kWp (15,000 Wp)",
         "systemType": "ನೀರಾವರಿ ಪಂಪ್‌ನೊಂದಿಗೆ ಸೌರ PV ಫಲಕಗಳ ವ್ಯವಸ್ಥೆ",
-        "marketPrice": "₹12,40,000",
-        "finalPrice": "₹10,20,000",
-        "estimatedCompletionDate": "2026-11-04",
-        "actualCompletionDate": "2026-11-02",
         "finance": {
-          "applied": false,
           "lender": "ಈ ಮಾದರಿಯಲ್ಲಿ ಅನ್ವಯಿಸಿಲ್ಲ",
           "loanAmount": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
           "interestRate": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
           "tenure": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
           "monthlyEmi": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
-          "initialCreditDate": null,
           "initialCreditAmount": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
         },
         "materials": [
@@ -440,92 +240,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-6.webp",
             "alt": "ಕೃಷಿ ಹೊಲದಲ್ಲಿನ ಸೌರ ನೀರಾವರಿ ಪಂಪ್‌ಗಳ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
-            "caption": "ಸೌರ ನೀರಾವರಿ ಪರಿಕಲ್ಪನೆ",
-            "imageType": "illustration"
+            "caption": "ಸೌರ ನೀರಾವರಿ ಪರಿಕಲ್ಪನೆ"
           },
           {
-            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
             "alt": "ಕೃಷಿ ಸೌರ ಪಂಪ್ ರಚನೆಯ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
-            "caption": "ಪಂಪ್ ರಚನೆಯ ಪರಿಕಲ್ಪನೆ",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-15",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-17",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-22",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-25",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-31",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-02",
-            "duration": "1",
-            "status": "completed"
+            "caption": "ಪಂಪ್ ರಚನೆಯ ಪರಿಕಲ್ಪನೆ"
           }
         ]
       }
     },
     {
       "title": "ಪವನ ಮತ್ತು ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆಗಳು",
-      "slug": "wind-hybrid-systems",
-      "statusKey": "Draft",
-      "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "ಸಂಯೋಜಿತ ಸೌರ-ಪವನ-ಬ್ಯಾಟರಿ ವ್ಯವಸ್ಥೆಗಳು ಸ್ಥೈರ್ಯವನ್ನು ಹೆಚ್ಚಿಸಿ, ಋತುಮಾನ ಉತ್ಪಾದನೆಯನ್ನು ಸಮತೋಲನಗೊಳಿಸಿ, ಹೆಚ್ಚು ಪರಿಣಾಮಕಾರಿ ಇಂಧನ ಯೋಜನೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ.",
       "outcomes": [
         "ಹೈಬ್ರಿಡ್ ವಿನ್ಯಾಸ",
@@ -534,23 +260,15 @@
       ],
       "status": "ಕರಡು",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "ಸೌರ-ಗಾಳಿ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆ - ಮಾದರಿ",
         "location": "ಉದಾಹರಣಾತ್ಮಕ ಗ್ರಾಮೀಣ ಸ್ಥಳ, Anantapur ಜಿಲ್ಲೆ, Andhra Pradesh",
         "systemCapacity": "25 kWp ಸೌರ ವಿದ್ಯುತ್ + 5 kW ಗಾಳಿ ವಿದ್ಯುತ್ + 20 kWh ಸಂಗ್ರಹಣೆ",
         "systemType": "ಸೌರ, ಗಾಳಿ, ಬ್ಯಾಟರಿ ಮತ್ತು ಗ್ರಿಡ್ ಹೈಬ್ರಿಡ್ ವ್ಯವಸ್ಥೆ",
-        "marketPrice": "₹31,50,000",
-        "finalPrice": "₹28,90,000",
-        "estimatedCompletionDate": "2027-01-08",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "ಮಾದರಿ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಬ್ಯಾಂಕ್",
-          "loanAmount": "₹15,00,000",
           "interestRate": "ವರ್ಷಕ್ಕೆ 11% (ಮಾದರಿ)",
           "tenure": "60 ತಿಂಗಳು",
           "monthlyEmi": "₹32,620 (ಮಾದರಿ)",
-          "initialCreditDate": "2026-11-26",
           "initialCreditAmount": "₹3,00,000 (ಮಾದರಿ)"
         },
         "materials": [
@@ -577,83 +295,12 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-13.webp",
             "alt": "ಹೈಬ್ರಿಡ್ ಇಂಧನ ಸ್ಥಳದಲ್ಲಿನ ಸೌರ ಫಲಕಗಳು ಮತ್ತು ಗಾಳಿ ಟರ್ಬೈನ್‌ಗಳ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
-            "caption": "ಹೈಬ್ರಿಡ್ ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆಯ ಪರಿಕಲ್ಪನೆ",
-            "imageType": "illustration"
+            "caption": "ಹೈಬ್ರಿಡ್ ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆಯ ಪರಿಕಲ್ಪನೆ"
           },
           {
-            "src": "/images/slider/slider-10.webp",
             "alt": "ಸೌರ ಮತ್ತು ಗಾಳಿ ವಿದ್ಯುತ್ ಅಳವಡಿಕೆಯ ಉದಾಹರಣಾತ್ಮಕ ಚಿತ್ರ",
-            "caption": "ಸೌರ-ಗಾಳಿ ವ್ಯವಸ್ಥೆಯ ಪರಿಕಲ್ಪನೆ",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-18",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-11-20",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-26",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-01",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-07",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-30",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-04",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-08",
-            "duration": "2",
-            "status": "upcoming"
+            "caption": "ಸೌರ-ಗಾಳಿ ವ್ಯವಸ್ಥೆಯ ಪರಿಕಲ್ಪನೆ"
           }
         ]
       }

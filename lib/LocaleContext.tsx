@@ -48,20 +48,8 @@ const localeLoaders: Record<Exclude<Locale, 'en'>, () => Promise<unknown>> = {
   ml: () => loadLocaleTranslations('ml'),
 }
 
-const conceptLocaleLoaders: Record<Locale, () => Promise<LocaleConceptFile>> = {
-  en: () =>
-    import('@/public/locales/en/basic-electrical-concepts.json').then((module) => module.default),
-  hi: () =>
-    import('@/public/locales/hi/basic-electrical-concepts.json').then((module) => module.default),
-  te: () =>
-    import('@/public/locales/te/basic-electrical-concepts.json').then((module) => module.default),
-  ta: () =>
-    import('@/public/locales/ta/basic-electrical-concepts.json').then((module) => module.default),
-  kn: () =>
-    import('@/public/locales/kn/basic-electrical-concepts.json').then((module) => module.default),
-  ml: () =>
-    import('@/public/locales/ml/basic-electrical-concepts.json').then((module) => module.default),
-}
+const sharedConceptLoader = () =>
+  import('@/public/locales/shared/basic-electrical-concepts.json').then((module) => module.default)
 
 export function isLocale(value: string): value is Locale {
   return (
@@ -183,19 +171,12 @@ export type Translations = typeof en & {
   }
 }
 
-export async function getBasicElectricalConceptData(locale: Locale): Promise<ConceptCollection> {
-  const localeFile = await conceptLocaleLoaders[locale]()
+export async function getBasicElectricalConceptData(_locale: Locale): Promise<ConceptCollection> {
+  const localeFile: LocaleConceptFile = await sharedConceptLoader()
   let collection = localeFile.basic_electrical_concepts ?? localeFile.electrical_concepts
 
-  if (!collection && locale !== 'en') {
-    const fallbackFile = await conceptLocaleLoaders.en()
-    collection = fallbackFile.basic_electrical_concepts ?? fallbackFile.electrical_concepts
-  }
-
   if (!collection) {
-    throw new Error(
-      `Missing basic electrical concepts data for locale "${locale}" and English fallback`,
-    )
+    throw new Error('Missing shared basic electrical concepts data.')
   }
 
   return collection
