@@ -37,6 +37,12 @@ Follow these steps for repository work. Scale the depth to the request; do not m
 - Keep components and server/client boundaries intentional. Do not expose server-only modules, database access, or secrets to client components.
 - Preserve the site's existing URLs, redirects, metadata, localization behavior, accessibility, and responsive design unless the task specifically changes them.
 
+## Company and website context
+
+- AeroSun Energy is a renewable-energy manufacturing company and service provider focused on integrated solar, wind, and hybrid energy solutions, with solar-wind hybrid solutions as a core part of the website's positioning.
+- Keep this company context consistent across public pages, products, proposals, forms, metadata, and localization. Present manufacturing, system integration, engineering, installation, commissioning, and ongoing service as connected capabilities where relevant.
+- Do not describe AeroSun only as an installer, reseller, or subsidy consultant. Do not imply that every component is manufactured in-house, or claim unverified factory capacity, certifications, product availability, or technical capabilities; distinguish in-house manufacturing from sourcing and integration based on verified project information.
+
 ## SEO and sitemap
 
 - Every new or materially changed public page must have accurate page-specific metadata. Follow neighboring route layouts and use `createSeoMetadata` / `pageSeoMetadata` from `lib/seoMetadata.ts`; for request-dependent metadata, follow the existing `generateMetadata` patterns. Do not duplicate the shared metadata builder or add conflicting metadata in multiple places.
