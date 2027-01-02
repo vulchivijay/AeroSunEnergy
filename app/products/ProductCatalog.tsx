@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { ChevronDown, Search, SlidersHorizontal } from 'lucide-react'
@@ -11,6 +12,10 @@ type CatalogProduct = {
   manufacturer: string
   description?: string
   features?: string[]
+  image?: {
+    src: string
+    alt: string
+  }
 }
 
 type CatalogCategory = {
@@ -36,6 +41,7 @@ type ProductCatalogProps = {
 export default function ProductCatalog({ categories, items, labels }: ProductCatalogProps) {
   const [selectedCategory, setSelectedCategory] = useState('')
   const [search, setSearch] = useState('')
+  const [failedImageSources, setFailedImageSources] = useState<Set<string>>(() => new Set())
   const categoryLabels = useMemo(
     () => new Map(categories.map((category) => [category.id, category.label])),
     [categories],
@@ -132,6 +138,8 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
       {filteredItems.length > 0 ? (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" aria-live="polite">
           {filteredItems.map((product, index) => {
+            const image = product.image
+
             return (
               <Link
                 key={product.id}
@@ -139,11 +147,24 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                 className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-700"
               >
                 <div className="relative -mx-5 -mt-5 mb-5 aspect-[4/3] overflow-hidden rounded-t-2xl bg-slate-100">
-                  <div className="absolute inset-3 flex items-center justify-center rounded-xl border border-dashed border-slate-300 bg-linear-to-br from-white to-slate-100">
-                    <span className="rounded-full border border-slate-200 bg-white/90 px-4 py-2 text-sm font-semibold text-slate-500 shadow-sm">
-                      {labels.comingSoon}
-                    </span>
-                  </div>
+                  {image && !failedImageSources.has(image.src) ? (
+                    <Image
+                      src={image.src}
+                      alt={image.alt || product.name}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                      className="object-cover transition-transform duration-300 group-hover:scale-105 motion-reduce:transition-none"
+                      onError={() => {
+                        setFailedImageSources((sources) => new Set(sources).add(image.src))
+                      }}
+                    />
+                  ) : (
+                    <div className="absolute inset-3 flex items-center justify-center rounded-xl border border-dashed border-slate-300 bg-linear-to-br from-white to-slate-100">
+                      <span className="rounded-full border border-slate-200 bg-white/90 px-4 py-2 text-sm font-semibold text-slate-500 shadow-sm">
+                        {labels.comingSoon}
+                      </span>
+                    </div>
+                  )}
                 </div>
                 <span className="font-mono text-sm font-bold tracking-widest text-teal-800 hidden">
                   {String(index + 1).padStart(2, '0')}

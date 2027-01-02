@@ -40,14 +40,14 @@
 
 
 
-solar_farm_lights
-solar_farm_security_system
-solar_farm_weather_station
-solar_fence_lights
-solar_garden_lights
-solar_gate_pillar_lights
-solar_headlamps
-solar_helmet_lights
+
+
+
+
+
+
+
+
 solar_highway_emergency_call_box
 solar_highway_warning_lights
 solar_home_entrance_lights

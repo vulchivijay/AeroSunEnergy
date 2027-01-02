@@ -7,6 +7,12 @@ import ProductCatalog from './ProductCatalog'
 export default async function ProductsPage() {
   const [t, consumer] = await Promise.all([getRequestTranslations(), getRequestProductsCatalog()])
   const catalogue = t.productCataloguePage
+  const items = consumer.items.map((product) => {
+    return {
+      ...product,
+      image: product.images?.[0],
+    }
+  })
 
   return (
     <main className="min-h-screen bg-[#f3f6f7] text-slate-900">
@@ -57,7 +63,7 @@ export default async function ProductsPage() {
       >
         <ProductCatalog
           categories={consumer.categories}
-          items={consumer.items}
+          items={items}
           labels={{
             allCategories: consumer.allCategories,
             filterLabel: consumer.filterLabel,
