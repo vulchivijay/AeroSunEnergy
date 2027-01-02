@@ -206,13 +206,13 @@
       }
     ],
     "trustRibbon": {
-      "eyebrow": "AeroSun ಭರವಸೆ",
-      "titleFirst": "ಸೌರಶಕ್ತಿ, ಸ್ಪಷ್ಟ ಯೋಜನೆಯೊಂದಿಗೆ.",
-      "titleSecond": "ಪ್ರತಿ ಹಂತದಲ್ಲೂ.",
+      "eyebrow": "AeroSun ಕಾರ್ಯವಿಧಾನ",
+      "titleFirst": "ಸಂಯೋಜಿತ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ.",
+      "titleSecond": "ಎಂಜಿನಿಯರಿಂಗ್‌ನಿಂದ ನಿರಂತರ ಸೇವೆಯವರೆಗೆ.",
       "steps": {
-        "consultation": "ಸಮಾಲೋಚನೆ",
-        "system": "ವ್ಯವಸ್ಥೆಯ ಆಯ್ಕೆಗಳು",
-        "installation": "ಅಳವಡಿಕೆ ಮತ್ತು ಬೆಂಬಲ"
+        "consultation": "ಸಮಾಲೋಚನೆ ಮತ್ತು ಸ್ಥಳ ಪರಿಶೀಲನೆ",
+        "system": "ಸೌರ, ಗಾಳಿ ಮತ್ತು ಹೈಬ್ರಿಡ್ ವಿನ್ಯಾಸ",
+        "installation": "ಸ್ಥಾಪನೆ, ಕಾರ್ಯಾರಂಭ ಮತ್ತು ಬೆಂಬಲ"
       }
     },
     "statsRibbon": {
@@ -753,7 +753,7 @@
     },
     "solarConsultationBanner": {
       "brand": "AeroSun Energy",
-      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "brandSubtitle": "Renewable Energy Installation",
       "title": "Renewable Energy Solutions,",
       "titleAccent": "Engineering & Installation",
       "description": "ಸ್ಥಳ ಪರಿಶೀಲನೆ ಮತ್ತು ವ್ಯವಸ್ಥೆಯ ಸಾಮರ್ಥ್ಯದಿಂದ ಸ್ಪಷ್ಟ ಯೋಜನಾ ಅಂದಾಜಿನವರೆಗೆ, ಮನೆ ಅಥವಾ ವ್ಯಾಪಾರಕ್ಕೆ ಪ್ರಾಯೋಗಿಕ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
@@ -763,7 +763,7 @@
       "learnMore": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
       "stats": [
         { "value": "25+ ವರ್ಷ", "label": "ಶುದ್ಧ ಇಂಧನ ಉಳಿತಾಯ" },
-        { "value": "100%", "label": "ಅರ್ಜಿ ಸಹಾಯ" },
+        { "value": "ಯೋಜನೆಯಿಂದ ಸೇವೆಯವರೆಗೆ", "label": "ಎಂಜಿನಿಯರಿಂಗ್, ಸ್ಥಾಪನೆ ಮತ್ತು ಸೇವೆ" },
         { "value": "ಹಸಿರು", "label": "ನಾಳೆ" }
       ],
       "benefits": [

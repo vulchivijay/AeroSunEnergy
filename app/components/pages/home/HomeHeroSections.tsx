@@ -165,7 +165,7 @@ export function HomeHeroSections({ t }: { t: Translations }) {
           <SolarConsultationForm content={t.home.solarConsultation} />
         </div>
       </div>
-      <div className="relative z-10 mx-auto mt-4 grid max-w-[1800px] gap-4 px-4 pb-8 sm:px-8 lg:mt-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:px-10">
+      <div className="flex items-center relative z-10 mt-4 gap-4 px-4 pb-8 sm:px-8">
         <div role="group" aria-label={highlights.ariaLabel} className="grid gap-3 sm:grid-cols-3">
           {highlights.stats.map((stat, index) => {
             const Icon = index === 0 ? CalendarDays : index === 1 ? ShieldCheck : Leaf
@@ -179,38 +179,36 @@ export function HomeHeroSections({ t }: { t: Translations }) {
             return (
               <article
                 key={stat.label}
-                className={`flex min-h-28 items-center gap-3 rounded-2xl border bg-linear-to-br p-4 text-white shadow-xl ${cardStyle}`}
+                className={`flex min-h-28 items-center gap-2 rounded-2xl border bg-linear-to-br p-2 text-white shadow-xl ${cardStyle}`}
               >
                 <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/30 bg-white/15">
                   <Icon aria-hidden="true" className="h-6 w-6" />
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-xl font-bold leading-tight sm:text-2xl">
+                  <span className="block text-xl font-bold leading-tight sm:text-2xl text-nowrap">
                     {stat.value}
                   </span>
                   <span className="mt-1 block text-sm leading-tight text-white/90">
                     {stat.label}
                   </span>
                 </span>
-                {index === 2 && (
-                  <Link
-                    href="#home-hero-highlights"
-                    aria-label={highlights.learnMore}
-                    className="group relative grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#ffd42a] text-slate-950 shadow-md"
-                  >
-                    <ArrowDown
-                      className="h-6 w-5 motion-safe:animate-bounce motion-reduce:animate-none"
-                      aria-hidden="true"
-                    />
-                    <span className="absolute left-1/2 top-full z-20 mt-1 -translate-x-1/2 whitespace-nowrap bg-black/75 px-2 py-1 text-xs text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
-                      {highlights.learnMore}
-                    </span>
-                  </Link>
-                )}
               </article>
             )
           })}
         </div>
+        <Link
+          href="#home-hero-highlights"
+          aria-label={highlights.learnMore}
+          className="group relative hidden h-10 w-10 shrink-0 place-items-center rounded-sm bg-[#ffd42a] text-slate-950 shadow-md"
+        >
+          <ArrowDown
+            className="h-6 w-5 motion-safe:animate-bounce motion-reduce:animate-none"
+            aria-hidden="true"
+          />
+          <span className="absolute left-1/2 top-full z-20 mt-1 -translate-x-1/2 whitespace-nowrap bg-black/75 px-2 py-1 text-xs text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+            {highlights.learnMore}
+          </span>
+        </Link>
         <div
           id="home-hero-highlights"
           role="group"
@@ -239,7 +237,7 @@ export function HomeHeroSections({ t }: { t: Translations }) {
             return (
               <div
                 key={benefit}
-                className="relative flex min-h-16 min-w-0 items-center gap-2 rounded-xl p-1 transition duration-200 hover:bg-white hover:shadow-md sm:min-h-20"
+                className="relative mx-auto flex min-h-16 w-fit max-w-full min-w-0 items-center gap-2 p-1 sm:min-h-20"
               >
                 <span
                   className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-md border ${iconAccent}`}
@@ -251,7 +249,7 @@ export function HomeHeroSections({ t }: { t: Translations }) {
                 </span>
                 <span
                   aria-hidden="true"
-                  className={`absolute bottom-2 left-12 h-0.5 w-10 rounded-full ${underlineAccent}`}
+                  className={`absolute bottom-2 left-[50%] -translate-x-[50%] inline-flex h-0.5 w-10 rounded-full ${underlineAccent}`}
                 />
               </div>
             )

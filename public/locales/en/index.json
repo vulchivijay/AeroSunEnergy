@@ -4428,13 +4428,13 @@
       }
     ],
     "trustRibbon": {
-      "eyebrow": "The AeroSun Promise",
-      "titleFirst": "Solar, clearly planned.",
-      "titleSecond": "Every step of the way.",
+      "eyebrow": "The AeroSun Approach",
+      "titleFirst": "Integrated renewable energy.",
+      "titleSecond": "From engineering to ongoing service.",
       "steps": {
-        "consultation": "Consultation",
-        "system": "System options explained",
-        "installation": "Installation and beyond"
+        "consultation": "Consultation & site assessment",
+        "system": "Solar, wind & hybrid design",
+        "installation": "Install, commission & support"
       }
     },
     "statsRibbon": {
@@ -5180,7 +5180,7 @@
     },
     "solarConsultationBanner": {
       "brand": "AeroSun Energy",
-      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "brandSubtitle": "Renewable Energy Installation",
       "title": "Renewable Energy Solutions,",
       "titleAccent": "Engineering & Installation",
       "description": "From site assessment to system sizing and a clear project estimate, get practical guidance for your home or business."
@@ -5190,7 +5190,7 @@
       "learnMore": "Learn more",
       "stats": [
         { "value": "25+ Years", "label": "Clean energy savings" },
-        { "value": "100%", "label": "Application support" },
+        { "value": "End-to-end", "label": "Engineering, installation & service" },
         { "value": "Green", "label": "Tomorrow" }
       ],
       "benefits": [

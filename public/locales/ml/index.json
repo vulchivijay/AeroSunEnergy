@@ -214,13 +214,13 @@
       }
     ],
     "trustRibbon": {
-      "eyebrow": "AeroSun വാഗ്ദാനം",
-      "titleFirst": "സൗരോർജം, വ്യക്തമായ ആസൂത്രണത്തോടെ.",
-      "titleSecond": "ഓരോ ഘട്ടത്തിലും.",
+      "eyebrow": "AeroSun സമീപനം",
+      "titleFirst": "സംയോജിത പുനരുപയോഗ ഊർജം.",
+      "titleSecond": "എഞ്ചിനീയറിംഗിൽ നിന്ന് തുടർസേവനം വരെ.",
       "steps": {
-        "consultation": "കൂടിയാലോചന",
-        "system": "സിസ്റ്റം തിരഞ്ഞെടുപ്പ്",
-        "installation": "സ്ഥാപനവും പിന്തുണയും"
+        "consultation": "ആലോചനയും സൈറ്റ് പരിശോധനയും",
+        "system": "സോളാർ, കാറ്റാടി, ഹൈബ്രിഡ് രൂപകൽപ്പന",
+        "installation": "സ്ഥാപനം, കമ്മീഷനിംഗ്, പിന്തുണ"
       }
     },
     "statsRibbon": {
@@ -763,7 +763,7 @@
     },
     "solarConsultationBanner": {
       "brand": "AeroSun Energy",
-      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "brandSubtitle": "Renewable Energy Installation",
       "title": "Renewable Energy Solutions,",
       "titleAccent": "Engineering & Installation",
       "description": "സ്ഥലപരിശോധനയും സംവിധാന ശേഷിയും മുതൽ വ്യക്തമായ ചെലവുകണക്കുവരെ, വീടിനും സ്ഥാപനത്തിനും പ്രായോഗിക മാർഗനിർദേശം നേടൂ."
@@ -773,7 +773,7 @@
       "learnMore": "കൂടുതൽ അറിയുക",
       "stats": [
         { "value": "25+ വർഷം", "label": "ശുദ്ധ ഊർജ്ജ ലാഭം" },
-        { "value": "100%", "label": "അപേക്ഷാ സഹായം" },
+        { "value": "പദ്ധതി മുതൽ സേവനം വരെ", "label": "എഞ്ചിനീയറിംഗ്, സ്ഥാപനം, സേവനം" },
         { "value": "ഹരിത", "label": "നാളെ" }
       ],
       "benefits": [

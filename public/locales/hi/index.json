@@ -183,13 +183,13 @@
       }
     ],
     "trustRibbon": {
-      "eyebrow": "AeroSun का वादा",
-      "titleFirst": "सौर ऊर्जा, स्पष्ट योजना के साथ।",
-      "titleSecond": "हर कदम पर।",
+      "eyebrow": "AeroSun की कार्यपद्धति",
+      "titleFirst": "एकीकृत नवीकरणीय ऊर्जा।",
+      "titleSecond": "इंजीनियरिंग से निरंतर सेवा तक।",
       "steps": {
-        "consultation": "परामर्श",
-        "system": "सिस्टम विकल्प",
-        "installation": "स्थापना व सहायता"
+        "consultation": "परामर्श व साइट आकलन",
+        "system": "सौर, पवन व हाइब्रिड डिज़ाइन",
+        "installation": "स्थापना, कमीशनिंग व सहायता"
       }
     },
     "statsRibbon": {
@@ -777,7 +777,7 @@
     "heroSliderAriaLabel": "विशेष रुप से प्रदर्शित नवीकरणीय ऊर्जा समाधान",
     "solarConsultationBanner": {
       "brand": "AeroSun Energy",
-      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "brandSubtitle": "Renewable Energy Installation",
       "title": "Renewable Energy Solutions,",
       "titleAccent": "Engineering & Installation",
       "description": "साइट आकलन और सिस्टम क्षमता से लेकर स्पष्ट परियोजना अनुमान तक, अपने घर या व्यवसाय के लिए व्यावहारिक मार्गदर्शन पाएं।"
@@ -787,7 +787,7 @@
       "learnMore": "और जानें",
       "stats": [
         { "value": "25+ वर्ष", "label": "स्वच्छ ऊर्जा से बचत" },
-        { "value": "100%", "label": "आवेदन में सहायता" },
+        { "value": "योजना से सेवा तक", "label": "इंजीनियरिंग, स्थापना और सहायता" },
         { "value": "हरित", "label": "भविष्य" }
       ],
       "benefits": [

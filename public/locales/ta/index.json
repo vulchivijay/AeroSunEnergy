@@ -206,13 +206,13 @@
       }
     ],
     "trustRibbon": {
-      "eyebrow": "AeroSun உறுதி",
-      "titleFirst": "சூரியத் திட்டம், தெளிவாக.",
-      "titleSecond": "ஒவ்வொரு படியிலும்.",
+      "eyebrow": "AeroSun அணுகுமுறை",
+      "titleFirst": "ஒருங்கிணைந்த புதுப்பிக்கத்தக்க ஆற்றல்.",
+      "titleSecond": "பொறியியலிலிருந்து தொடர்ச்சியான சேவை வரை.",
       "steps": {
-        "consultation": "ஆலோசனை",
-        "system": "அமைப்பு விருப்பங்கள்",
-        "installation": "நிறுவல் & ஆதரவு"
+        "consultation": "ஆலோசனை & தள மதிப்பீடு",
+        "system": "சூரிய, காற்றாலை & ஹைப்ரிட் வடிவமைப்பு",
+        "installation": "நிறுவல், சோதனை இயக்கம் & ஆதரவு"
       }
     },
     "statsRibbon": {
@@ -758,7 +758,7 @@
     },
     "solarConsultationBanner": {
       "brand": "AeroSun Energy",
-      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "brandSubtitle": "Renewable Energy Installation",
       "title": "Renewable Energy Solutions,",
       "titleAccent": "Engineering & Installation",
       "description": "தள ஆய்வு மற்றும் அமைப்பு அளவிலிருந்து தெளிவான திட்ட மதிப்பீடு வரை, வீடு அல்லது வணிகத்திற்கான நடைமுறை வழிகாட்டுதலைப் பெறுங்கள்."
@@ -768,7 +768,7 @@
       "learnMore": "மேலும் அறிக",
       "stats": [
         { "value": "25+ ஆண்டுகள்", "label": "சுத்தமான ஆற்றல் சேமிப்பு" },
-        { "value": "100%", "label": "விண்ணப்ப உதவி" },
+        { "value": "திட்டம் முதல் சேவை வரை", "label": "பொறியியல், நிறுவல் & சேவை" },
         { "value": "பசுமை", "label": "நாளை" }
       ],
       "benefits": [

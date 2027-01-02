@@ -195,7 +195,7 @@ export function TrustRibbon({
   return (
     <section aria-labelledby="aerosun-banner-title" className={className}>
       <div
-        className="relative isolate w-full overflow-hidden bg-[#08164e] text-white"
+        className="relative isolate w-full overflow-hidden bg-[#08164e] text-white pt-8 sm:pt-12 md:pt-16"
         style={{ background: TRUST_RIBBON_BACKGROUND }}
       >
         {leadingContent}
@@ -226,7 +226,6 @@ export function TrustRibbon({
                   {content.titleSecond}
                 </span>
               </Heading>
-
             </div>
 
             <div className="relative min-h-[400px] sm:min-h-[450px] md:h-full md:min-h-0 md:-translate-y-6">
