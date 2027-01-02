@@ -229,9 +229,6 @@ export function SchemeBanner({ t }: { t: Translations }) {
               >
                 {banner.providerDisclaimer}
               </p>
-              <p className="mt-3 rounded-lg border border-amber-200/70 bg-amber-50 px-4 py-1 text-[14px] leading-5 text-slate-950">
-                {t.governmentSchemeDisclaimer}
-              </p>
             </div>
             <HomepageSubsidyEligibilityForm content={t.home.subsidyEligibility} />
             <div className="mt-3 grid grid-cols-2 gap-3 xl:grid-cols-4">

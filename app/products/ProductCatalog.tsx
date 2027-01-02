@@ -145,10 +145,10 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                     </span>
                   </div>
                 </div>
-                <span className="font-mono text-sm font-bold tracking-widest text-teal-800">
+                <span className="font-mono text-sm font-bold tracking-widest text-teal-800 hidden">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <p className="mt-4 text-sm font-bold uppercase tracking-[0.12em] text-teal-800">
+                <p className="mt-4 text-sm font-bold uppercase tracking-[0.12em] text-teal-800 hidden">
                   {categoryLabels.get(product.category)}
                 </p>
                 <h2 className="mt-3 text-lg font-semibold leading-snug text-slate-950">
@@ -175,7 +175,7 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                     ))}
                   </ul>
                 )}
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-teal-800 group-hover:text-teal-950">
+                <span className="mt-5 hidden items-center gap-2 text-sm font-semibold text-teal-800 group-hover:text-teal-950">
                   {labels.viewDetails}
                   <span aria-hidden="true">→</span>
                 </span>

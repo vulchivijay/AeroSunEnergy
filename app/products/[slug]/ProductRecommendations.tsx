@@ -123,7 +123,7 @@ export default function ProductRecommendations({
           <p className="mt-2 text-sm text-slate-600">
             {labels.manufacturerLabel} {item.manufacturer}
           </p>
-          <span className="mt-auto pt-4 text-sm font-semibold text-teal-800">
+          <span className="mt-auto pt-4 text-sm font-semibold text-teal-800 hidden">
             {labels.viewDetails} <span aria-hidden="true">→</span>
           </span>
         </Link>
