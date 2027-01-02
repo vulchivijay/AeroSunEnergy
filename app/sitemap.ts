@@ -48,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${SITE_URL}/finance`,
+      url: `${SITE_URL}/project-budgeting`,
       lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
@@ -192,25 +192,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${SITE_URL}/know-eligibility`,
+      url: `${SITE_URL}/site-feasibility`,
       lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
-      url: `${SITE_URL}/subsidy`,
+      url: `${SITE_URL}/solar-project-planning`,
       lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${SITE_URL}/subsidy/pm-surya-ghar`,
+      url: `${SITE_URL}/solar-project-planning/pm-surya-ghar`,
       lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${SITE_URL}/subsidy/statewise-subsidy`,
+      url: `${SITE_URL}/solar-project-planning/statewise-subsidy`,
       lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
@@ -222,7 +222,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     {
-      url: `${SITE_URL}/cancellation`,
+      url: `${SITE_URL}/cancellation-refund`,
       lastModified: LAST_MODIFIED,
       changeFrequency: 'yearly',
       priority: 0.3,

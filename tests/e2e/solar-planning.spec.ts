@@ -1,12 +1,12 @@
 import { expect, test } from '@playwright/test'
 
-test('former scheme URLs render solar planning pages without scheme copy', async ({ page }) => {
+test('solar planning routes render without scheme copy', async ({ page }) => {
   const routes = [
-    '/subsidy',
-    '/subsidy/pm-surya-ghar',
-    '/subsidy/statewise-subsidy',
-    '/know-eligibility',
-    '/finance',
+    '/solar-project-planning',
+    '/solar-project-planning/pm-surya-ghar',
+    '/solar-project-planning/statewise-subsidy',
+    '/site-feasibility',
+    '/project-budgeting',
   ]
 
   for (const route of routes) {
@@ -19,6 +19,37 @@ test('former scheme URLs render solar planning pages without scheme copy', async
     ).toBeVisible()
     await expect(page.getByText(/subsidy|PM Surya Ghar|government scheme/i)).toHaveCount(0)
   }
+})
+
+test('redirects retired planning URLs to their canonical routes', async ({ page }) => {
+  const redirects = [
+    { source: '/finance', destination: '/project-budgeting' },
+    { source: '/know-eligibility', destination: '/site-feasibility' },
+    { source: '/subsidy', destination: '/solar-project-planning' },
+    {
+      source: '/subsidy/pm-surya-ghar',
+      destination: '/solar-project-planning/pm-surya-ghar',
+    },
+    {
+      source: '/subsidy/statewise-subsidy',
+      destination: '/solar-project-planning/statewise-subsidy',
+    },
+    { source: '/cancellation', destination: '/cancellation-refund' },
+  ]
+
+  for (const { source, destination } of redirects) {
+    const response = await page.goto(source)
+
+    expect(response?.status()).toBe(200)
+    expect(new URL(page.url()).pathname).toBe(destination)
+  }
+})
+
+test('renders the cancellation and refund policy at its renamed route', async ({ page }) => {
+  const response = await page.goto('/cancellation-refund')
+
+  expect(response?.status()).toBe(200)
+  await expect(page.locator('main').getByRole('heading', { level: 1 })).toBeVisible()
 })
 
 test('renders replacement planning copy correctly in every supported locale', async ({
@@ -41,7 +72,7 @@ test('renders replacement planning copy correctly in every supported locale', as
         url: 'http://localhost:3000',
       },
     ])
-    const response = await page.goto('/know-eligibility')
+    const response = await page.goto('/site-feasibility')
 
     expect(response?.status()).toBe(200)
     await expect(page.locator('main').getByRole('heading', { level: 1 })).toHaveText(heading)

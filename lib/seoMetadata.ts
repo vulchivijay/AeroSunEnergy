@@ -766,8 +766,8 @@ export const pageSeoMetadata = {
       },
     },
   },
-  cancellation: createPublicSeoMetadata({
-    canonical: '/cancellation',
+  cancellationRefund: createPublicSeoMetadata({
+    canonical: '/cancellation-refund',
     title: 'Solar Cancellation & Refund Policy | AeroSun Energy',
     description:
       "Review AeroSun Energy's cancellation and refund terms for solar equipment and installation, including eligibility, timelines and how to request a refund.",
@@ -790,7 +790,7 @@ export const pageSeoMetadata = {
       'AeroSun Energy refund procedure',
       'solar order cancellation India',
       'rooftop solar refund terms India',
-      'solar installation cancellation Tirupati',
+      'solar project cancellation consultation',
       'solar purchase refund process',
       'solar advance refund conditions',
       'renewable equipment cancellation rules',
@@ -871,11 +871,11 @@ export const pageSeoMetadata = {
       googleBot: { index: false, follow: false },
     },
   },
-  finance: createPublicSeoMetadata({
-    canonical: '/finance',
-    title: 'Solar Project Budgeting & Financing | AeroSun Energy',
+  projectBudgeting: createPublicSeoMetadata({
+    canonical: '/project-budgeting',
+    title: 'Solar Project Budgeting & Financing Options | AeroSun Energy',
     description:
-      'Plan a solar project budget with equipment, installation, taxes, and available payment or lender options. Request a site-specific estimate from AeroSun Energy.',
+      'Plan a solar project budget with equipment, engineering, installation, taxes, and available payment or lender options. Request a site-specific estimate from AeroSun Energy.',
     keywords: [
       'solar project cost India',
       'rooftop solar project budgeting',
@@ -892,8 +892,8 @@ export const pageSeoMetadata = {
       'solar finance consultation',
       'residential solar project budget',
       'business rooftop solar cost planning',
-      'solar project estimate Andhra Pradesh',
-      'solar project budgeting Tirupati',
+      'site-specific solar project estimate',
+      'solar project budgeting guide',
       '3 kW solar system project cost',
       '5 kW home solar project estimate',
       'solar financing options India',
@@ -983,8 +983,8 @@ export const pageSeoMetadata = {
       googleBot: { index: true, follow: true },
     },
   },
-  knowEligibility: createPublicSeoMetadata({
-    canonical: '/know-eligibility',
+  siteFeasibility: createPublicSeoMetadata({
+    canonical: '/site-feasibility',
     title: 'Solar Site Feasibility & Readiness Assessment | AeroSun',
     description:
       'Assess roof condition, shade, electrical setup, access, and installation requirements before planning a rooftop solar system. Request a site consultation.',
@@ -1004,8 +1004,8 @@ export const pageSeoMetadata = {
       'solar system capacity assessment',
       'solar project planning checklist',
       'solar installation preparation India',
-      'rooftop solar feasibility Andhra Pradesh',
-      'solar site survey Tirupati',
+      'commercial solar readiness checklist',
+      'solar site feasibility consultation',
       'home solar roof assessment India',
       'solar electrical connection planning',
       'solar installation consultation',
@@ -1016,8 +1016,8 @@ export const pageSeoMetadata = {
       'site-specific rooftop solar planning',
     ],
   }),
-  subsidies: createSeoMetadata({
-    canonical: '/subsidy',
+  solarProjectPlanning: createSeoMetadata({
+    canonical: '/solar-project-planning',
     title: 'Solar Project Planning & Installation Guide | AeroSun',
     description:
       'Plan a rooftop solar project with guidance on site assessment, system options, installation scope, and project costs. Request a consultation and estimate.',
@@ -1037,8 +1037,8 @@ export const pageSeoMetadata = {
       'solar roof suitability assessment',
       'on-grid solar project planning',
       'hybrid solar system planning',
-      'solar project consultation Andhra Pradesh',
-      'rooftop solar planning Tirupati',
+      'solar project site readiness evaluation',
+      'solar installation project planning',
       'home solar system design India',
       'commercial rooftop solar consultation',
       'solar installation timeline planning',
@@ -1051,7 +1051,7 @@ export const pageSeoMetadata = {
     openGraphImage: '/solar-energy/opengraph-image.png',
   }),
   pmSuryaGhar: createSeoMetadata({
-    canonical: '/subsidy/pm-surya-ghar',
+    canonical: '/solar-project-planning/pm-surya-ghar',
     title: 'Rooftop Solar System Design & Installation Steps | AeroSun',
     description:
       'Explore the steps for assessing a rooftop, selecting a system configuration, preparing an installation scope, and reviewing a solar project estimate.',
@@ -1071,8 +1071,8 @@ export const pageSeoMetadata = {
       'rooftop solar commissioning steps',
       'solar project proposal process',
       'solar site assessment checklist',
-      'solar installation Andhra Pradesh',
-      'rooftop solar project Tirupati',
+      'solar project implementation planning',
+      'solar engineering installation guidance',
       '3 kW solar installation planning',
       '5 kW home solar system design',
       'residential solar installation guide India',
@@ -1085,7 +1085,7 @@ export const pageSeoMetadata = {
     openGraphImage: '/solar-energy/opengraph-image.png',
   }),
   stateWiseSolarSubsidy: createSeoMetadata({
-    canonical: '/subsidy/statewise-subsidy',
+    canonical: '/solar-project-planning/statewise-subsidy',
     title: 'Regional Rooftop Solar Planning | AeroSun Energy',
     description:
       'Plan a rooftop solar system around local weather, property conditions, utility procedures, and installation access. Get a site-specific assessment.',
@@ -1097,8 +1097,8 @@ export const pageSeoMetadata = {
       'solar installation weather considerations',
       'solar roof orientation assessment',
       'regional solar system sizing',
-      'solar project planning Andhra Pradesh',
-      'rooftop solar installation Tirupati',
+      'solar project planning for varied climates',
+      'regional rooftop solar system design',
       'solar installation requirements India',
       'residential solar regional planning',
       'commercial solar site planning India',
@@ -1107,7 +1107,7 @@ export const pageSeoMetadata = {
       'solar installation site conditions',
       'rooftop solar survey and quotation',
       'solar system design for local climate',
-      'Andhra Pradesh rooftop solar consultation',
+      'site-specific rooftop solar consultation',
       'solar project assessment for homes',
       'solar project design for businesses',
       'solar commissioning requirements by location',

@@ -36,6 +36,31 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/finance',
+        destination: '/project-budgeting',
+        permanent: true,
+      },
+      {
+        source: '/know-eligibility',
+        destination: '/site-feasibility',
+        permanent: true,
+      },
+      {
+        source: '/subsidy',
+        destination: '/solar-project-planning',
+        permanent: true,
+      },
+      {
+        source: '/subsidy/pm-surya-ghar',
+        destination: '/solar-project-planning/pm-surya-ghar',
+        permanent: true,
+      },
+      {
+        source: '/subsidy/statewise-subsidy',
+        destination: '/solar-project-planning/statewise-subsidy',
+        permanent: true,
+      },
+      {
         source: '/login',
         destination: '/auth/login',
         permanent: true,
@@ -71,8 +96,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/cancellation-refund',
-        destination: '/cancellation',
+        source: '/cancellation',
+        destination: '/cancellation-refund',
         permanent: true,
       },
       {

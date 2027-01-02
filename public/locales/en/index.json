@@ -4284,15 +4284,15 @@
       },
       {
         "label": "Site feasibility",
-        "href": "/know-eligibility"
+        "href": "/site-feasibility"
       },
       {
         "label": "Solar project planning",
-        "href": "/subsidy"
+        "href": "/solar-project-planning"
       },
       {
         "label": "Project budgeting",
-        "href": "/finance"
+        "href": "/project-budgeting"
       },
       {
         "label": "Solar Calculator",
@@ -8169,7 +8169,7 @@
       },
       {
         "label": "Cancellation & Refund",
-        "href": "/cancellation"
+        "href": "/cancellation-refund"
       }
     ],
     "attribution": {
