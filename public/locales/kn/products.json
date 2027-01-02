@@ -88,6 +88,12 @@
     {
       "id": "solar-outdoor-lighting-solutions-01",
       "name": "ಆಲ್-ಇನ್-ಒನ್ ಸೌರ ಬೀದಿ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/all-in-one_solar_street_lights.png",
+          "alt": "ಆಲ್-ಇನ್-ಒನ್ ಸೌರ ಬೀದಿ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -95,12 +101,24 @@
     {
       "id": "solar-outdoor-lighting-solutions-02",
       "name": "ಸೌರ LED ಬೀದಿ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_led_street_lights.png",
+          "alt": "ಸೌರ LED ಬೀದಿ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-03",
       "name": "ಸೌರ ರಸ್ತೆ ವಿಭಜಕ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_road_divider_lights.png",
+          "alt": "ಸೌರ ರಸ್ತೆ ವಿಭಜಕ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -108,12 +126,24 @@
     {
       "id": "solar-outdoor-lighting-solutions-04",
       "name": "Solar Highway Warning Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_highway_warning_lights.png",
+          "alt": "Solar Highway Warning Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-05",
       "name": "ಸೌರ ಮನೆ ಪ್ರವೇಶ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_home_entrance_lights.png",
+          "alt": "ಸೌರ ಮನೆ ಪ್ರವೇಶ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -121,6 +151,12 @@
     {
       "id": "solar-outdoor-lighting-solutions-06",
       "name": "ಸೌರ ಗೇಟ್ ಪಿಲ್ಲರ್ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_gate_pillar_lights.png",
+          "alt": "ಸೌರ ಗೇಟ್ ಪಿಲ್ಲರ್ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -128,42 +164,84 @@
     {
       "id": "solar-outdoor-lighting-solutions-07",
       "name": "Solar Wall Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_wall_lights.png",
+          "alt": "Solar Wall Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-08",
       "name": "Solar Garden Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_garden_lights.png",
+          "alt": "Solar Garden Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-09",
       "name": "Solar Landscape Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_landscape_lights.png",
+          "alt": "Solar Landscape Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-10",
       "name": "Solar Fence Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_fence_lights.png",
+          "alt": "Solar Fence Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-11",
       "name": "Solar Parking Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_parking_lights.png",
+          "alt": "Solar Parking Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-12",
       "name": "Solar Security Flood Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_security_flood_lights.png",
+          "alt": "Solar Security Flood Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-13",
       "name": "ಸೌರ ಮೋಷನ್ ಸೆನ್ಸರ್ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_motion_sensor_lights.png",
+          "alt": "ಸೌರ ಮೋಷನ್ ಸೆನ್ಸರ್ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -171,18 +249,36 @@
     {
       "id": "solar-outdoor-lighting-solutions-14",
       "name": "Solar Staircase Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_staircase_lights.png",
+          "alt": "Solar Staircase Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-outdoor-lighting-solutions-15",
       "name": "Solar Balcony Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_balcony_lights.png",
+          "alt": "Solar Balcony Lights"
+        }
+      ],
       "category": "solar-outdoor-lighting-solutions",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-01",
       "name": "ಸೌರ CCTV ಕ್ಯಾಮೆರಾಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_cctv_cameras.png",
+          "alt": "ಸೌರ CCTV ಕ್ಯಾಮೆರಾಗಳು"
+        }
+      ],
       "category": "solar-home-security-products",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -190,60 +286,120 @@
     {
       "id": "solar-home-security-products-02",
       "name": "Solar Wi-Fi Security Cameras",
+      "images": [
+        {
+          "src": "/images/products/solar_wi-fi_security_cameras.png",
+          "alt": "Solar Wi-Fi Security Cameras"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-03",
       "name": "Solar 4G SIM CCTV Cameras",
+      "images": [
+        {
+          "src": "/images/products/solar_4g_sim_cctv_cameras.png",
+          "alt": "Solar 4G SIM CCTV Cameras"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-04",
       "name": "Solar PTZ Cameras",
+      "images": [
+        {
+          "src": "/images/products/solar_ptz_cameras.png",
+          "alt": "Solar PTZ Cameras"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-05",
       "name": "Solar Wireless Doorbell Cameras",
+      "images": [
+        {
+          "src": "/images/products/solar_wireless_doorbell_cameras.png",
+          "alt": "Solar Wireless Doorbell Cameras"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-06",
       "name": "Solar Video Doorbells",
+      "images": [
+        {
+          "src": "/images/products/solar_video_doorbells.png",
+          "alt": "Solar Video Doorbells"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-07",
       "name": "Solar Motion Detection Alarms",
+      "images": [
+        {
+          "src": "/images/products/solar_motion_detection_alarms.png",
+          "alt": "Solar Motion Detection Alarms"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-08",
       "name": "Solar Security Sensors",
+      "images": [
+        {
+          "src": "/images/products/solar_security_sensors.png",
+          "alt": "Solar Security Sensors"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-09",
       "name": "Solar Perimeter Security Systems",
+      "images": [
+        {
+          "src": "/images/products/solar_perimeter_security_systems.png",
+          "alt": "Solar Perimeter Security Systems"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-security-products-10",
       "name": "Solar Smart Gate Monitoring Systems",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_gate_monitoring_systems.png",
+          "alt": "Solar Smart Gate Monitoring Systems"
+        }
+      ],
       "category": "solar-home-security-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-01",
       "name": "ಸೌರ ರೀಚಾರ್ಜ್ ಟಾರ್ಚ್ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_rechargeable_torch_lights.png",
+          "alt": "ಸೌರ ರೀಚಾರ್ಜ್ ಟಾರ್ಚ್ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -251,12 +407,24 @@
     {
       "id": "solar-portable-lighting-products-02",
       "name": "Solar LED Flashlights",
+      "images": [
+        {
+          "src": "/images/products/solar_led_flashlights.png",
+          "alt": "Solar LED Flashlights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-03",
       "name": "ಸೌರ ಕ್ಯಾಂಪಿಂಗ್ ಲ್ಯಾಂಟರ್‌ಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_camping_lanterns.png",
+          "alt": "ಸೌರ ಕ್ಯಾಂಪಿಂಗ್ ಲ್ಯಾಂಟರ್‌ಗಳು"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -264,6 +432,12 @@
     {
       "id": "solar-portable-lighting-products-04",
       "name": "ಸೌರ ತುರ್ತು ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_lights.png",
+          "alt": "ಸೌರ ತುರ್ತು ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -271,30 +445,60 @@
     {
       "id": "solar-portable-lighting-products-05",
       "name": "Solar Headlamps",
+      "images": [
+        {
+          "src": "/images/products/solar_headlamps.png",
+          "alt": "Solar Headlamps"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-06",
       "name": "Solar Reading Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_reading_lights.png",
+          "alt": "Solar Reading Lights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-07",
       "name": "Solar Study Lamps",
+      "images": [
+        {
+          "src": "/images/products/solar_study_lamps.png",
+          "alt": "Solar Study Lamps"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-08",
       "name": "Solar Tent Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_tent_lights.png",
+          "alt": "Solar Tent Lights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-09",
       "name": "ಸೌರ ಬೈಸಿಕಲ್ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_bicycle_lights.png",
+          "alt": "ಸೌರ ಬೈಸಿಕಲ್ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "priority": "medium",
       "manufacturer": "AeroSun Energy™"
@@ -302,6 +506,12 @@
     {
       "id": "solar-portable-lighting-products-10",
       "name": "ಸೌರ ಹೆಲ್ಮೆಟ್ ದೀಪಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_helmet_lights.png",
+          "alt": "ಸೌರ ಹೆಲ್ಮೆಟ್ ದೀಪಗಳು"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "priority": "medium",
       "manufacturer": "AeroSun Energy™"
@@ -309,36 +519,72 @@
     {
       "id": "solar-portable-lighting-products-11",
       "name": "Solar Safety Warning Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_safety_warning_lights.png",
+          "alt": "Solar Safety Warning Lights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-12",
       "name": "Solar Inspection Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_inspection_lights.png",
+          "alt": "Solar Inspection Lights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-13",
       "name": "Solar Work Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_work_lights.png",
+          "alt": "Solar Work Lights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-portable-lighting-products-14",
       "name": "Solar Search Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_search_lights.png",
+          "alt": "Solar Search Lights"
+        }
+      ],
       "category": "solar-portable-lighting-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-01",
       "name": "Solar Mobile Chargers",
+      "images": [
+        {
+          "src": "/images/products/solar_mobile_chargers.png",
+          "alt": "Solar Mobile Chargers"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-02",
       "name": "ಸೌರ ಪವರ್ ಬ್ಯಾಂಕ್‌ಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_power_banks.png",
+          "alt": "ಸೌರ ಪವರ್ ಬ್ಯಾಂಕ್‌ಗಳು"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "priority": "high",
       "manufacturer": "AeroSun Energy™"
@@ -346,6 +592,12 @@
     {
       "id": "solar-mobile-and-laptop-charging-products-03",
       "name": "ಮಡಚಬಹುದಾದ ಸೌರ ಫೋನ್ ಚಾರ್ಜರ್‌ಗಳು",
+      "images": [
+        {
+          "src": "/images/products/foldable_solar_phone_chargers.png",
+          "alt": "ಮಡಚಬಹುದಾದ ಸೌರ ಫೋನ್ ಚಾರ್ಜರ್‌ಗಳು"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "priority": "medium",
       "manufacturer": "AeroSun Energy™"
@@ -353,18 +605,36 @@
     {
       "id": "solar-mobile-and-laptop-charging-products-04",
       "name": "Solar USB Chargers",
+      "images": [
+        {
+          "src": "/images/products/solar_usb_chargers.png",
+          "alt": "Solar USB Chargers"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-05",
       "name": "Solar Type-C Chargers",
+      "images": [
+        {
+          "src": "/images/products/solar_type-c_chargers.png",
+          "alt": "Solar Type-C Chargers"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-06",
       "name": "ಸೌರ ಲ್ಯಾಪ್‌ಟಾಪ್ ಚಾರ್ಜರ್‌ಗಳು",
+      "images": [
+        {
+          "src": "/images/products/solar_laptop_chargers.png",
+          "alt": "ಸೌರ ಲ್ಯಾಪ್‌ಟಾಪ್ ಚಾರ್ಜರ್‌ಗಳು"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "priority": "medium",
       "manufacturer": "AeroSun Energy™"
@@ -372,210 +642,420 @@
     {
       "id": "solar-mobile-and-laptop-charging-products-07",
       "name": "Solar Charging Stations",
+      "images": [
+        {
+          "src": "/images/products/solar_charging_stations.png",
+          "alt": "Solar Charging Stations"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-08",
       "name": "Solar Charging Backpacks",
+      "images": [
+        {
+          "src": "/images/products/solar_charging_backpacks.png",
+          "alt": "Solar Charging Backpacks"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-09",
       "name": "Solar Wireless Charging Pads",
+      "images": [
+        {
+          "src": "/images/products/solar_wireless_charging_pads.png",
+          "alt": "Solar Wireless Charging Pads"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-10",
       "name": "Portable Solar Power Stations",
+      "images": [
+        {
+          "src": "/images/products/portable_solar_power_stations.png",
+          "alt": "Portable Solar Power Stations"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-11",
       "name": "Solar Emergency Charging Kits",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_charging_kits.png",
+          "alt": "Solar Emergency Charging Kits"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-mobile-and-laptop-charging-products-12",
       "name": "Solar Multi-Device Charging Hubs",
+      "images": [
+        {
+          "src": "/images/products/solar_multi-device_charging_hubs.png",
+          "alt": "Solar Multi-Device Charging Hubs"
+        }
+      ],
       "category": "solar-mobile-and-laptop-charging-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-01",
       "name": "Solar Home Ventilation Fans",
+      "images": [
+        {
+          "src": "/images/products/solar_home_ventilation_fans.png",
+          "alt": "Solar Home Ventilation Fans"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-02",
       "name": "Solar Exhaust Fans",
+      "images": [
+        {
+          "src": "/images/products/solar_exhaust_fans.png",
+          "alt": "Solar Exhaust Fans"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-03",
       "name": "Solar Attic Fans",
+      "images": [
+        {
+          "src": "/images/products/solar_attic_fans.png",
+          "alt": "Solar Attic Fans"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-04",
       "name": "Solar Smart Doorbells",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_doorbells.png",
+          "alt": "Solar Smart Doorbells"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-05",
       "name": "Solar Wireless Sensors",
+      "images": [
+        {
+          "src": "/images/products/solar_wireless_sensors.png",
+          "alt": "Solar Wireless Sensors"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-06",
       "name": "Solar Automatic Garden Watering Systems",
+      "images": [
+        {
+          "src": "/images/products/solar_automatic_garden_watering_systems.png",
+          "alt": "Solar Automatic Garden Watering Systems"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-07",
       "name": "Solar Smart Home Controllers",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_home_controllers.png",
+          "alt": "Solar Smart Home Controllers"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-08",
       "name": "Solar Digital Clocks",
+      "images": [
+        {
+          "src": "/images/products/solar_digital_clocks.png",
+          "alt": "Solar Digital Clocks"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-09",
       "name": "Solar Decorative Lamps",
+      "images": [
+        {
+          "src": "/images/products/solar_decorative_lamps.png",
+          "alt": "Solar Decorative Lamps"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-home-and-smart-living-products-10",
       "name": "Solar Mosquito Repellent Devices",
+      "images": [
+        {
+          "src": "/images/products/solar_mosquito_repellent_devices.png",
+          "alt": "Solar Mosquito Repellent Devices"
+        }
+      ],
       "category": "solar-home-and-smart-living-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-01",
       "name": "Solar Car Battery Maintainers",
+      "images": [
+        {
+          "src": "/images/products/solar_car_battery_maintainers.png",
+          "alt": "Solar Car Battery Maintainers"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-02",
       "name": "Solar Car Ventilation Fans",
+      "images": [
+        {
+          "src": "/images/products/solar_car_ventilation_fans.png",
+          "alt": "Solar Car Ventilation Fans"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-03",
       "name": "Solar Car Emergency Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_car_emergency_lights.png",
+          "alt": "Solar Car Emergency Lights"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-04",
       "name": "Solar Motorcycle Safety Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_motorcycle_safety_lights.png",
+          "alt": "Solar Motorcycle Safety Lights"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-05",
       "name": "Solar Bicycle Light",
+      "images": [
+        {
+          "src": "/images/products/solar_bicycle_light.png",
+          "alt": "Solar Bicycle Light"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-06",
       "name": "Solar Bicycle Light",
+      "images": [
+        {
+          "src": "/images/products/solar_bicycle_light.png",
+          "alt": "Solar Bicycle Light"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-07",
       "name": "Solar Vehicle Warning Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_vehicle_warning_lights.png",
+          "alt": "Solar Vehicle Warning Lights"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-08",
       "name": "Solar Portable Vehicle Chargers",
+      "images": [
+        {
+          "src": "/images/products/solar_portable_vehicle_chargers.png",
+          "alt": "Solar Portable Vehicle Chargers"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-09",
       "name": "Solar Camping Accessories",
+      "images": [
+        {
+          "src": "/images/products/solar_camping_accessories.png",
+          "alt": "Solar Camping Accessories"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-automotive-and-mobility-accessories-10",
       "name": "Solar Dashboard Charging Accessories",
+      "images": [
+        {
+          "src": "/images/products/solar_dashboard_charging_accessories.png",
+          "alt": "Solar Dashboard Charging Accessories"
+        }
+      ],
       "category": "solar-automotive-and-mobility-accessories",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-01",
       "name": "Solar Agricultural Pest Repellers",
+      "images": [
+        {
+          "src": "/images/products/solar_agricultural_pest_repellers.png",
+          "alt": "Solar Agricultural Pest Repellers"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-02",
       "name": "Solar Insect Traps",
+      "images": [
+        {
+          "src": "/images/products/solar_insect_traps.png",
+          "alt": "Solar Insect Traps"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-03",
       "name": "Solar Farm CCTV Cameras",
+      "images": [
+        {
+          "src": "/images/products/solar_farm_cctv_cameras.png",
+          "alt": "Solar Farm CCTV Cameras"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-04",
       "name": "Solar Irrigation Controllers",
+      "images": [
+        {
+          "src": "/images/products/solar_irrigation_controllers.png",
+          "alt": "Solar Irrigation Controllers"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-05",
       "name": "Solar Electric Fence Energizers",
+      "images": [
+        {
+          "src": "/images/products/solar_electric_fence_energizers.png",
+          "alt": "Solar Electric Fence Energizers"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-06",
       "name": "Solar Farm Lights",
+      "images": [
+        {
+          "src": "/images/products/solar_farm_lights.png",
+          "alt": "Solar Farm Lights"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-07",
       "name": "Solar Livestock Monitoring Devices",
+      "images": [
+        {
+          "src": "/images/products/solar_livestock_monitoring_devices.png",
+          "alt": "Solar Livestock Monitoring Devices"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "solar-agricultural-and-rural-products-08",
       "name": "Solar Water Level Monitoring Systems",
+      "images": [
+        {
+          "src": "/images/products/solar_water_level_monitoring_systems.png",
+          "alt": "Solar Water Level Monitoring Systems"
+        }
+      ],
       "category": "solar-agricultural-and-rural-products",
       "manufacturer": "AeroSun Energy™"
     },
     {
       "id": "innovation-smart-solar-home-products-01",
       "name": "Smart Solar Entrance Light",
+      "images": [
+        {
+          "src": "/images/products/smart_solar_entrance_light.png",
+          "alt": "Smart Solar Entrance Light"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Automatic illumination when someone approaches",
       "manufacturer": "AeroSun Energy™"
@@ -583,6 +1063,12 @@
     {
       "id": "innovation-smart-solar-home-products-02",
       "name": "Solar House Number Plate",
+      "images": [
+        {
+          "src": "/images/products/solar_house_number_plate.png",
+          "alt": "Solar House Number Plate"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Illuminated address display",
       "manufacturer": "AeroSun Energy™"
@@ -590,6 +1076,12 @@
     {
       "id": "innovation-smart-solar-home-products-03",
       "name": "Solar Smart Doorbell",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_doorbell.png",
+          "alt": "Solar Smart Doorbell"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Camera, bell and solar charging",
       "manufacturer": "AeroSun Energy™"
@@ -597,6 +1089,12 @@
     {
       "id": "innovation-smart-solar-home-products-04",
       "name": "Solar Automatic Gate Light",
+      "images": [
+        {
+          "src": "/images/products/solar_automatic_gate_light.png",
+          "alt": "Solar Automatic Gate Light"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Detects vehicle and pedestrian movement",
       "manufacturer": "AeroSun Energy™"
@@ -604,6 +1102,12 @@
     {
       "id": "innovation-smart-solar-home-products-05",
       "name": "Solar Staircase Light",
+      "images": [
+        {
+          "src": "/images/products/solar_staircase_light.png",
+          "alt": "Solar Staircase Light"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Step-by-step motion-activated lighting",
       "manufacturer": "AeroSun Energy™"
@@ -611,6 +1115,12 @@
     {
       "id": "innovation-smart-solar-home-products-06",
       "name": "Solar Window Security Alarm",
+      "images": [
+        {
+          "src": "/images/products/solar_window_security_alarm.png",
+          "alt": "Solar Window Security Alarm"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Solar-powered intrusion detection",
       "manufacturer": "AeroSun Energy™"
@@ -618,6 +1128,12 @@
     {
       "id": "innovation-smart-solar-home-products-07",
       "name": "Solar Smart Balcony Light",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_balcony_light.png",
+          "alt": "Solar Smart Balcony Light"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Automatic brightness adjustment",
       "manufacturer": "AeroSun Energy™"
@@ -625,6 +1141,12 @@
     {
       "id": "innovation-smart-solar-home-products-08",
       "name": "Solar Emergency Home Backup",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_home_backup.png",
+          "alt": "Solar Emergency Home Backup"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Automatic backup lighting during power cuts",
       "manufacturer": "AeroSun Energy™"
@@ -632,6 +1154,12 @@
     {
       "id": "innovation-smart-solar-home-products-09",
       "name": "Solar Smart Letterbox",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_letterbox.png",
+          "alt": "Solar Smart Letterbox"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Parcel delivery notification",
       "manufacturer": "AeroSun Energy™"
@@ -639,6 +1167,12 @@
     {
       "id": "innovation-smart-solar-home-products-10",
       "name": "Solar Home Perimeter Security",
+      "images": [
+        {
+          "src": "/images/products/solar_home_perimeter_security.png",
+          "alt": "Solar Home Perimeter Security"
+        }
+      ],
       "category": "innovation-smart-solar-home-products",
       "description": "Motion detection and warning system",
       "manufacturer": "AeroSun Energy™"
@@ -646,6 +1180,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-01",
       "name": "Solar Smart Road Divider",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_road_divider.png",
+          "alt": "Solar Smart Road Divider"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Illuminated road divider indicators",
       "manufacturer": "AeroSun Energy™"
@@ -653,6 +1193,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-02",
       "name": "Solar Road Studs",
+      "images": [
+        {
+          "src": "/images/products/solar_road_studs.png",
+          "alt": "Solar Road Studs"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Nighttime road visibility",
       "manufacturer": "AeroSun Energy™"
@@ -660,6 +1206,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-03",
       "name": "Solar Pedestrian Crossing Light",
+      "images": [
+        {
+          "src": "/images/products/solar_pedestrian_crossing_light.png",
+          "alt": "Solar Pedestrian Crossing Light"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Motion-activated pedestrian warning",
       "manufacturer": "AeroSun Energy™"
@@ -667,6 +1219,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-04",
       "name": "Solar Smart Speed Breaker Indicator",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_speed_breaker_indicator.png",
+          "alt": "Solar Smart Speed Breaker Indicator"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Flashing warning before speed breakers",
       "manufacturer": "AeroSun Energy™"
@@ -674,6 +1232,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-05",
       "name": "Solar Accident Warning Beacon",
+      "images": [
+        {
+          "src": "/images/products/solar_accident_warning_beacon.png",
+          "alt": "Solar Accident Warning Beacon"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Emergency roadside alert",
       "manufacturer": "AeroSun Energy™"
@@ -681,6 +1245,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-06",
       "name": "Solar Smart Bus Stop",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_bus_stop.png",
+          "alt": "Solar Smart Bus Stop"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Lighting, USB charging and information display",
       "manufacturer": "AeroSun Energy™"
@@ -688,6 +1258,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-07",
       "name": "Solar Highway Emergency Call Box",
+      "images": [
+        {
+          "src": "/images/products/solar_highway_emergency_call_box.png",
+          "alt": "Solar Highway Emergency Call Box"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Wireless emergency communication",
       "manufacturer": "AeroSun Energy™"
@@ -695,6 +1271,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-08",
       "name": "Solar Smart Traffic Cone",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_traffic_cone.png",
+          "alt": "Solar Smart Traffic Cone"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Rechargeable flashing safety beacon",
       "manufacturer": "AeroSun Energy™"
@@ -702,6 +1284,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-09",
       "name": "Solar Construction Warning Light",
+      "images": [
+        {
+          "src": "/images/products/solar_construction_warning_light.png",
+          "alt": "Solar Construction Warning Light"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Portable hazard indication",
       "manufacturer": "AeroSun Energy™"
@@ -709,6 +1297,12 @@
     {
       "id": "innovation-solar-road-infrastructure-products-10",
       "name": "Solar Reflective Road Sign",
+      "images": [
+        {
+          "src": "/images/products/solar_reflective_road_sign.png",
+          "alt": "Solar Reflective Road Sign"
+        }
+      ],
       "category": "innovation-solar-road-infrastructure-products",
       "description": "Illuminated road signage",
       "manufacturer": "AeroSun Energy™"
@@ -716,6 +1310,12 @@
     {
       "id": "innovation-personal-solar-gadgets-01",
       "name": "Solar Multi-Function Torch",
+      "images": [
+        {
+          "src": "/images/products/solar_multi-function_torch.png",
+          "alt": "Solar Multi-Function Torch"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Torch, emergency light and power bank",
       "manufacturer": "AeroSun Energy™"
@@ -723,6 +1323,12 @@
     {
       "id": "innovation-personal-solar-gadgets-02",
       "name": "Smart Solar Helmet Light",
+      "images": [
+        {
+          "src": "/images/products/smart_solar_helmet_light.png",
+          "alt": "Smart Solar Helmet Light"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Brake indication and turn signals",
       "manufacturer": "AeroSun Energy™"
@@ -730,6 +1336,12 @@
     {
       "id": "innovation-personal-solar-gadgets-03",
       "name": "Solar Safety Helmet",
+      "images": [
+        {
+          "src": "/images/products/solar_safety_helmet.png",
+          "alt": "Solar Safety Helmet"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Integrated lighting and emergency beacon",
       "manufacturer": "AeroSun Energy™"
@@ -737,6 +1349,12 @@
     {
       "id": "innovation-personal-solar-gadgets-04",
       "name": "Solar Smart Backpack",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_backpack.png",
+          "alt": "Solar Smart Backpack"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Integrated flexible solar charging",
       "manufacturer": "AeroSun Energy™"
@@ -744,6 +1362,12 @@
     {
       "id": "innovation-personal-solar-gadgets-05",
       "name": "Solar Camping Power Kit",
+      "images": [
+        {
+          "src": "/images/products/solar_camping_power_kit.png",
+          "alt": "Solar Camping Power Kit"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Lighting, USB charging and emergency power",
       "manufacturer": "AeroSun Energy™"
@@ -751,6 +1375,12 @@
     {
       "id": "innovation-personal-solar-gadgets-06",
       "name": "Solar Emergency Radio",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_radio.png",
+          "alt": "Solar Emergency Radio"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Radio, flashlight and mobile charging",
       "manufacturer": "AeroSun Energy™"
@@ -758,6 +1388,12 @@
     {
       "id": "innovation-personal-solar-gadgets-07",
       "name": "Solar Wearable Safety Light",
+      "images": [
+        {
+          "src": "/images/products/solar_wearable_safety_light.png",
+          "alt": "Solar Wearable Safety Light"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Personal visibility at night",
       "manufacturer": "AeroSun Energy™"
@@ -765,6 +1401,12 @@
     {
       "id": "innovation-personal-solar-gadgets-08",
       "name": "Solar Reading Glasses Light",
+      "images": [
+        {
+          "src": "/images/products/solar_reading_glasses_light.png",
+          "alt": "Solar Reading Glasses Light"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Compact rechargeable reading illumination",
       "manufacturer": "AeroSun Energy™"
@@ -772,6 +1414,12 @@
     {
       "id": "innovation-personal-solar-gadgets-09",
       "name": "Solar Travel Charger",
+      "images": [
+        {
+          "src": "/images/products/solar_travel_charger.png",
+          "alt": "Solar Travel Charger"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Foldable solar charging system",
       "manufacturer": "AeroSun Energy™"
@@ -779,6 +1427,12 @@
     {
       "id": "innovation-personal-solar-gadgets-10",
       "name": "Solar Emergency Multi-Tool",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_multi-tool.png",
+          "alt": "Solar Emergency Multi-Tool"
+        }
+      ],
       "category": "innovation-personal-solar-gadgets",
       "description": "Lighting, USB charging and emergency signaling",
       "manufacturer": "AeroSun Energy™"
@@ -786,6 +1440,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-01",
       "name": "Solar Wireless Power Bank",
+      "images": [
+        {
+          "src": "/images/products/solar_wireless_power_bank.png",
+          "alt": "Solar Wireless Power Bank"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Solar-assisted wireless charging",
       "manufacturer": "AeroSun Energy™"
@@ -793,6 +1453,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-02",
       "name": "Foldable Solar Laptop Charger",
+      "images": [
+        {
+          "src": "/images/products/foldable_solar_laptop_charger.png",
+          "alt": "Foldable Solar Laptop Charger"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Portable USB-C PD charging",
       "manufacturer": "AeroSun Energy™"
@@ -800,6 +1466,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-03",
       "name": "Solar Charging Desk",
+      "images": [
+        {
+          "src": "/images/products/solar_charging_desk.png",
+          "alt": "Solar Charging Desk"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Integrated solar charging surface",
       "manufacturer": "AeroSun Energy™"
@@ -807,6 +1479,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-04",
       "name": "Solar Public Charging Station",
+      "images": [
+        {
+          "src": "/images/products/solar_public_charging_station.png",
+          "alt": "Solar Public Charging Station"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Multiple USB charging ports",
       "manufacturer": "AeroSun Energy™"
@@ -814,6 +1492,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-05",
       "name": "Solar Smart Battery Box",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_battery_box.png",
+          "alt": "Solar Smart Battery Box"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Battery, display and multiple outputs",
       "manufacturer": "AeroSun Energy™"
@@ -821,6 +1505,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-06",
       "name": "Solar Emergency Phone Case",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_phone_case.png",
+          "alt": "Solar Emergency Phone Case"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Integrated solar-assisted charging",
       "manufacturer": "AeroSun Energy™"
@@ -828,6 +1518,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-07",
       "name": "Solar Window Charger",
+      "images": [
+        {
+          "src": "/images/products/solar_window_charger.png",
+          "alt": "Solar Window Charger"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Window-mounted solar charging",
       "manufacturer": "AeroSun Energy™"
@@ -835,6 +1531,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-08",
       "name": "Solar Charging Backpack for Laptops",
+      "images": [
+        {
+          "src": "/images/products/solar_charging_backpack_for_laptops.png",
+          "alt": "Solar Charging Backpack for Laptops"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Portable charging while travelling",
       "manufacturer": "AeroSun Energy™"
@@ -842,6 +1544,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-09",
       "name": "Solar Multi-Port Charging Hub",
+      "images": [
+        {
+          "src": "/images/products/solar_multi-port_charging_hub.png",
+          "alt": "Solar Multi-Port Charging Hub"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Simultaneous device charging",
       "manufacturer": "AeroSun Energy™"
@@ -849,6 +1557,12 @@
     {
       "id": "innovation-solar-mobile-electronic-innovations-10",
       "name": "Solar Power Station with UPS",
+      "images": [
+        {
+          "src": "/images/products/solar_power_station_with_ups.png",
+          "alt": "Solar Power Station with UPS"
+        }
+      ],
       "category": "innovation-solar-mobile-electronic-innovations",
       "description": "Portable backup power",
       "manufacturer": "AeroSun Energy™"
@@ -856,6 +1570,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-01",
       "name": "Solar AI CCTV Camera",
+      "images": [
+        {
+          "src": "/images/products/solar_ai_cctv_camera.png",
+          "alt": "Solar AI CCTV Camera"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Intelligent person and vehicle detection",
       "manufacturer": "AeroSun Energy™"
@@ -863,6 +1583,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-02",
       "name": "Solar 360? Security Camera",
+      "images": [
+        {
+          "src": "/images/products/solar_360?_security_camera.png",
+          "alt": "Solar 360? Security Camera"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Panoramic surveillance",
       "manufacturer": "AeroSun Energy™"
@@ -870,6 +1596,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-03",
       "name": "Solar Camera with Floodlight",
+      "images": [
+        {
+          "src": "/images/products/solar_camera_with_floodlight.png",
+          "alt": "Solar Camera with Floodlight"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Lighting and surveillance combined",
       "manufacturer": "AeroSun Energy™"
@@ -877,6 +1609,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-04",
       "name": "Solar Farm Security System",
+      "images": [
+        {
+          "src": "/images/products/solar_farm_security_system.png",
+          "alt": "Solar Farm Security System"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Remote farm monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -884,6 +1622,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-05",
       "name": "Solar Wireless Baby Monitoring Camera",
+      "images": [
+        {
+          "src": "/images/products/solar_wireless_baby_monitoring_camera.png",
+          "alt": "Solar Wireless Baby Monitoring Camera"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Battery-backed portable monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -891,6 +1635,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-06",
       "name": "Solar Smart Boundary Alarm",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_boundary_alarm.png",
+          "alt": "Solar Smart Boundary Alarm"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Perimeter intrusion detection",
       "manufacturer": "AeroSun Energy™"
@@ -898,6 +1648,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-07",
       "name": "Solar Smart Parcel Security Box",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_parcel_security_box.png",
+          "alt": "Solar Smart Parcel Security Box"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Package monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -905,6 +1661,12 @@
     {
       "id": "innovation-solar-cctv-advanced-security-innovations-08",
       "name": "Solar Wildlife Detection Camera",
+      "images": [
+        {
+          "src": "/images/products/solar_wildlife_detection_camera.png",
+          "alt": "Solar Wildlife Detection Camera"
+        }
+      ],
       "category": "innovation-solar-cctv-advanced-security-innovations",
       "description": "Farm and wildlife monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -912,6 +1674,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-01",
       "name": "Solar Smart Irrigation Controller",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_irrigation_controller.png",
+          "alt": "Solar Smart Irrigation Controller"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Automatic irrigation scheduling",
       "manufacturer": "AeroSun Energy™"
@@ -919,6 +1687,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-02",
       "name": "Solar Soil Monitoring Device",
+      "images": [
+        {
+          "src": "/images/products/solar_soil_monitoring_device.png",
+          "alt": "Solar Soil Monitoring Device"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Soil moisture and temperature",
       "manufacturer": "AeroSun Energy™"
@@ -926,6 +1700,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-03",
       "name": "Solar Pest Monitoring Trap",
+      "images": [
+        {
+          "src": "/images/products/solar_pest_monitoring_trap.png",
+          "alt": "Solar Pest Monitoring Trap"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Automated insect monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -933,6 +1713,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-04",
       "name": "Solar Crop Protection Alarm",
+      "images": [
+        {
+          "src": "/images/products/solar_crop_protection_alarm.png",
+          "alt": "Solar Crop Protection Alarm"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Animal intrusion detection",
       "manufacturer": "AeroSun Energy™"
@@ -940,6 +1726,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-05",
       "name": "Solar Livestock Water Monitor",
+      "images": [
+        {
+          "src": "/images/products/solar_livestock_water_monitor.png",
+          "alt": "Solar Livestock Water Monitor"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Water availability monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -947,6 +1739,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-06",
       "name": "Solar Farm Weather Station",
+      "images": [
+        {
+          "src": "/images/products/solar_farm_weather_station.png",
+          "alt": "Solar Farm Weather Station"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Weather and environmental monitoring",
       "manufacturer": "AeroSun Energy™"
@@ -954,6 +1752,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-07",
       "name": "Solar Agricultural Drone Charging Station",
+      "images": [
+        {
+          "src": "/images/products/solar_agricultural_drone_charging_station.png",
+          "alt": "Solar Agricultural Drone Charging Station"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Off-grid charging infrastructure",
       "manufacturer": "AeroSun Energy™"
@@ -961,6 +1765,12 @@
     {
       "id": "innovation-solar-agriculture-rural-innovations-08",
       "name": "Solar Smart Water Tank Monitor",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_water_tank_monitor.png",
+          "alt": "Solar Smart Water Tank Monitor"
+        }
+      ],
       "category": "innovation-solar-agriculture-rural-innovations",
       "description": "Automatic water-level alerts",
       "manufacturer": "AeroSun Energy™"
@@ -968,6 +1778,12 @@
     {
       "id": "innovation-next-generation-solar-products-01",
       "name": "Solar Smart Bench",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_bench.png",
+          "alt": "Solar Smart Bench"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Public seating with USB charging",
       "manufacturer": "AeroSun Energy™"
@@ -975,6 +1791,12 @@
     {
       "id": "innovation-next-generation-solar-products-02",
       "name": "Solar Smart Dustbin",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_dustbin.png",
+          "alt": "Solar Smart Dustbin"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Fill-level monitoring and alerts",
       "manufacturer": "AeroSun Energy™"
@@ -982,6 +1804,12 @@
     {
       "id": "innovation-next-generation-solar-products-03",
       "name": "Solar Portable Refrigerator",
+      "images": [
+        {
+          "src": "/images/products/solar_portable_refrigerator.png",
+          "alt": "Solar Portable Refrigerator"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Off-grid food and medicine storage",
       "manufacturer": "AeroSun Energy™"
@@ -989,6 +1817,12 @@
     {
       "id": "innovation-next-generation-solar-products-04",
       "name": "Solar Smart Window Blinds",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_window_blinds.png",
+          "alt": "Solar Smart Window Blinds"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Automatic sunlight management",
       "manufacturer": "AeroSun Energy™"
@@ -996,6 +1830,12 @@
     {
       "id": "innovation-next-generation-solar-products-05",
       "name": "Solar Water Purification Unit",
+      "images": [
+        {
+          "src": "/images/products/solar_water_purification_unit.png",
+          "alt": "Solar Water Purification Unit"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Solar-powered water treatment",
       "manufacturer": "AeroSun Energy™"
@@ -1003,6 +1843,12 @@
     {
       "id": "innovation-next-generation-solar-products-06",
       "name": "Solar Smart Vending Machine",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_vending_machine.png",
+          "alt": "Solar Smart Vending Machine"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Off-grid vending",
       "manufacturer": "AeroSun Energy™"
@@ -1010,6 +1856,12 @@
     {
       "id": "innovation-next-generation-solar-products-07",
       "name": "Solar Portable Air Cooler",
+      "images": [
+        {
+          "src": "/images/products/solar_portable_air_cooler.png",
+          "alt": "Solar Portable Air Cooler"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Solar-assisted cooling",
       "manufacturer": "AeroSun Energy™"
@@ -1017,6 +1869,12 @@
     {
       "id": "innovation-next-generation-solar-products-08",
       "name": "Solar Smart Umbrella",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_umbrella.png",
+          "alt": "Solar Smart Umbrella"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Solar charging and integrated lighting",
       "manufacturer": "AeroSun Energy™"
@@ -1024,6 +1882,12 @@
     {
       "id": "innovation-next-generation-solar-products-09",
       "name": "Solar Smart Parking Sensor",
+      "images": [
+        {
+          "src": "/images/products/solar_smart_parking_sensor.png",
+          "alt": "Solar Smart Parking Sensor"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Vehicle detection and parking indication",
       "manufacturer": "AeroSun Energy™"
@@ -1031,6 +1895,12 @@
     {
       "id": "innovation-next-generation-solar-products-10",
       "name": "Solar Emergency Communication Tower",
+      "images": [
+        {
+          "src": "/images/products/solar_emergency_communication_tower.png",
+          "alt": "Solar Emergency Communication Tower"
+        }
+      ],
       "category": "innovation-next-generation-solar-products",
       "description": "Off-grid communication and emergency alerts",
       "manufacturer": "AeroSun Energy™"
