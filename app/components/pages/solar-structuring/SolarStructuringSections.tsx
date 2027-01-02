@@ -444,68 +444,29 @@ export function SolarStructuringSections({ t }: { t: Translations }) {
         </div>
       </section>
 
-      <section id="residential-subsidy-guide" className="bg-[#efe7d5]">
-        <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-[0.8fr_1.2fr] lg:px-10">
-          <div>
+      <section id="project-planning-guide" className="bg-[#efe7d5]">
+        <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-10">
+          <div className="max-w-3xl">
             <span className="inline-flex border border-amber-900/20 bg-amber-200 px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-[0.18em] text-amber-950">
-              {page.subsidyGuide.subtitle}
+              {page.projectPlanning.subtitle}
             </span>
             <h2 className="mt-5 text-3xl font-bold tracking-tight! text-slate-950 sm:text-4xl">
-              {page.subsidyGuide.title}
+              {page.projectPlanning.title}
             </h2>
             <p className="mt-5 text-sm leading-7 text-slate-700 sm:text-base">
-              {page.subsidyGuide.note}
+              {page.projectPlanning.note}
             </p>
-            <div className="mt-8 border border-amber-900/15 bg-[#f9f6ee] p-5 sm:p-6">
-              <h3 className="font-bold text-slate-950">{page.subsidyGuide.benefitsTitle}</h3>
-              <ul className="mt-4 space-y-3">
-                {page.subsidyGuide.benefits.map((benefit) => (
-                  <li key={benefit} className="flex gap-3 text-sm leading-6 text-slate-700">
-                    <Check className="mt-1 h-4 w-4 shrink-0 text-emerald-700" aria-hidden="true" />
-                    {benefit}
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
-          <div className="space-y-6">
-            <div className="border border-amber-900/15 bg-[#f9f6ee] p-3 shadow-xl shadow-amber-900/5 sm:p-5">
-              <ContentTable headers={page.subsidyGuide.headers} rows={page.subsidyGuide.rows} />
-              <ul className="mt-4 space-y-2 px-2 text-sm leading-5 text-slate-500">
-                {page.subsidyGuide.footerNotes.map((note) => (
-                  <li key={note}>{note}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="grid gap-5 md:grid-cols-2">
-              <article className="border border-slate-950 bg-slate-950 p-5 text-white">
-                <h3 className="font-bold">{page.subsidyGuide.recommendedTitle}</h3>
-                <ul className="mt-4 space-y-3">
-                  {page.subsidyGuide.recommended.map(([audience, system]) => (
-                    <li
-                      key={audience}
-                      className="border-l-2 border-amber-300 pl-3 text-sm leading-6 text-slate-200"
-                    >
-                      <span className="font-semibold text-white">{audience}:</span> {system}
-                    </li>
-                  ))}
-                </ul>
+          <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            {page.projectPlanning.factors.map((factor) => (
+              <article
+                key={factor.title}
+                className="border border-amber-900/15 bg-[#f9f6ee] p-5 sm:p-6"
+              >
+                <h3 className="font-bold text-slate-950">{factor.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-slate-700">{factor.description}</p>
               </article>
-              <article className="border border-amber-900/15 bg-[#f9f6ee] p-5">
-                <h3 className="font-bold text-slate-950">{page.subsidyGuide.questionsTitle}</h3>
-                <ul className="mt-4 space-y-3">
-                  {page.subsidyGuide.questions.map((question) => (
-                    <li key={question} className="flex gap-2 text-sm leading-6 text-slate-600">
-                      <span
-                        className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500"
-                        aria-hidden="true"
-                      />
-                      {question}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            </div>
+            ))}
           </div>
         </div>
       </section>

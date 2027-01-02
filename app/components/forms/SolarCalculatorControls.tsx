@@ -12,13 +12,11 @@ export type Calculation = {
   annualSavings: number
   roofArea: number
   totalPrice: number
-  subsidy: number
-  effectiveCost: number
+  estimatedProjectCost: number
   gstEstimate: number
   netMeteringCharge: number
   netMeteringWaiverAvailable: boolean
   netMeteringWaived: boolean
-  finalEffectiveCost: number
 }
 
 type EstimationCopy = ReturnType<typeof useLocale>['t']['estimation']
@@ -214,21 +212,9 @@ export function SolarCalculatorControls({
           <DigitalNumber value={calculation.monthlyUnits.toLocaleString('en-IN')} /> {e.unitsSuffix}
         </p>
 
-        <div
-          className={`mt-6 rounded-xl border p-4 ${
-            selectedPropertyIndex === 0
-              ? 'border-emerald-300/15 bg-emerald-400/50'
-              : 'border-slate-700 bg-white/5'
-          }`}
-        >
-          <p
-            className={` ${
-              selectedPropertyIndex === 0 ? 'text-emerald-80' : ' text-emerald-100/90 '
-            } text-base font-normal tracking-normal leading-6 sm:leading-7`}
-          >
-            {selectedPropertyIndex === 0
-              ? calculatorText.residentialSubsidyNote
-              : calculatorText.commercialSubsidyNote}
+        <div className="mt-6 rounded-xl border border-emerald-300/15 bg-emerald-400/50 p-4">
+          <p className="text-emerald-950 text-base font-normal tracking-normal leading-6 sm:leading-7">
+            {calculatorText.projectEstimateNote}
           </p>
         </div>
       </div>

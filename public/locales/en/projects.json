@@ -6,7 +6,11 @@
       "statusKey": "In Progress",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "Custom rooftop solar systems for homes and apartments that reduce electricity bills, improve energy independence, and support long-term sustainability.",
-      "outcomes": ["Lower monthly power cost", "Smart monitoring", "Net metering support"],
+      "outcomes": [
+        "Lower monthly power cost",
+        "Smart monitoring",
+        "Net metering support"
+      ],
       "status": "In Progress",
       "installationDetails": {
         "projectNumber": 1,
@@ -18,11 +22,6 @@
         "finalPrice": "₹1,99,000",
         "estimatedCompletionDate": "2026-11-23",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": true,
-          "amount": "₹78,000 as per central/state subsidy guidelines",
-          "registeredDate": "2026-11-23"
-        },
         "finance": {
           "applied": true,
           "lender": "Demo Residential Bank",
@@ -229,20 +228,6 @@
               "status": "Pending",
               "date": null,
               "time": null
-            },
-            {
-              "title": "Subsidy Request",
-              "actor": "Consumer",
-              "status": "Pending",
-              "date": null,
-              "time": null
-            },
-            {
-              "title": "Subsidy Disbursal",
-              "actor": "REC",
-              "status": "Pending",
-              "date": null,
-              "time": null
             }
           ]
         }
@@ -254,7 +239,11 @@
       "statusKey": "Draft",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "Solar and hybrid energy systems for business parks, factories, warehouses, schools, and institutions seeking dependable and efficient power.",
-      "outcomes": ["Lower operating cost", "Stable energy supply", "Sustainability reporting"],
+      "outcomes": [
+        "Lower operating cost",
+        "Stable energy supply",
+        "Sustainability reporting"
+      ],
       "status": "Draft",
       "installationDetails": {
         "projectNumber": null,
@@ -266,11 +255,6 @@
         "finalPrice": "₹32,80,000",
         "estimatedCompletionDate": "2026-12-22",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": false,
-          "amount": "Not applied in this demo",
-          "registeredDate": null
-        },
         "finance": {
           "applied": true,
           "lender": "Demo Business Bank",
@@ -392,7 +376,11 @@
       "statusKey": "Draft",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "Energy solutions designed for irrigation, pumping, cold storage, farm operations, and village infrastructure where reliability matters most.",
-      "outcomes": ["Solar pumping", "Rural electrification", "Efficient water access"],
+      "outcomes": [
+        "Solar pumping",
+        "Rural electrification",
+        "Efficient water access"
+      ],
       "status": "Draft",
       "installationDetails": {
         "projectNumber": null,
@@ -404,11 +392,6 @@
         "finalPrice": "₹10,20,000",
         "estimatedCompletionDate": "2026-11-04",
         "actualCompletionDate": "2026-11-02",
-        "subsidy": {
-          "applied": true,
-          "amount": "₹2,20,000 (demo figure)",
-          "registeredDate": "2026-10-17"
-        },
         "finance": {
           "applied": false,
           "lender": "Not applied in this demo",
@@ -530,7 +513,11 @@
       "statusKey": "Draft",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "Integrated solar-wind-battery systems that improve resilience, balance seasonal generation, and support higher-efficiency energy planning.",
-      "outcomes": ["Hybrid design", "Battery integration", "Site-specific performance planning"],
+      "outcomes": [
+        "Hybrid design",
+        "Battery integration",
+        "Site-specific performance planning"
+      ],
       "status": "Draft",
       "installationDetails": {
         "projectNumber": null,
@@ -542,11 +529,6 @@
         "finalPrice": "₹28,90,000",
         "estimatedCompletionDate": "2027-01-08",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": false,
-          "amount": "Not applied in this demo",
-          "registeredDate": null
-        },
         "finance": {
           "applied": true,
           "lender": "Demo Renewable Energy Bank",

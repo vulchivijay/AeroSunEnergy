@@ -129,7 +129,7 @@ export function ProductCatalogueCommercialSections({ t }: { t: Translations }) {
                 {c.agricultural.considerations}
               </p>
               <p className="mt-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
-                {c.agricultural.subsidyNote}
+                {c.agricultural.projectNote}
               </p>
             </DetailCard>
           </div>

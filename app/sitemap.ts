@@ -2,16 +2,21 @@ import type { MetadataRoute } from 'next'
 
 const SITE_URL = 'https://aerosunenergy.in'
 const LAST_MODIFIED = new Date('2026-12-30')
-const HOME_LAST_MODIFIED = new Date('2026-12-30')
-const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2026-12-30')
-const PROJECT_PAGES_LAST_MODIFIED = new Date('2026-12-30')
-const PRODUCT_PAGES_LAST_MODIFIED = new Date('2026-12-30')
+const HOME_LAST_MODIFIED = new Date('2027-01-02')
+const SOLAR_SOLUTIONS_LAST_MODIFIED = new Date('2027-01-02')
+const PROJECT_PAGES_LAST_MODIFIED = new Date('2027-01-02')
+const PRODUCT_PAGES_LAST_MODIFIED = new Date('2027-01-02')
 const REVIEW_PAGE_LAST_MODIFIED = new Date('2026-12-30')
-const SUBSIDY_PAGES_LAST_MODIFIED = new Date('2026-12-30')
+const PLANNING_PAGES_LAST_MODIFIED = new Date('2027-01-02')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: `${SITE_URL}/`, lastModified: HOME_LAST_MODIFIED, changeFrequency: 'weekly', priority: 1 },
+    {
+      url: `${SITE_URL}/`,
+      lastModified: HOME_LAST_MODIFIED,
+      changeFrequency: 'weekly',
+      priority: 1,
+    },
     {
       url: `${SITE_URL}/about`,
       lastModified: LAST_MODIFIED,
@@ -44,13 +49,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/finance`,
-      lastModified: LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/solar-calculator`,
-      lastModified: LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -110,7 +115,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/solar-structuring`,
-      lastModified: LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
@@ -188,25 +193,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/know-eligibility`,
-      lastModified: LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${SITE_URL}/subsidy`,
-      lastModified: SUBSIDY_PAGES_LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/subsidy/pm-surya-ghar`,
-      lastModified: SUBSIDY_PAGES_LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/subsidy/statewise-subsidy`,
-      lastModified: SUBSIDY_PAGES_LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -230,7 +235,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/research-development`,
-      lastModified: LAST_MODIFIED,
+      lastModified: PLANNING_PAGES_LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: 0.5,
     },

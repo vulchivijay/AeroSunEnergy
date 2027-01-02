@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { pageSeoMetadata } from '@/lib/seoMetadata'
 import { getRequestTranslations } from '@/lib/serverLocale'
-import { SchemeBanner } from '@/app/components/pages/home/SchemeBanner'
+import { SolarConsultationHero } from '@/app/components/pages/home/SolarConsultationHero'
 import { HomeStatsRibbon } from '@/app/components/pages/home/HomeStatsRibbon'
 import { HomeSolarOfferingsSections } from '@/app/components/pages/home/HomeSolarOfferingsSections'
 import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/HomeTrustAndRecognitionSections'
@@ -32,7 +32,7 @@ export default async function Home() {
 
   return (
     <main>
-      <SchemeBanner t={t} />
+      <SolarConsultationHero t={t} />
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeLocalServiceAreas t={t} />
       <HomeSolarOfferingsSections t={t} />

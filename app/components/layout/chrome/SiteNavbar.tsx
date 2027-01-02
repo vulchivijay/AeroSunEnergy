@@ -30,7 +30,6 @@ import {
 } from 'lucide-react'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import { NavbarNavigationLink } from './NavbarNavigationLink'
-import SolarSchemeNotices from './SolarSchemeNotices'
 
 const navigationIconComponents: Record<string, LucideIcon> = {
   house: House,
@@ -467,7 +466,6 @@ export default function Navbar() {
               <span className="font-semibold text-[#9a6500]">{t.notifications.highlight}</span>
               {t.notifications.tail}
             </p>
-            <SolarSchemeNotices />
           </div>
         </div>
       </dialog>

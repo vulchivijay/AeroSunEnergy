@@ -1,5 +1,5 @@
 import type { Dispatch, SetStateAction } from 'react'
-import { Calculator, Landmark, Tag } from 'lucide-react'
+import { Calculator, Tag } from 'lucide-react'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import type { useLocale } from '@/lib/LocaleContext'
 import { SolarPriceItem } from './SolarEstimationCards'
@@ -111,23 +111,17 @@ export function SolarCalculationResults({
             </p>
           </div>
 
-          <div className="mt-4 grid gap-3 sm:grid-cols-3">
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <SolarPriceItem
               icon={Tag}
-              label={calculatorText.priceBeforeSubsidy}
+              label={calculatorText.grossSystemCost}
               value={formatCurrency(calculation.totalPrice)}
               valueClassName="text-white"
             />
             <SolarPriceItem
-              icon={Landmark}
-              label={calculatorText.governmentSubsidy}
-              value={formatCurrency(calculation.subsidy)}
-              valueClassName="text-violet-300"
-            />
-            <SolarPriceItem
               icon={Calculator}
-              label={calculatorText.effectiveCost}
-              value={formatCurrency(calculation.effectiveCost)}
+              label={calculatorText.estimatedProjectCost}
+              value={formatCurrency(calculation.estimatedProjectCost)}
               valueClassName="text-slate-950"
               featured
             />
@@ -141,9 +135,7 @@ export function SolarCalculationResults({
 
       <div className="mt-4 hidden rounded-xl border border-slate-200 bg-linear-to-br from-indigo-50 via-violet-50 to-indigo-100 p-5 shadow-sm sm:p-6">
         <span className="before:inline-block before:h-2 before:w-2 before:shrink-0 before:self-center before:align-middle before:rounded-full before:bg-current before:content-[''] before:mr-2 inline-flex items-center rounded-full border border-slate-200 bg-white/70 px-4 py-2 uppercase text-indigo-900 text-sm font-semibold tracking-wide leading-5">
-          {calculation.netMeteringWaived
-            ? calculatorText.finalEffectiveCost
-            : calculatorText.finalEffectiveCostBeforeMetering}
+          {calculatorText.estimatedProjectCost}
         </span>
 
         <div className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
@@ -200,12 +192,10 @@ export function SolarCalculationResults({
 
         <div className="mt-4 flex flex-wrap items-end justify-between gap-3 border-t border-slate-200 pt-4">
           <span className="text-sm font-bold text-slate-700 tracking-normal">
-            {calculation.netMeteringWaived
-              ? calculatorText.finalEffectiveCost
-              : calculatorText.finalEffectiveCostBeforeMetering}
+            {calculatorText.estimatedProjectCost}
           </span>
           <span className="text-2xl font-bold tracking-tight text-indigo-700 tabular-nums">
-            <DigitalNumber value={formatCurrency(calculation.finalEffectiveCost)} />
+            <DigitalNumber value={formatCurrency(calculation.estimatedProjectCost)} />
           </span>
         </div>
 

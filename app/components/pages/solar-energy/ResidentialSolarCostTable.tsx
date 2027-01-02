@@ -32,16 +32,16 @@ const systemComparisonRows = [
     ],
   },
   {
-    feature: 'Potential PM Surya Ghar subsidy',
-    systems: [
-      'Indicative up to ₹78,000; eligibility and approval required',
-      'Indicative up to ₹78,000; eligibility and approval required',
-      'Indicative up to ₹78,000; eligibility and approval required',
-    ],
-  },
-  {
     feature: 'Battery',
     systems: ['Not included', 'Not included', 'Not specified'],
+  },
+  {
+    feature: 'Site assessment and installation planning',
+    systems: [
+      'Confirmed after a roof and electrical survey',
+      'Confirmed after a roof and electrical survey',
+      'Confirmed after a roof and electrical survey',
+    ],
   },
 ]
 
@@ -63,8 +63,8 @@ export function ResidentialSolarCostTable() {
             Compare 3 kW, 5 kW, and 10 kW systems
           </h2>
           <p className="mt-3 text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
-            Compare indicative system configurations, package prices, roof area, and subsidy
-            guidance.
+            Compare indicative system configurations, package prices, roof area, and installation
+            scope.
           </p>
         </div>
 
@@ -101,8 +101,7 @@ export function ResidentialSolarCostTable() {
         <p className="mt-4 text-sm leading-5 text-slate-500">
           3 kW and 5 kW package prices are indicative. The 10 kW figures are general planning
           guidance only; package specifications and tiered prices are not defined. Roof-area and
-          price estimates vary by site, equipment, and structure. Subsidy depends on current scheme
-          eligibility and approval.
+          price estimates vary by site, equipment, structure, and electrical requirements.
         </p>
       </div>
     </section>

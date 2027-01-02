@@ -9,7 +9,7 @@ type NoticeGroupProps = {
 export function NoticeGroup({ children, heading }: NoticeGroupProps) {
   return (
     <section
-      aria-label="PM Solar Subsidy Scheme notices"
+      aria-label="Solar project notices"
       className="my-2 bg-[#f7f9ff] text-slate-800 shadow-[0_12px_28px_rgba(15,23,42,0.18)]"
     >
       <div className="relative flex min-h-16 items-center gap-3 overflow-hidden bg-[linear-gradient(110deg,#06143d_0%,#173b83_54%,#075985_100%)] px-4 py-2 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]">

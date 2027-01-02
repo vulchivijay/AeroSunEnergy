@@ -393,7 +393,7 @@ export default async function ProjectCategoryPage({
           </section>
         )}
 
-        <div className="grid gap-6 xl:grid-cols-3">
+        <div className="grid gap-6 xl:grid-cols-2">
           <section className="rounded-3xl bg-[#111735] p-5 text-white sm:p-7">
             <div className="flex items-center gap-3">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-300/10 text-amber-200">
@@ -413,30 +413,6 @@ export default async function ProjectCategoryPage({
               <p className="text-sm text-slate-300">{detailLabels.finalPrice}</p>
               <p className="mt-1 text-3xl font-bold text-amber-200">{details.finalPrice}</p>
             </div>
-          </section>
-
-          <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">
-            <div className="flex items-center justify-between gap-3">
-              <h2 className="text-xl font-bold tracking-tight! text-slate-950 sm:text-2xl">
-                {detailLabels.subsidyTitle}
-              </h2>
-              <span
-                className={`rounded-full border px-3 py-1 text-sm font-bold uppercase tracking-wide ${
-                  details.subsidy.applied
-                    ? 'border-blue-200 bg-blue-50 text-blue-800'
-                    : 'border-slate-200 bg-slate-100 text-slate-600'
-                }`}
-              >
-                {details.subsidy.applied ? detailLabels.applied : detailLabels.notApplied}
-              </span>
-            </div>
-            <dl className="mt-6 space-y-5">
-              <DetailValue label={detailLabels.subsidyAmount} value={details.subsidy.amount} />
-              <DetailValue
-                label={detailLabels.registeredDate}
-                value={formatDate(details.subsidy.registeredDate, detailLabels.notScheduled)}
-              />
-            </dl>
           </section>
 
           <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">

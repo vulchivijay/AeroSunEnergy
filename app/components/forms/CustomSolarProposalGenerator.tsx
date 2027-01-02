@@ -242,20 +242,10 @@ export function CustomSolarProposalGenerator({
                 {formatCurrency(calculation.totalPrice)}
               </dd>
             </div>
-            <div className="rounded-lg bg-slate-50 p-4">
-              <dt className="text-sm text-slate-600">{content.indicativeSubsidy}</dt>
-              <dd className="mt-1 font-semibold text-slate-950">
-                {formatCurrency(calculation.subsidy)}
-              </dd>
-            </div>
             <div className="rounded-lg border border-indigo-200 bg-indigo-50 p-4 sm:col-span-2 lg:col-span-1">
-              <dt className="text-sm text-slate-700">
-                {calculation.netMeteringWaived
-                  ? calculatorText.finalEffectiveCost
-                  : calculatorText.finalEffectiveCostBeforeMetering}
-              </dt>
+              <dt className="text-sm text-slate-700">{calculatorText.estimatedProjectCost}</dt>
               <dd className="mt-1 text-lg font-bold text-indigo-900">
-                {formatCurrency(calculation.finalEffectiveCost)}
+                {formatCurrency(calculation.estimatedProjectCost)}
               </dd>
             </div>
           </dl>

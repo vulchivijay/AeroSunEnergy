@@ -25,84 +25,34 @@ test('renders the home page with its primary heading and SEO metadata', async ({
   const homeMain = page.locator('main').first()
   await expect(homeMain).toBeVisible()
   await expect(homeMain.getByRole('heading', { level: 1 }).first()).toBeVisible()
-  await expect(page.getByRole('note', { name: 'AeroSun Energy independence disclaimer' })).toContainText(
-    'AeroSun Energy Private Limited is an independent private rooftop solar installer and consultant',
-  )
+  await expect(
+    page.getByRole('note', { name: 'AeroSun Energy independence disclaimer' }),
+  ).toHaveCount(0)
   await expect(page).toHaveTitle(/AeroSun Energy/)
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /.+/)
 })
 
-test('shows scheme allocation and installation deadline notices', async ({ page }) => {
+test('does not show subsidy or government scheme notices', async ({ page }) => {
   await openHome(page)
 
-  const updatesButton = page.getByRole('button', { name: 'Updates' }).first()
   await expect(page.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })).toHaveCount(0)
-  await updatesButton.click()
-  const dialog = page.getByRole('dialog', { name: 'Updates' })
-  const noticeRegion = dialog.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' })
-  const notices = noticeRegion.getByRole('note')
-  await expect(noticeRegion.getByText('Updates')).toBeVisible()
-  await expect(notices.nth(0).locator('p')).toBeVisible()
-  await expect(notices.nth(1).locator('p')).toBeVisible()
-  await expect(notices).toHaveCount(2)
-  await expect(notices.nth(0)).toContainText(
-    'Scheme availability and application limits change. Verify the current status on the official PM Surya Ghar portal before applying.',
-  )
-  await expect(notices.nth(0).locator('strong')).toHaveText(
-    'Verify the current status',
-  )
-  await expect(notices.nth(1)).toContainText(
-    'Subsidy benefits, timelines and installation requirements are subject to the current official scheme rules. AeroSun Energy is an independent service provider and is not the application authority.',
-  )
-  await expect(notices.nth(1).locator('strong')).toHaveText('the current official scheme rules')
-
-  const collapseButton = noticeRegion.getByRole('button', { name: 'Collapse notice' })
-  await expect(noticeRegion.getByRole('button')).toHaveCount(1)
-  await expect(collapseButton).toHaveAttribute('aria-expanded', 'true')
-  await collapseButton.click()
-  const expandButton = noticeRegion.getByRole('button', { name: 'Expand notice' })
-  await expect(expandButton).toHaveAttribute('aria-expanded', 'false')
-  await expect(notices.nth(0).locator('p')).not.toBeVisible()
-  await expect(notices.nth(1).locator('p')).not.toBeVisible()
-  await expandButton.click()
-  await expect(notices.nth(0).locator('p')).toBeVisible()
-  await expect(notices.nth(1).locator('p')).toBeVisible()
-  await dialog.getByRole('button', { name: 'Hide notification' }).click()
+  await expect(page.getByText(/subsidy|PM Surya Ghar|government scheme/i)).toHaveCount(0)
 })
 
-test('submits homepage eligibility details and opens WhatsApp with a prefilled message', async ({
-  page,
-  context,
-}) => {
+test('opens WhatsApp with solar consultation details prefilled', async ({ page, context }) => {
   await openHome(page)
-  await page.route('**/api/contact-submissions', (route) =>
-    route.fulfill({
-      status: 200,
-      contentType: 'application/json',
-      body: JSON.stringify({ referenceCode: 'TEST-123' }),
-    }),
-  )
   await context.route('https://wa.me/**', (route) =>
     route.fulfill({ status: 200, contentType: 'text/html', body: 'WhatsApp message draft' }),
   )
 
-  await page.getByLabel('Name').fill('Test Applicant')
-  await page.getByLabel('WhatsApp number').fill('9876543210')
-  await page.getByLabel('City').fill('Tirupati')
-  await page.getByLabel('PIN code').fill('517501')
+  const consultation = page.getByRole('region', { name: 'Request a project consultation' })
+  await consultation.getByLabel('Name').fill('Test Applicant')
+  await consultation.getByLabel('WhatsApp number').fill('9876543210')
+  await consultation.getByLabel('City').fill('Tirupati')
+  await consultation.getByLabel('PIN code').fill('517501')
 
-  const submissionPromise = page.waitForRequest(
-    (request) => request.url().endsWith('/api/contact-submissions') && request.method() === 'POST',
-  )
   const popupPromise = page.waitForEvent('popup')
-  await page.getByRole('button', { name: 'Request a guidance call' }).click()
-  const submission = await submissionPromise
-  expect(submission.postDataJSON()).toMatchObject({
-    fullName: 'Test Applicant',
-    phone: '9876543210',
-    townCity: 'Tirupati',
-    pinCode: '517501',
-  })
+  await consultation.getByRole('button', { name: /continue on whatsapp/i }).click()
   const popup = await popupPromise
   await expect(popup).toHaveURL(/^https:\/\/wa\.me\/\d+\?text=/)
 
@@ -121,9 +71,8 @@ test('opens and closes the updates dialog from the desktop and mobile navbar', a
   await updatesButton.click()
   const dialog = page.getByRole('dialog', { name: 'Updates' })
   await expect(dialog).toBeVisible()
-  await expect(
-    dialog.getByRole('region', { name: 'PM Solar Subsidy Scheme notices' }),
-  ).toBeVisible()
+  await expect(dialog.getByText(/AeroSun Energy Private Limited is committed/i)).toBeVisible()
+  await expect(dialog.getByText(/subsidy|PM Surya Ghar|government scheme/i)).toHaveCount(0)
   await dialog.getByRole('button', { name: 'Hide notification' }).click()
   await expect(dialog).not.toBeVisible()
   await expect(updatesButton).toHaveAttribute('aria-expanded', 'false')
@@ -178,7 +127,7 @@ test('keeps key homepage calls to action linked to their intended pages', async 
   const homeMain = page.locator('main').first()
   await expect(homeMain.locator('a[href="/contact"]').first()).toBeAttached()
   await expect(homeMain.locator('a[href="/solar-calculator"]').first()).toBeAttached()
-  await expect(homeMain.locator('a[href="/know-eligibility"]').first()).toBeAttached()
+  await expect(homeMain.getByRole('button', { name: /continue on whatsapp/i })).toBeVisible()
 })
 
 test('shows Google search results in the home modal and closes it', async ({ page }) => {

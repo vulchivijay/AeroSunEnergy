@@ -6,7 +6,11 @@
       "statusKey": "In Progress",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "घरों और अपार्टमेंटों के लिए कस्टम रूफटॉप सोलर सिस्टम जो बिजली के बिल को कम करते हैं, ऊर्जा स्वतंत्रता में सुधार करते हैं और दीर्घकालिक स्थिरता का समर्थन करते हैं।",
-      "outcomes": ["कम मासिक बिजली लागत", "स्मार्ट मॉनिटरिंग", "नेट मीटरिंग समर्थन"],
+      "outcomes": [
+        "कम मासिक बिजली लागत",
+        "स्मार्ट मॉनिटरिंग",
+        "नेट मीटरिंग समर्थन"
+      ],
       "status": "?????? ??",
       "installationDetails": {
         "projectNumber": 1,
@@ -18,11 +22,6 @@
         "finalPrice": "₹1,99,000",
         "estimatedCompletionDate": "2026-11-23",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": true,
-          "amount": "₹78,000 (demo figure)",
-          "registeredDate": "2026-11-23"
-        },
         "finance": {
           "applied": true,
           "lender": "Demo Residential Bank",
@@ -254,7 +253,11 @@
       "statusKey": "Draft",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "व्यावसायिक पार्कों, कारखानों, गोदामों, स्कूलों और भरोसेमंद और कुशल बिजली चाहने वाले संस्थानों के लिए सौर और हाइब्रिड ऊर्जा प्रणालियाँ।",
-      "outcomes": ["कम परिचालन लागत", "स्थिर ऊर्जा आपूर्ति", "स्थिरता रिपोर्टिंग"],
+      "outcomes": [
+        "कम परिचालन लागत",
+        "स्थिर ऊर्जा आपूर्ति",
+        "स्थिरता रिपोर्टिंग"
+      ],
       "status": "मसौदा",
       "installationDetails": {
         "projectNumber": null,
@@ -266,11 +269,6 @@
         "finalPrice": "₹32,80,000",
         "estimatedCompletionDate": "2026-12-22",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": false,
-          "amount": "Not applied in this demo",
-          "registeredDate": null
-        },
         "finance": {
           "applied": true,
           "lender": "Demo Business Bank",
@@ -392,7 +390,11 @@
       "statusKey": "Draft",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "सिंचाई, पंपिंग, कोल्ड स्टोरेज, कृषि संचालन और गांव के बुनियादी ढांचे के लिए डिज़ाइन किए गए ऊर्जा समाधान जहां विश्वसनीयता सबसे अधिक मायने रखती है।",
-      "outcomes": ["सौर पम्पिंग", "ग्रामीण विद्युतीकरण", "कुशल जल पहुंच"],
+      "outcomes": [
+        "सौर पम्पिंग",
+        "ग्रामीण विद्युतीकरण",
+        "कुशल जल पहुंच"
+      ],
       "status": "मसौदा",
       "installationDetails": {
         "projectNumber": null,
@@ -404,11 +406,6 @@
         "finalPrice": "₹10,20,000",
         "estimatedCompletionDate": "2026-11-04",
         "actualCompletionDate": "2026-11-02",
-        "subsidy": {
-          "applied": true,
-          "amount": "₹2,20,000 (demo figure)",
-          "registeredDate": "2026-10-17"
-        },
         "finance": {
           "applied": false,
           "lender": "Not applied in this demo",
@@ -530,7 +527,11 @@
       "statusKey": "Draft",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "एकीकृत सौर-पवन-बैटरी प्रणालियाँ जो लचीलेपन में सुधार करती हैं, मौसमी उत्पादन को संतुलित करती हैं, और उच्च दक्षता वाली ऊर्जा योजना का समर्थन करती हैं।",
-      "outcomes": ["हाइब्रिड डिज़ाइन", "बैटरी एकीकरण", "साइट-विशिष्ट प्रदर्शन योजना"],
+      "outcomes": [
+        "हाइब्रिड डिज़ाइन",
+        "बैटरी एकीकरण",
+        "साइट-विशिष्ट प्रदर्शन योजना"
+      ],
       "status": "मसौदा",
       "installationDetails": {
         "projectNumber": null,
@@ -542,11 +543,6 @@
         "finalPrice": "₹28,90,000",
         "estimatedCompletionDate": "2027-01-08",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": false,
-          "amount": "Not applied in this demo",
-          "registeredDate": null
-        },
         "finance": {
           "applied": true,
           "lender": "Demo Renewable Energy Bank",

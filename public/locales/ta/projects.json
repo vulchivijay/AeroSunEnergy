@@ -6,7 +6,11 @@
       "statusKey": "In Progress",
       "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "வீடுகள் மற்றும் குடியிருப்புகளுக்கான கூரை சூரிய மின்சார அமைப்புகள் மின்கட்டணத்தைக் குறைத்து, ஆற்றல் தன்னிறைவை மேம்படுத்தி, நீண்டகால நிலைத்தன்மைக்கு ஆதரவளிக்கின்றன.",
-      "outcomes": ["குறைந்த மாதாந்திர மின்சாரச் செலவு", "சிறந்த கண்காணிப்பு", "நெட் மீட்டரிங் ஆதரவு"],
+      "outcomes": [
+        "குறைந்த மாதாந்திர மின்சாரச் செலவு",
+        "சிறந்த கண்காணிப்பு",
+        "நெட் மீட்டரிங் ஆதரவு"
+      ],
       "status": "????????????",
       "installationDetails": {
         "projectNumber": 1,
@@ -18,11 +22,6 @@
         "finalPrice": "₹1,99,000",
         "estimatedCompletionDate": "2026-11-23",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": true,
-          "amount": "₹78,000 (மாதிரி தொகை)",
-          "registeredDate": "2026-11-23"
-        },
         "finance": {
           "applied": true,
           "lender": "மாதிரி குடியிருப்பு வங்கி",
@@ -254,7 +253,11 @@
       "statusKey": "Draft",
       "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "நம்பகமான மற்றும் திறமையான மின்சாரத்தை நாடும் வணிகப் பூங்காக்கள், தொழிற்சாலைகள், கிடங்குகள், பள்ளிகள் மற்றும் நிறுவனங்களுக்கான சூரிய மற்றும் கலப்பின ஆற்றல் அமைப்புகள்.",
-      "outcomes": ["குறைந்த செயல்பாட்டுச் செலவு", "நிலையான ஆற்றல் வழங்கல்", "நிலைத்தன்மை அறிக்கையிடல்"],
+      "outcomes": [
+        "குறைந்த செயல்பாட்டுச் செலவு",
+        "நிலையான ஆற்றல் வழங்கல்",
+        "நிலைத்தன்மை அறிக்கையிடல்"
+      ],
       "status": "வரைவு",
       "installationDetails": {
         "projectNumber": null,
@@ -266,11 +269,6 @@
         "finalPrice": "₹32,80,000",
         "estimatedCompletionDate": "2026-12-22",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": false,
-          "amount": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
-          "registeredDate": null
-        },
         "finance": {
           "applied": true,
           "lender": "மாதிரி வணிக வங்கி",
@@ -392,7 +390,11 @@
       "statusKey": "Draft",
       "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "நம்பகத்தன்மை முக்கியமான நீர்ப்பாசனம், பம்பிங், குளிர்சேமிப்பு, பண்ணை செயல்பாடுகள் மற்றும் கிராம உள்கட்டமைப்புக்காக வடிவமைக்கப்பட்ட ஆற்றல் தீர்வுகள்.",
-      "outcomes": ["சூரிய பம்பிங்", "கிராம மின்மயமாக்கல்", "திறமையான நீர் அணுகல்"],
+      "outcomes": [
+        "சூரிய பம்பிங்",
+        "கிராம மின்மயமாக்கல்",
+        "திறமையான நீர் அணுகல்"
+      ],
       "status": "வரைவு",
       "installationDetails": {
         "projectNumber": null,
@@ -404,11 +406,6 @@
         "finalPrice": "₹10,20,000",
         "estimatedCompletionDate": "2026-11-04",
         "actualCompletionDate": "2026-11-02",
-        "subsidy": {
-          "applied": true,
-          "amount": "₹2,20,000 (மாதிரி தொகை)",
-          "registeredDate": "2026-10-17"
-        },
         "finance": {
           "applied": false,
           "lender": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
@@ -530,7 +527,11 @@
       "statusKey": "Draft",
       "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "ஒருங்கிணைந்த சூரிய-காற்று-மின்கல அமைப்புகள் மீள்திறனை மேம்படுத்தி, பருவகால உற்பத்தியைச் சமநிலைப்படுத்தி, அதிக செயல்திறன் கொண்ட ஆற்றல் திட்டமிடலுக்கு ஆதரவளிக்கின்றன.",
-      "outcomes": ["கலப்பின வடிவமைப்பு", "மின்கல ஒருங்கிணைப்பு", "தளத்திற்கேற்ற செயல்திறன் திட்டமிடல்"],
+      "outcomes": [
+        "கலப்பின வடிவமைப்பு",
+        "மின்கல ஒருங்கிணைப்பு",
+        "தளத்திற்கேற்ற செயல்திறன் திட்டமிடல்"
+      ],
       "status": "வரைவு",
       "installationDetails": {
         "projectNumber": null,
@@ -542,11 +543,6 @@
         "finalPrice": "₹28,90,000",
         "estimatedCompletionDate": "2027-01-08",
         "actualCompletionDate": null,
-        "subsidy": {
-          "applied": false,
-          "amount": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
-          "registeredDate": null
-        },
         "finance": {
           "applied": true,
           "lender": "மாதிரி புதுப்பிக்கத்தக்க ஆற்றல் வங்கி",

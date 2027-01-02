@@ -97,8 +97,8 @@ export function SolarAssessmentLeadForm({
             value={`${calculation.roofArea} ${e.squareFootUnit}`}
           />
           <SolarLeadSummary
-            label={calculatorText.effectiveCost}
-            value={formatCurrency(calculation.effectiveCost)}
+            label={calculatorText.grossSystemCost}
+            value={formatCurrency(calculation.totalPrice)}
           />
           <SolarLeadSummary
             label={calculatorText.gstEstimate}
@@ -109,12 +109,8 @@ export function SolarAssessmentLeadForm({
             value={formatCurrency(calculation.netMeteringCharge)}
           />
           <SolarLeadSummary
-            label={
-              calculation.netMeteringWaived
-                ? calculatorText.finalEffectiveCost
-                : calculatorText.finalEffectiveCostBeforeMetering
-            }
-            value={formatCurrency(calculation.finalEffectiveCost)}
+            label={calculatorText.estimatedProjectCost}
+            value={formatCurrency(calculation.estimatedProjectCost)}
           />
         </div>
         <p className="mt-6 text-indigo-100/90 text-base font-normal tracking-normal leading-6 sm:leading-7">

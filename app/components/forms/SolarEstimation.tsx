@@ -88,8 +88,6 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
     inputMode === 'bill' ? billAmount : Math.round(monthlyUnits * AVERAGE_TARIFF_PER_UNIT)
   const annualGeneration = recommendedKw * MONTHLY_GENERATION_PER_KW * 12
   const annualSavings = Math.min(monthlyBill * 12, annualGeneration * AVERAGE_TARIFF_PER_UNIT)
-  const subsidy =
-    selectedPropertyIndex === 0 ? (recommendedKw >= 3 ? 78000 : recommendedKw * 30000) : 0
   const totalPrice = recommendedKw * ESTIMATED_PRICE_PER_KW
   const gstEstimate = Math.round(totalPrice * EPC_GST_ESTIMATE_RATE)
   const netMeteringWaiverAvailable =
@@ -104,13 +102,11 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
     annualSavings,
     roofArea: recommendedKw * ROOF_AREA_PER_KW,
     totalPrice,
-    subsidy,
-    effectiveCost: Math.max(0, totalPrice - subsidy),
     gstEstimate,
     netMeteringCharge,
     netMeteringWaiverAvailable,
     netMeteringWaived,
-    finalEffectiveCost: Math.max(0, totalPrice + gstEstimate + (netMeteringCharge ?? 0) - subsidy),
+    estimatedProjectCost: totalPrice + gstEstimate + (netMeteringCharge ?? 0),
   }
 
   async function handleLeadFormSubmit(event: FormEvent<HTMLFormElement>) {
@@ -146,11 +142,10 @@ export function SolarEstimation({ showGstGuide = true }: { showGstGuide?: boolea
       `${e.annualSavings}: ${formatCurrency(calculation.annualSavings)}`,
       `${e.twentyFiveYearSavings}: ${formatCurrency(twentyFiveYearSavings)}`,
       `${e.roofRequired}: ${calculation.roofArea} ${e.squareFootUnit}`,
-      `${calculatorText.effectiveCost}: ${formatCurrency(calculation.effectiveCost)}`,
+      `${calculatorText.grossSystemCost}: ${formatCurrency(calculation.totalPrice)}`,
       `${calculatorText.gstEstimate}: ${formatCurrency(calculation.gstEstimate)}`,
       `${calculatorText.netMeteringFee}: ${formatCurrency(calculation.netMeteringCharge)}`,
-      `${calculation.netMeteringWaived ? calculatorText.finalEffectiveCost : calculatorText.finalEffectiveCostBeforeMetering}: ${formatCurrency(calculation.finalEffectiveCost)}`,
-      `${e.subsidyChecklistLabel}: ${window.location.origin}/know-eligibility`,
+      `${calculatorText.estimatedProjectCost}: ${formatCurrency(calculation.estimatedProjectCost)}`,
     ].join('\n')
     const url = `https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(message)}`
     const whatsAppWindow = window.open('about:blank', '_blank')

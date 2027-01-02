@@ -3,20 +3,6 @@ import { SectionEyebrow } from '@/app/components/ui'
 import { DigitalNumber } from '@/app/components/ui/DigitalNumber'
 import type { Translations } from '@/lib/LocaleContext'
 
-function SubsidyCard({ label, value, note }: { label: string; value: string; note: string }) {
-  return (
-    <div className="border-t border-emerald-200 py-5">
-      <p className="uppercase text-emerald-700 text-sm font-semibold tracking-wide leading-5">
-        {label}
-      </p>
-      <div className="mt-3 text-3xl font-bold tracking-tight text-slate-900">{value}</div>
-      <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
-        {note}
-      </p>
-    </div>
-  )
-}
-
 async function CapacityTable() {
   const t = await getRequestTranslations()
   const ui = t.ui
@@ -57,33 +43,31 @@ async function CapacityTable() {
   )
 }
 
-export function SolarSubsidySections({ t }: { t: Translations }) {
-  const solarPage = t.solarPage
+export function SolarProjectPlanningSections({ t }: { t: Translations }) {
+  const planning = t.solarPage.projectPlanning
+
   return (
     <>
       <section className="bg-linear-to-br from-white to-[#f1f2f6]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="mb-8 max-w-3xl">
-            <SectionEyebrow>{solarPage.subsidy.eyebrow}</SectionEyebrow>
+            <SectionEyebrow>{planning.eyebrow}</SectionEyebrow>
             <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
-              {solarPage.subsidy.title}
+              {planning.title}
             </h2>
             <p className="mt-4 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {solarPage.subsidy.description}
-            </p>
-            <p className="mt-4 rounded-xl border border-slate-200 bg-[#eaf2e9] px-4 py-3 text-slate-700 text-base font-normal tracking-normal leading-6 sm:leading-7">
-              {t.subsidyNotice}
+              {planning.description}
             </p>
           </div>
 
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-            {solarPage.subsidy.cards.map((card) => (
-              <SubsidyCard
-                key={card.label}
-                label={card.label}
-                value={card.value}
-                note={card.note}
-              />
+            {planning.factors.map((factor) => (
+              <article key={factor.title} className="border-t border-emerald-200 py-5">
+                <h3 className="text-lg font-semibold text-slate-900">{factor.title}</h3>
+                <p className="mt-2 text-slate-600 text-base font-normal tracking-normal leading-6 sm:leading-7">
+                  {factor.description}
+                </p>
+              </article>
             ))}
           </div>
 
@@ -92,21 +76,24 @@ export function SolarSubsidySections({ t }: { t: Translations }) {
           </div>
         </div>
       </section>
-      <section className="bg-linear-to-br from-[#f1f2f6] to-white border-y border-slate-200 bg-slate-50">
+      <section className="border-y border-slate-200 bg-slate-50">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-10 lg:py-16">
           <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
-            <SectionEyebrow>{solarPage.subsidy.strategicEyebrow}</SectionEyebrow>
+            <SectionEyebrow>{planning.processEyebrow}</SectionEyebrow>
             <h2 className="mt-3 text-slate-900 text-2xl sm:text-3xl font-semibold tracking-tight! leading-snug">
-              {solarPage.subsidy.strategicTitle}
+              {planning.processTitle}
             </h2>
-            <div className="mt-6 grid gap-6 lg:grid-cols-2">
-              <div className="rounded-xl border border-slate-200 bg-white p-5 text-sm leading-7 text-slate-700">
-                {solarPage.subsidy.strategyOverview}
-              </div>
-              <div className="rounded-xl border border-slate-200 bg-white p-5 text-sm leading-7 text-slate-700">
-                {solarPage.subsidy.strategyAdditionalOptions}
-              </div>
-            </div>
+            <ol className="mt-6 grid gap-4 lg:grid-cols-3">
+              {planning.steps.map((step, index) => (
+                <li key={step.title} className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+                  <p className="font-mono text-sm font-semibold text-emerald-800">
+                    0{index + 1}
+                  </p>
+                  <h3 className="mt-2 font-semibold">{step.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-slate-600">{step.description}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>

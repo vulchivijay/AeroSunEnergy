@@ -5,13 +5,9 @@ import { MapPin, Phone, UserRound } from 'lucide-react'
 import { useToast } from '@/app/components/ui/ToastContext'
 import { useLocale, type Translations } from '@/lib/LocaleContext'
 
-type SubsidyEligibilityContent = Translations['home']['subsidyEligibility']
+type SolarConsultationContent = Translations['home']['solarConsultation']
 
-export function HomepageSubsidyEligibilityForm({
-  content,
-}: {
-  content: SubsidyEligibilityContent
-}) {
+export function SolarConsultationForm({ content }: { content: SolarConsultationContent }) {
   const nameInputId = useId()
   const phoneInputId = useId()
   const pinCodeInputId = useId()
@@ -49,17 +45,17 @@ export function HomepageSubsidyEligibilityForm({
   return (
     <section
       className="relative mt-5 overflow-hidden rounded-2xl border border-sky-100/35 bg-linear-to-br from-[#06143f]/80 via-[#0c2e69]/70 to-[#06143f]/80 p-4 text-white shadow-[0_20px_48px_rgba(2,12,43,0.5)] ring-1 ring-white/10 backdrop-blur-[1px] sm:p-5"
-      aria-labelledby="subsidy-eligibility-title"
+      aria-labelledby="solar-consultation-title"
     >
       <p className="text-xs font-bold uppercase tracking-wide text-white">{content.eyebrow}</p>
       <h3
-        id="subsidy-eligibility-title"
+        id="solar-consultation-title"
         className="mt-1 text-lg font-semibold leading-snug text-[#ffd42a]"
       >
         {content.title}
       </h3>
       <p className="mt-1 text-sm leading-5 text-blue-50">{content.description}</p>
-      
+
       <form onSubmit={handleSubmit} className="mt-4">
         <fieldset className="grid gap-3 sm:grid-cols-2">
           <label htmlFor={nameInputId} className="block text-sm font-semibold text-white">

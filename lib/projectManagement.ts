@@ -43,7 +43,9 @@ function matchesProjectShape(value: unknown, template: unknown, fieldName = ''):
   if (isRecord(template)) {
     if (!isRecord(value)) return false
     const templateKeys = Object.keys(template)
-    const valueKeys = Object.keys(value)
+    const valueKeys = Object.keys(value).filter(
+      (key) => !(fieldName === 'installationDetails' && key === 'subsidy' && !('subsidy' in template)),
+    )
     return (
       templateKeys.length === valueKeys.length &&
       templateKeys.every(
@@ -190,11 +192,6 @@ export function createProjectDraft(slug: string): ProjectCategory {
   details.finalPrice = ''
   details.estimatedCompletionDate = today
   details.actualCompletionDate = null
-  details.subsidy = {
-    applied: false,
-    amount: '',
-    registeredDate: null,
-  }
   details.finance = {
     applied: false,
     lender: '',
