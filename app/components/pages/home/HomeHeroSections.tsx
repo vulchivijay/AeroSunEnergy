@@ -188,7 +188,7 @@ export function HomeHeroSections({ t }: { t: Translations }) {
                   <span className="block text-xl font-bold leading-tight sm:text-2xl text-nowrap">
                     {stat.value}
                   </span>
-                  <span className="mt-1 block text-sm leading-tight text-white/90">
+                  <span className="mt-1 line-clamp-2 block min-h-8 text-sm leading-tight text-white/90">
                     {stat.label}
                   </span>
                 </span>
