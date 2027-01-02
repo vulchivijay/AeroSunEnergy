@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { pageSeoMetadata } from '@/lib/seoMetadata'
 import { getRequestTranslations } from '@/lib/serverLocale'
-import { SolarConsultationHero } from '@/app/components/pages/home/SolarConsultationHero'
+import { HomeHeroSections } from '@/app/components/pages/home/HomeHeroSections'
 import { HomeStatsRibbon } from '@/app/components/pages/home/HomeStatsRibbon'
 import { HomeSolarOfferingsSections } from '@/app/components/pages/home/HomeSolarOfferingsSections'
 import { HomeTrustAndRecognitionSections } from '@/app/components/pages/home/HomeTrustAndRecognitionSections'
@@ -11,7 +11,7 @@ import { HomeFinancialCalculators } from '@/app/components/pages/home/HomeFinanc
 import { HomeLocalServiceAreas } from '@/app/components/pages/home/HomeLocalServiceAreas'
 import { HomeWindEnergySections } from '@/app/components/pages/home/HomeWindEnergySections'
 import { HomeHybridEnergySection } from '@/app/components/pages/home/HomeHybridEnergySection'
-import { HomeHeroSections } from './components/pages/home/HomeHeroSections'
+import { HomeSliderSection } from './components/pages/home/HomeSliderSection'
 import { TrustRibbon } from '@/app/components/ui/TrustRibbon'
 import { getLatestApprovedCustomerReviews } from '@/lib/customerReviews'
 
@@ -32,7 +32,7 @@ export default async function Home() {
 
   return (
     <main>
-      <SolarConsultationHero t={t} />
+      <HomeHeroSections t={t} />
       <TrustRibbon leadingContent={<HomeStatsRibbon t={t} />} />
       <HomeLocalServiceAreas t={t} />
       <HomeSolarOfferingsSections t={t} />
@@ -44,7 +44,7 @@ export default async function Home() {
         reviewUnavailable={reviewResult.unavailable}
       />
       <HomeFinancialCalculators contactLabel={t.contact.contactUs} />
-      <HomeHeroSections t={t} />
+      <HomeSliderSection t={t} />
       <HomeWindEnergySections t={t} />
       <HomeHybridEnergySection t={t} />
     </main>
