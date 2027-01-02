@@ -1,15 +1,52 @@
 import { expect, test } from '@playwright/test'
 
-test('solar planning routes render without scheme copy', async ({ page }) => {
-  const routes = [
-    '/solar-project-planning',
+test('renders source subsidy content on the solar project planning pages', async ({ page }) => {
+  let response = await page.goto('/solar-project-planning')
+  expect(response?.status()).toBe(200)
+  await expect(page.locator('main').getByRole('heading', { level: 1 })).toHaveText(
+    'Plan a solar project with an integrated energy partner',
+  )
+  await expect(
+    page.getByText(
+      /AeroSun Energy brings together renewable-energy manufacturing and component sourcing/,
+    ),
+  ).toBeVisible()
+  await expect(
+    page.getByRole('heading', { name: 'Check current rules before making a decision' }),
+  ).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Read the scheme timeline' })).toHaveAttribute(
+    'href',
     '/solar-project-planning/pm-surya-ghar',
+  )
+  await expect(page.getByRole('link', { name: 'Compare state-wise subsidies' })).toHaveAttribute(
+    'href',
     '/solar-project-planning/statewise-subsidy',
-    '/site-feasibility',
-    '/project-budgeting',
-  ]
+  )
 
-  for (const route of routes) {
+  response = await page.goto('/solar-project-planning/pm-surya-ghar')
+  expect(response?.status()).toBe(200)
+  await expect(page.locator('main').getByRole('heading', { level: 1 })).toHaveText(
+    'PM Surya Ghar: vendor and customer timelines',
+  )
+  await expect(page.getByRole('heading', { name: /Reported timeline changes/ })).toBeVisible()
+
+  response = await page.goto('/solar-project-planning/statewise-subsidy')
+  expect(response?.status()).toBe(200)
+  await expect(page.locator('main').getByRole('heading', { level: 1 })).toHaveText(
+    'State-wise Solar Subsidy Limits',
+  )
+  await expect(
+    page.getByRole('heading', { name: /Central subsidy limits by solar capacity/ }),
+  ).toBeVisible()
+  await expect(page.locator('main a[target="_blank"]')).toHaveCount(1)
+  await expect(page.getByRole('link', { name: 'PM Surya Ghar national portal' })).toHaveAttribute(
+    'href',
+    'https://pmsuryaghar.gov.in/',
+  )
+})
+
+test('keeps scheme content off the separate feasibility and budgeting pages', async ({ page }) => {
+  for (const route of ['/site-feasibility', '/project-budgeting']) {
     const response = await page.goto(route)
 
     expect(response?.status()).toBe(200)
