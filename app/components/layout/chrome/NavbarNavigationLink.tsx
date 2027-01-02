@@ -57,8 +57,8 @@ export function NavbarNavigationLink({
     <span
       className={
         mobile
-          ? 'flex w-full items-center justify-between gap-3'
-          : 'flex w-full min-w-0 flex-col items-center gap-1'
+          ? 'flex w-full items-center justify-between gap-3 px-4'
+          : 'flex w-full min-w-0 flex-col items-center gap-1 px-4'
       }
     >
       {mobile ? (
