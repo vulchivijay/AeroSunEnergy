@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import { ChevronLeft, ChevronRight, Image as ImageIcon, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
+import { getProductImageSource } from './productImageSource'
 
 export type ProductGalleryImage = {
   src: string
@@ -87,13 +88,14 @@ export default function ProductGallery({ productName, images, labels }: ProductG
 
     return (
       <Image
-        src={slide.src}
+        src={getProductImageSource(slide.src)}
         alt={slide.alt || productName}
         fill
         sizes={inModal ? '100vw' : '(max-width: 1024px) 100vw, 55vw'}
         className={`object-contain transition-transform duration-300 ${
           inModal ? '' : 'group-hover:scale-105'
         }`}
+        unoptimized
       />
     )
   }

@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { ChevronDown, Search, SlidersHorizontal } from 'lucide-react'
+import { getProductImageSource } from './productImageSource'
 
 type CatalogProduct = {
   id: string
@@ -149,11 +150,12 @@ export default function ProductCatalog({ categories, items, labels }: ProductCat
                 <div className="relative -mx-5 -mt-5 mb-5 aspect-[4/3] overflow-hidden rounded-t-2xl bg-slate-100">
                   {image && !failedImageSources.has(image.src) ? (
                     <Image
-                      src={image.src}
+                      src={getProductImageSource(image.src)}
                       alt={image.alt || product.name}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       className="object-cover transition-transform duration-300 group-hover:scale-105 motion-reduce:transition-none"
+                      unoptimized
                       onError={() => {
                         setFailedImageSources((sources) => new Set(sources).add(image.src))
                       }}
