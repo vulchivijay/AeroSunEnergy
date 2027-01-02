@@ -10,14 +10,18 @@ import {
 } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
-import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
+import { normalizeIndianMobileNumber } from '@/lib/validation/contact'
+import {
+  detectEnergySavingsBillContentType,
+  isAllowedEnergySavingsBillContentType,
+  isValidEnergySavingsReportFields,
+  MAX_ENERGY_SAVINGS_REPORT_FILE_BYTES,
+} from '@/lib/validation/energySavingsReport'
 
 export const runtime = 'nodejs'
 
-const MAX_FILE_BYTES = 10 * 1024 * 1024
-const MAX_REQUEST_BYTES = MAX_FILE_BYTES + 128 * 1024
+const MAX_REQUEST_BYTES = MAX_ENERGY_SAVINGS_REPORT_FILE_BYTES + 128 * 1024
 const BILL_BUCKET_NAME = COLLECTIONS.reportBills
-const allowedContentTypes = new Set(['application/pdf', 'image/jpeg', 'image/png'])
 
 type MultipartResult = { formData: FormData } | { response: Response }
 
@@ -92,15 +96,6 @@ async function readBoundedMultipart(request: Request): Promise<MultipartResult> 
   }
 }
 
-function detectBillContentType(bytes: Buffer): string | null {
-  if (bytes.subarray(0, 5).toString('ascii') === '%PDF-') return 'application/pdf'
-  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return 'image/jpeg'
-  if (bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) {
-    return 'image/png'
-  }
-  return null
-}
-
 function getStringField(formData: FormData, field: string): string {
   const value = formData.get(field)
   return typeof value === 'string' ? value.trim() : ''
@@ -123,20 +118,13 @@ async function postReport(request: Request): Promise<Response> {
   const latitude = Number(submittedLatitude)
   const longitude = Number(submittedLongitude)
   const locationAccuracy = Number(submittedLocationAccuracy)
-  const phone = normalizeIndianMobileNumber(submittedPhone)
   const uploadedBills = formData.getAll('electricityBill')
 
-  if (
-    name.length < 2 ||
-    name.length > 100 ||
-    company.length > 120 ||
-    !phone ||
-    !isValidEmailAddress(email) ||
-    location.length < 2 ||
-    location.length > 150
-  ) {
+  if (!isValidEnergySavingsReportFields({ name, company, phone: submittedPhone, email, location })) {
     return jsonResponse({ error: 'invalid_form_fields' }, 400)
   }
+  const phone = normalizeIndianMobileNumber(submittedPhone)
+  if (!phone) return jsonResponse({ error: 'invalid_form_fields' }, 400)
   if (
     uploadedBills.length !== 1 ||
     !(uploadedBills[0] instanceof File) ||
@@ -145,15 +133,15 @@ async function postReport(request: Request): Promise<Response> {
     return jsonResponse({ error: 'bill_required' }, 400)
   }
   const uploadedBill = uploadedBills[0]
-  if (uploadedBill.size > MAX_FILE_BYTES) {
+  if (uploadedBill.size > MAX_ENERGY_SAVINGS_REPORT_FILE_BYTES) {
     return jsonResponse({ error: 'bill_too_large' }, 413)
   }
 
   const billBytes = Buffer.from(await uploadedBill.arrayBuffer())
-  const detectedContentType = detectBillContentType(billBytes)
+  const detectedContentType = detectEnergySavingsBillContentType(billBytes)
   if (
     !detectedContentType ||
-    !allowedContentTypes.has(detectedContentType) ||
+    !isAllowedEnergySavingsBillContentType(detectedContentType) ||
     (uploadedBill.type && uploadedBill.type !== detectedContentType)
   ) {
     return jsonResponse({ error: 'unsupported_bill_type' }, 415)

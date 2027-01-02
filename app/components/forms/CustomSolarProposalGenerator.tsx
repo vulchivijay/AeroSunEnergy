@@ -7,6 +7,7 @@ import { useToast } from '@/app/components/ui/ToastContext'
 import { useLocale, type Translations } from '@/lib/LocaleContext'
 import { trackGoogleAdsQuoteConversion } from '@/lib/googleAdsConversion'
 import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
+import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
 import type { Calculation } from './SolarCalculatorControls'
 
 type ProposalContent = Translations['estimation']['proposalGenerator']
@@ -123,7 +124,7 @@ export function CustomSolarProposalGenerator({
             type="text"
             autoComplete="name"
             minLength={2}
-            maxLength={100}
+            maxLength={4_000}
             pattern=".*\S.*"
             required
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-indigo-700 focus:ring-2 focus:ring-indigo-700/15"
@@ -137,8 +138,8 @@ export function CustomSolarProposalGenerator({
             type="tel"
             autoComplete="tel"
             inputMode="tel"
-            pattern="(?:\+?91)?[6-9][0-9]{9}"
-            maxLength={13}
+            pattern={INDIAN_MOBILE_HTML_PATTERN}
+            maxLength={24}
             required
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-indigo-700 focus:ring-2 focus:ring-indigo-700/15"
           />

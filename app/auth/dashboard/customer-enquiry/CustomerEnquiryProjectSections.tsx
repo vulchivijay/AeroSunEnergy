@@ -1,4 +1,5 @@
 import type { CustomerEnquiryCopy } from '../dashboardCopy'
+import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
 import {
   CustomerEnquiryChoiceGroup,
   CustomerEnquiryEditableTable,
@@ -51,7 +52,7 @@ export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiry
             label={page.customerName}
             name="customer_name"
             required
-            minLength={2}
+            minLength={1}
             placeholder={page.customerNamePlaceholder}
           />
           <CustomerEnquiryTextField
@@ -62,8 +63,6 @@ export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiry
           <CustomerEnquiryTextField
             label={page.contactPerson}
             name="contact_person"
-            required
-            minLength={2}
           />
           <CustomerEnquiryTextField
             label={page.mobileNumber}
@@ -71,8 +70,8 @@ export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiry
             type="tel"
             required
             minLength={10}
-            maxLength={13}
-            pattern="(?:\+?91)?[6-9][0-9]{9}"
+            maxLength={24}
+            pattern={INDIAN_MOBILE_HTML_PATTERN}
             placeholder={page.mobileNumberPlaceholder}
           />
           <CustomerEnquiryTextField
@@ -90,22 +89,20 @@ export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiry
           <CustomerEnquiryTextField
             label={page.installationAddress}
             name="installation_address"
-            required
             className="sm:col-span-2 lg:col-span-3"
           />
-          <CustomerEnquiryTextField label={page.district} name="district" required />
-          <CustomerEnquiryTextField label={page.state} name="state" required />
+          <CustomerEnquiryTextField label={page.district} name="district" />
+          <CustomerEnquiryTextField label={page.state} name="state" />
           <CustomerEnquiryTextField
             label={page.pinCode}
             name="pin_code"
             required
-            pattern="[0-9]{6}"
+            pattern="[1-9][0-9]{5}"
             placeholder={page.pinCodePlaceholder}
           />
           <CustomerEnquirySelectField
             label={page.customerCategory}
             name="customer_category"
-            required
             options={page.customerCategories}
             placeholder={page.selectOption}
           />
@@ -130,20 +127,16 @@ export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiry
             label={page.proposedCapacity}
             name="proposed_capacity_kwp"
             type="number"
-            min={0.01}
             step="any"
-            required
           />
           <CustomerEnquiryChoiceGroup
             legend={page.systemConfiguration}
             name="system_configuration"
-            required
             options={page.systemConfigurations}
           />
           <CustomerEnquiryChoiceGroup
             legend={page.installationType}
             name="installation_type"
-            required
             options={page.installationTypes}
           />
         </div>
@@ -170,7 +163,6 @@ export function CustomerEnquiryProjectSections({ page }: { page: CustomerEnquiry
                 label: item.label,
                 name: item.name,
                 type: 'type' in item && item.type === 'number' ? 'number' : 'text',
-                min: 'type' in item && item.type === 'number' ? 0 : undefined,
                 step: 'type' in item && item.type === 'number' ? 'any' : undefined,
               },
             ],

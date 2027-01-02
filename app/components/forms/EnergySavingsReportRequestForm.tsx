@@ -3,6 +3,13 @@
 import { useId, useState, type ChangeEvent, type FormEvent } from 'react'
 import { useLocale, type Translations } from '@/lib/LocaleContext'
 import { trackGoogleAdsConversion } from '@/lib/googleAdsConversion'
+import {
+  type EnergySavingsReportError,
+  isValidEnergySavingsReportFields,
+  MAX_ENERGY_SAVINGS_REPORT_FILE_BYTES,
+  validateEnergySavingsBillFile,
+} from '@/lib/validation/energySavingsReport'
+import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
 
 type ReportContent = Translations['energySavingsReport']
 
@@ -38,20 +45,10 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
       return
     }
 
-    if (file.size > 10 * 1024 * 1024) {
+    if (file.size > MAX_ENERGY_SAVINGS_REPORT_FILE_BYTES) {
       event.currentTarget.value = ''
       setSelectedFile('')
       setMessage(content.fileSizeError)
-      setMessageIsError(true)
-      return
-    }
-    const hasSupportedFileType = file.type
-      ? ['application/pdf', 'image/jpeg', 'image/png'].includes(file.type)
-      : /\.(pdf|jpe?g|png)$/i.test(file.name)
-    if (!hasSupportedFileType) {
-      event.currentTarget.value = ''
-      setSelectedFile('')
-      setMessage(content.fileTypeError)
       setMessageIsError(true)
       return
     }
@@ -67,9 +64,39 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
     setReferenceCode('')
 
     try {
+      const formData = new FormData(form)
+      const fields = {
+        name: String(formData.get('name') ?? '').trim(),
+        company: String(formData.get('company') ?? '').trim(),
+        phone: String(formData.get('phone') ?? '').trim(),
+        email: String(formData.get('email') ?? '').trim(),
+        location: String(formData.get('location') ?? '').trim(),
+      }
+      if (!isValidEnergySavingsReportFields(fields)) {
+        setMessage(content.invalidFieldsError)
+        setMessageIsError(true)
+        return
+      }
+
+      const selectedBill = formData.get('electricityBill')
+      const billError = await validateEnergySavingsBillFile(
+        selectedBill instanceof File ? selectedBill : null,
+      )
+      if (billError) {
+        const messages: Record<EnergySavingsReportError, string> = {
+          invalid_form_fields: content.invalidFieldsError,
+          bill_required: content.billRequiredError,
+          bill_too_large: content.fileSizeError,
+          unsupported_bill_type: content.fileTypeError,
+        }
+        setMessage(messages[billError])
+        setMessageIsError(true)
+        return
+      }
+
       const response = await fetch('/api/energy-savings-reports', {
         method: 'POST',
-        body: new FormData(form),
+        body: formData,
       })
       const result: unknown = await response.json()
 
@@ -186,8 +213,8 @@ export function EnergySavingsReportRequestForm({ content }: { content: ReportCon
             type="tel"
             autoComplete="tel"
             inputMode="tel"
-            pattern="(?:\+?91)?[6-9][0-9]{9}"
-            maxLength={13}
+            pattern={INDIAN_MOBILE_HTML_PATTERN}
+            maxLength={24}
             required
             className="mt-2 min-h-12 w-full rounded-lg border border-slate-300 bg-white px-4 text-base font-normal outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15"
           />

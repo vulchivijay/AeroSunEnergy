@@ -26,8 +26,6 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
                   <input
                     name={`price_item_${index + 1}`}
                     type="number"
-                    min={0}
-                    step="0.01"
                     placeholder="0.00"
                     aria-label={`${item} ${page.amountInRupees}`}
                     className="min-h-9 w-full rounded-lg border border-slate-200 px-2"
@@ -52,8 +50,8 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
                   <input
                     name={name}
                     type="number"
-                    min={0}
-                    step="0.01"
+                    min={name === 'price_total' ? 0 : undefined}
+                    step={name === 'price_total' ? '0.01' : 'any'}
                     required={name === 'price_total'}
                     placeholder="0.00"
                     aria-label={`${label} ${page.amountInRupees}`}
@@ -69,7 +67,6 @@ export function CustomerEnquiryPricingSection({ page }: { page: CustomerEnquiryC
         <CustomerEnquiryTextField
           label={page.totalAmountInWords}
           name="total_amount_words"
-          required
           placeholder={page.totalAmountPlaceholder}
         />
         <CustomerEnquiryTextField

@@ -17,8 +17,8 @@ const createChecklistSchema = (
 ) =>
   z.object({
     ...createBusinessContactSchema(validation).shape,
-    projectName: z.string().trim().min(3, validation.projectName),
-    siteLocation: z.string().trim().min(3, validation.siteLocation),
+    projectName: z.string().trim().min(1, validation.projectName),
+    siteLocation: z.string().trim().min(1, validation.siteLocation),
     installationDate: z.string().min(1, validation.installationDate),
     checklistStatus: z.string().min(1, validation.checklistStatus),
     safetyCheck: z.boolean().refine((value) => value === true, {
@@ -27,7 +27,7 @@ const createChecklistSchema = (
     commissioningCheck: z.boolean().refine((value) => value === true, {
       message: validation.commissioningCheck,
     }),
-    notes: z.string().trim().min(10, validation.notes),
+    notes: z.string().trim().min(1, validation.notes),
   })
 
 type ChecklistFormValues = z.infer<ReturnType<typeof createChecklistSchema>>

@@ -38,7 +38,7 @@ export function SharedFormField<TFieldValues extends FieldValues>({
       <input
         id={inputId}
         type={type}
-        maxLength={type === 'email' ? MAX_EMAIL_LENGTH : type === 'tel' ? 13 : undefined}
+        maxLength={type === 'email' ? MAX_EMAIL_LENGTH : type === 'tel' ? 24 : undefined}
         inputMode={type === 'tel' ? 'tel' : undefined}
         pattern={type === 'tel' ? INDIAN_MOBILE_HTML_PATTERN : undefined}
         {...(name ? register(name) : {})}

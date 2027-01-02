@@ -1,13 +1,13 @@
+import { isValidContactSubmission } from '@/lib/validation/contactSubmission'
+import {
+  isValidWebsiteSubmission,
+  websiteSubmissionRequestSchema,
+  type WebsiteSubmissionFormType,
+} from '@/lib/websiteFormValidation'
+
 export type WebsiteFormType =
   | 'contact'
-  | 'newsletter'
-  | 'solar_assessment'
-  | 'customer_enquiry'
-  | 'warranty_policy'
-  | 'purchase_order'
-  | 'invoice_receipt'
-  | 'customer_agreement'
-  | 'installation_checklist'
+  | WebsiteSubmissionFormType
 
 type SubmissionResponse = {
   referenceCode: string
@@ -30,6 +30,18 @@ export async function submitWebsiteForm(
   formType: WebsiteFormType,
   data: Record<string, unknown>,
 ): Promise<string> {
+  if (formType === 'contact') {
+    if (!isValidContactSubmission(data)) throw new Error('invalid_input')
+  } else {
+    const parsed = websiteSubmissionRequestSchema.safeParse({ formType, data })
+    if (
+      !parsed.success ||
+      !isValidWebsiteSubmission(formType, parsed.data.data)
+    ) {
+      throw new Error('invalid_input')
+    }
+  }
+
   const endpoint = formType === 'contact' ? '/api/contact-submissions' : '/api/form-submissions'
   const body = formType === 'contact' ? JSON.stringify(data) : JSON.stringify({ formType, data })
   const response = await fetch(endpoint, {

@@ -16,15 +16,15 @@ import { dashboardCopy } from '../dashboardCopy'
 const createPurchaseOrderSchema = (validation: typeof dashboardCopy.purchaseOrder.validation) =>
   z.object({
     ...createBusinessContactSchema(validation).shape,
-    poNumber: z.string().trim().min(2, validation.poNumber),
-    projectTitle: z.string().trim().min(3, validation.projectTitle),
-    supplierName: z.string().trim().min(2, validation.supplierName),
+    poNumber: z.string().trim().min(1, validation.poNumber),
+    projectTitle: z.string().trim().min(1, validation.projectTitle),
+    supplierName: z.string().trim().min(1, validation.supplierName),
     productLine: z.string().min(1, validation.productLine),
     quantity: z.string().trim().min(1, validation.quantity),
     unitPrice: z.string().trim().min(1, validation.unitPrice),
     totalValue: z.string().trim().min(1, validation.totalValue),
-    deliverySchedule: z.string().trim().min(3, validation.deliverySchedule),
-    warranty: z.string().trim().min(3, validation.warranty),
+    deliverySchedule: z.string().trim().min(1, validation.deliverySchedule),
+    warranty: z.string().trim().min(1, validation.warranty),
     termsAccepted: z.boolean().refine((value) => value === true, {
       message: validation.termsAccepted,
     }),

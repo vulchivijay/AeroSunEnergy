@@ -1,6 +1,5 @@
 import { randomBytes } from 'node:crypto'
 import { ObjectId } from 'mongodb'
-import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
 import {
   getDatabase,
@@ -9,38 +8,16 @@ import {
 } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
-import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
+import { normalizeIndianMobileNumber } from '@/lib/validation/contact'
 import {
-  electricityBillOptions,
-  financingOptions,
-  indianStates,
-  solarNeedOptions,
-} from '@/lib/contactFormOptions'
+  contactSubmissionSchema,
+  hasValidContactSubmissionOptions,
+} from '@/lib/validation/contactSubmission'
 import { getApiErrorCode, jsonNoStore, readApiJsonBody } from '@/lib/apiRequest'
 
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 64 * 1024
-
-const contactSchema = z
-  .object({
-    fullName: z.string().trim().min(2).max(100),
-    email: z.string().trim().max(254).optional(),
-    phone: z.string().trim().min(10).max(13),
-    pinCode: z
-      .string()
-      .regex(/^[1-9]\d{5}$/)
-      .optional(),
-    solarNeed: z.string().trim().optional(),
-    state: z.string().trim().min(1).max(100),
-    townCity: z.string().trim().min(2).max(100),
-    monthlyAverageElectricityBill: z.string().trim().optional(),
-    interestedInFinancing: z.string().trim().optional(),
-    projectType: z.string().trim().optional(),
-    usage: z.string().trim().optional(),
-    message: z.string().trim().optional(),
-  })
-  .strict()
 
 async function postContact(request: Request): Promise<Response> {
   let body: unknown
@@ -51,23 +28,12 @@ async function postContact(request: Request): Promise<Response> {
     console.error('Contact request body could not be read.', getApiErrorCode(error))
     body = null
   }
-  const parsed = contactSchema.safeParse(body)
+  const parsed = contactSubmissionSchema.safeParse(body)
   if (!parsed.success) return jsonNoStore({ error: 'invalid_input' }, 400)
 
   const data = parsed.data
   const phone = normalizeIndianMobileNumber(data.phone)
-  if (
-    !phone ||
-    (data.email && !isValidEmailAddress(data.email)) ||
-    !indianStates.some((state) => state === data.state) ||
-    (data.solarNeed && !solarNeedOptions.some((option) => option.value === data.solarNeed)) ||
-    (data.monthlyAverageElectricityBill &&
-      !electricityBillOptions.some(
-        (option) => option.value === data.monthlyAverageElectricityBill,
-      )) ||
-    (data.interestedInFinancing &&
-      !financingOptions.some((option) => option.value === data.interestedInFinancing))
-  ) {
+  if (!phone || !hasValidContactSubmissionOptions(data)) {
     return jsonNoStore({ error: 'invalid_input' }, 400)
   }
 

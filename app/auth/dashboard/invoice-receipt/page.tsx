@@ -16,12 +16,12 @@ import { dashboardCopy } from '../dashboardCopy'
 const createInvoiceSchema = (validation: typeof dashboardCopy.invoiceReceipt.validation) =>
   z.object({
     ...createBusinessContactSchema(validation).shape,
-    invoiceNumber: z.string().trim().min(2, validation.invoiceNumber),
-    projectName: z.string().trim().min(3, validation.projectName),
+    invoiceNumber: z.string().trim().min(1, validation.invoiceNumber),
+    projectName: z.string().trim().min(1, validation.projectName),
     invoiceDate: z.string().min(1, validation.invoiceDate),
     amount: z.string().trim().min(1, validation.amount),
     paymentMode: z.string().min(1, validation.paymentMode),
-    receiptNote: z.string().trim().min(10, validation.receiptNote),
+    receiptNote: z.string().trim().min(1, validation.receiptNote),
     paymentReceived: z.boolean().refine((value) => value === true, {
       message: validation.paymentReceived,
     }),

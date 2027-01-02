@@ -1,4 +1,3 @@
-import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
 import { authJson, readAuthJson } from '@/lib/auth/http'
 import { getDatabase, type AuthUserDocument } from '@/lib/auth/database'
@@ -6,19 +5,9 @@ import { COLLECTIONS } from '@/lib/auth/collections'
 import { authErrorCodes, isAuthErrorCode } from '@/lib/auth/errorCodes'
 import { hashPassword, verifyPassword } from '@/lib/auth/password'
 import { createSession, setSessionCookie } from '@/lib/auth/session'
-import { createEmailAddressSchema } from '@/lib/validation/contact'
+import { loginSchema } from '@/lib/auth/formSchemas'
 
 export const runtime = 'nodejs'
-
-const loginSchema = z.object({
-  email: createEmailAddressSchema(authErrorCodes.emailInvalid).transform((email) =>
-    email.toLowerCase(),
-  ),
-  password: z
-    .string()
-    .min(1, authErrorCodes.passwordRequired)
-    .max(128, authErrorCodes.passwordTooLong),
-})
 
 async function postLogin(request: Request) {
   const body = await readAuthJson(request)

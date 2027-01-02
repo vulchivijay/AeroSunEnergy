@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation'
 import { useLocale } from '@/lib/LocaleContext'
 import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
 import { useToast } from '@/app/components/ui/ToastContext'
+import { loginSchema, signupSchema } from '@/lib/auth/formSchemas'
 
 type AuthFormProps = {
   mode: 'login' | 'signup'
@@ -31,23 +32,21 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    setPending(true)
-
     const formElement = event.currentTarget
     const formData = new FormData(formElement)
     const payload = Object.fromEntries(formData.entries())
-
-    if (isSignup && payload.password !== payload.confirmPassword) {
-      toast.error(auth.errors.passwordMismatch)
-      setPending(false)
+    const parsed = isSignup ? signupSchema.safeParse(payload) : loginSchema.safeParse(payload)
+    if (!parsed.success) {
+      toast.error(getErrorMessage(parsed.error.issues[0]?.message, auth.errors))
       return
     }
 
+    setPending(true)
     try {
       const response = await fetch(`/api/auth/${mode}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify(parsed.data),
       })
       const result = (await response.json()) as { error?: string; pendingApproval?: boolean }
 

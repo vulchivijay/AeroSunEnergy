@@ -1,7 +1,7 @@
 import { z } from 'zod'
 
 export const MAX_EMAIL_LENGTH = 254
-export const INDIAN_MOBILE_HTML_PATTERN = String.raw`(?:\+?91)?[6-9][0-9]{9}`
+export const INDIAN_MOBILE_HTML_PATTERN = String.raw`[0-9+()\s-]+`
 
 export function normalizeIndianMobileNumber(value: string): string | null {
   const trimmed = value.trim()

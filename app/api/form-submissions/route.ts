@@ -1,18 +1,21 @@
 import { randomBytes } from 'node:crypto'
-import { z } from 'zod'
 import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import {
   getDatabase,
   type WebsiteFormSubmissionDocument,
-  type WebsiteFormSubmissionValue,
 } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import {
   getSubmissionIdentityForForm,
   saveSubmissionUnlessDuplicate,
 } from '@/lib/formSubmissionIdentity'
-import { isValidEmailAddress, normalizeIndianMobileNumber } from '@/lib/validation/contact'
+import {
+  isValidWebsiteSubmission,
+  normalizeWebsiteSubmissionData,
+  websiteSubmissionRequestSchema,
+  type WebsiteSubmissionFormType,
+} from '@/lib/websiteFormValidation'
 import {
   getApiErrorCode,
   jsonNoStore,
@@ -23,18 +26,7 @@ import {
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 64 * 1024
-const formTypes = [
-  'newsletter',
-  'solar_assessment',
-  'customer_enquiry',
-  'warranty_policy',
-  'purchase_order',
-  'invoice_receipt',
-  'customer_agreement',
-  'installation_checklist',
-] as const
-
-type FormType = (typeof formTypes)[number]
+type FormType = WebsiteSubmissionFormType
 
 const submissionCollections: Record<FormType, string> = {
   newsletter: COLLECTIONS.newsletterSubmissions,
@@ -45,354 +37,6 @@ const submissionCollections: Record<FormType, string> = {
   invoice_receipt: COLLECTIONS.invoiceReceiptSubmissions,
   customer_agreement: COLLECTIONS.customerAgreementSubmissions,
   installation_checklist: COLLECTIONS.installationChecklistSubmissions,
-}
-
-const customerEnquiryFields = new Set([
-  'quotation_reference',
-  'quotation_revision',
-  'quotation_date',
-  'quotation_valid_until',
-  'customer_name',
-  'company_organisation',
-  'contact_person',
-  'mobile_number',
-  'customer_email',
-  'customer_enquiry_reference',
-  'installation_address',
-  'district',
-  'state',
-  'pin_code',
-  'customer_category',
-  'site_survey_date',
-  'project_name',
-  'proposed_capacity_kwp',
-  'system_configuration',
-  'installation_type',
-  'price_subtotal',
-  'price_gst',
-  'price_other_charges',
-  'price_total',
-  'total_amount_words',
-  'gst_treatment',
-  'installed_capacity',
-  'daily_generation',
-  'monthly_generation',
-  'annual_generation',
-  'self_consumption',
-  'grid_export',
-  'performance_ratio',
-  'generation_site_location',
-  'solar_resource_assessment',
-  'panel_orientation',
-  'panel_tilt',
-  'shading_assessment',
-  'system_losses',
-  'average_monthly_bill',
-  'estimated_monthly_generation',
-  'estimated_monthly_savings',
-  'estimated_annual_savings',
-  'total_project_investment',
-  'payback_period',
-  'electricity_tariff',
-  'financial_self_consumption',
-  'export_compensation',
-  'annual_degradation',
-  'fixed_demand_charges',
-  'additional_work',
-  'bank_account_name',
-  'bank_name',
-  'bank_account_number',
-  'bank_ifsc',
-  'bank_branch',
-  'acceptance_customer_name',
-  'customer_signature',
-  'customer_acceptance_date',
-  'customer_acceptance_place',
-  'authorised_representative',
-  'authorised_designation',
-  'authorised_signature',
-  'authorisation_date',
-  'company_seal',
-  'accept_terms',
-])
-
-const allowedFields: Record<FormType, (field: string) => boolean> = {
-  newsletter: (field) => field === 'email',
-  solar_assessment: (field) =>
-    [
-      'name',
-      'phone',
-      'pinCode',
-      'propertyType',
-      'monthlyBill',
-      'recommendedKw',
-      'annualGeneration',
-      'annualSavings',
-      'twentyFiveYearSavings',
-      'roofArea',
-    ].includes(field),
-  customer_enquiry: (field) =>
-    customerEnquiryFields.has(field) ||
-    /^(price_item|scope_activity|schedule_duration|warranty_provider|warranty_period|payment_percentage|payment_amount)_\d+$/.test(
-      field,
-    ),
-  warranty_policy: (field) =>
-    [
-      'customerName',
-      'companyName',
-      'email',
-      'phone',
-      'projectName',
-      'productLine',
-      'warrantyStart',
-      'servicePlan',
-      'acceptTerms',
-    ].includes(field),
-  purchase_order: (field) =>
-    [
-      'customerName',
-      'companyName',
-      'email',
-      'phone',
-      'poNumber',
-      'projectTitle',
-      'supplierName',
-      'productLine',
-      'quantity',
-      'unitPrice',
-      'totalValue',
-      'deliverySchedule',
-      'warranty',
-      'termsAccepted',
-    ].includes(field),
-  invoice_receipt: (field) =>
-    [
-      'customerName',
-      'companyName',
-      'email',
-      'phone',
-      'invoiceNumber',
-      'projectName',
-      'invoiceDate',
-      'amount',
-      'paymentMode',
-      'receiptNote',
-      'paymentReceived',
-    ].includes(field),
-  customer_agreement: (field) =>
-    [
-      'customerName',
-      'companyName',
-      'email',
-      'phone',
-      'agreementNumber',
-      'agreementDate',
-      'projectReference',
-      'projectType',
-      'systemCapacity',
-      'projectLocation',
-      'quotedAmount',
-      'siteAccessDate',
-      'scopeItems',
-      'acceptanceCustomerName',
-      'signature',
-      'acceptanceDate',
-      'acceptancePlace',
-      'agreed',
-    ].includes(field),
-  installation_checklist: (field) =>
-    [
-      'customerName',
-      'companyName',
-      'email',
-      'phone',
-      'projectName',
-      'siteLocation',
-      'installationDate',
-      'checklistStatus',
-      'safetyCheck',
-      'commissioningCheck',
-      'notes',
-    ].includes(field),
-}
-
-const requiredFields: Record<FormType, string[]> = {
-  newsletter: ['email'],
-  solar_assessment: ['name', 'phone', 'pinCode', 'propertyType', 'monthlyBill'],
-  customer_enquiry: [
-    'quotation_reference',
-    'customer_name',
-    'customer_email',
-    'mobile_number',
-    'project_name',
-    'pin_code',
-    'price_total',
-    'accept_terms',
-  ],
-  warranty_policy: [
-    'customerName',
-    'email',
-    'phone',
-    'projectName',
-    'productLine',
-    'warrantyStart',
-    'servicePlan',
-    'acceptTerms',
-  ],
-  purchase_order: [
-    'customerName',
-    'email',
-    'phone',
-    'poNumber',
-    'projectTitle',
-    'supplierName',
-    'productLine',
-    'quantity',
-    'unitPrice',
-    'totalValue',
-    'deliverySchedule',
-    'warranty',
-    'termsAccepted',
-  ],
-  invoice_receipt: [
-    'customerName',
-    'email',
-    'phone',
-    'invoiceNumber',
-    'projectName',
-    'invoiceDate',
-    'amount',
-    'paymentMode',
-    'receiptNote',
-    'paymentReceived',
-  ],
-  customer_agreement: ['customerName', 'email', 'phone', 'agreed'],
-  installation_checklist: [
-    'customerName',
-    'email',
-    'phone',
-    'projectName',
-    'siteLocation',
-    'installationDate',
-    'checklistStatus',
-    'safetyCheck',
-    'commissioningCheck',
-    'notes',
-  ],
-}
-
-const submissionValueSchema = z.union([
-  z.string().max(4_000),
-  z.number().finite(),
-  z.boolean(),
-  z.array(z.string().max(200)).max(100),
-])
-
-const requestSchema = z
-  .object({
-    formType: z.enum(formTypes),
-    data: z.record(z.string().regex(/^[A-Za-z][A-Za-z0-9_]{0,63}$/), submissionValueSchema),
-  })
-  .strict()
-
-type SubmissionValue = WebsiteFormSubmissionValue
-
-function hasRequiredValues(formType: FormType, data: Record<string, SubmissionValue>): boolean {
-  const required = requiredFields[formType]
-
-  return required.every((field) => {
-    const value = data[field]
-    return typeof value === 'string'
-      ? value.trim().length > 0
-      : value === true || (typeof value === 'number' && Number.isFinite(value))
-  })
-}
-
-function isValidEmail(value: unknown): boolean {
-  return isValidEmailAddress(value)
-}
-
-function isValidPhone(value: unknown): boolean {
-  return typeof value === 'string' && normalizeIndianMobileNumber(value) !== null
-}
-
-function isValidSubmission(formType: FormType, data: Record<string, SubmissionValue>): boolean {
-  const entries = Object.entries(data)
-  if (entries.length === 0 || entries.length > 180) return false
-  if (entries.some(([field]) => !allowedFields[formType](field))) return false
-  if (!hasRequiredValues(formType, data)) return false
-
-  const emailField = formType === 'customer_enquiry' ? 'customer_email' : 'email'
-  if (
-    [
-      'newsletter',
-      'customer_enquiry',
-      'warranty_policy',
-      'purchase_order',
-      'invoice_receipt',
-      'customer_agreement',
-      'installation_checklist',
-    ].includes(formType)
-  ) {
-    if (!isValidEmail(data[emailField])) return false
-  }
-
-  const phoneField = formType === 'customer_enquiry' ? 'mobile_number' : 'phone'
-  if (
-    data[phoneField] !== undefined &&
-    String(data[phoneField]).trim() &&
-    !isValidPhone(data[phoneField])
-  ) {
-    return false
-  }
-
-  if (
-    formType === 'solar_assessment' &&
-    (typeof data.monthlyBill !== 'number' || data.monthlyBill < 500 || data.monthlyBill > 50_000)
-  ) {
-    return false
-  }
-
-  if (
-    formType === 'solar_assessment' &&
-    (typeof data.name !== 'string' ||
-      data.name.trim().length < 2 ||
-      typeof data.pinCode !== 'string' ||
-      !/^[1-9]\d{5}$/.test(data.pinCode))
-  ) {
-    return false
-  }
-
-  if (
-    formType === 'customer_enquiry' &&
-    ((typeof data.price_total !== 'string' && typeof data.price_total !== 'number') ||
-      !/^\d+(?:\.\d{1,2})?$/.test(String(data.price_total)) ||
-      typeof data.pin_code !== 'string' ||
-      !/^[1-9]\d{5}$/.test(data.pin_code))
-  ) {
-    return false
-  }
-
-  return true
-}
-
-function normalizeSubmissionData(
-  formType: FormType,
-  data: Record<string, SubmissionValue>,
-): Record<string, SubmissionValue> {
-  const normalized = { ...data }
-  const emailField = formType === 'customer_enquiry' ? 'customer_email' : 'email'
-  if (typeof normalized[emailField] === 'string') {
-    normalized[emailField] = normalized[emailField].trim()
-  }
-
-  const phoneField = formType === 'customer_enquiry' ? 'mobile_number' : 'phone'
-  if (typeof normalized[phoneField] === 'string' && normalized[phoneField].trim()) {
-    const mobileNumber = normalizeIndianMobileNumber(normalized[phoneField])
-    if (mobileNumber) normalized[phoneField] = mobileNumber
-  }
-
-  return normalized
 }
 
 async function postSubmission(request: Request) {
@@ -408,13 +52,13 @@ async function postSubmission(request: Request) {
     return jsonNoStore({ error: body.error }, body.status)
   }
 
-  const parsed = requestSchema.safeParse(body.data)
-  if (!parsed.success || !isValidSubmission(parsed.data.formType, parsed.data.data)) {
+  const parsed = websiteSubmissionRequestSchema.safeParse(body.data)
+  if (!parsed.success || !isValidWebsiteSubmission(parsed.data.formType, parsed.data.data)) {
     return jsonNoStore({ error: 'invalid_input' }, 400)
   }
 
   const { formType } = parsed.data
-  const data = normalizeSubmissionData(formType, parsed.data.data)
+  const data = normalizeWebsiteSubmissionData(formType, parsed.data.data)
   const referenceCode = `ASF-${randomBytes(8).toString('hex').toUpperCase()}`
 
   try {

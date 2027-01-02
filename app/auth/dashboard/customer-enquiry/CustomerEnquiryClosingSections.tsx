@@ -31,18 +31,13 @@ export function CustomerEnquiryClosingSections({
                 label={page.paymentPercentage}
                 name={`payment_percentage_${index + 1}`}
                 type="number"
-                min={0}
-                max={100}
                 step={0.01}
-                required
               />
               <TextField
                 label={page.paymentAmount}
                 name={`payment_amount_${index + 1}`}
                 type="number"
-                min={0}
                 step={0.01}
-                required
                 className="sm:col-span-2"
               />
             </div>
@@ -93,12 +88,10 @@ export function CustomerEnquiryClosingSections({
           <TextField
             label={page.customerName}
             name="acceptance_customer_name"
-            required
-            minLength={2}
           />
-          <TextField label={page.signatureName} name="customer_signature" required minLength={2} />
-          <TextField label={page.date} name="customer_acceptance_date" type="date" required />
-          <TextField label={page.place} name="customer_acceptance_place" required />
+          <TextField label={page.signatureName} name="customer_signature" />
+          <TextField label={page.date} name="customer_acceptance_date" type="date" />
+          <TextField label={page.place} name="customer_acceptance_place" />
         </div>
       </section>
 
@@ -111,21 +104,16 @@ export function CustomerEnquiryClosingSections({
           <TextField
             label={page.authorisedRepresentative}
             name="authorised_representative"
-            required
-            minLength={2}
           />
-          <TextField label={page.designation} name="authorised_designation" required />
+          <TextField label={page.designation} name="authorised_designation" />
           <TextField
             label={page.authorisedSignature}
             name="authorised_signature"
-            required
-            minLength={2}
           />
           <TextField
             label={page.authorisationDate}
             name="authorisation_date"
             type="date"
-            required
           />
         </div>
         <label className="mt-3 block text-sm font-semibold tracking-normal leading-5">

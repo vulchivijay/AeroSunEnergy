@@ -16,7 +16,7 @@ const createWarrantyPolicySchema = (
 ) =>
   z.object({
     ...createBusinessContactSchema(validation).shape,
-    projectName: z.string().trim().min(3, validation.projectName),
+    projectName: z.string().trim().min(1, validation.projectName),
     productLine: z.string().min(1, validation.productLine),
     warrantyStart: z.string().min(1, validation.warrantyStart),
     servicePlan: z.string().min(1, validation.servicePlan),

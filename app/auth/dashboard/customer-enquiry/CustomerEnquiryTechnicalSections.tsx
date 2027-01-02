@@ -17,7 +17,7 @@ export function CustomerEnquiryTechnicalSections({ page }: { page: CustomerEnqui
           rows={page.generationParameters.map(({ label, name, unit }) => ({
             label,
             unit,
-            fields: [{ label, name, type: 'number', min: 0, step: 'any' }],
+            fields: [{ label, name, type: 'number', step: 'any' }],
           }))}
         />
         <h3 className="mb-3 mt-5 text-slate-900 text-xl sm:text-2xl font-semibold tracking-tight! leading-snug">
@@ -42,7 +42,6 @@ export function CustomerEnquiryTechnicalSections({ page }: { page: CustomerEnqui
               label={`${parameter.label} (${parameter.unit})`}
               name={parameter.name}
               type="number"
-              min={0}
               step="any"
             />
           ))}
@@ -55,30 +54,24 @@ export function CustomerEnquiryTechnicalSections({ page }: { page: CustomerEnqui
             label={page.electricityTariff}
             name="electricity_tariff"
             type="number"
-            min={0}
             step="any"
           />
           <CustomerEnquiryTextField
             label={page.financialSelfConsumption}
             name="financial_self_consumption"
             type="number"
-            min={0}
-            max={100}
             step="any"
           />
           <CustomerEnquiryTextField
             label={page.exportCompensation}
             name="export_compensation"
             type="number"
-            min={0}
             step="any"
           />
           <CustomerEnquiryTextField
             label={page.annualDegradation}
             name="annual_degradation"
             type="number"
-            min={0}
-            max={100}
             step="any"
           />
           <CustomerEnquirySelectField

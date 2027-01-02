@@ -1,11 +1,10 @@
 import { randomBytes } from 'node:crypto'
-import { z } from 'zod'
 import { ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { getDatabase } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { saveSubmissionUnlessDuplicate } from '@/lib/formSubmissionIdentity'
-import { createIndianMobileSchema } from '@/lib/validation/contact'
+import { referralSubmissionSchema } from '@/lib/validation/referralSubmission'
 import {
   getApiErrorCode,
   jsonNoStore,
@@ -16,29 +15,6 @@ import {
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 8_192
-
-const indianMobileSchema = createIndianMobileSchema('Enter a valid Indian mobile number.')
-
-const referralSchema = z
-  .object({
-    referrerName: z.string().trim().min(2).max(100),
-    referrerPhone: indianMobileSchema,
-    referredName: z.string().trim().min(2).max(100),
-    referredPhone: indianMobileSchema,
-    postalCode: z.string().regex(/^\d{6}$/),
-    propertyType: z.enum(['house', 'apartment', 'commercial', 'other']),
-    consent: z.literal(true),
-  })
-  .strict()
-  .superRefine((referral, context) => {
-    if (referral.referrerPhone === referral.referredPhone) {
-      context.addIssue({
-        code: 'custom',
-        path: ['referredPhone'],
-        message: 'Referral contact must be different from referrer contact.',
-      })
-    }
-  })
 
 async function postReferral(request: Request) {
   let body: ApiJsonBodyResult
@@ -53,7 +29,7 @@ async function postReferral(request: Request) {
     return jsonNoStore({ error: body.error }, body.status)
   }
 
-  const parsed = referralSchema.safeParse(body.data)
+  const parsed = referralSubmissionSchema.safeParse(body.data)
   if (!parsed.success) {
     return jsonNoStore({ error: 'invalid_input' }, 400)
   }

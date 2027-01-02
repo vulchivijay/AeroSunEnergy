@@ -8,6 +8,7 @@ import { useLocale, type Translations } from '@/lib/LocaleContext'
 import { indianStates, solarNeedOptions } from '@/lib/contactFormOptions'
 import { trackGoogleAdsContactConversion } from '@/lib/googleAdsConversion'
 import { isDuplicateSubmissionError, submitWebsiteForm } from '@/lib/websiteFormSubmission'
+import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
 
 type ContactFormContent = Translations['contact']['form']
 
@@ -97,7 +98,7 @@ export default function ContactForm({ content }: { content: ContactFormContent }
           type="tel"
           autoComplete="tel"
           inputMode="tel"
-          pattern="(?:\+?91)?[6-9][0-9]{9}"
+          pattern={INDIAN_MOBILE_HTML_PATTERN}
           maxLength={13}
           required
           placeholder={content.phonePlaceholder}

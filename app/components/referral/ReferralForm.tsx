@@ -4,6 +4,7 @@ import { useState, type FormEvent } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { useToast } from '@/app/components/ui/ToastContext'
 import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
+import { isValidReferralSubmission } from '@/lib/validation/referralSubmission'
 import { trackGoogleAdsConversion } from '@/lib/googleAdsConversion'
 import type { Translations } from '@/lib/LocaleContext'
 
@@ -30,21 +31,26 @@ export default function ReferralForm({ content }: { content: ReferralFormContent
     event.preventDefault()
     const form = event.currentTarget
     const formData = new FormData(form)
+    const submission = {
+      referrerName: String(formData.get('referrerName') ?? ''),
+      referrerPhone: String(formData.get('referrerPhone') ?? ''),
+      referredName: String(formData.get('referredName') ?? ''),
+      referredPhone: String(formData.get('referredPhone') ?? ''),
+      postalCode: String(formData.get('postalCode') ?? ''),
+      propertyType: String(formData.get('propertyType') ?? ''),
+      consent: formData.get('consent') === 'true',
+    }
+    if (!isValidReferralSubmission(submission)) {
+      toast.error(content.error)
+      return
+    }
     setSubmitting(true)
 
     try {
       const response = await fetch('/api/referrals', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          referrerName: formData.get('referrerName'),
-          referrerPhone: formData.get('referrerPhone'),
-          referredName: formData.get('referredName'),
-          referredPhone: formData.get('referredPhone'),
-          postalCode: formData.get('postalCode'),
-          propertyType: formData.get('propertyType'),
-          consent: formData.get('consent') === 'true',
-        }),
+        body: JSON.stringify(submission),
       })
       const result: unknown = await response.json()
 
@@ -112,7 +118,7 @@ export default function ReferralForm({ content }: { content: ReferralFormContent
               autoComplete="tel"
               placeholder={content.referrerPhoneLabel}
               pattern={INDIAN_MOBILE_HTML_PATTERN}
-              maxLength={13}
+              maxLength={24}
               required
             />
           </label>
@@ -137,7 +143,7 @@ export default function ReferralForm({ content }: { content: ReferralFormContent
               inputMode="tel"
               placeholder={content.referredPhoneLabel}
               pattern={INDIAN_MOBILE_HTML_PATTERN}
-              maxLength={13}
+              maxLength={24}
               required
             />
           </label>

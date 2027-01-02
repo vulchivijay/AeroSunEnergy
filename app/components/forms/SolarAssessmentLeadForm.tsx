@@ -1,5 +1,6 @@
 import type { Dispatch, FormEventHandler, SetStateAction } from 'react'
 import { FormDataNotice } from '@/app/components/forms/FormDataNotice'
+import { INDIAN_MOBILE_HTML_PATTERN } from '@/lib/validation/contact'
 import { SolarLeadSummary } from './SolarEstimationCards'
 import type { useLocale } from '@/lib/LocaleContext'
 import type { Calculation } from './SolarCalculatorControls'
@@ -130,7 +131,7 @@ export function SolarAssessmentLeadForm({
               type="text"
               autoComplete="name"
               minLength={2}
-              maxLength={100}
+              maxLength={4_000}
               required
               value={leadNameValue}
               onChange={(event) => setLeadNameValue(event.target.value)}
@@ -148,8 +149,8 @@ export function SolarAssessmentLeadForm({
               type="tel"
               inputMode="tel"
               autoComplete="tel"
-              pattern="(?:\+?91)?[6-9][0-9]{9}"
-              maxLength={13}
+              pattern={INDIAN_MOBILE_HTML_PATTERN}
+              maxLength={24}
               required
               value={leadPhoneValue}
               onChange={(event) => setLeadPhoneValue(event.target.value)}

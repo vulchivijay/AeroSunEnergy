@@ -10,8 +10,8 @@ export type BusinessContactValidation = {
 
 export function createBusinessContactSchema(validation: BusinessContactValidation) {
   return z.object({
-    customerName: z.string().trim().min(2, validation.customerName),
-    companyName: z.string().trim().optional().or(z.literal('')),
+    customerName: z.string().trim().min(1, validation.customerName),
+    companyName: z.string().trim().max(4_000).optional().or(z.literal('')),
     email: createEmailAddressSchema(validation.email),
     phone: createIndianMobileSchema(validation.phoneFormat, validation.phoneLength),
   })

@@ -1,10 +1,9 @@
 import { ObjectId } from 'mongodb'
-import { z } from 'zod'
 import { withApiLogging } from '@/lib/apiLogging'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { getDatabase } from '@/lib/auth/database'
 import type { CustomerReviewDocument } from '@/lib/customerReviews'
-import { indianStates } from '@/lib/contactFormOptions'
+import { customerReviewSubmissionSchema } from '@/lib/validation/customerReviewSubmission'
 import {
   getApiErrorCode,
   jsonNoStore,
@@ -15,18 +14,6 @@ import {
 export const runtime = 'nodejs'
 
 const MAX_REQUEST_LENGTH = 16 * 1024
-const reviewSchema = z
-  .object({
-    fullName: z.string().trim().min(2).max(80),
-    email: z.string().trim().email().max(254),
-    townCity: z.string().trim().min(2).max(100),
-    state: z.enum(indianStates),
-    review: z.string().trim().min(20).max(1200),
-    consent: z.literal(true),
-    website: z.string().max(0).optional(),
-  })
-  .strict()
-
 async function postCustomerReview(request: Request): Promise<Response> {
   let body: ApiJsonBodyResult
   try {
@@ -39,7 +26,7 @@ async function postCustomerReview(request: Request): Promise<Response> {
   }
   if (!body.ok) return jsonNoStore({ error: body.error }, body.status)
 
-  const parsed = reviewSchema.safeParse(body.data)
+  const parsed = customerReviewSubmissionSchema.safeParse(body.data)
   if (!parsed.success || parsed.data.website) {
     return jsonNoStore({ error: 'invalid_input' }, 400)
   }

@@ -21,20 +21,6 @@ export default function CustomerEnquiryPage() {
     event.preventDefault()
     const form = event.currentTarget
     const formData = new FormData(form)
-    const percentages = paymentMilestones.map((_, index) =>
-      Number(formData.get(`payment_percentage_${index + 1}`)),
-    )
-    const totalPercentage = percentages.reduce((total, percentage) => total + percentage, 0)
-    const lastPercentageInput = form.elements.namedItem(
-      `payment_percentage_${paymentMilestones.length}`,
-    )
-
-    if (lastPercentageInput instanceof HTMLInputElement) {
-      lastPercentageInput.setCustomValidity(
-        Math.abs(totalPercentage - 100) < 0.001 ? '' : page.paymentPercentageValidation,
-      )
-      if (!form.reportValidity()) return
-    }
 
     setIsSubmitting(true)
     try {
@@ -73,19 +59,6 @@ export default function CustomerEnquiryPage() {
       <div className="mx-auto grid grid-cols-1 max-w-7xl items-start gap-8">
         <form
           onSubmit={handleSubmit}
-          onInput={(event) => {
-            const target = event.target
-            if (
-              target instanceof HTMLInputElement &&
-              target.name.startsWith('payment_percentage_')
-            ) {
-              const lastPercentageInput = event.currentTarget.elements.namedItem(
-                `payment_percentage_${paymentMilestones.length}`,
-              )
-              if (lastPercentageInput instanceof HTMLInputElement)
-                lastPercentageInput.setCustomValidity('')
-            }
-          }}
           className="min-w-0 space-y-6 rounded-xl border border-slate-200 bg-white p-3 shadow-sm sm:p-5 lg:p-6"
         >
           <header className="rounded-xl border border-slate-700 bg-linear-to-br from-sky-900/65 via-cyan-800/55 to-slate-900/65 p-5 text-white shadow-sm backdrop-blur-2xl ring-1 ring-inset ring-white/15 sm:p-6">
@@ -113,22 +86,18 @@ export default function CustomerEnquiryPage() {
                 label={page.revision}
                 name="quotation_revision"
                 placeholder={page.revisionPlaceholder}
-                required
-                pattern="[0-9]{2}"
                 labelTextClassName="text-white"
               />
               <TextField
                 label={page.quotationDate}
                 name="quotation_date"
                 type="date"
-                required
                 labelTextClassName="text-white"
               />
               <TextField
                 label={page.validUntil}
                 name="quotation_valid_until"
                 type="date"
-                required
                 labelTextClassName="text-white"
               />
             </div>

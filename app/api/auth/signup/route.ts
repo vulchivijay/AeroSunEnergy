@@ -1,4 +1,3 @@
-import { z } from 'zod'
 import { MongoServerError, ObjectId } from 'mongodb'
 import { withApiLogging } from '@/lib/apiLogging'
 import { authJson, readAuthJson } from '@/lib/auth/http'
@@ -6,30 +5,9 @@ import { getDatabase, type AuthUserDocument } from '@/lib/auth/database'
 import { COLLECTIONS } from '@/lib/auth/collections'
 import { authErrorCodes, isAuthErrorCode } from '@/lib/auth/errorCodes'
 import { hashPassword } from '@/lib/auth/password'
-import { createEmailAddressSchema } from '@/lib/validation/contact'
+import { signupSchema } from '@/lib/auth/formSchemas'
 
 export const runtime = 'nodejs'
-
-const signupSchema = z
-  .object({
-    name: z
-      .string()
-      .trim()
-      .min(2, authErrorCodes.nameRequired)
-      .max(100, authErrorCodes.nameTooLong),
-    email: createEmailAddressSchema(authErrorCodes.emailInvalid).transform((email) =>
-      email.toLowerCase(),
-    ),
-    password: z
-      .string()
-      .min(12, authErrorCodes.passwordTooShort)
-      .max(128, authErrorCodes.passwordTooLong),
-    confirmPassword: z.string().min(1, authErrorCodes.confirmPasswordRequired),
-  })
-  .refine((details) => details.password === details.confirmPassword, {
-    path: ['confirmPassword'],
-    message: authErrorCodes.passwordMismatch,
-  })
 
 function isDuplicateEmailError(error: unknown): boolean {
   return error instanceof MongoServerError && error.code === 11000 && error.keyPattern?.email === 1

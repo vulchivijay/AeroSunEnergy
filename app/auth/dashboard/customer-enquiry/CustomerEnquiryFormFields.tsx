@@ -60,7 +60,9 @@ export function CustomerEnquiryTextField({
         placeholder={placeholder ?? (type === 'date' ? undefined : label)}
         min={min}
         max={max}
-        maxLength={maxLength}
+        maxLength={
+          maxLength ?? (type === 'email' ? 254 : type === 'tel' ? 24 : type === 'number' ? undefined : 4_000)
+        }
         minLength={minLength}
         step={step}
         pattern={pattern}

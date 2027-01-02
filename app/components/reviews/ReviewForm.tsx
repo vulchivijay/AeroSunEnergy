@@ -4,6 +4,7 @@ import { useState, type FormEvent } from 'react'
 import { ArrowUpRight, ChevronDown, MessageSquareQuote } from 'lucide-react'
 import type { Translations } from '@/lib/LocaleContext'
 import { indianStates } from '@/lib/contactFormOptions'
+import { isValidCustomerReviewSubmission } from '@/lib/validation/customerReviewSubmission'
 
 type ReviewPageContent = Translations['reviewPage']
 
@@ -20,22 +21,28 @@ export function ReviewForm({ content }: { content: ReviewPageContent }) {
     event.preventDefault()
     const form = event.currentTarget
     setError('')
-    setIsSubmitting(true)
 
     const formData = new FormData(form)
+    const submission = {
+      fullName: formData.get('fullName'),
+      email: formData.get('email'),
+      townCity: formData.get('townCity'),
+      state: formData.get('state'),
+      review: formData.get('review'),
+      consent: formData.get('consent') === 'on',
+      website: formData.get('website'),
+    }
+    if (!isValidCustomerReviewSubmission(submission)) {
+      setError(content.invalidInput)
+      return
+    }
+
+    setIsSubmitting(true)
     try {
       const response = await fetch('/api/customer-reviews', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          fullName: formData.get('fullName'),
-          email: formData.get('email'),
-          townCity: formData.get('townCity'),
-          state: formData.get('state'),
-          review: formData.get('review'),
-          consent: formData.get('consent') === 'on',
-          website: formData.get('website'),
-        }),
+        body: JSON.stringify(submission),
       })
 
       if (!response.ok) {
