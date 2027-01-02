@@ -757,10 +757,26 @@
       ]
     },
     "solarConsultationBanner": {
-      "eyebrow": "தெளிவான சூரியத் திட்டமிடல்",
-      "title": "உங்கள் சூரியத் திட்டத்தைத் திட்டமிடுங்கள்",
-      "titleAccent": "நம்பிக்கையுடன்",
+      "brand": "AeroSun Energy",
+      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "title": "Renewable Energy Solutions,",
+      "titleAccent": "Engineering & Installation",
       "description": "தள ஆய்வு மற்றும் அமைப்பு அளவிலிருந்து தெளிவான திட்ட மதிப்பீடு வரை, வீடு அல்லது வணிகத்திற்கான நடைமுறை வழிகாட்டுதலைப் பெறுங்கள்."
+    },
+    "heroHighlights": {
+      "ariaLabel": "AeroSun Energy சூரிய ஆற்றல் நன்மைகள்",
+      "learnMore": "மேலும் அறிக",
+      "stats": [
+        { "value": "25+ ஆண்டுகள்", "label": "சுத்தமான ஆற்றல் சேமிப்பு" },
+        { "value": "100%", "label": "விண்ணப்ப உதவி" },
+        { "value": "பசுமை", "label": "நாளை" }
+      ],
+      "benefits": [
+        "கார்பன் தடத்தைக் குறைக்கவும்",
+        "மின்சாரக் கட்டணத்தைச் சேமிக்கவும்",
+        "ஆற்றல் தன்னிறைவு",
+        "நிலையான எதிர்காலம்"
+      ]
     },
     "solarConsultation": {
       "eyebrow": "சூரியத் திட்டம்",

@@ -5179,10 +5179,26 @@
       ]
     },
     "solarConsultationBanner": {
-      "eyebrow": "Solar planning, made clear",
-      "title": "Plan your solar project",
-      "titleAccent": "with confidence",
+      "brand": "AeroSun Energy",
+      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "title": "Renewable Energy Solutions,",
+      "titleAccent": "Engineering & Installation",
       "description": "From site assessment to system sizing and a clear project estimate, get practical guidance for your home or business."
+    },
+    "heroHighlights": {
+      "ariaLabel": "AeroSun Energy solar benefits",
+      "learnMore": "Learn more",
+      "stats": [
+        { "value": "25+ Years", "label": "Clean energy savings" },
+        { "value": "100%", "label": "Application support" },
+        { "value": "Green", "label": "Tomorrow" }
+      ],
+      "benefits": [
+        "Reduce your carbon footprint",
+        "Save on electricity bills",
+        "Energy independence",
+        "A sustainable future"
+      ]
     },
     "solarConsultation": {
       "eyebrow": "Solar planning",

@@ -782,10 +782,26 @@
       "cta": "మీ ప్రాంతంలో సేవ అందుబాటును తెలుసుకోండి"
     },
     "solarConsultationBanner": {
-      "eyebrow": "స్పష్టమైన సౌర ప్రణాళిక",
-      "title": "మీ సౌర ప్రాజెక్టును ప్లాన్ చేయండి",
-      "titleAccent": "నమ్మకంతో",
+      "brand": "AeroSun Energy",
+      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "title": "Renewable Energy Solutions,",
+      "titleAccent": "Engineering & Installation",
       "description": "సైట్ అంచనా, సిస్టమ్ సామర్థ్యం నుంచి స్పష్టమైన ప్రాజెక్ట్ అంచనా వరకు, మీ ఇల్లు లేదా వ్యాపారానికి ఆచరణాత్మక మార్గదర్శకత్వం పొందండి."
+    },
+    "heroHighlights": {
+      "ariaLabel": "AeroSun Energy సౌర ప్రయోజనాలు",
+      "learnMore": "మరింత తెలుసుకోండి",
+      "stats": [
+        { "value": "25+ సంవత్సరాలు", "label": "స్వచ్ఛమైన ఇంధన పొదుపు" },
+        { "value": "100%", "label": "దరఖాస్తు సహాయం" },
+        { "value": "హరిత", "label": "రేపటి కోసం" }
+      ],
+      "benefits": [
+        "కార్బన్ ఉద్గారాలను తగ్గించండి",
+        "విద్యుత్ బిల్లులను ఆదా చేయండి",
+        "శక్తి స్వావలంబన",
+        "సుస్థిర భవిష్యత్తు"
+      ]
     },
     "solarConsultation": {
       "eyebrow": "సౌర ప్రణాళిక",

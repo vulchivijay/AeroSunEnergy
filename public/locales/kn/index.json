@@ -752,10 +752,26 @@
       ]
     },
     "solarConsultationBanner": {
-      "eyebrow": "ಸ್ಪಷ್ಟ ಸೌರ ಯೋಜನೆ",
-      "title": "ನಿಮ್ಮ ಸೌರ ಯೋಜನೆಯನ್ನು ರೂಪಿಸಿ",
-      "titleAccent": "ನಂಬಿಕೆಯಿಂದ",
+      "brand": "AeroSun Energy",
+      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "title": "Renewable Energy Solutions,",
+      "titleAccent": "Engineering & Installation",
       "description": "ಸ್ಥಳ ಪರಿಶೀಲನೆ ಮತ್ತು ವ್ಯವಸ್ಥೆಯ ಸಾಮರ್ಥ್ಯದಿಂದ ಸ್ಪಷ್ಟ ಯೋಜನಾ ಅಂದಾಜಿನವರೆಗೆ, ಮನೆ ಅಥವಾ ವ್ಯಾಪಾರಕ್ಕೆ ಪ್ರಾಯೋಗಿಕ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+    },
+    "heroHighlights": {
+      "ariaLabel": "AeroSun Energy ಸೌರ ಪ್ರಯೋಜನಗಳು",
+      "learnMore": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
+      "stats": [
+        { "value": "25+ ವರ್ಷ", "label": "ಶುದ್ಧ ಇಂಧನ ಉಳಿತಾಯ" },
+        { "value": "100%", "label": "ಅರ್ಜಿ ಸಹಾಯ" },
+        { "value": "ಹಸಿರು", "label": "ನಾಳೆ" }
+      ],
+      "benefits": [
+        "ಕಾರ್ಬನ್ ಪಾದಚಿಹ್ನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ವಿದ್ಯುತ್ ಬಿಲ್‌ಗಳಲ್ಲಿ ಉಳಿತಾಯ ಮಾಡಿ",
+        "ಇಂಧನ ಸ್ವಾವಲಂಬನೆ",
+        "ಸುಸ್ಥಿರ ಭವಿಷ್ಯ"
+      ]
     },
     "solarConsultation": {
       "eyebrow": "ಸೌರ ಯೋಜನೆ",

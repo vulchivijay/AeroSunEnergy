@@ -776,10 +776,26 @@
     },
     "heroSliderAriaLabel": "विशेष रुप से प्रदर्शित नवीकरणीय ऊर्जा समाधान",
     "solarConsultationBanner": {
-      "eyebrow": "सौर योजना, स्पष्ट रूप से",
-      "title": "अपनी सौर परियोजना की योजना बनाएं",
-      "titleAccent": "विश्वास के साथ",
+      "brand": "AeroSun Energy",
+      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "title": "Renewable Energy Solutions,",
+      "titleAccent": "Engineering & Installation",
       "description": "साइट आकलन और सिस्टम क्षमता से लेकर स्पष्ट परियोजना अनुमान तक, अपने घर या व्यवसाय के लिए व्यावहारिक मार्गदर्शन पाएं।"
+    },
+    "heroHighlights": {
+      "ariaLabel": "AeroSun Energy सौर ऊर्जा के लाभ",
+      "learnMore": "और जानें",
+      "stats": [
+        { "value": "25+ वर्ष", "label": "स्वच्छ ऊर्जा से बचत" },
+        { "value": "100%", "label": "आवेदन में सहायता" },
+        { "value": "हरित", "label": "भविष्य" }
+      ],
+      "benefits": [
+        "कार्बन फुटप्रिंट घटाएं",
+        "बिजली के बिल बचाएं",
+        "ऊर्जा आत्मनिर्भरता",
+        "एक टिकाऊ भविष्य"
+      ]
     },
     "solarConsultation": {
       "eyebrow": "सौर योजना",

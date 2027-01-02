@@ -762,10 +762,26 @@
       ]
     },
     "solarConsultationBanner": {
-      "eyebrow": "വ്യക്തമായ സൗര പദ്ധതി",
-      "title": "നിങ്ങളുടെ സൗര പദ്ധതി ആസൂത്രണം ചെയ്യൂ",
-      "titleAccent": "ആത്മവിശ്വാസത്തോടെ",
+      "brand": "AeroSun Energy",
+      "brandSubtitle": "Renewable Energy Installation & Subsidy Guidance",
+      "title": "Renewable Energy Solutions,",
+      "titleAccent": "Engineering & Installation",
       "description": "സ്ഥലപരിശോധനയും സംവിധാന ശേഷിയും മുതൽ വ്യക്തമായ ചെലവുകണക്കുവരെ, വീടിനും സ്ഥാപനത്തിനും പ്രായോഗിക മാർഗനിർദേശം നേടൂ."
+    },
+    "heroHighlights": {
+      "ariaLabel": "AeroSun Energy സൗരോർജ്ജ നേട്ടങ്ങൾ",
+      "learnMore": "കൂടുതൽ അറിയുക",
+      "stats": [
+        { "value": "25+ വർഷം", "label": "ശുദ്ധ ഊർജ്ജ ലാഭം" },
+        { "value": "100%", "label": "അപേക്ഷാ സഹായം" },
+        { "value": "ഹരിത", "label": "നാളെ" }
+      ],
+      "benefits": [
+        "കാർബൺ പാദമുദ്ര കുറയ്ക്കുക",
+        "വൈദ്യുതി ബില്ലിൽ ലാഭിക്കുക",
+        "ഊർജ്ജ സ്വയംപര്യാപ്തത",
+        "സുസ്ഥിരമായ ഭാവി"
+      ]
     },
     "solarConsultation": {
       "eyebrow": "സൗര പദ്ധതി",
