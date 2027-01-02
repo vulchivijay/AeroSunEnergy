@@ -26,12 +26,12 @@ export function HomeLocalServiceAreas({ t }: { t: Translations }) {
             {content.description}
           </p>
           <ul className="mt-5 flex flex-wrap gap-2" aria-label={content.areaListLabel}>
-            {content.cities.map((city) => (
+            {content.solutions.map((solution) => (
               <li
-                key={city}
+                key={solution}
                 className="rounded-full border border-violet-200 bg-white px-4 py-2 text-sm font-semibold text-violet-900 shadow-sm"
               >
-                {city}
+                {solution}
               </li>
             ))}
           </ul>

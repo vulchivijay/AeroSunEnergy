@@ -4448,16 +4448,16 @@
         "description": "Learn about our company, confirm our office details, and contact the AeroSun team directly.",
         "serviceFacts": [
           {
-            "label": "DISCOM",
-            "value": "APSPDCL"
+            "label": "Energy portfolio",
+            "value": "Solar • Wind • Hybrid"
           },
           {
-            "label": "State",
-            "value": "Andhra Pradesh"
+            "label": "Engineering & manufacturing",
+            "value": "System integration"
           },
           {
-            "label": "Inverter warranty",
-            "value": "Stated 8 Years"
+            "label": "Project delivery",
+            "value": "Install • Commission • Service"
           }
         ],
         "officeLabel": "Office address",
@@ -4780,13 +4780,13 @@
       }
     ],
     "localServiceAreas": {
-      "eyebrow": "Based in Tirupati • APSPDCL area",
-      "title": "Local solar support for Tirupati and nearby Andhra Pradesh",
-      "description": "Our Tirupati-based team welcomes residential solar enquiries from:",
-      "cities": ["Tirupati", "Nellore", "Chittoor", "Kadapa"],
-      "areaListLabel": "Service areas",
-      "serviceNote": "We’ll confirm site-visit and after-sales maintenance availability for your PIN code and project before making a recommendation.",
-      "cta": "Check local service availability"
+      "eyebrow": "Solar • Wind • Hybrid",
+      "title": "Integrated renewable energy solutions",
+      "description": "AeroSun brings its manufacturing capabilities together with engineering, system integration, installation, commissioning and ongoing service across:",
+      "solutions": ["Solar energy", "Wind energy", "Hybrid systems", "Project support"],
+      "areaListLabel": "AeroSun Energy capabilities",
+      "serviceNote": "We assess site conditions, energy needs and project scope before recommending a solution.",
+      "cta": "Discuss your energy project"
     },
     "offer": {
       "eyebrow": "What We Offer",
