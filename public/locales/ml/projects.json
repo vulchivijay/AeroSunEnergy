@@ -2,9 +2,6 @@
   "projectCategories": [
     {
       "title": "വീടുകൾക്കായുള്ള സൗരോർജം",
-      "slug": "residential-solar",
-      "statusKey": "In Progress",
-      "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "വീടുകൾക്കും അപ്പാർട്ട്മെന്റുകൾക്കും വേണ്ടിയുള്ള മേൽക്കൂര സൗരോർജ സംവിധാനങ്ങൾ വൈദ്യുതി ബിൽ കുറയ്ക്കുകയും ഊർജ സ്വയംപര്യാപ്തതയും ദീർഘകാല സുസ്ഥിരതയും മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നു.",
       "outcomes": [
         "കുറഞ്ഞ മാസവൈദ്യുതി ചെലവ്",
@@ -13,23 +10,17 @@
       ],
       "status": "???????????????",
       "installationDetails": {
-        "projectNumber": 1,
         "projectName": "വീടിന്റെ മേൽക്കൂരയിലെ സൗരോർജം - മാതൃക",
         "location": "ഉദാഹരണ സ്ഥലം, Tirupati, Andhra Pradesh",
         "systemCapacity": "5 kWp (5,000 Wp)",
         "systemType": "ഗ്രിഡുമായി ബന്ധിപ്പിച്ച മേൽക്കൂര സൗരോർജ സംവിധാനം",
         "marketPrice": "₹4,60,000",
-        "finalPrice": "₹1,99,000",
-        "estimatedCompletionDate": "2026-11-23",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "മാതൃകാ റസിഡൻഷ്യൽ ബാങ്ക്",
           "loanAmount": "₹2,00,000",
           "interestRate": "വർഷത്തിൽ 10.5% (മാതൃക)",
           "tenure": "48 മാസം",
           "monthlyEmi": "₹5,115 (മാതൃക)",
-          "initialCreditDate": "2026-12-05",
           "initialCreditAmount": "₹1,00,000 (മാതൃക)"
         },
         "materials": [
@@ -56,83 +47,12 @@
         ],
         "photos": [
           {
-            "src": "/images/projects/1/1.png",
             "alt": "വീടിന്റെ മേൽക്കൂരയിൽ സ്ഥാപിച്ച സൗര പാനലുകളുടെ നിര",
-            "caption": "പ്രോജക്റ്റ് 1 മേൽക്കൂരയിലെ സൗര പാനൽ നിര",
-            "imageType": "projectPhoto"
+            "caption": "പ്രോജക്റ്റ് 1 മേൽക്കൂരയിലെ സൗര പാനൽ നിര"
           },
           {
-            "src": "/images/projects/1/2.png",
             "alt": "പ്രോജക്റ്റ് 1-ൽ സ്ഥാപിച്ച സൗര പാനലുകൾ",
-            "caption": "പ്രോജക്റ്റ് 1 സൗര പാനലുകൾ",
-            "imageType": "projectPhoto"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-21",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-23",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "12",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-05",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-06",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-09",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-15",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-21",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-24",
-            "duration": "1",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-25",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-28",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "പ്രോജക്റ്റ് 1 സൗര പാനലുകൾ"
           }
         ],
         "applicationTracking": {
@@ -141,93 +61,67 @@
             {
               "title": "രജിസ്ട്രേഷൻ",
               "actor": "ഉപഭോക്താവ്",
-              "status": "രജിസ്റ്റർ ചെയ്തു",
-              "date": "24-11-2026",
-              "time": "9:42 AM"
+              "status": "രജിസ്റ്റർ ചെയ്തു"
             },
             {
               "title": "അപ്ലിക്കേഷൻ",
               "actor": "ഉപഭോക്താവ്",
-              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല"
             },
             {
               "title": "അപ്ലിക്കേഷൻ",
               "actor": "ഉപഭോക്താവ്",
-              "status": "സമർപ്പിച്ചു",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "സമർപ്പിച്ചു"
             },
             {
               "title": "ഫീസിബിലിറ്റി",
               "actor": "ഡിസ്കോം",
-              "status": "അനുമതിച്ചു",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "അനുമതിച്ചു"
             },
             {
               "title": "വെണ്ടർ സെലക്ഷൻ",
               "actor": "ഉപഭോക്താവ്",
-              "status": "തിരഞ്ഞെടുക്കപ്പെട്ടു",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "തിരഞ്ഞെടുക്കപ്പെട്ടു"
             },
             {
               "title": "വെണ്ടർ സെലക്ഷൻ",
               "actor": "ഉപഭോക്താവ്",
-              "status": "പൂർത്തിയായി",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "പൂർത്തിയായി"
             },
             {
               "title": "അഗ്രീമെന്റ് അപ്‌ലോഡ്",
               "actor": "വെണ്ടർ",
-              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല"
             },
             {
               "title": "അഗ്രീമെന്റ് അപ്‌ലോഡ്",
               "actor": "വെണ്ടർ",
-              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-              "date": "24-11-2026",
-              "time": "9:53 AM"
+              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല"
             },
             {
               "title": "അഗ്രീമെന്റ് അപ്‌ലോഡ്",
               "actor": "വെണ്ടർ",
-              "status": "പൂർത്തിയായി",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "പൂർത്തിയായി"
             },
             {
               "title": "ഇൻസ്റ്റാളേഷൻ",
               "actor": "വെണ്ടർ",
-              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല"
             },
             {
               "title": "ഇൻസ്റ്റാളേഷൻ",
               "actor": "വെണ്ടർ",
-              "status": "പൂർത്തിയായി",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "പൂർത്തിയായി"
             },
             {
               "title": "ഇൻസ്പെക്ഷൻ",
               "actor": "ഡിസ്കോം",
-              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല"
             },
             {
               "title": "പ്രോജക്റ്റ് കമ്മിഷനിംഗ്",
               "actor": "ഡിസ്കോം",
-              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല",
-              "date": null,
-              "time": null
+              "status": "തീർച്ചപ്പെടുത്തിയിട്ടില്ല"
             },
             {
               "title": "സബ്സിഡി റിക്വസ്റ്റ്",
@@ -249,9 +143,6 @@
     },
     {
       "title": "വാണിജ്യവും വ്യവസായവും",
-      "slug": "commercial-industrial",
-      "statusKey": "Draft",
-      "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "വിശ്വസനീയവും കാര്യക്ഷമവുമായ വൈദ്യുതി ആഗ്രഹിക്കുന്ന ബിസിനസ് പാർക്കുകൾ, ഫാക്ടറികൾ, ഗോഡൗണുകൾ, സ്കൂളുകൾ, സ്ഥാപനങ്ങൾ എന്നിവയ്ക്കുള്ള സൗര-ഹൈബ്രിഡ് ഊർജ സംവിധാനങ്ങൾ.",
       "outcomes": [
         "കുറഞ്ഞ പ്രവർത്തനച്ചെലവ്",
@@ -260,23 +151,14 @@
       ],
       "status": "കരട്",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "വാണിജ്യ മേൽക്കൂര സൗരോർജം - മാതൃക",
         "location": "ഉദാഹരണ വ്യവസായ സ്ഥലം, Hyderabad, Telangana",
-        "systemCapacity": "48 kWp (48,000 Wp)",
         "systemType": "ഗ്രിഡുമായി ബന്ധിപ്പിച്ച വാണിജ്യ മേൽക്കൂര സൗരോർജ സംവിധാനം",
-        "marketPrice": "₹36,50,000",
-        "finalPrice": "₹32,80,000",
-        "estimatedCompletionDate": "2026-12-22",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "മാതൃകാ ബിസിനസ് ബാങ്ക്",
-          "loanAmount": "₹18,00,000",
           "interestRate": "വർഷത്തിൽ 10.75% (മാതൃക)",
           "tenure": "60 മാസം",
           "monthlyEmi": "₹38,900 (മാതൃക)",
-          "initialCreditDate": "2026-11-01",
           "initialCreditAmount": "₹5,00,000 (മാതൃക)"
         },
         "materials": [
@@ -303,92 +185,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-8.webp",
             "alt": "വാണിജ്യ മേൽക്കൂര സൗരോർജ സ്ഥാപിക്കലിന്റെ ഉദാഹരണ ചിത്രം",
-            "caption": "വാണിജ്യ മേൽക്കൂര ആശയം",
-            "imageType": "illustration"
+            "caption": "വാണിജ്യ മേൽക്കൂര ആശയം"
           },
           {
-            "src": "/images/slider/slider-16.webp",
             "alt": "സൗരോർജത്തിൽ പ്രവർത്തിക്കുന്ന വ്യവസായ കേന്ദ്രത്തിന്റെ ഉദാഹരണ ചിത്രം",
-            "caption": "വ്യവസായ സൗരോർജ ആശയം",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-20",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-23",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-08",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-12",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-15",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-17",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-20",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-22",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "വ്യവസായ സൗരോർജ ആശയം"
           }
         ]
       }
     },
     {
       "title": "കൃഷിയും ഗ്രാമീണ മേഖലയും",
-      "slug": "agricultural-rural",
-      "statusKey": "Draft",
-      "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "വിശ്വാസ്യത നിർണായകമായ ജലസേചനം, പമ്പിംഗ്, ശീതസംഭരണം, കൃഷി പ്രവർത്തനങ്ങൾ, ഗ്രാമീണ അടിസ്ഥാനസൗകര്യങ്ങൾ എന്നിവയ്ക്കായി രൂപകൽപ്പന ചെയ്ത ഊർജ പരിഹാരങ്ങൾ.",
       "outcomes": [
         "സൗര പമ്പിംഗ്",
@@ -397,23 +205,15 @@
       ],
       "status": "കരട്",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "കൃഷിക്കുള്ള സൗര പമ്പ് - മാതൃക",
         "location": "ഉദാഹരണ കൃഷിയിടം, Guntur ജില്ല, Andhra Pradesh",
-        "systemCapacity": "15 kWp (15,000 Wp)",
         "systemType": "ജലസേചന പമ്പോടുകൂടിയ സൗര PV പാനൽ നിര",
-        "marketPrice": "₹12,40,000",
-        "finalPrice": "₹10,20,000",
-        "estimatedCompletionDate": "2026-11-04",
-        "actualCompletionDate": "2026-11-02",
         "finance": {
-          "applied": false,
           "lender": "ഈ മാതൃകയിൽ അപേക്ഷിച്ചിട്ടില്ല",
           "loanAmount": "ബാധകമല്ല",
           "interestRate": "ബാധകമല്ല",
           "tenure": "ബാധകമല്ല",
           "monthlyEmi": "ബാധകമല്ല",
-          "initialCreditDate": null,
           "initialCreditAmount": "ബാധകമല്ല"
         },
         "materials": [
@@ -440,92 +240,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-6.webp",
             "alt": "കൃഷിയിടത്തിലെ സൗര ജലസേചന പമ്പുകളുടെ ഉദാഹരണ ചിത്രം",
-            "caption": "സൗര ജലസേചന ആശയം",
-            "imageType": "illustration"
+            "caption": "സൗര ജലസേചന ആശയം"
           },
           {
-            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
             "alt": "കൃഷി സൗര പമ്പ് ഘടനയുടെ ഉദാഹരണ രേഖാചിത്രം",
-            "caption": "പമ്പ് ഘടനയുടെ ആശയം",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-15",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-17",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-22",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-25",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-31",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-02",
-            "duration": "1",
-            "status": "completed"
+            "caption": "പമ്പ് ഘടനയുടെ ആശയം"
           }
         ]
       }
     },
     {
       "title": "കാറ്റും ഹൈബ്രിഡ് സംവിധാനങ്ങളും",
-      "slug": "wind-hybrid-systems",
-      "statusKey": "Draft",
-      "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "സംയോജിത സൗര-കാറ്റ്-ബാറ്ററി സംവിധാനങ്ങൾ പ്രതിരോധശേഷി വർധിപ്പിക്കുകയും കാലാവസ്ഥാനുസൃത ഉൽപ്പാദനം സന്തുലിതമാക്കുകയും കൂടുതൽ കാര്യക്ഷമമായ ഊർജ ആസൂത്രണത്തെ പിന്തുണയ്ക്കുകയും ചെയ്യുന്നു.",
       "outcomes": [
         "ഹൈബ്രിഡ് രൂപകൽപ്പന",
@@ -534,23 +260,15 @@
       ],
       "status": "കരട്",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "സൗര-കാറ്റാടി ഹൈബ്രിഡ് സംവിധാനം - മാതൃക",
         "location": "ഉദാഹരണ ഗ്രാമപ്രദേശം, Anantapur ജില്ല, Andhra Pradesh",
         "systemCapacity": "25 kWp സൗരോർജം + 5 kW കാറ്റാടി വൈദ്യുതി + 20 kWh സംഭരണം",
         "systemType": "സൗരോർജം, കാറ്റാടി, ബാറ്ററി, ഗ്രിഡ് എന്നിവയുടെ ഹൈബ്രിഡ് സംവിധാനം",
-        "marketPrice": "₹31,50,000",
-        "finalPrice": "₹28,90,000",
-        "estimatedCompletionDate": "2027-01-08",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "മാതൃകാ പുനരുപയോഗ ഊർജ ബാങ്ക്",
-          "loanAmount": "₹15,00,000",
           "interestRate": "വർഷത്തിൽ 11% (മാതൃക)",
           "tenure": "60 മാസം",
           "monthlyEmi": "₹32,620 (മാതൃക)",
-          "initialCreditDate": "2026-11-26",
           "initialCreditAmount": "₹3,00,000 (മാതൃക)"
         },
         "materials": [
@@ -577,83 +295,12 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-13.webp",
             "alt": "ഹൈബ്രിഡ് ഊർജ കേന്ദ്രത്തിലെ സൗര പാനലുകളുടെയും കാറ്റാടി ടർബൈനുകളുടെയും ഉദാഹരണ ചിത്രം",
-            "caption": "ഹൈബ്രിഡ് വൈദ്യുതി ഉൽപ്പാദന ആശയം",
-            "imageType": "illustration"
+            "caption": "ഹൈബ്രിഡ് വൈദ്യുതി ഉൽപ്പാദന ആശയം"
           },
           {
-            "src": "/images/slider/slider-10.webp",
             "alt": "സൗര-കാറ്റാടി ഊർജ സ്ഥാപിക്കലിന്റെ ഉദാഹരണ ചിത്രം",
-            "caption": "സൗര-കാറ്റാടി സംവിധാന ആശയം",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-18",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-11-20",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-26",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-01",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-07",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-30",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-04",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-08",
-            "duration": "2",
-            "status": "upcoming"
+            "caption": "സൗര-കാറ്റാടി സംവിധാന ആശയം"
           }
         ]
       }

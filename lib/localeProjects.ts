@@ -1,4 +1,5 @@
 import enProjects from '@/public/locales/en/projects.json'
+import { mergeLocaleData } from '@/lib/localeData'
 
 export type LocalizedProjectCategory = {
   [
@@ -30,7 +31,7 @@ export function mergeLocaleProjects(localized: unknown, projects: LocaleProjectD
 
 type ProjectLocale = 'hi' | 'te' | 'ta' | 'kn' | 'ml'
 
-const projectLocaleLoaders: Record<ProjectLocale, () => Promise<LocaleProjectData>> = {
+const projectLocaleLoaders: Record<ProjectLocale, () => Promise<unknown>> = {
   hi: () => import('@/public/locales/hi/projects.json').then((module) => module.default),
   te: () => import('@/public/locales/te/projects.json').then((module) => module.default),
   ta: () => import('@/public/locales/ta/projects.json').then((module) => module.default),
@@ -38,6 +39,7 @@ const projectLocaleLoaders: Record<ProjectLocale, () => Promise<LocaleProjectDat
   ml: () => import('@/public/locales/ml/projects.json').then((module) => module.default),
 }
 
-export function loadLocaleProjects(locale: ProjectLocale) {
-  return projectLocaleLoaders[locale]()
+export async function loadLocaleProjects(locale: ProjectLocale): Promise<LocaleProjectData> {
+  const localized = await projectLocaleLoaders[locale]()
+  return mergeLocaleData(enProjects, localized)
 }

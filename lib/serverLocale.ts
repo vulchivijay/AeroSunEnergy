@@ -62,5 +62,8 @@ export async function getRequestTranslations(): Promise<Translations> {
 export async function getRequestProductsCatalog(): Promise<typeof enProducts> {
   const localeValue = (await cookies()).get('locale')?.value
   const locale: Locale = isLocale(localeValue) ? localeValue : 'en'
-  return productLocaleLoaders[locale]() as Promise<typeof enProducts>
+  if (locale === 'en') return enProducts
+
+  const localized = await productLocaleLoaders[locale]()
+  return mergeLocaleData(enProducts, localized)
 }

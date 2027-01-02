@@ -130,6 +130,25 @@ test('keeps key homepage calls to action linked to their intended pages', async 
   await expect(homeMain.getByRole('button', { name: /continue on whatsapp/i })).toBeVisible()
 })
 
+test('does not show quotation or project-in-progress promotions on the homepage', async ({
+  page,
+}) => {
+  await openHome(page)
+
+  const homeMain = page.locator('main').first()
+  await expect(
+    homeMain.getByText(
+      /get a free quote|request a project quotation|quotation requested|clear quotation|quote required|projects in progress/i,
+    ),
+  ).toHaveCount(0)
+  await expect(
+    homeMain.getByRole('heading', { name: /make the quotation easy to understand/i }),
+  ).toHaveCount(0)
+  await expect(
+    homeMain.getByRole('heading', { name: 'Custom Solar Proposal Generator' }),
+  ).toHaveCount(0)
+})
+
 test('shows Google search results in the home modal and closes it', async ({ page }) => {
   await openHome(page)
   await page.route('**/api/site-search', (route) =>

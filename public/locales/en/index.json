@@ -4401,53 +4401,8 @@
     "tagline": "Private Limited"
   },
   "hero": {
-    "badge": "Energy Infrastructure Reimagined",
-    "title1": "Hybrid solar and wind energy systems in India.",
-    "title2": "Built for rooftops, roads, parks, and industry.",
-    "description": "AeroSun Energy designs hybrid solar and wind systems that stay productive beyond peak daylight. From rooftops and parks to highway corridors and industrial land, every installation is shaped for continuous output, lower operating cost, and cleaner infrastructure.",
-    "imageAlt": "AeroSun Energy hybrid solar and wind installation",
-    "proofPoints": [
-      "24/7 hybrid generation",
-      "Smart IoT monitoring",
-      "Built for roads, rooftops, parks, and industry"
-    ],
-    "billReduction": "Up to 80% reduction in electricity bills",
     "buttons": {
-      "explore": "Explore the System",
-      "exploreTitle": "Learn how AeroSun Energy hybrid systems work",
-      "exploreAriaLabel": "Explore the AeroSun Energy system details",
-      "quote": "Get a Free Quote",
-      "estimateSavings": "Estimate Savings",
-      "quoteTitle": "Get a free quote for AeroSun Energy systems",
-      "quoteAriaLabel": "Request a free quote from AeroSun Energy"
-    },
-    "stats": [
-      {
-        "value": "24/7",
-        "label": "Power Availability"
-      },
-      {
-        "value": "4-6 years",
-        "label": "Typical ROI Window"
-      },
-      {
-        "value": "IoT App",
-        "label": "Live Monitoring"
-      },
-      {
-        "value": "Multi-site",
-        "label": "Deployment Types"
-      }
-    ],
-    "overlay": {
-      "snapshotLabel": "Hybrid Energy Snapshot",
-      "optimisationLabel": "Live Optimisation",
-      "primaryUseLabel": "Primary Use",
-      "primaryUseValue": "Residential to infrastructure-scale deployment",
-      "performanceLabel": "Performance Logic",
-      "performanceValue": "Solar in daylight, wind beyond it",
-      "fieldAdvantageLabel": "Field Advantage",
-      "fieldAdvantageValue": "One system, multiple generation windows, minimal dead time."
+      "estimateSavings": "Estimate Savings"
     }
   },
   "home": {
@@ -4483,29 +4438,21 @@
       "eyebrow": "The AeroSun Promise",
       "titleFirst": "Solar, clearly planned.",
       "titleSecond": "Every step of the way.",
-      "description": "Trust AeroSun Energy for a transparent, dependable solar experience from your first consultation through installation and beyond. We provide clear quotations, explain your system options, and keep you informed at every stage—so you can make confident decisions with no unexpected costs or surprises.",
       "steps": {
         "consultation": "Consultation",
-        "quotation": "Clear quotation",
         "system": "System options explained",
         "installation": "Installation and beyond"
       }
     },
     "statsRibbon": {
       "ariaLabel": "AeroSun Energy at a glance",
-      "quotationRequested": "Quotation requested",
-      "happyCustomers": "Happy customers",
-      "inProgressProjects": "Projects in progress",
-      "installationsCompleted": "Installations completed",
-      "maxCapacity": "Max capacity",
-      "unavailable": "0"
+      "happyCustomers": "Happy customers"
     },
     "trustSections": {
       "company": {
         "eyebrow": "A real team, clear details",
         "title": "Know who you’re working with.",
-        "description": "Start with the company behind the proposal, a verifiable office address, and direct ways to reach the team.",
-        "residentialServiceDescription": "AeroSun Energy offers rooftop solar solutions for homes. Request a written estimate based on your roof, electricity use and project requirements. Quotations clearly state the selected equipment, installation scope, applicable taxes and exclusions. Warranties are subject to the relevant manufacturer terms. Residential pricing is valid for 7 days; commercial projects are assessed and quoted individually.",
+        "description": "Learn about our company, confirm our office details, and contact the AeroSun team directly.",
         "serviceFacts": [
           {
             "label": "DISCOM",
@@ -4516,20 +4463,14 @@
             "value": "Andhra Pradesh"
           },
           {
-            "label": "Quote validity",
-            "value": "7 Days"
-          },
-          {
             "label": "Inverter warranty",
             "value": "Stated 8 Years"
           }
         ],
-        "legalEntityLabel": "Legal business name",
         "officeLabel": "Office address",
         "phoneLabel": "Call",
         "emailLabel": "Email",
         "mapCta": "Open map",
-        "identifiersText": "U35106AP2026PTC128748.",
         "contactCta": "Contact AeroSun Energy"
       },
       "whySolar": {
@@ -4538,7 +4479,7 @@
         "cards": [
           {
             "title": "Designed Around Your Consumption",
-            "description": "A useful solar proposal starts with your electricity bill, roof space and daytime consumption—not a generic package. Review the system scope and selected equipment so you can make an informed comparison."
+            "description": "A suitable solar system starts with your electricity bill, roof space and daytime consumption—not a generic package. Review the system scope and selected equipment to make an informed decision."
           },
           {
             "title": "Energy profile",
@@ -4546,7 +4487,7 @@
           },
           {
             "title": "Clear Scope Before You Decide",
-            "description": "The proposal states what is included—GST, installation, mounting structure and wiring—and flags exclusions such as net metering or extra approvals unless they are explicitly included. This helps prevent unexpected costs later."
+            "description": "Before deciding, review the system scope, including GST, installation, mounting structure and wiring, and note exclusions such as net metering or extra approvals. This helps prevent unexpected costs later."
           }
         ]
       },
@@ -4576,7 +4517,7 @@
             "description": "Review roof space, shading, electrical conditions, and installation requirements."
           },
           {
-            "title": "Review the proposal",
+            "title": "Review the project plan",
             "description": "Check the proposed capacity, equipment models, scope, costs, and assumptions in writing."
           },
           {
@@ -4587,27 +4528,14 @@
         "estimateNote": "Calculator results are indicative. Final system design, generation, price, and eligibility depend on bill details, site conditions, selected equipment, and applicable approvals.",
         "cta": "Start a free assessment"
       },
-      "proposal": {
-        "eyebrow": "Clear scope. No surprises.",
-        "title": "Make the quotation easy to understand.",
-        "description": "A written proposal should let you compare the system, costs, assumptions, and support before you decide.",
-        "quoteHeading": "What to check in your quote",
-        "quoteItems": [
-          "System capacity and the exact panel and inverter make/model",
-          "Equipment, mounting structure, wiring, installation, and commissioning scope",
-          "Itemized price, applicable taxes, payment schedule, and exclusions",
-          "Plan your solar project with a site assessment, suitable system design, and a clear project estimate.",
-          "Expected timeline, approvals, and handover documents"
-        ],
+      "warranty": {
         "warrantyHeading": "Warranty and support, clearly separated",
         "warrantyItems": [
           "Manufacturer product and performance warranties vary by model; verify the official terms for the selected equipment.",
-          "Workmanship and service coverage should be stated separately in the written proposal or agreement.",
+          "Workmanship and service coverage are separate from manufacturer product warranties and should be confirmed for the selected system.",
           "Monitoring, maintenance, response channels, and any service charges should match the agreed scope."
         ],
-        "brandCta": "View featured brands and price notes",
-        "warrantyCta": "Request warranty or service support",
-        "quoteCta": "Request a project quotation"
+        "warrantyCta": "Request warranty or service support"
       }
     },
     "referralProgram": {
@@ -4755,12 +4683,7 @@
     "brandSection": {
       "eyebrow": "Technology options",
       "title": "Compare solar technology types.",
-      "subtitle": "Review module technologies and inverter categories, then request a model-specific quotation.",
       "priceDisclaimer": "No third-party brand pricing is presented here. Final pricing varies by model, DCR status, GST, availability and order quantity.",
-      "quoteRequired": "Quote required",
-      "priceOrder": "Ranked by highest listed price",
-      "maxListedLabel": "Max listed",
-      "topPriceLabel": "Highest listed",
       "freyrEnergy": "Freyr Energy",
       "materialTypesLabel": "Module types",
       "currentModelsLabel": "Ask us about current models",
@@ -4768,8 +4691,7 @@
         "monocrystalline": "Monocrystalline",
         "polycrystalline": "Polycrystalline",
         "thinFilm": "Thin-film"
-      },
-      "moreBrandsAvailable": "Model selection depends on verified quotations"
+      }
     },
     "heroSliderAriaLabel": "Featured renewable energy solutions",
     "heroSlider": [
@@ -4815,8 +4737,8 @@
       },
       {
         "badge": "3 kW cost estimate",
-        "title": "Understand the parts of a solar quote",
-        "description": "Plan your solar project with a site assessment, suitable system design, and a clear project estimate.",
+        "title": "Understand the parts of a solar system",
+        "description": "Explore how solar modules, inverters, mounting structures, electrical protection and installation work together. Exact configurations depend on site assessment and selected equipment.",
         "tags": ["Indicative pricing", "Eligibility varies"],
         "image": "/images/slider/slider-25.webp",
         "badgeClass": "text-emerald-100",
@@ -5272,7 +5194,7 @@
     "solarConsultation": {
       "eyebrow": "Solar planning",
       "title": "Request a project consultation",
-      "description": "Share a few details so our team can discuss a site visit, system design, or quotation.",
+      "description": "Share a few details so our team can discuss a site visit, system design, or service requirements.",
       "fullName": "Name",
       "fullNamePlaceholder": "Your full name",
       "whatsAppNumber": "WhatsApp number",
@@ -8216,473 +8138,6 @@
       "contactLink": "contact page"
     }
   },
-  "howItWorks": {
-    "sectionBadge": "Simple Process",
-    "heading": "How Hybrid Solar Wind Systems Work",
-    "description": "From site visit to 24/7 power generation — here's how we turn any location into a clean energy source with our solar wind hybrid system.",
-    "nextGenBadge": "Next-Gen Technology",
-    "nextGenCaption": "Our cutting-edge hybrid systems combine the latest in solar photovoltaic technology with advanced vertical-axis wind turbines, creating a seamless energy generation platform that adapts to any environment.",
-    "nextGenImageAlt": "Next-generation hybrid energy technology by AeroSun for modern renewable infrastructure",
-    "stepLabel": "Step",
-    "steps": [
-      {
-        "number": "01",
-        "title": "Site Assessment",
-        "description": "Our engineers visit your location — rooftop, road, park, or open land — to measure sunlight exposure, wind patterns, and available space. This data shapes a system perfectly tuned to your site."
-      },
-      {
-        "number": "02",
-        "title": "Custom System Design",
-        "description": "We design a hybrid solar wind energy system tailored for your energy needs and budget. Solar panels are oriented for maximum daylight capture while wind turbines are sized and positioned to harvest wind around the clock."
-      },
-      {
-        "number": "03",
-        "title": "Installation",
-        "description": "Our certified installation team sets up the solar panels, wind turbines, smart inverters, and optional battery storage — all integrated into one unified green energy system with zero disruption to your operations."
-      },
-      {
-        "number": "04",
-        "title": "Smart Monitoring",
-        "description": "An IoT-enabled dashboard gives you real-time visibility into power generation, consumption, and savings — from your phone or computer. The system auto-optimises output between solar and wind at all times."
-      },
-      {
-        "number": "05",
-        "title": "Continuous Power, Minimal Maintenance",
-        "description": "Once live, your hybrid system generates electricity day and night with minimal maintenance. Solar works hardest in daylight; wind covers the rest. Together, they deliver continuous, reliable power to support sustainable infrastructure."
-      }
-    ]
-  },
-  "features": {
-    "sectionBadge": "What Sets Us Apart",
-    "heading": "Hybrid Solar Wind System Features",
-    "items": [
-      {
-        "title": "24/7 Power Generation",
-        "desc": "Solar and wind working together ensures continuous electricity day and night, even during cloudy or calm periods."
-      },
-      {
-        "title": "Smart Grid Integration",
-        "desc": "IoT-enabled controllers seamlessly feed surplus energy back to the grid and manage load balancing in real time."
-      },
-      {
-        "title": "Low Maintenance",
-        "desc": "Minimal moving parts and self-cleaning panel coatings keep operational costs low with rare service intervals."
-      },
-      {
-        "title": "Scalable Installation",
-        "desc": "From a single rooftop kit to a multi-megawatt commercial array, our modular design scales with your energy needs."
-      },
-      {
-        "title": "Eco-Friendly",
-        "desc": "Zero direct emissions during operation, recyclable components, and a lifecycle carbon footprint far below fossil fuels."
-      },
-      {
-        "title": "Efficient Land Use",
-        "desc": "Hybrid systems generate more energy per square metre, reducing land requirements compared to standalone solar or wind farms."
-      }
-    ]
-  },
-  "useCases": {
-    "sectionBadge": "Where We Install",
-    "heading": "Hybrid Solar Wind Use Cases in India",
-    "description": "Our hybrid solar wind energy systems are engineered for diverse environments — from busy highways to quiet homes — bringing renewable energy solutions across India wherever they're needed most.",
-    "bestFit": "Best Fit",
-    "discussDeployment": "Discuss this deployment",
-    "discussTitle": "Contact AeroSun Energy to discuss this deployment option",
-    "discussAriaLabel": "Get in touch to discuss this renewable energy deployment",
-    "items": [
-      {
-        "title": "Smart Energy Roads & Highways",
-        "tag": "Infrastructure",
-        "description": "Roads and highways are exposed to sunlight and wind 24 hours a day. AeroSun integrates solar panels into road surface barriers and wind turbines along medians and roadsides — turning every kilometre of highway into a green energy generator that powers streetlights, traffic systems, and EV charging stations.",
-        "points": [
-          "Powers streetlights & signage",
-          "Supports EV charging infrastructure",
-          "Scalable across national highways",
-          "Supports smart city infrastructure"
-        ]
-      },
-      {
-        "title": "Public Parks & Open Spaces",
-        "tag": "Urban Green",
-        "description": "Parks offer unobstructed sunlight and natural airflow. Our aesthetically designed flower turbines and solar canopies blend seamlessly into park landscapes, powering benches, Wi-Fi nodes, lighting, and event spaces — supporting sustainable urban infrastructure without disrupting the natural environment.",
-        "points": [
-          "Aesthetic flower turbine designs",
-          "Powers park lighting & amenities",
-          "Silent, low-vibration operation",
-          "Ideal for urban and suburban parks"
-        ]
-      },
-      {
-        "title": "Residential Rooftops",
-        "tag": "Home Energy",
-        "description": "Our solar wind hybrid system for homes combines compact rooftop solar panels with low-wind VAWT turbines — delivering round-the-clock electricity. Homeowners can cut their bills drastically, store surplus energy, and even sell power back to the grid through net metering.",
-        "points": [
-          "Up to 80% reduction in electricity bills",
-          "Net metering & grid export ready",
-          "Battery storage available",
-          "Suits urban apartments and bungalows"
-        ]
-      },
-      {
-        "title": "Open Land & Commercial Spaces",
-        "tag": "Commercial",
-        "description": "Open agricultural land, factory rooftops, warehouses, and commercial complexes represent ideal sites for large-scale hybrid deployments. AeroSun delivers scalable green energy infrastructure that offsets industrial power demands and accelerates compliance with sustainability targets.",
-        "points": [
-          "Scalable from 10 kW to multi-MW",
-          "Reduces industrial power costs",
-          "Supports ESG & sustainability goals",
-          "Suitable for rural and urban commercial sites"
-        ]
-      }
-    ]
-  },
-  "benefits": {
-    "sectionBadge": "Why Go Hybrid",
-    "heading": "Benefits of Hybrid Solar Wind Energy",
-    "imageBadge": "Advanced Darrieus Technology",
-    "imageCaption": "Our Darrieus turbines utilize aerodynamic lift principles for superior efficiency in variable wind conditions, making them perfect for India's diverse climate zones.",
-    "imageAlt": "Advanced Darrieus wind turbine technology by AeroSun Energy, designed for efficient operation in urban and semi-urban environments",
-    "items": [
-      {
-        "title": "Significant Cost Savings",
-        "desc": "Plan your solar project with a site assessment, suitable system design, and a clear project estimate."
-      },
-      {
-        "title": "Lower Carbon Impact",
-        "desc": "Every kilowatt-hour of renewable energy generated directly reduces carbon emissions, helping India meet its net-zero targets and preserving the environment."
-      },
-      {
-        "title": "Energy Independence",
-        "desc": "Break free from grid outages and rising utility tariffs. Generate your own clean power and take full control of your energy future."
-      },
-      {
-        "title": "Continuous Power Supply",
-        "desc": "The hybrid solar + wind architecture ensures power availability around the clock — sunshine or overcast, calm or windy, day or night."
-      }
-    ]
-  },
-  "services": {
-    "sectionBadge": "Key Features & Benefits",
-    "heading": "Hybrid Energy Solutions for Homes and Businesses",
-    "imageBadge": "Manufacturing Excellence",
-    "imageCaption": "Our state-of-the-art manufacturing processes ensure every component meets the highest standards of quality and durability, from turbine blades to solar panel integration.",
-    "imageAlt": "AeroSun Energy facility illustrating the manufacturing and assembly of hybrid energy systems",
-    "learnMore": "Learn more →",
-    "learnMoreTitle": "Learn more about AeroSun Energy services",
-    "learnMoreAriaLabel": "Contact us to learn more about our services",
-    "items": [
-      {
-        "title": "Faster Payback",
-        "description": "Our hybrid solar wind energy systems can cut electricity bills by up to 80%. With government subsidies, net metering, and rapid ROI, switching to green energy has never made more financial sense."
-      },
-      {
-        "title": "Eco-Friendly Zero-Emission Power",
-        "description": "Every kilowatt from AeroSun replaces fossil-fuel electricity — reducing carbon emissions, improving local air quality, and contributing directly to India's renewable energy goals. Clean energy for a cleaner future."
-      },
-      {
-        "title": "Real-Time IoT Insights",
-        "description": "Our smart energy systems come with real-time IoT dashboards so you can track solar output, wind generation, consumption, and savings from anywhere. Data-driven decisions, maximum efficiency."
-      },
-      {
-        "title": "Low Maintenance, High Reliability",
-        "description": "Engineered for durability, our systems require minimal upkeep. With self-starting wind rotors and weather-resistant solar panels, AeroSun installations run reliably in urban rooftops, rural fields, highways, and parks alike."
-      },
-      {
-        "title": "Efficient Use of Space",
-        "description": "Hybrid systems generate more energy per square metre than standalone solar or wind alone — ideal for space-constrained sites like urban rooftops, roadside infrastructure, and compact commercial plots."
-      }
-    ]
-  },
-  "windGenerators": {
-    "sectionBadge": "Our Technology",
-    "heading": "Wind Turbines for Hybrid Solar Wind Systems",
-    "description": "We offer a full spectrum of wind generators — from conventional three-blade turbines to innovative flower turbines and minimal-airflow vertical-axis rotors — so every site gets the right technology.",
-    "getQuote": "Get a Quote →",
-    "getQuoteTitle": "Get a quote for AeroSun Energy wind generators",
-    "getQuoteAriaLabel": "Request a quote for this wind generator model",
-    "items": [
-      {
-        "id": "h-darrieus",
-        "title": "H-Darrieus Turbine",
-        "subtitle": "Urban Corridors & Mid-Wind Sites",
-        "badge": "H-VAWT",
-        "description": "The H-Darrieus turbine uses lift-driven vertical blades to capture wind efficiently without needing active yaw control. It performs reliably in variable urban and semi-urban airflow, making it suitable for highway edges, industrial plots, and compact utility installations.",
-        "highlights": [
-          "Rated capacity 1 kW – 200 kW",
-          "Performs in 3 to 8 m/s wind zones",
-          "Compact footprint for constrained sites",
-          "Efficient lift-based rotor design"
-        ]
-      },
-      {
-        "id": "flower",
-        "title": "Helical Flower Turbine",
-        "subtitle": "Urban Rooftops & Quiet Environments",
-        "badge": "Flower VAWT",
-        "description": "Flower turbines feature multiple helical petal-shaped blades arranged symmetrically around a vertical axis, resembling a blooming flower in motion. They capture wind from any horizontal direction without requiring a yaw mechanism, making them ideal for turbulent urban airflows. Their low rotational noise and elegant appearance suit rooftop installations, parks, and environmentally sensitive areas.",
-        "highlights": [
-          "Rated capacity 0.5 – 50 kW",
-          "Works at wind speeds ≥ 2 m/s",
-          "Omni-directional – no yaw needed",
-          "Near-silent operation"
-        ]
-      },
-      {
-        "id": "savonius",
-        "title": "Savonius VAWT",
-        "subtitle": "Low Wind Speed & Off-Grid Sites",
-        "badge": "Low-Wind VAWT",
-        "description": "The Savonius vertical-axis wind turbine uses two or more curved bucket-shaped scoops mounted on a vertical shaft. The differential drag between the concave and convex faces causes rotation even at very low wind speeds, making it self-starting without any external mechanism. Perfect for remote off-grid locations, hilly terrain, and areas with inconsistent or low-velocity wind resources where conventional turbines cannot operate efficiently.",
-        "highlights": [
-          "Rated capacity 0.3 – 30 kW",
-          "Self-starting from 1.5 m/s",
-          "Works in turbulent & gusty winds",
-          "Minimal maintenance"
-        ]
-      },
-      {
-        "id": "rooftop-vawt",
-        "title": "Rooftop Smart VAWT",
-        "subtitle": "Homes, Apartments & Terrace Retrofits",
-        "badge": "Rooftop",
-        "description": "Rooftop VAWTs are designed for dense urban settings where space and noise matter. Combined with rooftop solar, they extend generation windows beyond daylight and help homes or small facilities improve self-consumption and bill savings.",
-        "highlights": [
-          "Compact structure for terrace loads",
-          "Performs in mixed city airflow",
-          "Low-noise residential profile",
-          "Hybrid-ready with rooftop solar"
-        ]
-      }
-    ]
-  },
-  "whyChooseUs": {
-    "sectionBadge": "Our Advantages",
-    "heading": "Why Choose AeroSun for Hybrid Energy",
-    "imageBadge": "Future-Ready Innovation",
-    "imageCaption": "Our commitment to innovation drives us to continuously evolve our technology, ensuring our clients always have access to the most advanced and efficient renewable energy solutions available.",
-    "imageAlt": "AeroSun Energy renewable energy infrastructure and hybrid systems for smart cities",
-    "items": [
-      {
-        "title": "Certified Expert Team",
-        "desc": "Our engineers and energy consultants are certified specialists in hybrid solar wind energy systems with proven installations across urban and rural India."
-      },
-      {
-        "title": "Innovative Smart Systems",
-        "desc": "Every AeroSun installation includes IoT-enabled monitoring, smart inverters, and AI-assisted output optimisation — true smart energy systems built for the future."
-      },
-      {
-        "title": "Fully Scalable Solutions",
-        "desc": "From a single-home solar wind hybrid system to city-wide green energy infrastructure, our modular architecture scales effortlessly to match any project size or budget."
-      },
-      {
-        "title": "Reliable 24/7 Support",
-        "desc": "Round-the-clock customer support and a rapid-response maintenance team ensure your hybrid energy system always runs at full capacity — no downtime, no surprises."
-      }
-    ]
-  },
-  "cta": {
-    "badge": "Build The Right System",
-    "heading": "Plan a hybrid solar wind system that fits your site.",
-    "description": "We assess the site, match the right solar and turbine mix, and design for the way your location actually behaves. Homes, public projects, and commercial deployments all need different answers.",
-    "imageAlt": "Renewable energy technology by AeroSun Energy",
-    "buttons": {
-      "quote": "Request a Free Quote",
-      "howItWorks": "See How It Works"
-    },
-    "projectSpectrum": "Project Spectrum",
-    "projectTypes": [
-      "Residential rooftops",
-      "Parks and civic spaces",
-      "Industrial and open land",
-      "Highways and smart infrastructure"
-    ]
-  },
-  "quotationTemplate": {
-    "header": {
-      "mark": "Q",
-      "eyebrow": "Quotation",
-      "title": "Standard Quotation Template",
-      "numberLabel": "No.",
-      "numberValue": "AESP/QTN/2025/001",
-      "dateLabel": "Date",
-      "datePlaceholder": "DD-MM-YYYY",
-      "validTillLabel": "Valid Till"
-    },
-    "sections": {
-      "companyDetails": "Company Details",
-      "customerDetails": "Customer Details",
-      "projectDetails": "Project Details",
-      "scopeOfSupply": "1. Scope of Supply and Work",
-      "commercialSummary": "2. Commercial Summary",
-      "paymentTerms": "3. Payment Terms",
-      "termsAndConditions": "4. Terms and Conditions",
-      "acceptance": "5. Acceptance"
-    },
-    "fields": {
-      "companyName": "Company Name",
-      "customerName": "Customer Name",
-      "email": "Email",
-      "phone": "Phone",
-      "name": "Name",
-      "address": "Address",
-      "city": "City",
-      "pinCode": "PIN Code",
-      "gstin": "GSTIN (if applicable)",
-      "projectType": "Project Type",
-      "siteAddress": "Site Address",
-      "systemCapacity": "System Capacity",
-      "specialRequirements": "Special Requirements",
-      "signature": "Signature",
-      "date": "Date",
-      "place": "Place"
-    },
-    "placeholders": {
-      "companyName": "Your company / organization",
-      "customerName": "Customer full name",
-      "email": "you@example.com",
-      "phone": "+91 98765 43210",
-      "fullName": "Enter your full name",
-      "address": "Street / locality / landmark",
-      "city": "City",
-      "pinCode": "PIN code",
-      "emailShort": "Email",
-      "gstin": "GSTIN number",
-      "siteAddress": "Site address",
-      "systemCapacity": "Example: 5 kW / 15 kW",
-      "specialRequirements": "Any special technical conditions",
-      "customerNameShort": "Customer name",
-      "signature": "Customer signature",
-      "date": "DD-MM-YYYY",
-      "place": "Place"
-    },
-    "projectTypes": [
-      {
-        "value": "Rooftop Solar",
-        "label": "Rooftop Solar"
-      },
-      {
-        "value": "Ground-Mounted Solar",
-        "label": "Ground-Mounted Solar"
-      },
-      {
-        "value": "Wind Energy",
-        "label": "Wind Energy"
-      },
-      {
-        "value": "Hybrid System",
-        "label": "Hybrid System"
-      },
-      {
-        "value": "Battery Storage",
-        "label": "Battery Storage"
-      },
-      {
-        "value": "Other",
-        "label": "Other"
-      }
-    ],
-    "scopeTable": {
-      "serialNumber": "S. No.",
-      "description": "Description",
-      "specification": "Specification / Brand (Tentative)",
-      "quantity": "Quantity",
-      "unit": "Unit",
-      "unitPrice": "Unit Price (₹)",
-      "amount": "Amount (₹)",
-      "items": [
-        "Solar PV Modules",
-        "Grid/Hybrid Inverter",
-        "Mounting Structure",
-        "DC Cables, AC Cables & Accessories",
-        "Distribution Box (DCDB/ACDB)",
-        "Installation and Commissioning",
-        "Net Meter (if applicable)",
-        "Battery Storage System (if applicable)",
-        "Additional Items (if any)",
-        "Other Charges (if any)"
-      ]
-    },
-    "commercialSummary": {
-      "exWorkPrice": "Total Ex-Work Price",
-      "supplyInstallationCharges": "Total Supply and Installation Charges",
-      "subTotal": "Sub-Total (A)",
-      "gst": "GST @ ___ % (B)",
-      "projectCost": "Total Project Cost (A + B)",
-      "specialDiscount": "Less: Special Discount (if any)",
-      "grandTotal": "Grand Total (Customer Payable)"
-    },
-    "currency": {
-      "symbol": "₹",
-      "deduction": "(−) ₹"
-    },
-    "paymentTable": {
-      "serialNumber": "S. No.",
-      "milestone": "Milestone",
-      "percentage": "Percentage",
-      "amount": "Amount (₹)",
-      "total": "Total",
-      "totalPercentage": "100%",
-      "emptyValue": "—",
-      "milestones": [
-        "On Order Confirmation",
-        "On Delivery of Materials",
-        "On Completion of Installation",
-        "On Testing & Commissioning",
-        "After Net Meter Installation / Project Handover"
-      ]
-    },
-    "terms": [
-      "This quotation is valid for 30 days from the date of issue.",
-      "Prices are subject to change based on final site survey and system design.",
-      "Plan your solar project with a site assessment, suitable system design, and a clear project estimate.",
-      "Customer to provide necessary approvals, access, and electrical connection as required.",
-      "Warranty: As per manufacturer's standard warranty terms.",
-      "Any additional work not mentioned in this quotation will be charged separately.",
-      "This quotation is subject to our standard terms and conditions."
-    ],
-    "acceptance": {
-      "statement": "We accept the above quotation and agree to the terms and conditions."
-    },
-    "termsAgreement": "I accept the above quotation and agree to proceed under the stated terms.",
-    "buttons": {
-      "sending": "Sending...",
-      "submit": "Submit Quotation"
-    },
-    "feedback": {
-      "success": "Your quotation request has been submitted successfully.",
-      "error": "There was a problem submitting your request. Please try again."
-    },
-    "validation": {
-      "customerNameRequired": "Customer name is required.",
-      "emailInvalid": "Please enter a valid email address.",
-      "riskyEmail": "This email address appears risky or invalid. Please use a different email address.",
-      "phoneMinLength": "Use a 10-digit Indian mobile number, optionally with +91.",
-      "phoneInvalid": "Enter a valid Indian mobile number starting with 6-9, optionally with +91.",
-      "projectTypeRequired": "Please select a project type.",
-      "siteLocationRequired": "Please enter the site location.",
-      "systemCapacityRequired": "Please enter the system capacity.",
-      "estimatedBudgetRequired": "Please select an estimated budget.",
-      "scopeRequired": "Please describe the quotation scope in a little more detail.",
-      "termsRequired": "Please accept the quotation terms."
-    },
-    "email": {
-      "subject": "Standard Quotation Request",
-      "title": "STANDARD QUOTATION REQUEST",
-      "divider": "===========================",
-      "customerName": "Customer Name",
-      "companyName": "Company Name",
-      "notProvided": "Not provided",
-      "email": "Email",
-      "phone": "Phone",
-      "projectType": "Project Type",
-      "siteLocation": "Site Location",
-      "systemCapacity": "System Capacity",
-      "estimatedBudget": "Estimated Budget",
-      "scope": "Scope / Requirement:",
-      "termsAccepted": "Terms Accepted"
-    }
-  },
   "formDataNotice": {
     "prefix": "Submitting stores the information you provide in AeroSun Energy’s database so we can respond to or manage your request."
   },
@@ -9262,418 +8717,6 @@
     "text": "AeroSun Energy Private Limited is committed to providing reliable and sustainable renewable energy solutions through solar, wind, and hybrid energy systems.",
     "highlight": " Our business approach focuses on sourcing quality equipment, supporting installation and implementation, ",
     "tail": "and exploring innovative energy solutions tailored to customer needs. As we grow, we aim to expand our technical capabilities and develop advanced renewable energy solutions that contribute to a cleaner, more sustainable future."
-  },
-  "solarEstimation": {
-    "savingsTitle": "See how much you save with",
-    "savingsTitleAccent": "solar",
-    "savingsDescription": "Savings from a 3 kW rooftop system depend on your electricity use, tariff, site conditions and system design. Estimate your potential savings below.",
-    "estimateSavings": "Estimate Your Savings",
-    "adjustUsage": "Drag the slider to your average monthly electricity usage.",
-    "monthlyUnits": "Monthly Electricity Units"
-  },
-  "sharedForms": {
-    "emailAddress": "customercare@aerosunenergy.in",
-    "customerEnquiry": {
-      "validation": {
-        "customerName": "Customer name is required.",
-        "phoneMin": "Use a 10-digit Indian mobile number, optionally with +91.",
-        "phoneFormat": "Enter a valid Indian mobile number starting with 6-9, optionally with +91.",
-        "email": "Please enter a valid email address.",
-        "riskyEmail": "This email address appears risky or invalid. Please use a different email address.",
-        "address": "Please enter the address or site location.",
-        "city": "Please enter the city.",
-        "state": "Please enter the state.",
-        "serviceType": "Please select an enquiry type.",
-        "propertyType": "Please select the property type.",
-        "availableArea": "Please enter the available roof or land area.",
-        "roofType": "Please enter the roof type.",
-        "averageBill": "Please enter the average monthly bill.",
-        "monthlyConsumption": "Please enter the average monthly consumption.",
-        "connectionType": "Please select the electricity connection type.",
-        "expectedSystemCapacity": "Please enter the expected system capacity.",
-        "installationTimeline": "Please select the preferred installation timeline.",
-        "budgetRange": "Please select the budget range.",
-        "projectDetails": "Please provide a few more details about your project requirement."
-      },
-      "feedback": {
-        "success": "Your enquiry has been submitted successfully.",
-        "error": "There was a problem submitting your request. Please try again."
-      },
-      "submitting": "Submitting...",
-      "submit": "Send Enquiry",
-      "customerDetails": "Customer Details",
-      "fields": {
-        "fullName": "Full Name*",
-        "phone": "Phone Number*",
-        "email": "Email ID*",
-        "address": "Address*",
-        "city": "City*",
-        "state": "State*"
-      },
-      "placeholders": {
-        "fullName": "Enter your full name",
-        "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "address": "Street / local area / city",
-        "city": "City name",
-        "state": "State"
-      },
-      "enquiryType": "Enquiry Type",
-      "serviceOptions": [
-        {
-          "value": "Rooftop Solar",
-          "label": "Rooftop Solar"
-        },
-        {
-          "value": "Commercial Solar",
-          "label": "Commercial Solar"
-        },
-        {
-          "value": "Ground-Mounted Solar",
-          "label": "Ground-Mounted Solar"
-        },
-        {
-          "value": "Wind Energy",
-          "label": "Wind Energy"
-        },
-        {
-          "value": "Solar-Wind Hybrid",
-          "label": "Solar-Wind Hybrid"
-        },
-        {
-          "value": "Battery Storage",
-          "label": "Battery Storage"
-        },
-        {
-          "value": "Solar Water Pumping",
-          "label": "Solar Water Pumping"
-        },
-        {
-          "value": "Operations & Maintenance",
-          "label": "Operations & Maintenance"
-        }
-      ],
-      "propertySite": "Property / Site",
-      "propertyTypeLabel": "Property Type*",
-      "propertyTypePlaceholder": "Residential / Commercial / Industrial",
-      "availableAreaLabel": "Available Roof / Land Area*",
-      "availableAreaPlaceholder": "Approx. sq. ft. / acres",
-      "roofTypeLabel": "Roof Type*",
-      "roofTypePlaceholder": "RCC / Metal / Tile / Other",
-      "electricityUsage": "Electricity Usage",
-      "averageBillLabel": "Average Monthly Electricity Bill*",
-      "averageBillPlaceholder": "₹ 0",
-      "monthlyConsumptionLabel": "Average Monthly Consumption (Units)*",
-      "monthlyConsumptionPlaceholder": "Example: 640 units",
-      "connectionTypeLabel": "Connection Type*",
-      "connectionTypePlaceholder": "Single phase / Three phase",
-      "requirements": "Requirements",
-      "expectedCapacityLabel": "Expected System Capacity (if known)*",
-      "expectedCapacityPlaceholder": "Example: 5 kW",
-      "installationTimelineLabel": "Preferred Installation Timeframe*",
-      "installationTimelinePlaceholder": "Immediate / 1-3 months / 3-6 months",
-      "budgetRangeLabel": "Budget Range*",
-      "budgetRangePlaceholder": "Below ₹1 Lakh / ₹1-3 Lakhs",
-      "projectDetails": "Project Details",
-      "requirementDetails": "Requirement details*",
-      "projectDetailsPlaceholder": "Tell us about your expected load, site conditions, backup needs, voltage preference, and any unique project requirements.",
-      "mail": {
-        "subject": "Customer Enquiry",
-        "customerName": "Customer Name",
-        "phone": "Phone",
-        "email": "Email",
-        "address": "Address",
-        "city": "City",
-        "state": "State",
-        "enquiryType": "Enquiry Type",
-        "propertyType": "Property Type",
-        "availableArea": "Available Area",
-        "roofType": "Roof Type",
-        "averageBill": "Average Monthly Electricity Bill",
-        "monthlyConsumption": "Average Monthly Consumption",
-        "connectionType": "Connection Type",
-        "expectedCapacity": "Expected System Capacity",
-        "installationTimeline": "Installation Timeline",
-        "budgetRange": "Budget Range",
-        "projectDetails": "Project Details"
-      }
-    },
-    "siteSurvey": {
-      "validation": {
-        "customerName": "Customer name is required.",
-        "email": "Please enter a valid email address.",
-        "riskyEmail": "This email address appears risky or invalid. Please use a different email address.",
-        "phoneMin": "Use a 10-digit Indian mobile number, optionally with +91.",
-        "phoneFormat": "Enter a valid Indian mobile number starting with 6-9, optionally with +91.",
-        "propertyType": "Please select the property type.",
-        "siteAddress": "Please enter the site address.",
-        "city": "Please enter the city.",
-        "roofType": "Please select the roof type.",
-        "availableArea": "Please enter the available area in sq ft.",
-        "avgMonthlyUnits": "Please enter monthly electricity usage.",
-        "peakLoadKw": "Please enter the peak load in kW.",
-        "backupPriority": "Please select the backup priority.",
-        "equipmentLoads": "Please describe the main equipment and loads.",
-        "timeline": "Please select an expected timeline.",
-        "notes": "Please add a few notes for the survey team."
-      },
-      "feedback": {
-        "success": "Your site survey request has been submitted successfully.",
-        "error": "There was a problem submitting your request. Please try again."
-      },
-      "submitting": "Submitting...",
-      "submit": "Submit site survey",
-      "header": {
-        "eyebrow": "Site Survey",
-        "title": "Site Survey & Electricity-Load Assessment Form",
-        "assessment": "Accurate assessment",
-        "solution": "For the right solution"
-      },
-      "sections": {
-        "customerInformation": "Customer Information",
-        "projectEnquiryDetails": "Project / Enquiry Details",
-        "siteLocationAccessibility": "Site Location & Accessibility",
-        "siteConditions": "Site Conditions",
-        "solarResourceAssessment": "Solar Resource Assessment",
-        "existingElectricalConnection": "Existing Electrical Connection",
-        "detailedLoadAssessment": "Detailed Electricity Load Assessment",
-        "specialRequirements": "Special Requirements",
-        "surveyFindings": "Survey Findings & Recommendation"
-      },
-      "fields": {
-        "name": "Name*",
-        "phone": "Phone Number*",
-        "email": "Email ID*",
-        "city": "City*",
-        "address": "Address*",
-        "projectType": "Type of Project",
-        "roofType": "Roof Type",
-        "preferredTimeline": "Preferred Timeline",
-        "availableArea": "Available Area*",
-        "avgMonthlyUnits": "Avg. Monthly Units*",
-        "peakLoad": "Peak Load (kW)*",
-        "backupPriority": "Backup Priority",
-        "equipmentLoadDetails": "Major Equipment / Load Details",
-        "dailySunlight": "Daily Sunlight (approx.)",
-        "availableRoofArea": "Available Roof / Land Area",
-        "remarksPhotos": "Remarks / Photos",
-        "supplyType": "Supply Type",
-        "connectedLoad": "Connected Load",
-        "meterType": "Meter Type",
-        "tariffCategory": "Tariff Category",
-        "recommendedSystemSize": "Recommended System Size",
-        "batteryStorage": "Battery Storage",
-        "keyObservations": "Key Observations",
-        "customerAcknowledgement": "Customer Acknowledgement"
-      },
-      "placeholders": {
-        "name": "Enter your full name",
-        "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "city": "City / district",
-        "address": "Plot / building / street address",
-        "selectRoofType": "Select roof type",
-        "selectTimeline": "Select timeline",
-        "availableArea": "sq ft",
-        "avgMonthlyUnits": "units",
-        "peakLoad": "kW",
-        "select": "Select",
-        "equipmentLoads": "Example: 3 ACs, 20 LED lights, 3 HP water pump, 2 computers, 5 kW motor load...",
-        "dailySunlight": "hours/day",
-        "availableRoofArea": "sq m",
-        "notes": "Add notes for the survey team, shading observations, or technical constraints.",
-        "supplyType": "Single Phase / Three Phase",
-        "connectedLoad": "kW / kVA",
-        "meterType": "Single / Net / Bi-directional",
-        "tariffCategory": "Domestic / Commercial",
-        "recommendedSystemSize": "kW",
-        "batteryStorage": "kWh",
-        "keyObservations": "Summarize key observations and next recommended steps.",
-        "equipment": "Equipment",
-        "quantity": "Qty",
-        "power": "W",
-        "dailyUsage": "hrs"
-      },
-      "projectTypes": [
-        {
-          "value": "Residential",
-          "label": "Residential"
-        },
-        {
-          "value": "Commercial",
-          "label": "Commercial"
-        },
-        {
-          "value": "Industrial",
-          "label": "Industrial"
-        },
-        {
-          "value": "Agricultural",
-          "label": "Agricultural"
-        },
-        {
-          "value": "Domestic",
-          "label": "Domestic"
-        },
-        {
-          "value": "Other",
-          "label": "Other"
-        }
-      ],
-      "roofTypes": [
-        {
-          "value": "Concrete roof",
-          "label": "Concrete roof"
-        },
-        {
-          "value": "Metal sheet roof",
-          "label": "Metal sheet roof"
-        },
-        {
-          "value": "Ground mount",
-          "label": "Ground mount"
-        },
-        {
-          "value": "Open land / car park",
-          "label": "Open land / car park"
-        },
-        {
-          "value": "Rooftop with shading",
-          "label": "Rooftop with shading"
-        }
-      ],
-      "timelines": [
-        {
-          "value": "Immediately",
-          "label": "Immediately"
-        },
-        {
-          "value": "Within 1 month",
-          "label": "Within 1 month"
-        },
-        {
-          "value": "1-3 months",
-          "label": "1-3 months"
-        },
-        {
-          "value": "3-6 months",
-          "label": "3-6 months"
-        },
-        {
-          "value": "Planning phase",
-          "label": "Planning phase"
-        }
-      ],
-      "backupPriorities": [
-        {
-          "value": "Essential loads only",
-          "label": "Essential loads only"
-        },
-        {
-          "value": "Partial backup",
-          "label": "Partial backup"
-        },
-        {
-          "value": "Full backup for all loads",
-          "label": "Full backup for all loads"
-        },
-        {
-          "value": "Export to grid",
-          "label": "Export to grid"
-        }
-      ],
-      "specialRequirements": [
-        {
-          "value": "Battery Backup Required",
-          "label": "Battery Backup Required"
-        },
-        {
-          "value": "EV Charging",
-          "label": "EV Charging"
-        },
-        {
-          "value": "Solar Water Pump",
-          "label": "Solar Water Pump"
-        },
-        {
-          "value": "Hybrid System",
-          "label": "Hybrid System"
-        },
-        {
-          "value": "Power Quality Issues",
-          "label": "Power Quality Issues"
-        },
-        {
-          "value": "Other",
-          "label": "Other"
-        }
-      ],
-      "loadTable": {
-        "ariaLabel": "Electricity load details",
-        "number": "No.",
-        "equipment": "Equipment",
-        "quantity": "Quantity",
-        "power": "Power",
-        "dailyUsage": "Daily Usage",
-        "equipmentForLoad": "Equipment for load {row}",
-        "quantityForLoad": "Quantity for load {row}",
-        "powerForLoad": "Power in watts for load {row}",
-        "dailyUsageForLoad": "Daily usage in hours for load {row}"
-      },
-      "mail": {
-        "subject": "Site Survey & Load Assessment",
-        "customerName": "Customer Name",
-        "email": "Email",
-        "phone": "Phone",
-        "propertyType": "Property Type",
-        "siteAddress": "Site Address",
-        "city": "City",
-        "roofType": "Roof Type",
-        "availableArea": "Available Area",
-        "avgMonthlyUnits": "Average Monthly Units",
-        "peakLoad": "Peak Load",
-        "backupPriority": "Backup Priority",
-        "equipmentLoads": "Equipment / Loads",
-        "timeline": "Expected Timeline",
-        "notes": "Notes"
-      }
-    },
-    "warningRibbon": {
-      "notice": "Notice",
-      "message": "Forms functionality failing due to server issues. Please mail at"
-    }
-  },
-  "savoniusRotor": {
-    "title": "Savonius Rotor",
-    "subtitle": "The most practical circle wind roller for low-wind environments",
-    "imageAlt": "Savonius wind rotor",
-    "howItWorks": "How it works",
-    "description": "A Savonius rotor is a vertical-axis wind turbine that uses drag force. Its S-shaped blades capture wind from any direction, making it ideal for rooftops and urban environments.",
-    "highlights": [
-      "Works in low wind speeds (3-5 m/s)",
-      "Omni-directional (no alignment needed)",
-      "Simple, durable, and low maintenance",
-      "Ideal for hybrid solar + wind systems"
-    ],
-    "specs": [
-      {
-        "label": "Efficiency",
-        "value": "15-25%"
-      },
-      {
-        "label": "Wind Range",
-        "value": "3-8 m/s"
-      },
-      {
-        "label": "Output",
-        "value": "50-300W"
-      },
-      {
-        "label": "Noise",
-        "value": "Very Low"
-      }
-    ],
-    "cta": "Explore Hybrid Solution"
   },
   "contact": {
     "badge": "Start a Project",

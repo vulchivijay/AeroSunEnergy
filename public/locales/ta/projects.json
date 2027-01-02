@@ -2,9 +2,6 @@
   "projectCategories": [
     {
       "title": "குடியிருப்பு சூரிய மின்சாரம்",
-      "slug": "residential-solar",
-      "statusKey": "In Progress",
-      "accent": "from-emerald-500 via-green-500 to-lime-500",
       "description": "வீடுகள் மற்றும் குடியிருப்புகளுக்கான கூரை சூரிய மின்சார அமைப்புகள் மின்கட்டணத்தைக் குறைத்து, ஆற்றல் தன்னிறைவை மேம்படுத்தி, நீண்டகால நிலைத்தன்மைக்கு ஆதரவளிக்கின்றன.",
       "outcomes": [
         "குறைந்த மாதாந்திர மின்சாரச் செலவு",
@@ -13,23 +10,17 @@
       ],
       "status": "????????????",
       "installationDetails": {
-        "projectNumber": 1,
         "projectName": "குடியிருப்பு கூரை சூரிய மின்சாரம் - மாதிரி",
         "location": "எடுத்துக்காட்டு தளம், Tirupati, Andhra Pradesh",
         "systemCapacity": "5 kWp (5,000 Wp)",
         "systemType": "மின்வலையுடன் இணைக்கப்பட்ட கூரை சூரிய மின்சாரம்",
         "marketPrice": "₹4,60,000",
-        "finalPrice": "₹1,99,000",
-        "estimatedCompletionDate": "2026-11-23",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "மாதிரி குடியிருப்பு வங்கி",
           "loanAmount": "₹2,00,000",
           "interestRate": "ஆண்டுக்கு 10.5% (மாதிரி)",
           "tenure": "48 மாதங்கள்",
           "monthlyEmi": "₹5,115 (மாதிரி)",
-          "initialCreditDate": "2026-12-05",
           "initialCreditAmount": "₹1,00,000 (மாதிரி)"
         },
         "materials": [
@@ -56,83 +47,12 @@
         ],
         "photos": [
           {
-            "src": "/images/projects/1/1.png",
             "alt": "குடியிருப்பு கூரையில் நிறுவப்பட்ட சூரிய மின்தகடுகளின் வரிசை",
-            "caption": "திட்டம் 1 கூரை மின்தகடு வரிசை",
-            "imageType": "projectPhoto"
+            "caption": "திட்டம் 1 கூரை மின்தகடு வரிசை"
           },
           {
-            "src": "/images/projects/1/2.png",
             "alt": "திட்டம் 1-க்காக நிறுவப்பட்ட சூரிய மின்தகடுகள்",
-            "caption": "திட்டம் 1 மின்தகடுகள்",
-            "imageType": "projectPhoto"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-21",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-23",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "12",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-05",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-06",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-09",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-15",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-21",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-24",
-            "duration": "1",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-25",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-28",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "திட்டம் 1 மின்தகடுகள்"
           }
         ],
         "applicationTracking": {
@@ -141,93 +61,67 @@
             {
               "title": "பதிவு",
               "actor": "வாடிக்கையாளர்",
-              "status": "பதிவுசெய்யப்பட்டது",
-              "date": "24-11-2026",
-              "time": "9:42 AM"
+              "status": "பதிவுசெய்யப்பட்டது"
             },
             {
               "title": "விண்ணப்பம்",
               "actor": "வாடிக்கையாளர்",
-              "status": "நிலுவையில்",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "நிலுவையில்"
             },
             {
               "title": "விண்ணப்பம்",
               "actor": "வாடிக்கையாளர்",
-              "status": "சமர்ப்பிக்கப்பட்டது",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "சமர்ப்பிக்கப்பட்டது"
             },
             {
               "title": "சாத்தியக்கூறு",
               "actor": "மின் பகிர்மான நிறுவனம்",
-              "status": "அங்கீகரிக்கப்பட்டது",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "அங்கீகரிக்கப்பட்டது"
             },
             {
               "title": "விற்பனையாளர் தேர்வு",
               "actor": "வாடிக்கையாளர்",
-              "status": "தேர்ந்தெடுக்கப்பட்டது",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "தேர்ந்தெடுக்கப்பட்டது"
             },
             {
               "title": "விற்பனையாளர் தேர்வு",
               "actor": "வாடிக்கையாளர்",
-              "status": "முடிந்தது",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "முடிந்தது"
             },
             {
               "title": "ஒப்பந்தம் பதிவேற்றம்",
               "actor": "விற்பனையாளர்",
-              "status": "நிலுவையில்",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "நிலுவையில்"
             },
             {
               "title": "ஒப்பந்தம் பதிவேற்றம்",
               "actor": "விற்பனையாளர்",
-              "status": "நிலுவையில்",
-              "date": "24-11-2026",
-              "time": "9:53 AM"
+              "status": "நிலுவையில்"
             },
             {
               "title": "ஒப்பந்தம் பதிவேற்றம்",
               "actor": "விற்பனையாளர்",
-              "status": "முடிந்தது",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "முடிந்தது"
             },
             {
               "title": "நிறுவல்",
               "actor": "விற்பனையாளர்",
-              "status": "நிலுவையில்",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "நிலுவையில்"
             },
             {
               "title": "நிறுவல்",
               "actor": "விற்பனையாளர்",
-              "status": "முடிந்தது",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "முடிந்தது"
             },
             {
               "title": "ஆய்வு",
               "actor": "மின் பகிர்மான நிறுவனம்",
-              "status": "நிலுவையில்",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "நிலுவையில்"
             },
             {
               "title": "திட்ட இயக்கம்",
               "actor": "மின் பகிர்மான நிறுவனம்",
-              "status": "நிலுவையில்",
-              "date": null,
-              "time": null
+              "status": "நிலுவையில்"
             },
             {
               "title": "மானியக் கோரிக்கை",
@@ -249,9 +143,6 @@
     },
     {
       "title": "வணிகம் மற்றும் தொழில்துறை",
-      "slug": "commercial-industrial",
-      "statusKey": "Draft",
-      "accent": "from-violet-500 via-indigo-500 to-blue-500",
       "description": "நம்பகமான மற்றும் திறமையான மின்சாரத்தை நாடும் வணிகப் பூங்காக்கள், தொழிற்சாலைகள், கிடங்குகள், பள்ளிகள் மற்றும் நிறுவனங்களுக்கான சூரிய மற்றும் கலப்பின ஆற்றல் அமைப்புகள்.",
       "outcomes": [
         "குறைந்த செயல்பாட்டுச் செலவு",
@@ -260,23 +151,14 @@
       ],
       "status": "வரைவு",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "வணிகக் கூரை சூரிய மின்சாரம் - மாதிரி",
         "location": "எடுத்துக்காட்டு தொழில்துறை தளம், Hyderabad, Telangana",
-        "systemCapacity": "48 kWp (48,000 Wp)",
         "systemType": "வணிக மின்வலையுடன் இணைக்கப்பட்ட கூரை சூரிய மின்சாரம்",
-        "marketPrice": "₹36,50,000",
-        "finalPrice": "₹32,80,000",
-        "estimatedCompletionDate": "2026-12-22",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "மாதிரி வணிக வங்கி",
-          "loanAmount": "₹18,00,000",
           "interestRate": "ஆண்டுக்கு 10.75% (மாதிரி)",
           "tenure": "60 மாதங்கள்",
           "monthlyEmi": "₹38,900 (மாதிரி)",
-          "initialCreditDate": "2026-11-01",
           "initialCreditAmount": "₹5,00,000 (மாதிரி)"
         },
         "materials": [
@@ -303,92 +185,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-8.webp",
             "alt": "வணிகக் கூரை சூரிய மின்சார நிறுவலின் எடுத்துக்காட்டு படம்",
-            "caption": "வணிகக் கூரை சூரிய மின்சாரக் கருத்துப் படம்",
-            "imageType": "illustration"
+            "caption": "வணிகக் கூரை சூரிய மின்சாரக் கருத்துப் படம்"
           },
           {
-            "src": "/images/slider/slider-16.webp",
             "alt": "சூரிய மின்சாரத்தால் இயங்கும் தொழில்துறை நிலையத்தின் எடுத்துக்காட்டு படம்",
-            "caption": "தொழில்துறை சூரிய மின்சாரக் கருத்துப் படம்",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-20",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-23",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-08",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-12",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-15",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-17",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-20",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-22",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "தொழில்துறை சூரிய மின்சாரக் கருத்துப் படம்"
           }
         ]
       }
     },
     {
       "title": "விவசாயம் மற்றும் கிராமப்புறம்",
-      "slug": "agricultural-rural",
-      "statusKey": "Draft",
-      "accent": "from-amber-400 via-orange-500 to-rose-500",
       "description": "நம்பகத்தன்மை முக்கியமான நீர்ப்பாசனம், பம்பிங், குளிர்சேமிப்பு, பண்ணை செயல்பாடுகள் மற்றும் கிராம உள்கட்டமைப்புக்காக வடிவமைக்கப்பட்ட ஆற்றல் தீர்வுகள்.",
       "outcomes": [
         "சூரிய பம்பிங்",
@@ -397,23 +205,15 @@
       ],
       "status": "வரைவு",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "விவசாய சூரிய நீர்ப்பம்பி - மாதிரி",
         "location": "எடுத்துக்காட்டு பண்ணைத் தளம், Guntur மாவட்டம், Andhra Pradesh",
-        "systemCapacity": "15 kWp (15,000 Wp)",
         "systemType": "நீர்ப்பாசனப் பம்புடன் கூடிய சூரிய மின்தகடு அமைப்பு",
-        "marketPrice": "₹12,40,000",
-        "finalPrice": "₹10,20,000",
-        "estimatedCompletionDate": "2026-11-04",
-        "actualCompletionDate": "2026-11-02",
         "finance": {
-          "applied": false,
           "lender": "இந்த மாதிரியில் விண்ணப்பிக்கப்படவில்லை",
           "loanAmount": "பொருந்தாது",
           "interestRate": "பொருந்தாது",
           "tenure": "பொருந்தாது",
           "monthlyEmi": "பொருந்தாது",
-          "initialCreditDate": null,
           "initialCreditAmount": "பொருந்தாது"
         },
         "materials": [
@@ -440,92 +240,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-6.webp",
             "alt": "வயல்வெளியில் சூரிய சக்தியால் இயங்கும் நீர்ப்பாசனப் பம்பிகளின் எடுத்துக்காட்டு படம்",
-            "caption": "சூரிய நீர்ப்பாசனக் கருத்துப் படம்",
-            "imageType": "illustration"
+            "caption": "சூரிய நீர்ப்பாசனக் கருத்துப் படம்"
           },
           {
-            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
             "alt": "விவசாய சூரிய நீர்ப்பம்பி கட்டமைப்பின் எடுத்துக்காட்டு வரைபடம்",
-            "caption": "நீர்ப்பம்பி கட்டமைப்புக் கருத்துப் படம்",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-15",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-17",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-22",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-25",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-31",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-02",
-            "duration": "1",
-            "status": "completed"
+            "caption": "நீர்ப்பம்பி கட்டமைப்புக் கருத்துப் படம்"
           }
         ]
       }
     },
     {
       "title": "காற்றாலை மற்றும் கலப்பின அமைப்புகள்",
-      "slug": "wind-hybrid-systems",
-      "statusKey": "Draft",
-      "accent": "from-sky-500 via-cyan-500 to-teal-500",
       "description": "ஒருங்கிணைந்த சூரிய-காற்று-மின்கல அமைப்புகள் மீள்திறனை மேம்படுத்தி, பருவகால உற்பத்தியைச் சமநிலைப்படுத்தி, அதிக செயல்திறன் கொண்ட ஆற்றல் திட்டமிடலுக்கு ஆதரவளிக்கின்றன.",
       "outcomes": [
         "கலப்பின வடிவமைப்பு",
@@ -534,23 +260,15 @@
       ],
       "status": "வரைவு",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "சூரிய-காற்றாலை கலப்பின அமைப்பு - மாதிரி",
         "location": "எடுத்துக்காட்டு கிராமப்புறத் தளம், Anantapur மாவட்டம், Andhra Pradesh",
         "systemCapacity": "25 kWp சூரிய மின்சாரம் + 5 kW காற்றாலை + 20 kWh சேமிப்பு",
         "systemType": "சூரிய, காற்றாலை, மின்கலம் மற்றும் மின்வலையைக் கொண்ட கலப்பின அமைப்பு",
-        "marketPrice": "₹31,50,000",
-        "finalPrice": "₹28,90,000",
-        "estimatedCompletionDate": "2027-01-08",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "மாதிரி புதுப்பிக்கத்தக்க ஆற்றல் வங்கி",
-          "loanAmount": "₹15,00,000",
           "interestRate": "ஆண்டுக்கு 11% (மாதிரி)",
           "tenure": "60 மாதங்கள்",
           "monthlyEmi": "₹32,620 (மாதிரி)",
-          "initialCreditDate": "2026-11-26",
           "initialCreditAmount": "₹3,00,000 (மாதிரி)"
         },
         "materials": [
@@ -577,83 +295,12 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-13.webp",
             "alt": "கலப்பின ஆற்றல் தளத்தில் சூரிய மின்தகடுகளும் காற்றாலைகளும் உள்ள எடுத்துக்காட்டு படம்",
-            "caption": "கலப்பின மின் உற்பத்திக் கருத்துப் படம்",
-            "imageType": "illustration"
+            "caption": "கலப்பின மின் உற்பத்திக் கருத்துப் படம்"
           },
           {
-            "src": "/images/slider/slider-10.webp",
             "alt": "சூரிய மற்றும் காற்றாலை ஆற்றல் நிறுவலின் எடுத்துக்காட்டு படம்",
-            "caption": "சூரிய-காற்றாலை அமைப்புக் கருத்துப் படம்",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-18",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-11-20",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-26",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-01",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-07",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-30",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-04",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-08",
-            "duration": "2",
-            "status": "upcoming"
+            "caption": "சூரிய-காற்றாலை அமைப்புக் கருத்துப் படம்"
           }
         ]
       }

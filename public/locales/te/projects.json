@@ -2,8 +2,6 @@
   "projectCategories": [
     {
       "title": "రెసిడెన్షియల్ సోలార్",
-      "slug": "residential-solar",
-      "statusKey": "In Progress",
       "accent": "నుండి-పచ్చ-500 వయా-గ్రీన్-500 నుండి సున్నం-500",
       "description": "గృహాలు మరియు అపార్ట్‌మెంట్‌ల కోసం కస్టమ్ రూఫ్‌టాప్ సోలార్ సిస్టమ్‌లు విద్యుత్ బిల్లులను తగ్గిస్తాయి, శక్తి స్వతంత్రతను మెరుగుపరుస్తాయి మరియు దీర్ఘకాలిక స్థిరత్వానికి మద్దతు ఇస్తాయి.",
       "outcomes": [
@@ -13,23 +11,17 @@
       ],
       "status": "????????? ????",
       "installationDetails": {
-        "projectNumber": 1,
         "projectName": "గృహాల పైకప్పు సౌర విద్యుత్ - నమూనా",
         "location": "ఉదాహరణ స్థలం, Tirupati, Andhra Pradesh",
         "systemCapacity": "5 kWp (5,000 Wp)",
         "systemType": "గ్రిడ్‌కు అనుసంధానమైన పైకప్పు సౌర విద్యుత్",
         "marketPrice": "₹4,60,000",
-        "finalPrice": "₹1,99,000",
-        "estimatedCompletionDate": "2026-11-23",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "నమూనా గృహ బ్యాంక్",
           "loanAmount": "₹2,00,000",
           "interestRate": "సంవత్సరానికి 10.5% (నమూనా)",
           "tenure": "48 నెలలు",
           "monthlyEmi": "₹5,115 (నమూనా)",
-          "initialCreditDate": "2026-12-05",
           "initialCreditAmount": "₹1,00,000 (నమూనా)"
         },
         "materials": [
@@ -56,83 +48,12 @@
         ],
         "photos": [
           {
-            "src": "/images/projects/1/1.png",
             "alt": "గృహ పైకప్పుపై అమర్చిన సౌర ప్యానెళ్ల వరుస",
-            "caption": "ప్రాజెక్ట్ 1 పైకప్పు సౌర ప్యానెళ్ల వరుస",
-            "imageType": "projectPhoto"
+            "caption": "ప్రాజెక్ట్ 1 పైకప్పు సౌర ప్యానెళ్ల వరుస"
           },
           {
-            "src": "/images/projects/1/2.png",
             "alt": "ప్రాజెక్ట్ 1 కోసం అమర్చిన సౌర ప్యానెల్లు",
-            "caption": "ప్రాజెక్ట్ 1 సౌర ప్యానెల్లు",
-            "imageType": "projectPhoto"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-21",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-23",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "12",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-05",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-06",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-09",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-15",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-21",
-            "duration": "5",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-24",
-            "duration": "1",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-25",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-28",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "ప్రాజెక్ట్ 1 సౌర ప్యానెల్లు"
           }
         ],
         "applicationTracking": {
@@ -141,93 +62,67 @@
             {
               "title": "నమోదు",
               "actor": "వినియోగదారు",
-              "status": "నమోదైంది",
-              "date": "24-11-2026",
-              "time": "9:42 AM"
+              "status": "నమోదైంది"
             },
             {
               "title": "దరఖాస్తు",
               "actor": "వినియోగదారు",
-              "status": "పెండింగ్",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "పెండింగ్"
             },
             {
               "title": "దరఖాస్తు",
               "actor": "వినియోగదారు",
-              "status": "సమర్పించబడింది",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "సమర్పించబడింది"
             },
             {
               "title": "సాధ్యత పరిశీలన",
               "actor": "డిస్కామ్",
-              "status": "ఆమోదించబడింది",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ఆమోదించబడింది"
             },
             {
               "title": "విక్రేత ఎంపిక",
               "actor": "వినియోగదారు",
-              "status": "ఎంపికైంది",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "ఎంపికైంది"
             },
             {
               "title": "విక్రేత ఎంపిక",
               "actor": "వినియోగదారు",
-              "status": "పూర్తయింది",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "పూర్తయింది"
             },
             {
               "title": "ఒప్పందం అప్‌లోడ్",
               "actor": "విక్రేత",
-              "status": "పెండింగ్",
-              "date": "24-11-2026",
-              "time": "9:49 AM"
+              "status": "పెండింగ్"
             },
             {
               "title": "ఒప్పందం అప్‌లోడ్",
               "actor": "విక్రేత",
-              "status": "పెండింగ్",
-              "date": "24-11-2026",
-              "time": "9:53 AM"
+              "status": "పెండింగ్"
             },
             {
               "title": "ఒప్పందం అప్‌లోడ్",
               "actor": "విక్రేత",
-              "status": "పూర్తయింది",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "పూర్తయింది"
             },
             {
               "title": "స్థాపన",
               "actor": "విక్రేత",
-              "status": "పెండింగ్",
-              "date": "24-11-2026",
-              "time": "10:10 AM"
+              "status": "పెండింగ్"
             },
             {
               "title": "స్థాపన",
               "actor": "విక్రేత",
-              "status": "పూర్తయింది",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "పూర్తయింది"
             },
             {
               "title": "తనిఖీ",
               "actor": "డిస్కామ్",
-              "status": "పెండింగ్",
-              "date": "21-12-2026",
-              "time": "12:20 PM"
+              "status": "పెండింగ్"
             },
             {
               "title": "ప్రాజెక్ట్ కమిషనింగ్",
               "actor": "డిస్కామ్",
-              "status": "పెండింగ్",
-              "date": null,
-              "time": null
+              "status": "పెండింగ్"
             },
             {
               "title": "సబ్సిడీ అభ్యర్థన",
@@ -249,8 +144,6 @@
     },
     {
       "title": "వాణిజ్య & పారిశ్రామిక",
-      "slug": "commercial-industrial",
-      "statusKey": "Draft",
       "accent": "నుండి-వైలెట్-500 వయా-ఇండిగో-500 నుండి బ్లూ-500 వరకు",
       "description": "వ్యాపార పార్కులు, కర్మాగారాలు, గిడ్డంగులు, పాఠశాలలు మరియు విశ్వసనీయమైన మరియు సమర్థవంతమైన శక్తిని కోరుకునే సంస్థల కోసం సౌర మరియు హైబ్రిడ్ శక్తి వ్యవస్థలు.",
       "outcomes": [
@@ -260,23 +153,14 @@
       ],
       "status": "ముసాయిదా",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "వాణిజ్య పైకప్పు సౌర విద్యుత్ - నమూనా",
         "location": "ఉదాహరణ పారిశ్రామిక స్థలం, Hyderabad, Telangana",
-        "systemCapacity": "48 kWp (48,000 Wp)",
         "systemType": "గ్రిడ్‌కు అనుసంధానమైన వాణిజ్య పైకప్పు సౌర విద్యుత్",
-        "marketPrice": "₹36,50,000",
-        "finalPrice": "₹32,80,000",
-        "estimatedCompletionDate": "2026-12-22",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "నమూనా వ్యాపార బ్యాంక్",
-          "loanAmount": "₹18,00,000",
           "interestRate": "సంవత్సరానికి 10.75% (నమూనా)",
           "tenure": "60 నెలలు",
           "monthlyEmi": "₹38,900 (నమూనా)",
-          "initialCreditDate": "2026-11-01",
           "initialCreditAmount": "₹5,00,000 (నమూనా)"
         },
         "materials": [
@@ -303,91 +187,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-8.webp",
             "alt": "వాణిజ్య పైకప్పు సౌర విద్యుత్ అమరికకు ఉదాహరణ చిత్రం",
-            "caption": "వాణిజ్య పైకప్పు నమూనా",
-            "imageType": "illustration"
+            "caption": "వాణిజ్య పైకప్పు నమూనా"
           },
           {
-            "src": "/images/slider/slider-16.webp",
             "alt": "సౌర విద్యుత్తుతో పనిచేసే పారిశ్రామిక కేంద్రానికి ఉదాహరణ చిత్రం",
-            "caption": "పారిశ్రామిక సౌర విద్యుత్ నమూనా",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-20",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-23",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-08",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-12",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-15",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-17",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-20",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2026-12-22",
-            "duration": "1",
-            "status": "upcoming"
+            "caption": "పారిశ్రామిక సౌర విద్యుత్ నమూనా"
           }
         ]
       }
     },
     {
       "title": "వ్యవసాయ & గ్రామీణ",
-      "slug": "agricultural-rural",
-      "statusKey": "Draft",
       "accent": "నుండి-అంబర్-400 వయా-ఆరెంజ్-500 నుండి గులాబీ-500 వరకు",
       "description": "నీటిపారుదల, పంపింగ్, కోల్డ్ స్టోరేజీ, వ్యవసాయ కార్యకలాపాలు మరియు గ్రామ మౌలిక సదుపాయాల కోసం రూపొందించిన శక్తి పరిష్కారాలు విశ్వసనీయత చాలా ముఖ్యమైనవి.",
       "outcomes": [
@@ -397,23 +208,15 @@
       ],
       "status": "ముసాయిదా",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "వ్యవసాయ సౌర పంపు - నమూనా",
         "location": "ఉదాహరణ వ్యవసాయ స్థలం, Guntur జిల్లా, Andhra Pradesh",
-        "systemCapacity": "15 kWp (15,000 Wp)",
         "systemType": "నీటిపారుదల పంపుతో కూడిన సౌర PV ప్యానెళ్ల వరుస",
-        "marketPrice": "₹12,40,000",
-        "finalPrice": "₹10,20,000",
-        "estimatedCompletionDate": "2026-11-04",
-        "actualCompletionDate": "2026-11-02",
         "finance": {
-          "applied": false,
           "lender": "ఈ నమూనాలో వర్తించలేదు",
           "loanAmount": "వర్తించదు",
           "interestRate": "వర్తించదు",
           "tenure": "వర్తించదు",
           "monthlyEmi": "వర్తించదు",
-          "initialCreditDate": null,
           "initialCreditAmount": "వర్తించదు"
         },
         "materials": [
@@ -440,91 +243,18 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-6.webp",
             "alt": "పొలంలో సౌర నీటిపారుదల పంపులకు ఉదాహరణ చిత్రం",
-            "caption": "సౌర నీటిపారుదల నమూనా",
-            "imageType": "illustration"
+            "caption": "సౌర నీటిపారుదల నమూనా"
           },
           {
-            "src": "/images/solar-structuring/agricultural_solar_pump_structure_infographic.webp",
             "alt": "వ్యవసాయ సౌర పంపు నిర్మాణానికి ఉదాహరణ రేఖాచిత్రం",
-            "caption": "పంపు నిర్మాణ నమూనా",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-10-15",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-17",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-10-22",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-25",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-27",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-29",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-10-31",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-01",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-02",
-            "duration": "1",
-            "status": "completed"
+            "caption": "పంపు నిర్మాణ నమూనా"
           }
         ]
       }
     },
     {
       "title": "గాలి & హైబ్రిడ్ సిస్టమ్స్",
-      "slug": "wind-hybrid-systems",
-      "statusKey": "Draft",
       "accent": "నుండి-స్కై-500 వయా-సియాన్-500 నుండి టీల్-500 వరకు",
       "description": "సమీకృత సౌర-పవన-బ్యాటరీ వ్యవస్థలు స్థితిస్థాపకతను మెరుగుపరుస్తాయి, కాలానుగుణ ఉత్పత్తిని సమతుల్యం చేస్తాయి మరియు అధిక-సామర్థ్య శక్తి ప్రణాళికకు మద్దతు ఇస్తాయి.",
       "outcomes": [
@@ -534,23 +264,15 @@
       ],
       "status": "ముసాయిదా",
       "installationDetails": {
-        "projectNumber": null,
         "projectName": "సౌర-గాలి హైబ్రిడ్ వ్యవస్థ - నమూనా",
         "location": "ఉదాహరణ గ్రామీణ స్థలం, Anantapur జిల్లా, Andhra Pradesh",
         "systemCapacity": "25 kWp సౌర విద్యుత్ + 5 kW గాలి విద్యుత్ + 20 kWh నిల్వ",
         "systemType": "సౌర, గాలి, బ్యాటరీ మరియు గ్రిడ్ హైబ్రిడ్ వ్యవస్థ",
-        "marketPrice": "₹31,50,000",
-        "finalPrice": "₹28,90,000",
-        "estimatedCompletionDate": "2027-01-08",
-        "actualCompletionDate": null,
         "finance": {
-          "applied": true,
           "lender": "నమూనా పునరుత్పాదక ఇంధన బ్యాంక్",
-          "loanAmount": "₹15,00,000",
           "interestRate": "సంవత్సరానికి 11% (నమూనా)",
           "tenure": "60 నెలలు",
           "monthlyEmi": "₹32,620 (నమూనా)",
-          "initialCreditDate": "2026-11-26",
           "initialCreditAmount": "₹3,00,000 (నమూనా)"
         },
         "materials": [
@@ -577,83 +299,12 @@
         ],
         "photos": [
           {
-            "src": "/images/slider/slider-13.webp",
             "alt": "హైబ్రిడ్ ఇంధన స్థలంలోని సౌర ప్యానెల్లు మరియు గాలి టర్బైన్లకు ఉదాహరణ చిత్రం",
-            "caption": "హైబ్రిడ్ విద్యుత్ ఉత్పత్తి నమూనా",
-            "imageType": "illustration"
+            "caption": "హైబ్రిడ్ విద్యుత్ ఉత్పత్తి నమూనా"
           },
           {
-            "src": "/images/slider/slider-10.webp",
             "alt": "సౌర మరియు గాలి విద్యుత్ అమరికకు ఉదాహరణ చిత్రం",
-            "caption": "సౌర-గాలి వ్యవస్థ నమూనా",
-            "imageType": "illustration"
-          }
-        ],
-        "timeline": [
-          {
-            "date": "2026-11-18",
-            "duration": "2",
-            "status": "completed"
-          },
-          {
-            "date": null,
-            "duration": "0",
-            "status": "notApplicable"
-          },
-          {
-            "date": "2026-11-20",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-24",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-25",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-11-26",
-            "duration": "1",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-01",
-            "duration": "4",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-04",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-07",
-            "duration": "3",
-            "status": "completed"
-          },
-          {
-            "date": "2026-12-10",
-            "duration": "3",
-            "status": "inProgress"
-          },
-          {
-            "date": "2026-12-30",
-            "duration": "2",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-04",
-            "duration": "3",
-            "status": "upcoming"
-          },
-          {
-            "date": "2027-01-08",
-            "duration": "2",
-            "status": "upcoming"
+            "caption": "సౌర-గాలి వ్యవస్థ నమూనా"
           }
         ]
       }
