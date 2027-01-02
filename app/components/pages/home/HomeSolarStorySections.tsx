@@ -197,9 +197,9 @@ function SolarJourneySection({ t }: { t: Translations }) {
                 id="solar-journey-title"
                 className="mt-5 max-w-lg text-4xl font-bold leading-[0.98] tracking-tight! text-white sm:text-5xl lg:text-6xl"
               >
-                From bill
+                {content.headlineFirst}
                 <br />
-                to build.
+                {content.headlineSecond}
               </h2>
               <p className="mt-4 max-w-sm text-xl font-medium leading-snug text-slate-100 sm:text-2xl">
                 {content.title}

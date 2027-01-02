@@ -4493,42 +4493,44 @@
         "cta": "Write a review"
       },
       "journey": {
-        "eyebrow": "A clear path from bill to build",
+        "eyebrow": "A clear path from project goals to delivery",
+        "headlineFirst": "From energy needs",
+        "headlineSecond": "to a working system.",
         "title": "Know what happens at every step.",
-        "description": "A practical rooftop solar decision starts with your electricity use and ends with a site-specific scope—not a one-size-fits-all promise.",
+        "description": "AeroSun shapes site-specific renewable-energy projects, connecting engineering and system integration with installation, commissioning and ongoing service.",
         "steps": [
           {
-            "title": "Share a recent bill",
-            "description": "Use your bill to start an indicative system and savings estimate."
+            "title": "Share your project details",
+            "description": "Share an electricity bill or project information so we can understand your energy use and site requirements."
           },
           {
-            "title": "Talk through your goals",
-            "description": "Discuss usage patterns, budget, backup needs, and the kind of property."
+            "title": "Explore solution options",
+            "description": "Discuss solar, wind and hybrid configurations, backup needs, budget and intended use."
           },
           {
-            "title": "Survey the site",
-            "description": "Review roof space, shading, electrical conditions, and installation requirements."
+            "title": "Assess the site",
+            "description": "Review energy resources, available space, electrical conditions and installation requirements."
           },
           {
             "title": "Review the project plan",
-            "description": "Check the proposed capacity, equipment models, scope, costs, and assumptions in writing."
+            "description": "Check the proposed system, equipment, integration, costs and assumptions before moving forward."
           },
           {
-            "title": "Install and hand over",
-            "description": "Confirm the agreed installation scope, commissioning steps, and support contacts."
+            "title": "Install, commission and support",
+            "description": "Confirm installation scope, commissioning steps and ongoing service arrangements."
           }
         ],
-        "estimateNote": "Calculator results are indicative. Final system design, generation, price, and eligibility depend on bill details, site conditions, selected equipment, and applicable approvals.",
-        "cta": "Start a free assessment"
+        "estimateNote": "Calculator results are indicative. Final recommendations, system design, generation and costs depend on project inputs, site conditions, selected equipment and applicable approvals.",
+        "cta": "Get an indicative solar estimate"
       },
       "warranty": {
-        "warrantyHeading": "Warranty and support, clearly separated",
+        "warrantyHeading": "Equipment warranties and AeroSun service scope",
         "warrantyItems": [
-          "Manufacturer product and performance warranties vary by model; verify the official terms for the selected equipment.",
-          "Workmanship and service coverage are separate from manufacturer product warranties and should be confirmed for the selected system.",
-          "Monitoring, maintenance, response channels, and any service charges should match the agreed scope."
+          "Product and performance warranties are set by each manufacturer and model; check the official terms for the equipment selected for your project.",
+          "AeroSun’s installation, commissioning and service arrangements are separate from equipment warranties; confirm the project scope before proceeding.",
+          "Monitoring, maintenance, response arrangements and charges depend on the agreed project scope."
         ],
-        "warrantyCta": "Request warranty or service support"
+        "warrantyCta": "Discuss project or service support"
       }
     },
     "referralProgram": {
