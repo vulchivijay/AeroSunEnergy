@@ -1185,9 +1185,9 @@ export const pageSeoMetadata = {
   }),
   products: createPublicSeoMetadata({
     canonical: '/products',
-    title: 'Solar & Renewable Energy Products | AeroSun Energy Private Limited, India.',
+    title: 'Solar & Renewable Energy Products Coming Soon | AeroSun Energy India',
     description:
-      "Browse AeroSun Energy's solar catalogue: lighting, home, charging, mobility, agricultural and emerging technology products. Review details and availability.",
+      "AeroSun Energy's solar and renewable energy products page is coming soon. Check back for updates on solar, wind and hybrid energy solutions.",
     keywords: [
       'solar products India',
       'residential solar product catalogue',
