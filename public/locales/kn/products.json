@@ -892,18 +892,6 @@
       "manufacturer": "AeroSun Energy™"
     },
     {
-      "id": "solar-automotive-and-mobility-accessories-06",
-      "name": "Solar Bicycle Light",
-      "images": [
-        {
-          "src": "/images/products/solar_bicycle_light.png",
-          "alt": "Solar Bicycle Light"
-        }
-      ],
-      "category": "solar-automotive-and-mobility-accessories",
-      "manufacturer": "AeroSun Energy™"
-    },
-    {
       "id": "solar-automotive-and-mobility-accessories-07",
       "name": "Solar Vehicle Warning Lights",
       "images": [
