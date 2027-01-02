@@ -1,141 +1,160 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-solar_highway_emergency_call_box
-solar_highway_warning_lights
-solar_home_entrance_lights
-solar_home_perimeter_security
-solar_home_ventilation_fans
-solar_house_number_plate
-solar_insect_traps
-solar_inspection_lights
-solar_irrigation_controllers
-solar_landscape_lights
-solar_laptop_chargers
-solar_led_flashlights
-solar_led_street_lights
-solar_livestock_monitoring_devices
-solar_livestock_water_monitor
-solar_mobile_chargers
-solar_mosquito_repellent_devices
-solar_motion_detection_alarms
-solar_motion_sensor_lights
-solar_motorcycle_safety_lights
-solar_multi-device_charging_hubs
-solar_multi-function_torch
-solar_multi-port_charging_hub
-solar_parking_lights
-solar_pedestrian_crossing_light
-solar_perimeter_security_systems
-solar_pest_monitoring_trap
-solar_portable_air_cooler
-solar_portable_refrigerator
-solar_portable_vehicle_chargers
-solar_power_banks
-solar_power_station_with_ups
-solar_ptz_cameras
-solar_public_charging_station
-solar_reading_glasses_light
-solar_reading_lights
-solar_rechargeable_torch_lights
-solar_reflective_road_sign
-solar_road_divider_lights
-solar_road_studs
-solar_safety_helmet
-solar_safety_warning_lights
-solar_search_lights
-solar_security_flood_lights
-solar_security_sensors
-solar_smart_backpack
-solar_smart_balcony_light
-solar_smart_battery_box
-solar_smart_bench
-solar_smart_boundary_alarm
-solar_smart_bus_stop
-solar_smart_doorbell
-solar_smart_doorbells
-solar_smart_dustbin
-solar_smart_gate_monitoring_systems
-solar_smart_home_controllers
-solar_smart_irrigation_controller
-solar_smart_letterbox
-solar_smart_parcel_security_box
-solar_smart_parking_sensor
-solar_smart_road_divider
-solar_smart_speed_breaker_indicator
-solar_smart_traffic_cone
-solar_smart_umbrella
-solar_smart_vending_machine
-solar_smart_water_tank_monitor
-solar_smart_window_blinds
-solar_soil_monitoring_device
-solar_staircase_light
-solar_staircase_lights
-solar_study_lamps
-solar_tent_lights
-solar_travel_charger
-solar_type-c_chargers
-solar_usb_chargers
-solar_vehicle_warning_lights
-solar_video_doorbells
-solar_wall_lights
-solar_water_level_monitoring_systems
-solar_water_purification_unit
-solar_wearable_safety_light
-solar_wi-fi_security_cameras
-solar_wildlife_detection_camera
-solar_window_charger
-solar_window_security_alarm
-solar_wireless_baby_monitoring_camera
-solar_wireless_charging_pads
-solar_wireless_doorbell_cameras
-solar_wireless_power_bank
-solar_wireless_sensors
-solar_work_lights
+all-in-one_solar_street_lights - Existing Product
+foldable_solar_laptop_charger - Existing Product
+foldable_solar_phone_chargers - Existing Product
+portable_solar_power_stations - Existing Product
+smart_solar_entrance_light - Existing Product
+smart_solar_helmet_light - Existing Product
+solar_360_security_camera - Existing Product
+solar_4g_sim_cctv_cameras - Existing Product
+solar_accident_warning_beacon - Existing Product
+solar_agricultural_drone_charging_station - Existing Product
+solar_agricultural_pest_repellers - Existing Product
+solar_ai_cctv_camera - Existing Product
+solar_attic_fans - Existing Product
+solar_automatic_garden_watering_systems - Existing Product
+solar_automatic_gate_light - Existing Product
+solar_balcony_lights - Existing Product
+solar_bicycle_light - Existing Product
+solar_camera_with_floodlight - Existing Product
+solar_camping_accessories - Existing Product
+solar_camping_lanterns - Existing Product
+solar_camping_power_kit - Existing Product
+solar_car_battery_maintainers - Existing Product
+solar_car_emergency_lights - Existing Product
+solar_car_ventilation_fans - Existing Product
+solar_cctv_cameras - Existing Product
+solar_charging_backpack_for_laptops - Existing Product
+solar_charging_backpacks - Existing Product
+solar_charging_desk - Existing Product
+solar_charging_stations - Existing Product
+solar_construction_warning_light - Existing Product
+solar_crop_protection_alarm - Existing Product
+solar_dashboard_charging_accessories - Existing Product
+solar_decorative_lamps - Existing Product
+solar_digital_clocks - Existing Product
+solar_electric_fence_energizers - Existing Product
+solar_emergency_charging_kits - Existing Product
+solar_emergency_communication_tower - Existing Product
+solar_emergency_home_backup - Existing Product
+solar_emergency_lights - Existing Product
+solar_emergency_multi-tool - Existing Product
+solar_emergency_phone_case - Existing Product
+solar_emergency_radio - Existing Product
+solar_exhaust_fans - Existing Product
+solar_farm_cctv_cameras - Existing Product
+solar_farm_lights - Existing Product
+solar_farm_security_system - Existing Product
+solar_farm_weather_station - Existing Product
+solar_fence_lights - Existing Product
+solar_garden_lights - Existing Product
+solar_gate_pillar_lights - Existing Product
+solar_headlamps - Existing Product
+solar_helmet_lights - Existing Product
+solar_bicycle_lights - Existing Product
+solar_highway_emergency_call_box - Existing Product
+solar_highway_warning_lights - Existing Product
+solar_home_entrance_lights - Existing Product
+solar_home_perimeter_security - Existing Product
+solar_home_ventilation_fans - Existing Product
+solar_house_number_plate - Existing Product
+solar_insect_traps - Existing Product
+solar_inspection_lights - Existing Product
+solar_irrigation_controllers - Existing Product
+solar_landscape_lights - Existing Product
+solar_laptop_chargers - Existing Product
+solar_led_flashlights - Existing Product
+solar_led_street_lights - Existing Product
+solar_livestock_monitoring_devices - Existing Product
+solar_livestock_water_monitor - Existing Product
+solar_mobile_chargers - Existing Product
+solar_mosquito_repellent_devices - Existing Product
+solar_motion_detection_alarms - Existing Product
+solar_motion_sensor_lights - Existing Product
+solar_motorcycle_safety_lights - Existing Product
+solar_multi-device_charging_hubs - Existing Product
+solar_multi-function_torch - Existing Product
+solar_multi-port_charging_hub - Existing Product
+solar_parking_lights - Existing Product
+solar_pedestrian_crossing_light - Existing Product
+solar_perimeter_security_systems - Existing Product
+solar_pest_monitoring_trap - Existing Product
+solar_portable_air_cooler - Existing Product
+solar_portable_refrigerator - Existing Product
+solar_portable_vehicle_chargers - Existing Product
+solar_power_banks - Existing Product
+solar_power_station_with_ups - Existing Product
+solar_ptz_cameras - Existing Product
+solar_public_charging_station - Existing Product
+solar_reading_glasses_light - Existing Product
+solar_reading_lights - Existing Product
+solar_rechargeable_torch_lights - Existing Product
+solar_reflective_road_sign - Existing Product
+solar_road_divider_lights - Existing Product
+solar_road_studs - Existing Product
+solar_safety_helmet - Existing Product
+solar_safety_warning_lights - Existing Product
+solar_search_lights - Existing Product
+solar_security_flood_lights - Existing Product
+solar_security_sensors - Existing Product
+solar_smart_backpack - Existing Product
+solar_smart_balcony_light - Existing Product
+solar_smart_battery_box - Existing Product
+solar_smart_bench - Existing Product
+solar_smart_boundary_alarm - Existing Product
+solar_smart_bus_stop - Existing Product
+solar_smart_doorbell - Existing Product
+solar_smart_doorbells - Existing Product
+solar_smart_dustbin - Existing Product
+solar_smart_gate_monitoring_systems - Existing Product
+solar_smart_home_controllers - Existing Product
+solar_smart_irrigation_controller - Existing Product
+solar_smart_letterbox - Existing Product
+solar_smart_parcel_security_box - Existing Product
+solar_smart_parking_sensor - Existing Product
+solar_smart_road_divider - Existing Product
+solar_smart_speed_breaker_indicator - Existing Product
+solar_smart_traffic_cone - Existing Product
+solar_smart_umbrella - Existing Product
+solar_smart_vending_machine - Existing Product
+solar_smart_water_tank_monitor - Existing Product
+solar_smart_window_blinds - Existing Product
+solar_soil_monitoring_device - Existing Product
+solar_staircase_light - Existing Product
+solar_staircase_lights - Existing Product
+solar_study_lamps - Existing Product
+solar_tent_lights - Existing Product
+solar_travel_charger - Existing Product
+solar_type-c_chargers - Existing Product
+solar_usb_chargers - Existing Product
+solar_vehicle_warning_lights - Existing Product
+solar_video_doorbells - Existing Product
+solar_wall_lights - Existing Product
+solar_water_level_monitoring_systems - Existing Product
+solar_water_purification_unit - Existing Product
+solar_wearable_safety_light - Existing Product
+solar_wi-fi_security_cameras - Existing Product
+solar_wildlife_detection_camera - Existing Product
+solar_window_charger - Existing Product
+solar_window_security_alarm - Existing Product
+solar_wireless_baby_monitoring_camera - Existing Product
+solar_wireless_charging_pads - Existing Product
+solar_wireless_doorbell_cameras - Existing Product
+solar_wireless_power_bank - Existing Product
+solar_wireless_sensors - Existing Product
+solar_work_lights - Existing Product
+vawt_rooftop_airflow_recovery_unit - Existing Product
+vawt_solar_hybrid_ev_charging_canopy - Existing Product
+vawt_telecom_tower_backup_microgrid - Potential Idea (uniqueness unverified)
+vawt_railway_trackside_sensor_power_station - Potential Idea (uniqueness unverified)
+vawt_aquaculture_pond_aeration_system - Potential Idea (uniqueness unverified)
+vawt_greenhouse_ventilation_power_module - Potential Idea (uniqueness unverified)
+vawt_farm_water_pumping_station - Potential Idea (uniqueness unverified)
+vawt_cold_chain_storage_backup_unit - Potential Idea (uniqueness unverified)
+vawt_disaster_response_microgrid_trailer - Potential Idea (uniqueness unverified)
+vawt_bridge_wind_monitoring_node - Potential Idea (uniqueness unverified)
+vawt_coastal_navigation_beacon_power_unit - Potential Idea (uniqueness unverified)
+vawt_portable_construction_power_tower - Potential Idea (uniqueness unverified)
+vawt_building_facade_energy_harvester - Potential Idea (uniqueness unverified)
+vawt_pedestrian_overpass_lighting_system - Potential Idea (uniqueness unverified)
+vawt_warehouse_roof_wind_power_unit - Existing Product
+vawt_smart_weather_sensor_power_node - Existing Product

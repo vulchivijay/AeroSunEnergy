@@ -82,6 +82,10 @@
     {
       "id": "innovation-next-generation-solar-products",
       "label": "ಮುಂದಿನ ತಲೆಮಾರಿನ ಸೌರ ಉತ್ಪನ್ನಗಳು"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products",
+      "label": "ಲಂಬ ಅಕ್ಷ ಗಾಳಿ ಟರ್ಬೈನ್ (VAWT) ಉತ್ಪನ್ನಗಳು"
     }
   ],
   "items": [
@@ -1892,6 +1896,214 @@
       "category": "innovation-next-generation-solar-products",
       "description": "Off-grid communication and emergency alerts",
       "manufacturer": "AeroSun Energy™"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-01",
+      "name": "VAWT Rooftop Airflow Recovery Unit",
+      "images": [
+        {
+          "src": "/images/products/vawt_rooftop_airflow_recovery_unit.png",
+          "alt": "VAWT Rooftop Airflow Recovery Unit"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Recovers rooftop airflow to generate supplemental building power.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-02",
+      "name": "VAWT Solar Hybrid EV Charging Canopy",
+      "images": [
+        {
+          "src": "/images/products/vawt_solar_hybrid_ev_charging_canopy.png",
+          "alt": "VAWT Solar Hybrid EV Charging Canopy"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Combines wind and solar generation for electric vehicle charging.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-03",
+      "name": "VAWT Telecom Tower Backup Microgrid",
+      "images": [
+        {
+          "src": "/images/products/vawt_telecom_tower_backup_microgrid.png",
+          "alt": "VAWT Telecom Tower Backup Microgrid"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Provides supplemental renewable backup power for telecom sites.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-04",
+      "name": "VAWT Railway Trackside Sensor Power Station",
+      "images": [
+        {
+          "src": "/images/products/vawt_railway_trackside_sensor_power_station.png",
+          "alt": "VAWT Railway Trackside Sensor Power Station"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Supplies off-grid power for railway signals and trackside sensors.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-05",
+      "name": "VAWT Aquaculture Pond Aeration System",
+      "images": [
+        {
+          "src": "/images/products/vawt_aquaculture_pond_aeration_system.png",
+          "alt": "VAWT Aquaculture Pond Aeration System"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Powers aeration equipment for aquaculture ponds.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-06",
+      "name": "VAWT Greenhouse Ventilation Power Module",
+      "images": [
+        {
+          "src": "/images/products/vawt_greenhouse_ventilation_power_module.png",
+          "alt": "VAWT Greenhouse Ventilation Power Module"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Generates renewable electricity for greenhouse ventilation systems.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-07",
+      "name": "VAWT Farm Water Pumping Station",
+      "images": [
+        {
+          "src": "/images/products/vawt_farm_water_pumping_station.png",
+          "alt": "VAWT Farm Water Pumping Station"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Provides wind-powered electricity for farm water pumping.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-08",
+      "name": "VAWT Cold Chain Storage Backup Unit",
+      "images": [
+        {
+          "src": "/images/products/vawt_cold_chain_storage_backup_unit.png",
+          "alt": "VAWT Cold Chain Storage Backup Unit"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Supports backup power for refrigerated cold-chain storage.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-09",
+      "name": "VAWT Disaster Response Microgrid Trailer",
+      "images": [
+        {
+          "src": "/images/products/vawt_disaster_response_microgrid_trailer.png",
+          "alt": "VAWT Disaster Response Microgrid Trailer"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "A trailer-mounted renewable microgrid for emergency response.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-10",
+      "name": "VAWT Bridge Wind Monitoring Node",
+      "images": [
+        {
+          "src": "/images/products/vawt_bridge_wind_monitoring_node.png",
+          "alt": "VAWT Bridge Wind Monitoring Node"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Powers a bridge-mounted node for local wind monitoring.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-11",
+      "name": "VAWT Coastal Navigation Beacon Power Unit",
+      "images": [
+        {
+          "src": "/images/products/vawt_coastal_navigation_beacon_power_unit.png",
+          "alt": "VAWT Coastal Navigation Beacon Power Unit"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Provides renewable power for coastal navigation beacons.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-12",
+      "name": "VAWT Portable Construction Power Tower",
+      "images": [
+        {
+          "src": "/images/products/vawt_portable_construction_power_tower.png",
+          "alt": "VAWT Portable Construction Power Tower"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Delivers portable renewable electricity at construction sites.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-13",
+      "name": "VAWT Building Facade Energy Harvester",
+      "images": [
+        {
+          "src": "/images/products/vawt_building_facade_energy_harvester.png",
+          "alt": "VAWT Building Facade Energy Harvester"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Harvests building-facade airflow to produce supplemental power.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-14",
+      "name": "VAWT Pedestrian Overpass Lighting System",
+      "images": [
+        {
+          "src": "/images/products/vawt_pedestrian_overpass_lighting_system.png",
+          "alt": "VAWT Pedestrian Overpass Lighting System"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Provides renewable power for pedestrian overpass lighting.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-15",
+      "name": "VAWT Warehouse Roof Wind Power Unit",
+      "images": [
+        {
+          "src": "/images/products/vawt_warehouse_roof_wind_power_unit.png",
+          "alt": "VAWT Warehouse Roof Wind Power Unit"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Generates supplemental wind power from warehouse rooftop airflow.",
+      "manufacturer": "AeroSun Energy?"
+    },
+    {
+      "id": "vertical-axis-wind-turbine-products-16",
+      "name": "VAWT Smart Weather Sensor Power Node",
+      "images": [
+        {
+          "src": "/images/products/vawt_smart_weather_sensor_power_node.png",
+          "alt": "VAWT Smart Weather Sensor Power Node"
+        }
+      ],
+      "category": "vertical-axis-wind-turbine-products",
+      "description": "Powers a compact weather sensor station with wind energy.",
+      "manufacturer": "AeroSun Energy?"
     }
   ]
 }
